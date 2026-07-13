@@ -1,1 +1,1 @@
-Generated from the canonical Demidius Pathfinder Codex repository. Do not edit generated pages directly.
+Generated from the Dawnrunner Campaign Encyclopedia project.
