@@ -1,6 +1,6 @@
-# Campaign Guide
+# The Arrival — Campaign Guide
 
-The Dawnrunner campaign takes place in **150 P.A. (Post-Arrival)**, approximately one hundred years after the previous campaign. The Arrival may have been the coming of [[Fel]] from the Outer Realms or the freeing of [[Kronos|Cronus]]; the calendar's origin remains disputed. The campaign combines Pathfinder 1e, mythic rules, compatible third-party material, custom divine progression, and advancement beyond level 20. Its present shape is defined by a transformed political world, divine upheaval, planar rescue, and Demidius's growth from adventuring captain into a campaign-scale power. See [[Campaign Setting]] and [[Zatera]].
+**The Arrival** takes place in **150 P.A. (Post-Arrival)**, approximately one hundred years after the previous campaign. The calendar's Arrival may have been the coming of [[Fel]] from the Outer Realms or the freeing of [[Kronos|Cronus]]; its origin remains disputed. The campaign combines Pathfinder 1e, mythic rules, compatible third-party material, custom divine progression, and advancement beyond level 20. Its present shape is defined by a transformed political world, divine upheaval, planar rescue, and Demidius's growth from adventuring captain into a campaign-scale power. See [[Campaign Setting]] and [[Zatera]].
 
 ## Present situation
 

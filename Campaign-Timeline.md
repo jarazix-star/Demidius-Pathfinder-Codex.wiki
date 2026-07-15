@@ -1,4 +1,4 @@
-# Campaign Timeline
+# The Arrival — Campaign Timeline
 
 This chronology separates dated events from verified milestones whose exact campaign dates have not yet been recorded.
 

@@ -1,10 +1,10 @@
-# Dawnrunner Campaign Encyclopedia
+# The Arrival
 
 ![The Key of Daedalus, Seven-Pipped Gem, and Glasses of Beaumont aboard the Dawnrunner](images/demidius-codex-banner.png)
 
-> A campaign encyclopedia and operating manual for Demidius Thorne, the Dawnrunner, mythic play, and the road beyond level 20.
+> The campaign encyclopedia and operating manual for Demidius Thorne, the Dawnrunner, mythic play, and the road beyond level 20.
 
-This wiki is the reader-facing guide to the campaign. It separates established campaign facts from optimization advice and connects Demidius's character build to the people, places, artifacts, and events that shape the story.
+This wiki is the reader-facing guide to **The Arrival**. It separates established campaign facts from optimization advice and connects Demidius's character build to the people, places, artifacts, and events that shape the story.
 
 ## Start here
 
@@ -22,11 +22,11 @@ This wiki is the reader-facing guide to the campaign. It separates established c
 | The cast and known locations | [[People and Places]] |
 | Exact table rulings | [[Campaign Rules]] |
 
-## The campaign in brief
+## The Arrival in brief
 
 Demidius Thorne is a Charisma-centered oracle, mythic controller, captain, party face, and demigod. He serves Hermes, commands the Dawnrunner, and favors certainty and leverage over raw personal damage. His strongest contribution is making decisive rolls reliable, removing hostile magic, preserving allied actions, and shaping the conditions of a conflict before it begins.
 
-The campaign began in **150 P.A. (Post-Arrival)** on the then-unidentified island of [[Sounon]] in the Isles of Berres. The Arrival may refer to [[Fel]]'s coming from the Outer Realms or [[Kronos|Cronus]]'s release. The divine upheaval called **the Culling** has begun. At its opening, Queen Lidda Beaumont of Nysia killed Ares outside Tradegulf and ascended as a minor goddess of Dueling. Demidius's own divine progression continues through his relationships with Aphrodite and Hermes, while his strategic reach expands through the Dawnrunner, an inherited demiplane, and the Key of Daedalus.
+**The Arrival** began in **150 P.A. (Post-Arrival)** on the then-unidentified island of [[Sounon]] in the Isles of Berres. The calendar's Arrival may refer to [[Fel]]'s coming from the Outer Realms or [[Kronos|Cronus]]'s release. The divine upheaval called **the Culling** has begun. At its opening, Queen Lidda Beaumont of Nysia killed Ares outside Tradegulf and ascended as a minor goddess of Dueling. Demidius's own divine progression continues through his relationships with Aphrodite and Hermes, while his strategic reach expands through the Dawnrunner, an inherited demiplane, and the Key of Daedalus.
 
 The current personal crisis is **Aristea's imprisonment**. Aristea has died and her soul is trapped in Tartarus. Ordinary resurrection cannot solve soul imprisonment; her soul must first be found, reached, and released.
 

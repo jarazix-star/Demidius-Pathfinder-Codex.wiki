@@ -1,4 +1,4 @@
-## Campaign
+## The Arrival
 
 - [[Home]]
 - [[Campaign Guide]]
