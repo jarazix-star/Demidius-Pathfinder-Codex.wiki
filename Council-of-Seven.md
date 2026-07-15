@@ -10,7 +10,7 @@ Poseidon cursed the Shipbreaker Sea so that ordinary navigational instruments fa
 
 This arrangement gives the Council practical control over reliable travel through the Isles. It also makes the instruments symbols of succession. Bloody Anne's history records that hiding her late husband's compass preserved his claim, and the heroes now use their possession of Declan's Wayfinder as part of their claim to his vacant lordship.
 
-Declan's death did not destroy a Wayfinder: the heroes possess his. The identity of his second and the current location of that second Wayfinder remain unrecorded. See [[Campaign Setting]].
+Declan's death did not destroy a Wayfinder: the heroes possess his. [[Sly]] was Declan's second-in-command, but Sly died during the [[Battle for Tradegulf]]. The current location and custody of the Wayfinder associated with Sly's office remain unrecorded. See [[Campaign Setting]].
 
 ## Current roster
 
@@ -30,7 +30,7 @@ Declan, called the **Sea Serpent**, was a cunning Pirate King reputed to possess
 
 Declan won his seat from the previous Pirate King, **Calico Bill**. He challenged Bill's fleet of seventy-five ships with only his own ship and no crew. When the fleets met, the kraken lifted Calico Bill's flagship and several other vessels from the water and crushed them. Declan offered the survivors a choice between fighting the kraken and swearing fealty; they accepted him as their new Pirate King.
 
-Maarin killed Declan during the Battle for Tradegulf. The heroes now hold his Wayfinder and claim the right to succeed him as lord of the [[Sunlit Chain]], although [[Maarin]] proposes transferring that claim to [[Dame Mathilda]].
+Maarin killed Declan during the [[Battle for Tradegulf]]. The heroes now hold his Wayfinder and claim the right to succeed him as lord of the [[Sunlit Chain]], although [[Maarin]] proposes transferring that claim to [[Dame Mathilda]]. Declan's second-in-command, [[Sly]], was killed by [[Eris]] during the same conflict.
 
 ## Smokey Roberts
 
@@ -44,7 +44,7 @@ In battle, Roberts is surrounded by concealing smoke. Witnesses describe a shado
 
 Roberts is said never to have lost a battle he personally chose. Other Pirate Kings seek and sometimes pay for his strategic advice. Rumors claim that his plans are inspired by Athena or that he is her demigod, but no divine relationship is confirmed.
 
-[[Aelwyn]], a platinum-skinned female paladin serving aboard the *[[Matcha Frappuccino]]*, is Smokey Roberts's child. She is also [[Demidius Thorne]]'s half-sister. The exact parentage and the nature of Aelwyn's relationship with Roberts have not yet been recorded.
+[[Aelwyn]], a platinum-skinned female paladin serving aboard the *[[Matcha Frappuccino]]*, and [[Demidius Thorne]] are both children of Smokey Roberts and are paternal half-siblings. Roberts is described as distant and mysterious in Demidius's backstory; the fuller history of his relationships with either child remains unrecorded.
 
 ## Bloody Anne
 
@@ -111,7 +111,7 @@ Her proposed solution is to abdicate in favor of Dame Mathilda, whose Apollo-lin
 ## Open details
 
 - The formal laws governing compasses, challenges, inheritance, and vacant seats.
-- The identities of the seven seconds-in-command and the custody of their Wayfinders.
+- The identities of the other seconds-in-command and the custody of their Wayfinders, including the compass associated with Sly's former office.
 - The individual territories, fleets, alliances, and present objectives of the six surviving rulers.
 - Whether Bloody Anne's late husband held the same council seat she now occupies.
 - The identity and fate of Calico Bill beyond Declan's challenge.

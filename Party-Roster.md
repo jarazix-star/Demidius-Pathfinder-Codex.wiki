@@ -9,7 +9,7 @@ This roster tracks player characters, cohorts, and close adventuring companions 
 | [[Demidius Thorne]] | Level 17 captain, oracle, mythic controller, party face, and Suzerain | Active | Extensive |
 | [[Amparo Decoris Ignatius]] | Level 17 nonbinary undine life oracle; demigod; first mate of the *Matcha Frappuccino* | Not recorded | Partial |
 | [[Roy]] | Level 17 bard; first mate of the Dawnrunner; only pure-mortal PC | Not recorded | Partial |
-| [[Aristea]] | Level 17 neutral-good wizard; Dawnrunner navigator; Demidius's cohort; damage specialist and crafter | Deceased; soul imprisoned in Tartarus | Partial |
+| [[Aristea]] | Level 17 neutral-good elven wizard; Dawnrunner navigator; Demidius's cohort; water-and-cold specialist, [[Animal Lord of the Tides]], merchant-mage, shapeshifter, damage specialist, and crafter | Deceased; soul imprisoned in Tartarus | Substantial backstory; mechanics partial |
 | [[Maarin]] | Level 17 undine captain of the *Matcha Frappuccino*; champion of Persephone; divine and damage specialist | Active | Partial |
 | [[Okeanikos]] | Level 15 male mortal god; sorcerer and Dragon Disciple; child of Echidna; Maarin's cohort and worshiper; *Matcha Frappuccino* officer; damage specialist | Active status not recorded | Partial |
 

@@ -1,0 +1,78 @@
+# Glistria
+
+![Map of Glistria](images/locations/glistria-map.jpg)
+
+**Glistria** is a large fortified coastal city in [[Old Nysia]]. The regional map places it east of [[People and Places#Tradegulf|Tradegulf]], beside Alpamyo Mountain and the lower Acis River corridor. The detailed city map shows a dense urban center organized into named districts, markets, religious sites, guild facilities, defensive works, parks, taverns, workshops, and ruins.
+
+The supplied image is cropped along portions of the southern and western edges. It establishes mapped names and relative positions but does not prove that every depicted site survives or retains the same function in 150 P.A.
+
+## Geographic setting
+
+- The **Acis River** borders or approaches Glistria from the northwest.
+- **Alpamyo Mountain** rises beyond the northwestern side of the city.
+- High cliffs and open sea form the eastern boundary.
+- The map depicts dense construction around a central fortified complex called **the Keep**.
+- Roads from the west and northwest enter through less densely built slopes before reaching the central city.
+
+## Named districts and quarters
+
+| District or quarter | Visible position |
+|---|---|
+| **Upper Bluffs District** | Northwestern hillside above the Acis River |
+| **North Knightskeep Borough** | North-central district surrounding the courthouse and northern civic buildings |
+| **Highdale** | Northeastern cliffside district |
+| **Orb Ward** | Central-western ward beside the Keep |
+| **Cast Orb Village** | Eastern residential quarter between the Keep and coastal cliffs |
+| **East Market** | Eastern commercial district south of East Orb Village |
+| **Hell-Hounds Borough** | Southeastern district around Hell's Gate |
+| **South Lamp District** | Southern-central district |
+| **Southwest Market** | Southwestern commercial district |
+| **Alchemist's Borough** | Western-southwestern district associated with alchemical shops and taverns |
+
+## Civic and defensive landmarks
+
+- **The Keep** — the dominant central fortified complex.
+- **Courthouse** — north of the Keep in North Knightskeep Borough.
+- **Hell's Gate** — a southeastern gate or fortified entrance.
+- **Gatekeeper's Key** — a named complex near Hell's Gate.
+- **Shattered Tower** — a ruined or damaged tower south of the central districts.
+- **Stone of Emvolos** — a monumental site in Highdale.
+- **Stormspire** — a named eastern landmark near the cliffs; its relationship to the floating city ruled by [[The Storm King]] is not established.
+- **The Gray House** — an eastern building or institution near Highdale and East Orb Village.
+
+## Religious and historic sites
+
+- **The Shrine of Doris** — northwestern shrine above the Acis River.
+- **Shrine of the One Who Fights in Front** — northeastern shrine complex.
+- **Ruins of Apollo's Abbey** — central ruins southwest of the Keep.
+
+The map confirms these names but not their present clergy, divine allegiance, ownership, or condition beyond the explicit designation of Apollo's Abbey as ruins.
+
+## Guilds, markets, and businesses
+
+Prominent named establishments include the Merchant's Guild, Thilymneus' Masonry, Parthesim's Pottery, the Yellow Tankard, the Hooded Jester, the Flickering Candle, the Cracked Chalice, Potent Potables, the Curious Crone, the Broken Sword, Posima's Forge, and Demon's Carvings.
+
+The map also marks **Lover's Park** and **the Rose Pavilion** as public or landscaped spaces. These labels suggest a highly specialized urban economy, but no current proprietors, prices, services, or factional affiliations have been recorded.
+
+## Campaign relevance
+
+Glistria lies on the road and river corridor east of Tradegulf and near [[Arverdon Palace]], making it potentially important to any future Nyssian operation. Its Keep, gates, markets, guilds, shrines, and coastal position could make it a major political, logistical, or military center. Those roles remain possibilities until current campaign information confirms them.
+
+## Open details
+
+- Glistria's present ruler, government, population, and allegiance.
+- Whether the Keep is a royal, civic, military, or private stronghold.
+- The city's current relationship with Queen Lidda Beaumont and Arverdon Palace.
+- Which mapped districts and establishments remain active in 150 P.A.
+- The function of the Orb Ward and Cast Orb Village names.
+- Whether Glistria has a harbor or navigable access from the Acis River.
+- Whether the local Stormspire has any connection to [[Stormspire]], the Storm King's floating city.
+- Sites beyond the cropped southern and western edges of the supplied map.
+
+## Related pages
+
+- [[Old Nysia]]
+- [[Arverdon Palace]]
+- [[Queen Lidda Beaumont]]
+- [[Campaign Setting]]
+- [[People and Places]]

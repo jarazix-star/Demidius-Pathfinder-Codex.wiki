@@ -8,7 +8,7 @@ The **Dawnrunner** is Demidius Thorne's galleon, mobile headquarters, and the ce
 |---|---|---|
 | [[Demidius Thorne]] | Captain | Level 17; neutral good; serves Hermes |
 | [[Roy]] | First mate | Level 17 bard; pure mortal; worships Hestia; legendary liar and trusted morale leader |
-| [[Aristea]] | Navigator | Level 17 neutral-good wizard; worships Nereus; item creator, shapeshifter, and Demidius's cohort |
+| [[Aristea]] | Navigator | Level 17 neutral-good elven wizard; worships Nereus; water-and-cold specialist, merchant-mage, [[Animal Lord of the Tides]], item creator, shapeshifter, and Demidius's cohort |
 | [[Lilly]] | Bosun | Demigod of Hermes; runs logistics and helps keep Zujuck in line |
 
 Aristea's entry describes her position before her death and imprisonment in Tartarus. The current navigator and any changes to the command structure after her death have not been recorded.

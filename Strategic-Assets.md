@@ -84,7 +84,7 @@ The Deck is deliberately excluded from normal procedure. It remains untouched an
 - Keep the Deck untouched unless the situation justifies irreducible risk.
 - Decide whether to approve Maarin's Sunlit Chain proposal before attempting to influence Dame Mathilda.
 - Secure Declan's Wayfinder and record any powers beyond curse-proof navigation.
-- Identify Declan's second and determine who controls the paired Wayfinder.
+- Determine who now controls the Wayfinder associated with [[Sly]], Declan's deceased second-in-command.
 - Confirm the Scepter of Keto's assembly, custody, activation, range, and ship or fleet capacity.
 
 ## Related pages

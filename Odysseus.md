@@ -18,6 +18,12 @@ Odysseus's tactical brilliance makes him a powerful strategic asset. His willing
 
 His rogue specialization, appearance, divine relationships, equipment, and activities during the missing twenty years remain unrecorded.
 
+## Battle for Tradegulf
+
+During the auction associated with the [[Battle for Tradegulf]], Odysseus lied to the party about the permitted death limit. The Dungeon Master's later account identifies the actual limit as 40. [[Eris]] exposed that he had lied but told the auction participants that the limit was 100. Believing individual killings would be lost within that allowance, participants settled old grudges; the final kill count was 55.
+
+The number Odysseus originally gave the party and his reason for concealing the actual limit remain unrecorded.
+
 ## Related pages
 
 - [[Stormspire]]
@@ -25,3 +31,4 @@ His rogue specialization, appearance, divine relationships, equipment, and activ
 - [[Scepter of Keto]]
 - [[Maarin]]
 - [[Gods and Divine Factions]]
+- [[Battle for Tradegulf]]

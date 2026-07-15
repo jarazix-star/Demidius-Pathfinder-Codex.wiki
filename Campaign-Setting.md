@@ -16,7 +16,15 @@ The intervening century reshaped the political and divine order:
 
 The precise chronology and causes of these transformations have not yet been recorded. The previous campaign therefore appears to have ended around 50 P.A., but that date is an approximation derived from the stated hundred-year interval.
 
+## Misthold
+
+![Map of Misthold](images/locations/misthold-map.png)
+
+[[Misthold]] is the supplied name for a cloud-covered archipelago or region and for a prominent fortified settlement on its map. Named sites include the Diamond Palace, Mistguard, Pythopolis, Duskmarsh Haven, Snowfort, Juniper Light, the Heavengazer, Suncurse Mountain, Plague Lake, and Arcanerift Cove. Its position within Zatera and its political relationship to the other campaign regions remain unrecorded.
+
 ## The Isles of Berres
+
+[[Motu Leilani]], the Heavenly Island, is a secluded island deep within the Isles and the childhood home of [[Demidius Thorne]]. Its people, the [[Tagata Fetu]], sheltered Demidius and [[Philomela Thorne]] after their escape from Lodingen. Its precise location and navigation route remain unrecorded.
 
 The Isles form a kingdom of scattered and frequently isolated islands. [[Poseidon]] is their patron deity. His “protection” makes unauthorized movement through the region extraordinarily difficult and gives the ruling [[Council of Seven|Pirate Kings and Queens]] enormous control over travel.
 
@@ -47,7 +55,7 @@ Poseidon created exactly **fourteen Wayfinders**, magical compasses that functio
 
 The distribution of these irreplaceable instruments allows the Council to control reliable long-distance navigation. Compasses are also connected to political succession: Bloody Anne preserved her late husband's claim by hiding his compass, while the heroes' possession of Declan's Wayfinder supports their claim to the Sunlit Chain.
 
-Declan's death leaves six active council members, but it does not reduce the number of Wayfinders. The heroes hold Declan's instrument. The identity of Declan's second-in-command and the custody of that person's Wayfinder remain unknown.
+Declan's death leaves six active council members, but it does not reduce the number of Wayfinders. The heroes hold Declan's instrument. [[Sly]] was Declan's second-in-command and died during the [[Battle for Tradegulf]]; custody of the Wayfinder associated with Sly's office remains unknown.
 
 ## Cost of leaving the Isles
 

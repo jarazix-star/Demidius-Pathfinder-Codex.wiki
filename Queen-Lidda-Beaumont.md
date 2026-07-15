@@ -2,7 +2,7 @@
 
 ![Queen Lidda Beaumont visual reference](images/queen-lidda-beaumont-reference.png)
 
-Queen Lidda Beaumont is the ruler of Nysia, the Slayer of War, and a minor goddess of Dueling associated with the War subdomain. At the opening of the Culling, she killed Ares outside Tradegulf and became one of the clearest examples of the campaign's changing divine order.
+Queen Lidda Beaumont is the ruler of Nysia, the Slayer of War, and a minor goddess of Dueling associated with the War subdomain. Immediately after the deaths at the [[Battle for Tradegulf]] triggered [[The Culling]] early, she killed Ares outside Tradegulf and became one of the clearest examples of the campaign's changing divine order.
 
 ## Confirmed profile
 
@@ -19,7 +19,7 @@ Queen Lidda Beaumont is the ruler of Nysia, the Slayer of War, and a minor godde
 
 ## The death of Ares
 
-On June 28, 2026, outside the port of Tradegulf, Ares challenged Beaumont as the Culling began. She offered him a final opportunity to withdraw and seek reconciliation with the New Gods. Ares refused and attacked.
+On June 28, 2026, immediately after the Battle for Tradegulf triggered the Culling early, Ares challenged Beaumont outside the port of Tradegulf. She offered him a final opportunity to withdraw and seek reconciliation with the New Gods. Ares refused and attacked.
 
 Beaumont drew a red-tasseled longsword, addressed Perlot while calling it “our blade,” and decapitated Ares with a single strike. The heavens then proclaimed her Queen of Nysia, Slayer of War, and Minor Goddess of Dueling. Her victory demonstrated publicly that gods could be challenged, killed, replaced, or reconciled during the new divine upheaval.
 

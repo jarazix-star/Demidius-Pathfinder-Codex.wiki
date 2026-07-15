@@ -34,7 +34,7 @@ The map depicts roads joining Tradegulf to Greyridge, Glistria, Arverdon Palace,
 | **Kettleton** | Settlement near the Alden Lakes |
 | **Hapborough** | Southwestern settlement on the Alden Lakes |
 | **Certair** | Southern complex with a prominent fountain or plaza |
-| **Glistria** | Large eastern city or monumental complex |
+| **[[Glistria]]** | Large fortified eastern coastal city with a central Keep and numerous named districts |
 | **Tradegulf** | North-central city associated with multiple major campaign battles |
 
 ## Towers, palaces, and monumental sites
@@ -56,6 +56,10 @@ The visual similarities between Syrens Tower and Emvolos Tower may indicate a sh
 - **The Alden Lakes** — southern lake system surrounding Kettleton and near Hapborough.
 - **Mount Ketlish** — southwestern-central mountain.
 - **Alpamyo Moutain** — northeastern mountain beside Glistria; “Moutain” preserves the spelling printed on the map.
+
+## Glistria detail
+
+The detailed [[Glistria]] map identifies the Keep, ten named districts or quarters, shrines, guild facilities, gates, markets, parks, workshops, and ruins. It greatly expands the city's cartographic record without establishing its current government or condition.
 
 ## Strategic questions
 
@@ -89,3 +93,4 @@ Any future Nyssian campaign needs more than the historical map. The party still 
 - [[Sunlit Chain]]
 - [[Strategic Assets]]
 - [[Key of Daedalus]]
+- [[Glistria]]

@@ -10,7 +10,7 @@ Level 17 oracle, mythic controller, captain of the Dawnrunner, party face, Suzer
 
 ### Amparo Decoris Ignatius
 
-A level 17 nonbinary undine player-character life oracle and first mate of the *Matcha Frappuccino*. Amparo has vitiligo and a feminine physical appearance. They are blessed of Hestia and were born into Hestia's bloodline as a one-quarter godling. Eating an Apple of Discord elevated them to demigodhood while giving Eris some claim over them. Amparo is related to the minor goddess Ena through marriage. See [[Amparo Decoris Ignatius]].
+A level 17 nonbinary undine player-character life oracle and first mate of the *Matcha Frappuccino*. Amparo has vitiligo and a feminine physical appearance. They are blessed of Hestia and were born into Hestia's bloodline as a one-quarter godling. Eating an Apple of Discord elevated them to demigodhood. Eris now calls Amparo her future champion, and the Battle for Tradegulf completed Amparo's first trial toward that path. Amparo is related to the minor goddess Ena through marriage. See [[Amparo Decoris Ignatius]].
 
 ### [[Queen Lidda Beaumont|Queen Lidda Beaumont of Nysia]]
 
@@ -26,7 +26,11 @@ A neutral-good major member of the New Gods with the domains of Magic, Community
 
 ### Eris
 
-A chaotic-evil member of the Dogs of War with the domains of Discord, Destruction, and Rivalry. Eris gained some claim over Amparo after they ate an Apple of Discord. The nature and consequences of the claim are not yet recorded.
+A chaotic-evil member of the Dogs of War with the domains of Discord, Destruction, and Rivalry. Eris gained a claim over Amparo after they ate an Apple of Discord and now calls them her future champion. During the [[Battle for Tradegulf]], the Apple helped allow Eris to participate on both sides; she killed Aristea and Sly, concealed Aristea's death, pulled her soul into Tartarus, spread discord at the auction, and declared the battle Amparo's first trial.
+
+### Pat
+
+The identity or form through which Eris appeared at the end of the [[Battle for Tradegulf]]. Pat transformed into the appearance of a six-foot-tall woman, addressed Amparo as Eris's future champion, and vanished after declaring the battle Amparo's first trial. Whether Pat was a disguise, manifestation, host, or separate person remains unknown. See [[Pat]].
 
 ### Ena
 
@@ -42,7 +46,7 @@ The God of War killed by Queen Beaumont outside Tradegulf. He refused an opportu
 
 ### Aristea
 
-A level 17 neutral-good wizard of Nereus, shapeshifter, item creator, Demidius's cohort, and the Dawnrunner's navigator before her death during the Battle for Tradegulf. She is one of two confirmed recipients of the inherited demiplane's sleep blessing. Her soul is trapped in Tartarus and must be released before resurrection can succeed. See [[Aristea]].
+A level 17 neutral-good elven wizard of Nereus, water-and-cold specialist, merchant-mage, shapeshifter, item creator, Demidius's cohort, and the Dawnrunner's navigator before her death during the [[Battle for Tradegulf]]. Nereus granted her the [[Animal Lord of the Tides]] mantle and sacred narwhal form after years of pilgrimage and accumulated boons. Eris killed her with *death knell*, made her appear alive but unconscious, and pulled her soul into Tartarus. See [[Aristea]].
 
 ### Dame Mathilda
 
@@ -51,6 +55,10 @@ A level-50 paladin of Apollo who refused godhood and possesses the Sword of Heli
 ### Declan
 
 The former lord of the Sunlit Chain. The heroes killed him during the Battle for Tradegulf, with Maarin delivering the decisive blow. His death left the Chain leaderless, and the party now possesses his Wayfinder—one of fourteen magical compasses that function in the Shipbreaker Sea.
+
+### Sly
+
+Declan's second-in-command. Eris killed Sly with *death knell* during the [[Battle for Tradegulf]]. The current custody of the Wayfinder associated with Sly's office is unknown. See [[Sly]].
 
 ### Aelwyn
 
@@ -67,6 +75,20 @@ A deceased Pirate King who commanded ocean creatures and could call a kraken. He
 ### Smokey Roberts
 
 Jack “Smokey” Roberts is a veteran Pirate King, dual-pistol Gun Chemist/Gunslinger, and renowned strategist. He has held his seat for more than fifty years, survived the Culling of Eighteen, and is said never to have lost a battle he chose. See [[Council of Seven]].
+
+Smokey Roberts is [[Demidius Thorne]]'s father as well as [[Aelwyn]]'s father, making them paternal half-siblings. Demidius's backstory describes Roberts as distant and mysterious.
+
+### Philomela Thorne
+
+Demidius's radiant and enigmatic mother. She fled Lodingen with him, found refuge among the [[Tagata Fetu]] on [[Motu Leilani]], revealed his descent from Aphrodite, and later sent him toward his scattered siblings after Fetu’mana's vision. See [[Philomela Thorne]].
+
+### Fetu’mana
+
+The Tagata Fetu lorekeeper called “Star Spirit.” Fetu’mana's vision redirected Demidius from inheriting the tribal oracle's mantle toward finding his scattered siblings. See [[Fetumana|Fetu’mana]].
+
+### Siopi and Paradox
+
+[[Siopi]] is Demidius's half-sibling and [[Paradox]] is his half-brother. Both are among the scattered siblings he seeks through the Isles.
 
 ### Bloody Anne
 
@@ -138,6 +160,14 @@ The former owner of the inherited demiplane. Bix may be his reincarnation, but t
 
 The tropical island in the Sunlit Chain where the campaign began in 150 P.A. The heroes did not initially know which island they were on. Sounon is the intended shared home of Demidius's and Maarin's crews. Its map identifies the Temple of Springs, Hidden Cove, Village Ruins, an offshore shipwreck, a mountain range, pools, and connecting waterways or paths. See [[Sounon]].
 
+### Motu Leilani
+
+The Heavenly Island, a secluded refuge deep in the Isles of Berres and Demidius's childhood home. It is inhabited by the [[Tagata Fetu]], who taught him spirit and tribal magic. See [[Motu Leilani]].
+
+### Tagata Fetu
+
+The People of the Stars, a small tribe on Motu Leilani who sheltered Philomela and Demidius and became his community and teachers. See [[Tagata Fetu]].
+
 ### The Dawnrunner
 
 Demidius's galleon, mobile headquarters, command platform, and center of an expanding organization of officers, crew, marines, cohorts, and followers. The Dawnrunner is both a vehicle and an institution. Its workbook records a developed officer corps and specialist crew spanning navigation, healing, logistics, artillery, engineering, security, music, food, and counter-piracy. See [[Dawnrunner]].
@@ -162,7 +192,7 @@ The world of the campaign. The 150 P.A. world map identifies major lands includi
 
 ### Tradegulf
 
-A city in [[Old Nysia]] and the site of at least two major conflicts: Queen Beaumont killed Ares outside its port at the opening of the Culling, and the heroes later fought the battle in which Declan and Aristea died. The historical map places it east of Greyridge, north of Weirworth Falls, and west of the Acis River corridor leading toward Glistria. Its present government, condition after the battle, and strategic relationship to the Sunlit Chain remain unrecorded.
+A city in [[Old Nysia]] and the site of two immediately connected conflicts. In the [[Battle for Tradegulf]], Maarin killed Declan and Eris killed Sly and Aristea. Its death toll of 55 triggered [[The Culling]] early; immediately afterward, Queen Beaumont killed Ares outside the port at the Culling's opening. The historical map places Tradegulf east of Greyridge, north of Weirworth Falls, and west of the Acis River corridor leading toward Glistria. Its present government, condition after the battle, and strategic relationship to the Sunlit Chain remain unrecorded.
 
 ### The Sunlit Chain
 
@@ -187,6 +217,14 @@ The seat from which [[Queen Lidda Beaumont]] rules Nysia. The [[Old Nysia]] map 
 ### Old Nysia
 
 The historical Nysian region shown on the supplied map. Major labeled sites include Tradegulf, Glistria, Arverdon Palace, Greyridge, Griton, Weirworth, Basilia, Greenport, Kettleton, Hapborough, Certair, Fetil, and Heabury. Its relationship to Nysia's current territory in 150 P.A. remains unrecorded. See [[Old Nysia]].
+
+### Glistria
+
+A large fortified coastal city in [[Old Nysia]], east of Tradegulf along the Acis River corridor and beside Alpamyo Mountain. Its detailed map shows a central Keep, ten named districts or quarters, markets, guilds, shrines, gates, parks, workshops, and ruins. Its current government, population, allegiance, and relationship to Arverdon Palace remain unrecorded. See [[Glistria]].
+
+### Misthold
+
+The supplied name for a cloud-covered archipelago or region and for a prominent fortified settlement shown on its map. Other mapped sites include the Diamond Palace, Mistguard, Pythopolis, Song Village, Duskmarsh Haven, Snowfort, Juniper Light, the Heavengazer, Plague Lake, and Arcanerift Cove. Its position within Zatera, government, and present alliances remain unrecorded. See [[Misthold]].
 
 ### Tartarus
 

@@ -6,9 +6,11 @@ Only confirmed relationships and campaign facts are recorded here. Unknown biogr
 
 Level 17 Charisma-centered oracle, mythic controller, captain, party face, Suzerain, and demigod. Demidius is associated with Aphrodite, serves Hermes, and commands the Dawnrunner. His doctrine emphasizes certainty, magical defense removal, action-economy control, party enablement, influence, and infrastructure rather than personal weapon damage.
 
+Demidius was born in Lodingen to [[Philomela Thorne]] and [[Council of Seven#Smokey Roberts|Smokey Roberts]]. Philomela rescued him from the [[Hellknight Order of the Godclaw]] and raised him among the [[Tagata Fetu]] on [[Motu Leilani]]. He left ten years ago after [[Fetumana|Fetu’mana]] foresaw that he must seek his scattered siblings, including [[Siopi]] and [[Paradox]].
+
 ## Amparo Decoris Ignatius
 
-A level 17 nonbinary undine player-character life oracle and first mate of the *Matcha Frappuccino*, the Dawnrunner's sister ship. Amparo has vitiligo and a feminine physical appearance. They are blessed of Hestia and were born into Hestia's bloodline as a one-quarter godling. They became a demigod after eating an Apple of Discord, an act that also gave Eris some claim over them. They are related to the minor goddess Ena through marriage. See [[Amparo Decoris Ignatius]].
+A level 17 nonbinary undine player-character life oracle and first mate of the *Matcha Frappuccino*, the Dawnrunner's sister ship. Amparo has vitiligo and a feminine physical appearance. They are blessed of Hestia and were born into Hestia's bloodline as a one-quarter godling. They became a demigod after eating an Apple of Discord. At the [[Battle for Tradegulf]], Eris called Amparo her future champion and confirmed that Amparo had completed a first trial by helping sow discord into the world. They are related to the minor goddess Ena through marriage. See [[Amparo Decoris Ignatius]].
 
 ## [[Queen Lidda Beaumont|Queen Lidda Beaumont of Nysia]]
 
@@ -32,7 +34,7 @@ Source of Amparo's divine bloodline and blessing.
 
 ## Eris
 
-Holds an as-yet-undefined claim over Amparo arising from the Apple of Discord.
+Holds a claim over Amparo arising from the Apple of Discord and is pursuing them as a future champion. During the [[Battle for Tradegulf]], the Apple helped give Eris a rules-compliant way to participate on both sides. She killed [[Aristea]] and [[Sly]] with *death knell*, concealed Aristea's death, pulled her soul into Tartarus, and spread discord among the auction participants. Appearing through [[Pat]], Eris declared that Amparo had completed their first trial toward becoming her champion.
 
 ## Ena
 
@@ -40,7 +42,11 @@ A minor goddess connected to Amparo through marriage.
 
 ## Aristea
 
-A level 17 neutral-good wizard of Nereus, shapeshifter, item creator, Demidius's cohort, and the Dawnrunner's navigator before her death. Aristea received the inherited demiplane's blessing. Her soul is imprisoned in Tartarus, preventing resurrection until a successful extraction. See [[Aristea]].
+A level 17 neutral-good elven wizard of Nereus, water-and-cold specialist, merchant-mage, shapeshifter, item creator, Demidius's cohort, and the Dawnrunner's navigator before her death. Through pilgrimages and divine boons she gained the [[Animal Lord of the Tides]] mantle, sacred narwhal form, and the island-mystic epithet “Silver Tusk of Nereus.” Eris killed her with *death knell* at the [[Battle for Tradegulf]], made her appear alive but unconscious, and pulled her soul into Tartarus. See [[Aristea]].
+
+## Sly
+
+Declan's second-in-command. Eris killed Sly with *death knell* during the [[Battle for Tradegulf]]. The current custody of the Wayfinder associated with his office is unknown. See [[Sly]].
 
 ## Zujuck
 

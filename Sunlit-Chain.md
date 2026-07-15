@@ -115,7 +115,7 @@ Sounon lies near the center of the mapped region, northwest of Caldoran and west
 - The Sunlit Chain's capital and Declan's former seat.
 - Which mapped settlements remain inhabited after the Battle for Tradegulf.
 - Political loyalties among Caldoran, Windmere, Ironclaw Isle, Volcara Isle, and the smaller communities.
-- The location and identity of Declan's second-in-command.
+- The current location of the Wayfinder associated with [[Sly]], Declan's deceased second-in-command.
 - The current fleets, garrisons, laws, taxes, and tribute obligations of the Chain.
 - The history and powers of the solar landmarks.
 - Whether Aelwyn has any connection to the mapped locations Vaelwyn and Vaelwyn Rock, or whether the similar names are coincidental.

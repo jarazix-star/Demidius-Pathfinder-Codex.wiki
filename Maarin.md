@@ -101,6 +101,10 @@ Her exact class, combat routine, damage method, and action economy remain unknow
 
 During the mission to [[Stormspire]], [[Odysseus]] sabotaged the floating city's flight so it would crash into the settlement below and eliminate an enemy of Nysia and the New Gods. Maarin used her extreme weather control to arrest the city's fall and save the people Odysseus had chosen to sacrifice. The same operation secured the final component needed to complete the [[Scepter of Keto]].
 
+## The storm at Tradegulf
+
+Maarin had an active storm during the [[Battle for Tradegulf]]. Immediately after Declan died and [[The Culling]] began, the world shook, the ocean split open, the heavens broke, and Maarin's storm faded. The record confirms that the storm ended at the Culling's onset but does not yet establish its purpose, scale, mechanics, or why the divine upheaval caused or coincided with its collapse.
+
 ## Proposal after the Battle for Tradegulf
 
 After killing Declan during the battle in which Aristea died, Maarin assessed the resulting leadership crisis in the Sunlit Chain. Declan had been one of the [[Council of Seven|seven Pirate Kings and Queens]] of the Isles of Berres. Six remain after his death: Smokey Roberts, Bloody Anne, Bluebeard the Valiant, Rosalind Galeheart, Wavelord Santiago, and Morrigan “the Burner” Crossfire. Although Maarin believes the party has the best claim through the killing blow, possession of Declan's Wayfinder, and its origin in the Isles of Berres, she does not believe the heroes can hold the territory against the surviving council members. The Storm King, a separate and powerful storm giant, is an additional regional threat.

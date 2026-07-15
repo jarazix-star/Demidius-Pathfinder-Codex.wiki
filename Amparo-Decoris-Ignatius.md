@@ -2,7 +2,7 @@
 
 ![Amparo Decoris Ignatius character reference sheet](images/amparo-reference-sheet.png)
 
-Amparo Decoris Ignatius is a 17th-level player character, life oracle, and first mate of the *Matcha Frappuccino*, sister ship to the Dawnrunner. They are blessed of Hestia. Born into Hestia's bloodline as a one-quarter godling, Amparo later ate an Apple of Discord and became a demigod. That transformation also gave Eris a claim over them.
+Amparo Decoris Ignatius is a 17th-level player character, life oracle, and first mate of the *Matcha Frappuccino*, sister ship to the Dawnrunner. They are blessed of Hestia. Born into Hestia's bloodline as a one-quarter godling, Amparo later ate an Apple of Discord and became a demigod. That transformation gave Eris a claim over them, and Eris is now pursuing Amparo as a future champion.
 
 Amparo is related to the minor goddess Ena through marriage.
 
@@ -28,7 +28,7 @@ Amparo is related to the minor goddess Ena through marriage.
 | Birthright | Born a one-quarter godling |
 | Current divine rank | Demigod |
 | Apotheosis event | Ate an Apple of Discord |
-| Competing divine claim | Eris gained some claim over Amparo through the Apple |
+| Competing divine claim | Eris calls Amparo her future champion; Amparo completed a first trial at Tradegulf |
 | Family connection | Related to the minor goddess Ena through marriage |
 
 ## Appearance
@@ -52,7 +52,11 @@ As a life oracle, Amparo's divine identity aligns them with healing, preservatio
 
 Amparo ate an Apple of Discord and rose from one-quarter godling to demigod. The elevation came with a divine complication: Eris gained some form of claim over them.
 
-The exact nature of that claim remains open. It may involve authority, obligation, influence, ownership, a divine bond, or another campaign-specific consequence. Until the table's wording is recorded, the wiki should not assume which interpretation applies.
+The claim had at least one demonstrated consequence at the [[Battle for Tradegulf]]: the Dungeon Master's account says that the Apple having been eaten helped allow Eris to participate on both sides of the battle without breaking any rules.
+
+After Declan fell, [[Pat]] revealed the appearance of a six-foot-tall woman and addressed Amparo as Eris's “future Champion.” Eris declared the battle Amparo's first trial, disappeared in a blinding flash, and then whispered privately to Amparo, “You'll be seeing me again my dear.” The Dungeon Master's summary confirms that Amparo helped sow discord into the world and completed their first trial toward becoming a champion of Eris.
+
+The record does not establish that Amparo understood or accepted the trial beforehand. The full consequences of completing it, the requirements of later trials, and whether Amparo can refuse the champion path remain open.
 
 ## Divine relationships
 
@@ -62,7 +66,7 @@ Hestia is the source of Amparo's divine bloodline and blessing. The current reco
 
 ### Eris
 
-Eris acquired some claim over Amparo when Amparo ate the Apple of Discord. Whether Hestia and Eris view their respective connections as compatible, competing, or openly hostile remains to be established.
+Eris acquired a claim over Amparo when Amparo ate the Apple of Discord and now calls Amparo her future champion. Amparo completed a first trial at Tradegulf by helping sow discord into the world. Whether Hestia and Eris view their respective connections as compatible, competing, or openly hostile remains to be established.
 
 ### Ena
 
@@ -93,7 +97,7 @@ These are documentation categories, not yet confirmed abilities.
 - Personality, ideals, bonds, and flaws.
 - The circumstances under which Amparo found and ate the Apple.
 - The Apple's complete mechanical effects.
-- The exact wording and consequences of Eris's claim.
+- The remaining terms and consequences of Eris's claim, including later trials and whether the champion path can be refused.
 - The nature of Hestia's blessing and bloodline benefits.
 - Spouse's identity and the precise relationship to Ena.
 - The scope of Amparo's first-mate duties and authority.
@@ -109,3 +113,6 @@ These are documentation categories, not yet confirmed abilities.
 - [[People and Places]]
 - [[Campaign Guide]]
 - [[Matcha Frappuccino]]
+- [[Battle for Tradegulf]]
+- [[Eris]]
+- [[Pat]]

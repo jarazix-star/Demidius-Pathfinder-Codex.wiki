@@ -25,20 +25,41 @@ The rapier remains a thematic backup weapon. Personal weapon damage is not the s
 | Class identity | Oracle (Spirit Guide) and divine spellcaster |
 | Campaign role | Captain, face, controller, Suzerain, and party enabler |
 | Divine relationships | Demigod of Aphrodite; servant and beneficiary of Hermes |
-| Family | [[Tulip]], half-brother and fellow demigod of Aphrodite; [[Aelwyn]], half-sister and child of Smokey Roberts; deceased brother whose demiplane Demidius inherited |
+| Parents | [[Philomela Thorne]], mother; [[Council of Seven#Smokey Roberts|Smokey Roberts]], father |
+| Siblings | [[Siopi]], [[Paradox]], [[Tulip]], [[Aelwyn]], a deceased brother, and others not yet identified |
+| Birthplace | Lodingen |
+| Childhood home | [[Motu Leilani]] |
 | Strategic base | The Dawnrunner and inherited demiplane |
 | Signature statistic | Charisma |
 | Signature ability | Seven-Pipped Gem |
 | Legendary item | Eyebrow Piercing of Confidence |
 | Long-term arc | Growth into divine, campaign-scale authority |
 
-## Family connection to Tulip
+## Early life in Lodingen
 
-[[Tulip]], the head chef and healer aboard the *Matcha Frappuccino*, is Demidius's half-brother. Both brothers are demigods of [[Aphrodite]]. The precise nature of their shared parentage, their childhood history, and when they learned of their relationship have not yet been recorded.
+Demidius was born in Lodingen, though his memories of that time are faint and fragmented. He remembers stern figures in ornate armor monitoring his meals, moods, and dreams and subjecting him to endless tests as if he were a rare specimen. His mother, [[Philomela Thorne]], seemed distant and shadowlike until the day she spirited him away. Demidius still remembers the fear on her face as they fled.
 
-This living half-brother is distinct from Demidius's deceased brother, whose demiplane Demidius inherited and whose possible reincarnation as [[Bix]] remains uncertain.
+Philomela later told him that they had escaped the [[Hellknight Order of the Godclaw]], but she never explained why the order pursued his bloodline.
 
-[[Aelwyn]], a platinum-skinned female paladin and officer aboard the *Matcha Frappuccino*, is Demidius's half-sister. She is a child of [[Council of Seven#Smokey Roberts|Smokey Roberts]]. The exact parent shared by Aelwyn and Demidius and the history of their sibling relationship have not yet been recorded.
+## Motu Leilani
+
+Mother and son fled deep into the Isles of Berres and found sanctuary on [[Motu Leilani]], the Heavenly Island. The secluded island was home to the [[Tagata Fetu]], the People of the Stars. There Demidius and Philomela finally became close, and she revealed that [[Aphrodite]] was Demidius's great-grandmother and that her divine blood flowed in his veins.
+
+The Tagata Fetu taught Demidius spirit and tribal magic through juju chants and dances. His natural aptitude led many to believe he would inherit the oracle's mantle from [[Fetumana|Fetu’mana]], the tribe's lorekeeper and “Star Spirit.” Fetu’mana instead received a vision that Demidius's destiny lay beyond Motu Leilani in a search for his scattered siblings.
+
+## Departure and sibling search
+
+The vision led to a tearful parting. Philomela confessed that she had hidden the craft that carried her to Motu Leilani years before and entrusted Demidius with what she knew about some of his kin. Demidius left the island ten years before the present account.
+
+He has wandered the Isles ever since, relying on charm and wit more often than his blade. He recently recovered a long-lost vessel that had vanished at sea a decade earlier. The backstory does not explicitly identify that vessel as the Dawnrunner, so the record leaves its identity open. Demidius continues searching for [[Siopi]], [[Paradox]], and other siblings while the threat of the Godclaw follows behind him.
+
+## Family
+
+[[Philomela Thorne]] is Demidius's mother. [[Council of Seven#Smokey Roberts|Smokey Roberts]] is his father. [[Siopi]] is a half-sibling, [[Paradox]] is a half-brother, and [[Tulip]] is another half-brother and fellow demigod of Aphrodite.
+
+[[Aelwyn]], a platinum-skinned female paladin and officer aboard the *Matcha Frappuccino*, is Demidius's paternal half-sister because she is also a child of Smokey Roberts. The history of their sibling relationship has not yet been recorded.
+
+Demidius's deceased brother, whose demiplane he inherited and whose possible reincarnation as [[Bix]] remains uncertain, is a separate sibling. Other siblings remain unidentified and are the object of Demidius's continuing search.
 
 ## Why Charisma matters
 
@@ -80,3 +101,10 @@ These are operational constraints requiring prearranged extraction authority, in
 - [[Tulip]]
 - [[Aphrodite]]
 - [[Aelwyn]]
+- [[Philomela Thorne]]
+- [[Motu Leilani]]
+- [[Tagata Fetu]]
+- [[Fetumana|Fetu’mana]]
+- [[Siopi]]
+- [[Paradox]]
+- [[Hellknight Order of the Godclaw]]

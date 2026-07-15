@@ -14,7 +14,7 @@ The *Matcha Frappuccino* is a galleon and the Dawnrunner's sister ship. [[Maarin
 | [[Amparo Decoris Ignatius]] | First mate; level 17 undine life oracle and demigod |
 | [[Tulip]] | Head chef and healer; male gnome unicorn-bloodline sorcerer; demigod of Aphrodite; Demidius's half-brother; newly married to Alley |
 | Valax | Officer; exact office not recorded |
-| [[Aelwyn]] | Platinum-skinned female paladin; child of Smokey Roberts and Demidius's half-sister; regional folk hero hunted by the Sunken Enclave and cursed by Alexander |
+| [[Aelwyn]] | Platinum-skinned female paladin; child of Smokey Roberts and Demidius's paternal half-sister; regional folk hero hunted by the Sunken Enclave and cursed by Alexander |
 | Razin | Officer; exact office not recorded |
 | [[Filius]] | Healer; male Oread, mortal god of the World Tree, and Mystic Theurge |
 

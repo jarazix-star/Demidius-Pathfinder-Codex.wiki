@@ -171,7 +171,7 @@ Ena is a chaotic-good minor goddess of Healing, Phoenix, Industry, Home, Coopera
 
 Eris is a chaotic-evil member of the Dogs of War with the domains of Discord, Destruction, and Rivalry. Her favored weapon is the light pick and her favored statistics are Strength and Intelligence.
 
-- Eris gained some claim over Amparo after Amparo ate an Apple of Discord.
+- Eris gained a claim over Amparo after Amparo ate an Apple of Discord. At the [[Battle for Tradegulf]], Eris called Amparo her future champion and declared that Amparo had completed a first trial toward that path by helping sow discord into the world.
 
 ### Aphrodite
 

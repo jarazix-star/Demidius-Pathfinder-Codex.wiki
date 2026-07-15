@@ -12,6 +12,8 @@ Nereus was the gentle Old Man of the Sea, an early marine god known for truthful
 
 The current post-schism faction table does not provide Nereus's alignment, domains, or faction. [[Aristea]] is explicitly recorded as a wizard of Nereus and served as the Dawnrunner's navigator before her death.
 
+Aristea undertook pilgrimages to forgotten reefs, drowned shrines, tide-locked caverns, and a submerged ruin sacred to Nereus. Through accumulated [[Boons]], Nereus granted her the [[Animal Lord of the Tides]] mantle and sacred narwhal form. This divine relationship emphasized patience, wisdom, quiet transformation, and power without boastfulness.
+
 > Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
 
 ## Artwork and mythology source

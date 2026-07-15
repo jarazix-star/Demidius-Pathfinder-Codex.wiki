@@ -1,0 +1,38 @@
+# The Culling
+
+The **Culling** is the campaign's current divine upheaval. It began early because enough people died during the [[Battle for Tradegulf]]. The battle and its associated auction produced a final death toll of **55**, satisfying the condition for the Culling to begin ahead of its expected time.
+
+The Culling started immediately after Declan died. The world shook, the ocean split open, Maarin's active storm faded, and the heavens broke. Its opening confrontation then occurred outside Tradegulf, where [[Ares]] challenged [[Queen Lidda Beaumont]]. Beaumont offered Ares a final chance to withdraw and reconcile with the New Gods. When he attacked, she decapitated him with one stroke and was proclaimed Queen of Nysia, Slayer of War, and Minor Goddess of Dueling.
+
+## The witnessed onset
+
+The Culling did not begin as an abstract announcement. Its arrival was witnessed through a world-scale rupture immediately after Declan's death:
+
+- The world began to shake.
+- The ocean split open.
+- [[Maarin]]'s storm faded.
+- The heavens broke.
+
+The Dungeon Master's declaration at that moment was explicit: **the Culling had started**. The current record does not yet define what “the heavens broke” physically or cosmologically means, how widely the ocean divided, or why Maarin's storm ended as the Culling began.
+
+## Trigger at Tradegulf
+
+The Dungeon Master's account distinguishes several numbers connected to the auction:
+
+- The actual permitted death limit was **40**.
+- [[Eris]] told the auction participants the limit was **100**.
+- The final kill count was **55**.
+
+The 55 deaths were sufficient to trigger the Culling early. The exact metaphysical threshold, who established it, and when the Culling would otherwise have begun remain unrecorded. The permitted limit of 40 is therefore not automatically treated as the supernatural trigger threshold.
+
+## Known opening event
+
+The first recorded confrontation of the Culling was Beaumont's slaying of Ares on June 28, 2026, immediately following the Battle for Tradegulf. Her ascension demonstrated that the divine order could change through the defeat and replacement of gods.
+
+## Related pages
+
+- [[Battle for Tradegulf]]
+- [[Campaign Timeline]]
+- [[Queen Lidda Beaumont]]
+- [[Ares]]
+- [[Eris]]
