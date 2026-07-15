@@ -1,6 +1,8 @@
 # Maarin
 
-Maarin is a 17th-level undine player character and captain of the *Matcha Frappuccino*, sister ship to the Dawnrunner. She is a champion of Persephone and possesses the strongest god-based powers in the adventuring group.
+![Maarin character reference sheet](images/maarin-reference-sheet.png)
+
+Maarin is a 17th-level mistsoul undine player character and captain of the *Matcha Frappuccino*, sister ship to the Dawnrunner. She is a champion of Persephone and possesses the strongest god-based powers in the adventuring group.
 
 Maarin began with a different divine bloodline as a one-quarter godling. Through later boons she gained the strength of a demigod and was adopted by Persephone.
 
@@ -10,7 +12,13 @@ Maarin began with a different divine bloodline as a one-quarter godling. Through
 |---|---|
 | Name | Maarin |
 | Pronouns | She/her |
-| Ancestry | Undine |
+| Ancestry | Mistsoul undine |
+| Skin | Blue |
+| Hair | Aqua; mistlike |
+| Eyes | Pink since becoming Persephone's champion |
+| Build | Muscular |
+| Armor | Medium armor covered in living plant growth |
+| Persistent aura | Perpetually surrounded by plant life, animals, and vermin |
 | Character status | Player character |
 | Current level | 17 |
 | Shipboard position | Captain of the *Matcha Frappuccino* |
@@ -25,6 +33,14 @@ Maarin began with a different divine bloodline as a one-quarter godling. Through
 | Life goal | Take revenge and kill Poseidon |
 | Cohort | [[Okeanikos]], a child of Echidna rescued by the party before his birth |
 | Relationship to Okeanikos | Rescuer, leader, object of worship, and chosen sister |
+
+## Appearance
+
+Maarin is a muscular mistsoul undine with blue skin and aqua hair whose flowing, mistlike quality reflects her elemental heritage. Her eyes turned pink when she became Persephone's champion.
+
+She wears practical medium armor covered in living plant growth. Vines, moss, leaves, flowers, and other seasonal life spread across its leather, mail, and plates rather than appearing as separate decoration.
+
+Plant life, animals, and vermin perpetually surround Maarin. This is a constant part of her presence rather than an occasional summoned display. The reference sheet represents that affinity with recurring small animals, birds, insects, flowers, and climbing vines while preserving her silhouette as a powerful captain and divine champion.
 
 ## Divine progression
 
@@ -87,7 +103,6 @@ Her exact class, combat routine, damage method, and action economy remain unknow
 - Original divine bloodline and ancestor.
 - Exact boons that elevated her to demigod strength.
 - Whether Persephone formally replaced her original bloodline.
-- Physical appearance and portrait reference.
 - Personality, ideals, bonds, and flaws.
 - Rules for her weather control.
 - Rules for animals and vermin being drawn to her.

@@ -18,6 +18,7 @@ Amparo is related to the minor goddess Ena through marriage.
 | Pronouns | They/them |
 | Physical presentation | Feminine |
 | Distinguishing feature | Vitiligo |
+| Eye color | Purple |
 | Class | Oracle |
 | Oracle role | Life oracle |
 | Shipboard position | First mate of the *Matcha Frappuccino* |
@@ -32,11 +33,11 @@ Amparo is related to the minor goddess Ena through marriage.
 
 ## Appearance
 
-Amparo is an undine with vitiligo. They are nonbinary and use they/them pronouns, while their face and body have a feminine physical appearance.
+Amparo is an undine with vitiligo and purple eyes. They are nonbinary and use they/them pronouns, while their face and body have a feminine physical appearance.
 
 Their confirmed miniature depicts them as an armored divine champion with shoulder-length dark hair. They wear ornate golden plate armor with broad pauldrons, a deep red tabard, and a dark blue cloak. They carry a large angular shield decorated in gold and red.
 
-The reference sheet above translates the miniature into front, side, and back views while making Amparo's undine heritage and natural vitiligo visible. Its specific aquatic styling, eye color, and unarmored variants remain interpretive unless separately confirmed in play.
+The reference sheet above translates the miniature into front, side, and back views while making Amparo's undine heritage, natural vitiligo, and confirmed purple eyes visible. Its specific aquatic styling and unarmored variants remain interpretive unless separately confirmed in play.
 
 ## Hestian inheritance
 

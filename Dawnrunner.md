@@ -13,6 +13,30 @@ The **Dawnrunner** is Demidius Thorne's galleon, mobile headquarters, and the ce
 
 Aristea's entry describes her position before her death and imprisonment in Tartarus. The current navigator and any changes to the command structure after her death have not been recorded.
 
+## Uniforms, heraldry, and Royal Marines
+
+![Dawnrunner officer and crew uniforms](images/dawnrunner/officer-and-crew-uniforms.png)
+
+The Dawnrunner's officer and crew uniforms use a shared black, silver, and deep-crimson visual language. Black represents the night and unknown seas; silver represents honor, truth, and the Dawn; red roses represent passion, loyalty, love, and the bonds of the crew. Thorned vines pair beauty with danger and protection, while wings represent freedom. A winged silver fleur-de-lis, frequently combined with roses and thorns, serves as the vessel's central heraldic mark.
+
+The corrected officer lineup above depicts [[Lilly]] in accordance with her established appearance: a feminine raven-headed tengu with a long beak, red facial markings, dark feathers, and folded black wings.
+
+### Crew uniforms and naval armor
+
+![Dawnrunner crew uniforms and naval armor](images/dawnrunner/crew-uniforms-and-naval-armor.png)
+
+Officer clothing combines naval tailoring with reinforced shoulders, fitted protective panels, silver heraldry, crimson lining, and thorn-and-rose embroidery. Demidius's captain's finery is more elaborate but retains the same shipwide identity. Working sailors use simpler coats, sashes, boots, and caps, while armor variants range from light mobility gear through reinforced and heavy protection.
+
+The illustrated uniform silhouettes are visual references rather than a rule that every named officer wears the depicted outfit at all times. Individual character sheets remain authoritative for ancestry and personal appearance.
+
+### Dawnrunner Royal Marines
+
+![Dawnrunner Royal Marines](images/dawnrunner/royal-marines.png)
+
+The Dawnrunner Royal Marines are presented as elite shipboard protectors chosen for loyalty, discipline, and skill. Their black-and-silver armor carries the winged fleur-de-lis, roses, thorns, and crimson accents. The reference shows command, veteran, standard marine, and recruit distinctions, along with a marine saber, pavise shield, and Dawnrunner musket.
+
+These images establish heraldry, uniforms, armor styling, and the existence of a Royal Marine tradition. Exact troop numbers, ranks, weapon statistics, armor statistics, training, and command relationships have not yet been recorded as campaign mechanics.
+
 ## Named petty officers and specialists
 
 The workbook lists the following quarter-share petty officers:
