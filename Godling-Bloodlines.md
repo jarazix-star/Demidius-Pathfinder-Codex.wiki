@@ -76,7 +76,7 @@ Greater powers generally require the lesser version, and master powers require b
 - [[Zujuck]] is a half-air-elemental demigod.
 - [[Lilly]] is a demigod of Hermes.
 - [[Demidius Thorne]] is identified as a demigod of Aphrodite and advances through custom gifts from Hermes.
-- [[Maarin]] began as a one-quarter godling of another bloodline, gained demigod strength through boons, and was adopted by Persephone as her champion.
+- [[Maarin]] is an undine who began as a one-quarter godling of another bloodline, gained demigod strength through boons, and was adopted by Persephone as her champion.
 
 ## Related pages
 

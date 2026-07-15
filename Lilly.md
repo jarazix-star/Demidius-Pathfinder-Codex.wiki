@@ -2,7 +2,7 @@
 
 ![Lilly character reference sheet](images/lilly-reference-sheet.png)
 
-Lilly is the bosun of the Dawnrunner, a demigod of Hermes, and Zujuck's sister. Both siblings worship Hermes. Lilly does her best to keep her good-hearted but impulsive brother in line.
+Lilly is the bosun and logistics leader of the Dawnrunner, a demigod of Hermes, and Zujuck's sister. Both siblings worship Hermes. Lilly does her best to keep her good-hearted but impulsive brother in line.
 
 Zujuck believes Lilly is responsible for turning alcohol into water around him.
 
@@ -14,7 +14,7 @@ Zujuck believes Lilly is responsible for turning alcohol into water around him.
 | Pronouns | She/her |
 | Divine status | Demigod of Hermes |
 | Worship | Hermes |
-| Shipboard position | Bosun of the Dawnrunner |
+| Shipboard position | Bosun and logistics leader of the Dawnrunner |
 | Family | Sister of [[Zujuck]] |
 | Sibling role | Tries to keep Zujuck's impulses under control |
 
@@ -26,7 +26,7 @@ The miniature does not by itself establish Lilly's ancestry, height, age, or whe
 
 ## Bosun of the Dawnrunner
 
-Lilly holds an established leadership position aboard the Dawnrunner. As bosun, she is part of the vessel's working chain of command. The exact campaign definition of her authority, duties, and relationship to Demidius as captain remains to be documented.
+Lilly holds an established leadership position aboard the Dawnrunner. As bosun, she is part of the vessel's working chain of command and is recorded as running logistics. The exact campaign definition of her authority, duties, and relationship to Demidius as captain remains to be documented.
 
 Her family relationship with Zujuck overlaps with shipboard discipline. She attempts to restrain his terrible impulse control while he serves in the sensitive role of lookout.
 

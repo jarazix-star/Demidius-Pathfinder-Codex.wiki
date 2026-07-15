@@ -180,6 +180,19 @@ Persephone is a neutral-good major member of the New Gods with the domains of Pl
 - Maarin is Persephone's adopted champion.
 - Maarin began with another bloodline as a one-quarter godling and gained demigod strength through boons before or alongside that adoption.
 
+### Poseidon
+
+Poseidon is a chaotic-neutral member of the Neutral Immortal Alliance with the domains of Weather, Water, Chaos, Erosion, and Destruction.
+
+- Poseidon created the storm that killed Maarin's family.
+- The record does not yet establish whether the family was deliberately targeted.
+- Revenge against Poseidon and ultimately killing him are among Maarin's defining life goals.
+- This personal enmity does not yet establish the Dawnrunner group's relationship with every other member of the Neutral Immortal Alliance.
+
+### Echidna
+
+Echidna is the mother of [[Okeanikos]], a male mortal god with a gorgon-like serpentine lower body who became Maarin's cohort and worshiper. Her faction, domains, motives, relationship with Okeanikos, and role in the prophecy surrounding his birth have not yet been recorded.
+
 ## Source and change control
 
 Source workbook: `Godling Campaign Homebrew Bloodlines_Fatal Flaw Rules.xlsx`, sheets `Gods` and `Updated Gods`.

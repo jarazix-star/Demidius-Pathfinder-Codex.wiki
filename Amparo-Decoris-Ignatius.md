@@ -1,8 +1,8 @@
 # Amparo Decoris Ignatius
 
-![Amparo Decoris Ignatius represented by their painted tabletop miniature](images/amparo-miniature.png)
+![Amparo Decoris Ignatius character reference sheet](images/amparo-reference-sheet.png)
 
-Amparo Decoris Ignatius is a player character, life oracle, and first mate of the *Peppermint Mocha*, sister ship to the Dawnrunner. They are blessed of Hestia. Born into Hestia's bloodline as a one-quarter godling, Amparo later ate an Apple of Discord and became a demigod. That transformation also gave Eris a claim over them.
+Amparo Decoris Ignatius is a 17th-level player character, life oracle, and first mate of the *Peppermint Mocha*, sister ship to the Dawnrunner. They are blessed of Hestia. Born into Hestia's bloodline as a one-quarter godling, Amparo later ate an Apple of Discord and became a demigod. That transformation also gave Eris a claim over them.
 
 Amparo is related to the minor goddess Ena through marriage.
 
@@ -12,7 +12,12 @@ Amparo is related to the minor goddess Ena through marriage.
 |---|---|
 | Full name | Amparo Decoris Ignatius |
 | Character status | Player character |
-| Pronouns | They/them, based on the current record |
+| Current level | 17 |
+| Ancestry | Undine |
+| Gender identity | Nonbinary |
+| Pronouns | They/them |
+| Physical presentation | Feminine |
+| Distinguishing feature | Vitiligo |
 | Class | Oracle |
 | Oracle role | Life oracle |
 | Shipboard position | First mate of the *Peppermint Mocha* |
@@ -27,9 +32,11 @@ Amparo is related to the minor goddess Ena through marriage.
 
 ## Appearance
 
-Amparo's confirmed miniature depicts them as an armored divine champion with shoulder-length dark hair. They wear ornate golden plate armor with broad pauldrons, a deep red tabard, and a dark blue cloak. They carry a large angular shield decorated in gold and red.
+Amparo is an undine with vitiligo. They are nonbinary and use they/them pronouns, while their face and body have a feminine physical appearance.
 
-The miniature photograph is the current visual reference for Amparo. Details not visible in the miniature—such as eye color, precise ancestry traits, height, age, or unarmored clothing—remain unrecorded.
+Their confirmed miniature depicts them as an armored divine champion with shoulder-length dark hair. They wear ornate golden plate armor with broad pauldrons, a deep red tabard, and a dark blue cloak. They carry a large angular shield decorated in gold and red.
+
+The reference sheet above translates the miniature into front, side, and back views while making Amparo's undine heritage and natural vitiligo visible. Its specific aquatic styling, eye color, and unarmored variants remain interpretive unless separately confirmed in play.
 
 ## Hestian inheritance
 
@@ -64,7 +71,7 @@ Amparo is related to Ena, a minor goddess, through marriage. The identity of the
 
 Amparo is identified as a life oracle. This suggests a central association with healing and preservation, but their exact tactical routine, spell selection, revelations, mystery features, and non-healing specialties still need to be documented.
 
-Amparo also serves as first mate aboard the *Peppermint Mocha*. This gives them an established command role within the Dawnrunner's allied fleet and makes their leadership responsibilities distinct from Demidius's captaincy of the Dawnrunner. The ship's lower chain of command, remaining crew, and operational specialty are not yet recorded.
+Amparo also serves as first mate aboard the *Peppermint Mocha*. This gives them an established command role within the Dawnrunner's allied fleet and makes their leadership responsibilities distinct from Demidius's captaincy of the Dawnrunner. The ship has at least nine named officers, though several exact offices remain unrecorded.
 
 [[Maarin]], a champion of Persephone, is captain of the *Peppermint Mocha*. Amparo therefore serves directly beneath Maarin in the ship's command structure.
 
@@ -80,8 +87,8 @@ These are documentation categories, not yet confirmed abilities.
 
 ## Open character details
 
-- Ancestry, level, archetype, mystery, curse, and mythic progression.
-- Eye color, height, age, ancestry traits, and appearance outside their armor.
+- Level, archetype, mystery, curse, and mythic progression.
+- Eye color, height, age, detailed undine traits, and appearance outside their armor.
 - Personality, ideals, bonds, and flaws.
 - The circumstances under which Amparo found and ate the Apple.
 - The Apple's complete mechanical effects.

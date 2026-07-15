@@ -4,11 +4,11 @@ Only confirmed relationships and campaign facts are recorded here. Unknown biogr
 
 ## Demidius Thorne
 
-Charisma-centered oracle, mythic controller, captain, party face, Suzerain, and demigod. Demidius is associated with Aphrodite, serves Hermes, and commands the Dawnrunner. His doctrine emphasizes certainty, magical defense removal, action-economy control, party enablement, influence, and infrastructure rather than personal weapon damage.
+Level 17 Charisma-centered oracle, mythic controller, captain, party face, Suzerain, and demigod. Demidius is associated with Aphrodite, serves Hermes, and commands the Dawnrunner. His doctrine emphasizes certainty, magical defense removal, action-economy control, party enablement, influence, and infrastructure rather than personal weapon damage.
 
 ## Amparo Decoris Ignatius
 
-A player-character life oracle and first mate of the *Peppermint Mocha*, the Dawnrunner's sister ship. Amparo is blessed of Hestia and was born into Hestia's bloodline as a one-quarter godling. They became a demigod after eating an Apple of Discord, an act that also gave Eris some claim over them. They are related to the minor goddess Ena through marriage. See [[Amparo Decoris Ignatius]].
+A level 17 nonbinary undine player-character life oracle and first mate of the *Peppermint Mocha*, the Dawnrunner's sister ship. Amparo has vitiligo and a feminine physical appearance. They are blessed of Hestia and were born into Hestia's bloodline as a one-quarter godling. They became a demigod after eating an Apple of Discord, an act that also gave Eris some claim over them. They are related to the minor goddess Ena through marriage. See [[Amparo Decoris Ignatius]].
 
 ## Queen Lidda Beaumont of Nysia
 
@@ -38,7 +38,7 @@ A minor goddess connected to Amparo through marriage.
 
 ## Aristea
 
-Ally of Demidius and recipient of the inherited demiplane's blessing. She has died, and her soul is trapped in Tartarus. Her release is a planar extraction problem that must be solved before resurrection.
+A level 17 neutral-good wizard of Nereus, shapeshifter, item creator, Demidius's cohort, and the Dawnrunner's navigator before her death. Aristea received the inherited demiplane's blessing. Her soul is imprisoned in Tartarus, preventing resurrection until a successful extraction. See [[Aristea]].
 
 ## Zujuck
 
@@ -54,11 +54,11 @@ Goblin gun chemist, cannon specialist, and gunner aboard the Dawnrunner. Binky i
 
 ## Roy
 
-Player character, first mate of the Dawnrunner, male bard, and the group's only pure mortal. Roy performs with an ocarina and possesses exceptional talent for telling lies. He is the self-proclaimed “gayest bard ever.” See [[Roy]].
+Level 17 player character, first mate of the Dawnrunner, male bard, Hestia worshiper, trusted morale leader, and the group's only pure mortal. Roy performs with an ocarina and possesses exceptional talent for telling lies. He is the self-proclaimed “gayest bard ever.” See [[Roy]].
 
 ## Bix
 
-Male grippli member of the Dawnrunner's crew, newlywed, and Demidius's longest-serving follower. Bix has one red eye and one blue eye. He may be the reincarnation of Demidius's deceased brother, but this remains uncertain and Demidius does not know about the possibility. See [[Bix]].
+Chaotic-good male grippli godling of Hermes, Dawnrunner officer, newlywed to another crew member, and Demidius's longest-serving follower. Bix has one red eye and one blue eye. He may be the reincarnation of Demidius's deceased brother, but this remains uncertain and Demidius does not know about the possibility. See [[Bix]].
 
 ## Ares
 
@@ -74,7 +74,7 @@ Former owner of the inherited demiplane. Bix may be his reincarnation, although 
 
 ## Mentioned associates
 
-The optimization record names [[Maarin]] and [[Okeanikos]] as stronger personal damage dealers whom Demidius should enable rather than imitate. Maarin is a PC, captain of the *Peppermint Mocha*, champion of Persephone, and the wielder of the group's strongest god-based powers. Okeanikos is the group's half-dragon cohort.
+The optimization record names level 17 [[Maarin]] and level 15 [[Okeanikos]] as stronger personal damage dealers whom Demidius should enable rather than imitate. Maarin is an undine PC, captain of the *Peppermint Mocha*, champion of Persephone, and the wielder of the group's strongest god-based powers. Poseidon created the storm that killed Maarin's family, and one of her life goals is to take revenge and kill him. Okeanikos is a male mortal god, sorcerer, Dragon Disciple, and child of Echidna. The party rescued his egg after Maarin received a dark prophecy of his birth. He is now Maarin's cohort and worshiper and regards her as his sister.
 
 ## Related pages
 

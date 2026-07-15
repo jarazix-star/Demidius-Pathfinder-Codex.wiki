@@ -30,7 +30,7 @@ The Key of Daedalus becomes more useful after a place has already been visited, 
 
 ## The Dawnrunner
 
-The Dawnrunner is both a ship and the center of an expanding organization. It serves as mobile headquarters, command platform, and visible expression of Demidius's influence. The research recommends a formal officer layer rather than expecting Demidius to provide every function personally.
+The Dawnrunner is a galleon and the center of an expanding organization. It serves as mobile headquarters, command platform, and visible expression of Demidius's influence. Its sister ship, the *Peppermint Mocha*, is also a galleon with its own developed officer corps, magical upgrades, and siege battery. The Dawnrunner workbook confirms a substantial officer and specialist layer rather than requiring Demidius to provide every function personally; see [[Dawnrunner]] for the consolidated roster and [[Peppermint Mocha]] for the sister ship.
 
 High-value positions include a dedicated navigator, a ship's officer or marine commander, a quartermaster or production specialist, and secondary leadership able to preserve operations when Demidius is absent or incapacitated.
 

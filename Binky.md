@@ -2,7 +2,7 @@
 
 ![Binky character reference sheet](images/binky-reference-sheet.png)
 
-Binky is a female goblin gunner aboard the Dawnrunner. She is an alchemist with the gun chemist archetype, specializes in cannons, and is blessed by the minor goddess Ena.
+Binky is a female goblin siege engineer and gunner aboard the Dawnrunner. She is an alchemist with the gun chemist archetype, specializes in cannons, and is blessed by the minor goddess Ena.
 
 Binky continually builds and upgrades a special cannon of her own. She is paid in cannon parts.
 
@@ -15,7 +15,7 @@ Binky continually builds and upgrades a special cannon of her own. She is paid i
 | Ancestry | Goblin |
 | Class | Alchemist |
 | Archetype | Gun chemist |
-| Shipboard position | Gunner aboard the Dawnrunner |
+| Shipboard position | Siege engineer and gunner aboard the Dawnrunner |
 | Specialization | Cannons |
 | Divine relationship | Blessed of Ena |
 | Ongoing project | A continually improved special cannon |
@@ -29,7 +29,7 @@ The miniature shows her standing triumphantly on a cannon surrounded by cannonba
 
 ## Gunner of the Dawnrunner
 
-Binky is the Dawnrunner's cannon specialist. Her gun-chemist training joins alchemical experimentation to firearm and artillery work, while her shipboard position places her within the vessel's combat crew.
+Binky is the Dawnrunner's cannon specialist and one of its siege engineers. Her gun-chemist training joins alchemical experimentation to firearm and artillery work, while her shipboard position places her within the vessel's combat crew.
 
 The exact boundaries of her authority—whether she commands a full gun crew, maintains all shipboard artillery, or focuses primarily on her personal cannon—remain to be documented.
 

@@ -1,39 +1,94 @@
 # Peppermint Mocha
 
-The *Peppermint Mocha* is the Dawnrunner's sister ship. [[Maarin]] is its captain, and [[Amparo Decoris Ignatius]] serves as first mate.
+The *Peppermint Mocha* is a galleon and the Dawnrunner's sister ship. [[Maarin]] is its captain, and [[Amparo Decoris Ignatius]] serves as first mate.
 
-## Confirmed information
+The ship was formerly called the *Mocha Frapachino*. *Peppermint Mocha* is its current canonical name.
 
-| Field | Recorded information |
+## Officers
+
+| Officer | Confirmed information |
 |---|---|
-| Name | *Peppermint Mocha* |
-| Type | Ship |
-| Fleet relationship | Sister ship to the Dawnrunner |
-| First mate | [[Amparo Decoris Ignatius]] |
-| Captain | [[Maarin]] |
-| Current status | Not recorded |
+| [[Maarin]] | Captain; level 17 undine champion of Persephone |
+| [[Okeanikos]] | Level 15 mortal god; Maarin's cohort and worshiper |
+| Alley | Officer; exact office not recorded |
+| [[Amparo Decoris Ignatius]] | First mate; level 17 undine life oracle and demigod |
+| Tulip | Officer; exact office not recorded |
+| Valax | Officer; exact office not recorded |
+| Aelwyn | Officer; exact office not recorded |
+| Razin | Officer; exact office not recorded |
+| Filius | Officer; exact office not recorded |
 
-## Strategic significance
+The supplied list establishes officer status but does not assign departments or command order beyond Maarin's and Amparo's previously confirmed positions.
 
-The existence of a sister ship means the Dawnrunner operates as part of a broader allied naval structure rather than as a single isolated command. At minimum, the two ships can potentially support separate missions, mutual rescue, transport, scouting, or divided command, but none of these duties should be treated as confirmed until the *Peppermint Mocha*'s actual role is documented.
+## Ship statistics
 
-Maarin's captaincy and Amparo's position as first mate establish the ship's senior command team. Maarin is a champion of Persephone with the strongest god-based powers in the group, while Amparo is a life oracle and demigod connected to Hestia, Eris, and Ena.
+| Statistic | Base | Final |
+|---|---:|---:|
+| Armor Class | 3 | 44 |
+| Hull points | 1,250 | 1,250 |
+| Saves | 1 | 22 |
+| Hardness | 5 | 10 |
+| Masts | 3 | 3 |
+| Crew | 80 | 160 |
+| Cargo spaces | 450 | 45 |
+| Captain/officers | 20 | 30 |
+| Maximum speed | 30 ft.; 3 mph | 50 ft.; 5 mph |
+| Siege weapons | 60 + 6 | 60 direct-fire positions; 6 on deck |
 
-## Details to add
+The ship also carries **two eight-person rowboats**.
 
-- Full chain of command beneath Maarin and Amparo.
-- Ship type, size, appearance, colors, and flag.
-- Origin of the name.
-- Crew complement and notable officers.
-- Home port and usual operating region.
-- Weapons, magical systems, defenses, and special movement.
-- Cargo, support, diplomatic, or combat specialty.
-- How and when it became the Dawnrunner's sister ship.
-- Major voyages, battles, and current assignment.
+Armor Class and saves use the campaign's Profession (sailor) ship rules. The screenshot supplies the final totals but does not separately identify the Profession (sailor) modifier used to calculate them.
+
+## Recorded upgrades
+
+- Smuggling Hold — secret storage; recorded cargo cost 1.
+- Laboratory — alchemy and research benefit; the source description is clipped; recorded cargo cost 10.
+- Armor I and II — recorded as “AC +2 Hardness”; an adjacent 15% entry is present, but its exact meaning is not fully visible.
+- Lightweight I — increases speed and reduces cargo space by 25%; the minimum-cargo wording is clipped.
+- Fire Immunity — recorded cargo cost 1.
+- Increased Saves — saves +1; recorded cargo cost 1.
+- Permanent Teleportation Circle — recorded cargo cost 5.
+- Mage's Inner Sanctum — recorded as unable to be dispelled; cargo cost is not clearly visible.
+- Magic Swiftness I — recorded cargo cost 5.
+
+## Weaponry and ammunition
+
+| Weapon or stores | Quantity | Crew | Ammunition | Cargo | Location | Damage | Range |
+|---|---:|---:|---|---:|---|---:|---:|
+| Light ballista | 8 | 1 each | Large | 8 | Below deck | 3d8 | 120 ft. |
+| Fire ballista | 1 | 1 | Not shown | 0.5 | Below deck | Not shown | Not shown |
+| Lightning ballista | 3 | 1 each | Not shown | 1.5 | Below deck | Not shown | Not shown |
+| Gatling lightning ballista | 1 | 1 | Not shown | 2 | Deck | Not shown | Not shown |
+| Standard catapult | 2 | 3 each | Huge | 4 | Deck | 6d6 | 200 ft. |
+| Heavy ballista | 5 | 3 each | Huge | 10 | Below deck | 4d8 | 180 ft. |
+| Large ammunition | 168 | — | — | 9 | — | — | — |
+| Huge ammunition | 120 | — | — | 12 | — | — | — |
+
+The weapon and ammunition ledger consumes **47 cargo spaces**.
+
+## Recorded ship rules
+
+- AC equals base AC plus Profession (sailor), with a –10 penalty when operating below minimum crew.
+- Saves equal base saves plus half Profession (sailor), with a –5 penalty when operating below minimum crew.
+- AC and saves fall to their base values when the ship has less than half its minimum crew.
+- Movement falls to half speed below minimum crew, quarter speed below half crew, and zero below one-quarter crew.
+- Large siege weapons occupy one weapon position; Huge weapons occupy two. The additional number represents weapons permitted on deck, including catapults.
+- Siege weapons and energy attacks deal full damage to ships; other attacks deal half damage.
+- Using a siege weapon without training imposes –4. Catapult, alchemical, and gunpowder siege weapons impose another –4 when operated without an engineer.
+
+## Details still needed
+
+- Exact offices and duties of Alley, Tulip, Valax, Aelwyn, Razin, and Filius.
+- Current assignment, home port, appearance, colors, flag, and deck plan.
+- Full unclipped upgrade descriptions and confirmation of ambiguous cargo entries.
+- The Profession (sailor) modifier used for AC 44 and saves 22.
+- Magical statistics for the fire and lightning ballistae.
 
 ## Related pages
 
+- [[Maarin]]
+- [[Okeanikos]]
 - [[Amparo Decoris Ignatius]]
-- [[Party Roster]]
+- [[Dawnrunner]]
 - [[Strategic Assets]]
 - [[Campaign Guide]]

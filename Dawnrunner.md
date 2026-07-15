@@ -1,0 +1,77 @@
+# Dawnrunner
+
+The **Dawnrunner** is Demidius Thorne's galleon, mobile headquarters, and the center of an expanding command organization. The ship carries a mixed company of player characters, cohorts, godlings, demigods, specialists, officers, and ordinary crew.
+
+## Command
+
+| Officer | Position | Recorded details |
+|---|---|---|
+| [[Demidius Thorne]] | Captain | Level 17; neutral good; serves Hermes |
+| [[Roy]] | First mate | Level 17 bard; pure mortal; worships Hestia; legendary liar and trusted morale leader |
+| [[Aristea]] | Navigator | Level 17 neutral-good wizard; worships Nereus; item creator, shapeshifter, and Demidius's cohort |
+| [[Lilly]] | Bosun | Demigod of Hermes; runs logistics and helps keep Zujuck in line |
+
+Aristea's entry describes her position before her death and imprisonment in Tartarus. The current navigator and any changes to the command structure after her death have not been recorded.
+
+## Named petty officers and specialists
+
+The workbook lists the following quarter-share petty officers:
+
+| Crew member | Recorded position or specialty | Level | Ancestry or status | Alignment | Deity |
+|---|---|---:|---|---|---|
+| Pete | Not recorded | — | — | — | — |
+| [[Bix]] | Officer | — | Grippli godling | CG | Hermes |
+| [[Lilly]] | Bosun and logistics | — | Demigod | — | Hermes |
+| [[Zujuck]] | Lookout | 15 | Demigod; air bloodline | CN | Hermes |
+| [[Alecia]] | Healer | 9 | Human paladin | LG | Apollo |
+| [[Unni]] | Bard and musician | 10 | Half-elf | LG | Apollo |
+| [[Erika]] | Cook | 6 | Half-elf sorcerer | NG | Hestia |
+| [[Shas]] | Security and escort | 8 | Lizardfolk fighter | NG | Hermes |
+| [[Zel]] | Healer | 7 | Sylph oracle | NG | Hermes |
+| [[Matthias]] | Siege engineer | 7 | Human hunter | LN | Artemis |
+| [[Rurd]] | Engineer | 7 | Gnome wizard | LG | Hephaestus |
+| [[Jenqa the Green Revenger]] | Counter-piracy | 10 | Goblin | LG/LN | Athena |
+| [[Binky]] | Siege engineer and cannon specialist | — | Goblin alchemist | — | Ena |
+| Crystal | Not recorded | — | — | — | Artemis |
+| Gideon | Not recorded | — | — | — | Apollo |
+
+Pete, Crystal, and Gideon are confirmed named crew, but the workbook does not provide enough information for full character pages. It also contains an incomplete entry for an unnamed paladin of Hermes, which remains unassigned rather than being treated as a separate confirmed person.
+
+## Additional crew
+
+The crew sheet records fourteen additional one-eighth-share petty officers and fifteen general crew members of approximately 3rd level. Their names and duties are not recorded in this workbook.
+
+## Workbook ship-statistics snapshot
+
+> **Not current:** The workbook has not been recalculated with Demidius's present Profession (sailor) modifier. Its Armor Class and saving-throw totals must not be treated as the Dawnrunner's current statistics.
+
+The values below preserve the workbook snapshot for reference. Hull, upgrades, armament, cargo, staffing, and speed may also require confirmation against the current campaign state.
+
+| Statistic | Recorded value |
+|---|---:|
+| Hull points | 1,250 |
+| Armor Class | 91 — outdated; requires recalculation |
+| Saves | 45 — outdated; requires recalculation |
+| Hardness | 5 |
+| Masts | 3 |
+| Maximum speed | 60 feet; 6 miles per hour |
+| Siege-weapon limit | 60 below deck plus 6 on deck |
+
+Recorded upgrades include a laboratory, two Lightweight upgrades, and Magic Swiftness. The armament ledger lists a Gatling Lightning Ballista, sixteen light ballistae, two standard catapults, and five heavy ballistae. The workbook's own rules derive Armor Class and saves from Profession (sailor) and apply further penalties when the ship is below minimum crew. Current totals therefore require Demidius's current modifier and present staffing level.
+
+## Crew stories
+
+The eight full backgrounds extracted from the workbook are preserved on the individual pages for [[Alecia]], [[Unni]], [[Erika]], [[Shas]], [[Zel]], [[Matthias]], [[Rurd]], and [[Jenqa the Green Revenger]].
+
+## Source and reconciliation note
+
+Source: `Dawnrunner.xlsx`, especially the **Crew**, **Named Crew**, **Backgrounds**, and **Stats and Assets** sheets.
+
+The workbook spells Lilly as “Lily” and Zujuck as “Zujuc.” This wiki retains the spellings supplied directly for their established character pages. Dynamic ship figures and incomplete rows are recorded cautiously rather than expanded by inference.
+
+## Related pages
+
+- [[Party Roster]]
+- [[Strategic Assets]]
+- [[Campaign Guide]]
+- [[Peppermint Mocha]]

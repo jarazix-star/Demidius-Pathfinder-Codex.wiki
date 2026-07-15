@@ -2,7 +2,7 @@
 
 ![Roy character reference sheet](images/roy-reference-sheet.png)
 
-Roy is a player character, the first mate of the Dawnrunner, and the only pure mortal in the adventuring group. He is a male bard, uses an ocarina, possesses exceptional talent for telling lies, and is the self-proclaimed “gayest bard ever.”
+Roy is a level 17 player character, the first mate of the Dawnrunner, and the only pure mortal in the adventuring group. He is a male bard and worshiper of Hestia, uses an ocarina, possesses exceptional talent for telling lies, and is the self-proclaimed “gayest bard ever.” The ship's crew record describes him as a trusted morale leader.
 
 ## Character identity
 
@@ -15,10 +15,13 @@ Roy is a player character, the first mate of the Dawnrunner, and the only pure m
 | Divine fraction | Pure mortal |
 | Group distinction | Only pure mortal in the group |
 | Class | Bard |
+| Level | 17 |
+| Deity | Hestia |
 | Signature instrument | Ocarina |
 | Shipboard position | First mate of the Dawnrunner |
 | Captain | [[Demidius Thorne]] |
 | Signature talent | Exceptional ability to tell lies |
+| Crew role | Trusted morale leader |
 | Self-description | “The gayest bard ever” |
 
 ## Appearance
@@ -43,12 +46,12 @@ Roy's exceptional ability to tell lies is a defining skill. The source of that t
 
 The bloodline system grants pure mortals a different progression from divine bloodlines. Roy's lack of godling ancestry is therefore mechanically and narratively significant rather than an absence of character power.
 
-The current workbook progression gives pure mortals bonus feats at levels 5, 20, and 35 while divine bloodlines accumulate powers, Fatal Flaws, immortality, godhood, and domains. Roy's exact level and use of those bonus feats remain to be documented.
+The current workbook progression gives pure mortals bonus feats at levels 5, 20, and 35 while divine bloodlines accumulate powers, Fatal Flaws, immortality, godhood, and domains. Roy is currently level 17; his use of the level-5 bonus feat remains to be documented.
 
 ## Open character details
 
 - Ancestry and the nature of the pointed ears shown in the portrait.
-- Bard archetype, level, feats, spells, and performances.
+- Bard archetype, feats, spells, and performances.
 - Ocarina appearance, origin, and any magical properties.
 - Mechanical basis and limits of Roy's exceptional deception.
 - Personality beyond the confirmed self-description and theatrical confidence.

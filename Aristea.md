@@ -2,7 +2,7 @@
 
 ![Aristea character reference sheet](images/aristea-reference-sheet.png)
 
-Aristea is an ally and adventuring companion of Demidius. The optimization record identifies her as one of the group's major damage specialists and notes campaign-specific crafting and combat rules. She has died, and her soul is currently imprisoned in Tartarus.
+Aristea was Demidius's cohort and the Dawnrunner's navigator. She is a 17th-level neutral-good wizard who worshiped Nereus, created items, and used shapeshifting. The optimization record identifies her as one of the group's major damage specialists and notes campaign-specific crafting and combat rules. She has died, and her soul is currently imprisoned in Tartarus.
 
 ## Current status
 
@@ -11,8 +11,12 @@ Aristea is an ally and adventuring companion of Demidius. The optimization recor
 | Life status | Deceased |
 | Soul status | Imprisoned in Tartarus |
 | Resurrection status | Blocked until the soul is released |
-| Relationship to Demidius | Ally; affected by Loyalty toward Demidius |
-| Group role | Damage specialist; crafter |
+| Relationship to Demidius | Cohort and ally; affected by Loyalty toward Demidius |
+| Class and level | Wizard 17 |
+| Alignment | Neutral good |
+| Deity | Nereus |
+| Shipboard position | Navigator of the Dawnrunner before her death |
+| Group role | Damage specialist; item creator; shapeshifter |
 
 ## Confirmed campaign facts
 
@@ -40,7 +44,7 @@ The Key of Daedalus can create return corridors to locations that have already b
 
 The following details are not present in the repository and should be confirmed before expanding her mechanical profile:
 
-- Ancestry and class levels.
+- Ancestry and any multiclass levels.
 - Archetype, mythic path, and mythic tier.
 - Ability scores and primary attack routine.
 - Crafting feats and exact acceleration rules.
@@ -51,7 +55,7 @@ The following details are not present in the repository and should be confirmed 
 
 - Personality, values, and personal flaws.
 - How she met Demidius.
-- Her position aboard or relationship to the Dawnrunner.
+- Who assumed her navigator duties after her death.
 - Circumstances of her death.
 - Identity and motive of whoever imprisoned her soul.
 - What she knows about Tartarus or her captor.

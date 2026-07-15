@@ -6,11 +6,11 @@ This page collects names in the verified campaign record. When the record does n
 
 ### Demidius Thorne
 
-Oracle, mythic controller, captain of the Dawnrunner, party face, Suzerain, and demigod. Demidius is associated with Aphrodite and serves Hermes. See [[Demidius Thorne]].
+Level 17 oracle, mythic controller, captain of the Dawnrunner, party face, Suzerain, and demigod. Demidius is associated with Aphrodite and serves Hermes. See [[Demidius Thorne]].
 
 ### Amparo Decoris Ignatius
 
-A player-character life oracle and first mate of the *Peppermint Mocha*. Amparo is blessed of Hestia and was born into Hestia's bloodline as a one-quarter godling. Eating an Apple of Discord elevated them to demigodhood while giving Eris some claim over them. Amparo is related to the minor goddess Ena through marriage. See [[Amparo Decoris Ignatius]].
+A level 17 nonbinary undine player-character life oracle and first mate of the *Peppermint Mocha*. Amparo has vitiligo and a feminine physical appearance. They are blessed of Hestia and were born into Hestia's bloodline as a one-quarter godling. Eating an Apple of Discord elevated them to demigodhood while giving Eris some claim over them. Amparo is related to the minor goddess Ena through marriage. See [[Amparo Decoris Ignatius]].
 
 ### Queen Lidda Beaumont of Nysia
 
@@ -42,15 +42,15 @@ The God of War killed by Queen Beaumont outside Tradegulf. He refused an opportu
 
 ### Aristea
 
-An ally of Demidius and one of two confirmed recipients of the inherited demiplane's sleep blessing. She has died, and her soul is trapped in Tartarus. Her soul must be released before resurrection can succeed. See [[Aristea]].
+A level 17 neutral-good wizard of Nereus, shapeshifter, item creator, Demidius's cohort, and the Dawnrunner's navigator before her death. She is one of two confirmed recipients of the inherited demiplane's sleep blessing. Her soul is trapped in Tartarus and must be released before resurrection can succeed. See [[Aristea]].
 
 ### Maarin
 
-A player character, captain of the *Peppermint Mocha*, and champion adopted by Persephone. Maarin began as a one-quarter godling of another bloodline, gained demigod strength through boons, and possesses the group's strongest god-based powers. She exercises extreme control over weather, and animals and vermin are drawn to her. See [[Maarin]].
+A level 17 undine player character, captain of the *Peppermint Mocha*, and champion adopted by Persephone. Maarin began as a one-quarter godling of another bloodline, gained demigod strength through boons, and possesses the group's strongest god-based powers. She exercises extreme control over weather, and animals and vermin are drawn to her. Her family was killed by a storm created by Poseidon; revenge and killing Poseidon are among her life goals. See [[Maarin]].
 
 ### Okeanikos
 
-The group's half-dragon cohort and one of its raw-damage specialists. Okeanikos's base ancestry, draconic heritage, build, and controlling character remain to be confirmed. See [[Okeanikos]].
+A level 15 male mortal god, sorcerer, Dragon Disciple, child of Echidna, and one of the group's primary raw-damage specialists. The party rescued his egg after Maarin received a dark prophecy of his coming birth. Maarin took him as her cohort; he now worships her and regards her as his sister. See [[Okeanikos]].
 
 ### Zujuck
 
@@ -66,11 +66,11 @@ A female goblin alchemist with the gun chemist archetype who serves as a gunner 
 
 ### Roy
 
-A player character, the Dawnrunner's first mate, a male bard, and the only pure mortal in the group. Roy uses an ocarina, is exceptionally talented at telling lies, and proclaims himself the “gayest bard ever.” See [[Roy]].
+A level 17 player character, the Dawnrunner's first mate, a male bard and Hestia worshiper, a trusted morale leader, and the only pure mortal in the group. Roy uses an ocarina, is exceptionally talented at telling lies, and proclaims himself the “gayest bard ever.” See [[Roy]].
 
 ### Bix
 
-A male grippli crew member of the Dawnrunner, newlywed, and Demidius's longest-serving follower. Bix has one red eye and one blue eye. He may be the reincarnation of Demidius's deceased brother, although this is unconfirmed and Demidius does not know about the possibility. See [[Bix]].
+A chaotic-good male grippli godling of Hermes, Dawnrunner officer, newlywed to another crew member, and Demidius's longest-serving follower. Bix has one red eye and one blue eye. He may be the reincarnation of Demidius's deceased brother, although this is unconfirmed and Demidius does not know about the possibility. See [[Bix]].
 
 ### Perlot
 
@@ -84,11 +84,11 @@ The former owner of the inherited demiplane. Bix may be his reincarnation, but t
 
 ### The Dawnrunner
 
-Demidius's ship, mobile headquarters, command platform, and center of an expanding organization of officers, crew, marines, cohorts, and followers. The Dawnrunner is both a vehicle and an institution.
+Demidius's galleon, mobile headquarters, command platform, and center of an expanding organization of officers, crew, marines, cohorts, and followers. The Dawnrunner is both a vehicle and an institution. Its workbook records a developed officer corps and specialist crew spanning navigation, healing, logistics, artillery, engineering, security, music, food, and counter-piracy. See [[Dawnrunner]].
 
 ### The Peppermint Mocha
 
-The Dawnrunner's sister ship. Maarin serves as captain and Amparo Decoris Ignatius as first mate. Its design, remaining crew, and operational role are not yet recorded. See [[Peppermint Mocha]].
+A galleon and the Dawnrunner's sister ship. Maarin serves as captain and Amparo Decoris Ignatius as first mate. Its named officers also include Okeanikos, Alley, Tulip, Valax, Aelwyn, Razin, and Filius. Its supplied stat block records AC 44, 1,250 hull points, saves 22, hardness 10, 160 crew, 30 captain/officer positions, and a large siege battery. See [[Peppermint Mocha]].
 
 ### The New Gods
 
@@ -119,7 +119,7 @@ A private sanctuary formerly owned by Demidius's brother. It has adjustable time
 ## Gaps worth recording in play
 
 - Physical descriptions of Demidius and the principal cast.
-- The Dawnrunner's class, appearance, flag, deck plan, and home port.
+- The Dawnrunner's appearance, flag, deck plan, and home port.
 - Perlot's relationship to Beaumont and the red-tasseled sword.
 - The membership and aims of the New Gods.
 - A map-level description of Nysia and Tradegulf.

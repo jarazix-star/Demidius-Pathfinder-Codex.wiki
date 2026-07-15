@@ -2,7 +2,7 @@
 
 ![Bix character reference sheet](images/bix-reference-sheet.png)
 
-Bix is a male grippli crew member of the Dawnrunner. He has one red eye and one blue eye, is newly married, and is Demidius's longest-serving follower.
+Bix is a chaotic-good male grippli godling of Hermes and an officer aboard the Dawnrunner. He has one red eye and one blue eye, is newly married to another member of the ship's standard crew, and is Demidius's longest-serving follower.
 
 Bix may also be the reincarnation of Demidius's deceased brother. This possibility is not confirmed, and Demidius does not know about it.
 
@@ -12,18 +12,21 @@ Bix may also be the reincarnation of Demidius's deceased brother. This possibili
 |---|---|
 | Name | Bix |
 | Ancestry | Grippli |
+| Divine status | Godling |
+| Alignment | Chaotic good |
+| Deity | Hermes |
 | Gender | Male |
-| Organization | Dawnrunner crew |
+| Organization | Dawnrunner officer corps |
 | Relationship to Demidius | Longest-serving follower |
 | Distinguishing feature | Heterochromia: one red eye and one blue eye |
 | Marital status | Newlywed |
-| Spouse | Not yet identified |
+| Spouse | An unidentified member of the standard Dawnrunner crew |
 | Possible hidden identity | May be the reincarnation of Demidius's brother |
 | Demidius's knowledge | Demidius does not know about the possible reincarnation |
 
 ## Appearance
 
-The supplied reference artwork depicts Bix as a small green grippli with smooth mottled skin, a broad frog-like face, and conspicuous red-and-blue heterochromia. He wears an immaculate black naval coat with gold epaulettes, silver trim, red accents, belts, and a fleur-de-lis device on the back. The presentation is formal and officer-like, although his exact shipboard office has not yet been confirmed in the campaign record.
+The supplied reference artwork depicts Bix as a small green grippli with smooth mottled skin, a broad frog-like face, and conspicuous red-and-blue heterochromia. He wears an immaculate black naval coat with gold epaulettes, silver trim, red accents, belts, and a fleur-de-lis device on the back. The formal presentation matches his confirmed status as a Dawnrunner officer, although his precise department and duties remain unrecorded.
 
 This Bix-only reference sheet preserves the supplied character design without the neighboring Zujuck and Lilly panels.
 
@@ -35,7 +38,7 @@ The record does not yet establish when Bix entered Demidius's service, what firs
 
 ## Newlywed
 
-Bix is newly married. The identity of his spouse, the circumstances of the wedding, and whether the spouse also serves aboard the Dawnrunner have not yet been confirmed. Until those details are supplied, the wiki does not infer them from the artwork.
+Bix is newly married to a member of the Dawnrunner's standard crew. The identity of his spouse and the circumstances of the wedding have not yet been confirmed.
 
 ## Hidden reincarnation possibility
 
@@ -55,9 +58,9 @@ Nothing in the current record establishes how the brother died, how reincarnatio
 
 ## Information still needed
 
-- Bix's precise Dawnrunner position and duties.
+- Bix's precise officer department and duties.
 - His class, level, combat role, and signature abilities.
-- The name and identity of his spouse.
+- The name and fuller identity of his crew-member spouse.
 - When and why he began following Demidius.
 - His personality beyond the details currently supplied.
 - Whether Bix knows or suspects anything about the reincarnation possibility.

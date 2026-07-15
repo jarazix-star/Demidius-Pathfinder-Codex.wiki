@@ -6,12 +6,12 @@ This roster tracks player characters, cohorts, and close adventuring companions 
 
 | Character | Known role | Current status | Page completeness |
 |---|---|---|---|
-| [[Demidius Thorne]] | Captain, oracle, mythic controller, party face, Suzerain | Active | Extensive |
-| [[Amparo Decoris Ignatius]] | Life oracle; demigod; first mate of the *Peppermint Mocha* | Not recorded | Partial |
-| [[Roy]] | Bard; first mate of the Dawnrunner; only pure-mortal PC | Not recorded | Partial |
-| [[Aristea]] | Damage specialist; crafter with campaign-specific rules | Deceased; soul imprisoned in Tartarus | Partial |
-| [[Maarin]] | Captain of the *Peppermint Mocha*; champion of Persephone; divine and damage specialist | Active | Partial |
-| [[Okeanikos]] | Half-dragon cohort and damage specialist | Not recorded | Partial |
+| [[Demidius Thorne]] | Level 17 captain, oracle, mythic controller, party face, and Suzerain | Active | Extensive |
+| [[Amparo Decoris Ignatius]] | Level 17 nonbinary undine life oracle; demigod; first mate of the *Peppermint Mocha* | Not recorded | Partial |
+| [[Roy]] | Level 17 bard; first mate of the Dawnrunner; only pure-mortal PC | Not recorded | Partial |
+| [[Aristea]] | Level 17 neutral-good wizard; Dawnrunner navigator; Demidius's cohort; damage specialist and crafter | Deceased; soul imprisoned in Tartarus | Partial |
+| [[Maarin]] | Level 17 undine captain of the *Peppermint Mocha*; champion of Persephone; divine and damage specialist | Active | Partial |
+| [[Okeanikos]] | Level 15 male mortal god; sorcerer and Dragon Disciple; child of Echidna; Maarin's cohort and worshiper; *Peppermint Mocha* officer; damage specialist | Active status not recorded | Partial |
 
 Roy is the only pure mortal currently identified in the group. Every other confirmed divine-status character is a godling, demigod, divine champion, or otherwise tied directly to supernatural bloodlines and powers.
 
@@ -20,21 +20,35 @@ Roy is the only pure mortal currently identified in the group. Every other confi
 | Character | Position | Confirmed relationship |
 |---|---|---|
 | [[Demidius Thorne]] | Captain | Commands the Dawnrunner |
-| [[Roy]] | First mate and bard | Only pure mortal; serves directly beneath Demidius |
-| [[Lilly]] | Bosun | Zujuck's sister |
-| [[Zujuck]] | Lookout | Lilly's brother |
-| [[Binky]] | Gunner and cannon specialist | Blessed of Ena; paid in cannon parts |
-| [[Bix]] | Crew member; exact office not yet confirmed | Demidius's longest-serving follower; newlywed |
+| [[Roy]] | First mate and bard | Level 17; only pure mortal; Hestia worshiper and trusted morale leader |
+| [[Aristea]] | Navigator | Level 17 wizard, Nereus worshiper, shapeshifter, item creator, and Demidius's cohort; office recorded before her death |
+| [[Lilly]] | Bosun and logistics | Zujuck's sister; demigod of Hermes |
+| [[Zujuck]] | Lookout | Level 15; Lilly's brother; air bloodline demigod |
+| [[Binky]] | Siege engineer and cannon specialist | Blessed of Ena; paid in cannon parts |
+| [[Bix]] | Officer | Grippli godling of Hermes; Demidius's longest-serving follower; married to another crew member |
+| [[Alecia]] | Healer | Level 9 human paladin of Apollo |
+| [[Unni]] | Bard | Level 10 half-elf bard of Apollo |
+| [[Erika]] | Cook | Level 6 half-elf sorcerer of Hestia |
+| [[Shas]] | Security and escort | Level 8 lizardfolk fighter of Hermes |
+| [[Zel]] | Healer | Level 7 sylph oracle of Hermes |
+| [[Matthias]] | Siege engineer | Level 7 human hunter of Artemis; partially immortal |
+| [[Rurd]] | Engineer | Level 7 gnome wizard of Hephaestus |
+| [[Jenqa the Green Revenger]] | Counter-piracy | Level 10 goblin zealot of Athena |
+| Pete | Petty officer; duty not recorded | No further details recorded |
+| Crystal | Petty officer; duty not recorded | Worships Artemis |
+| Gideon | Petty officer; duty not recorded | Worships Apollo |
 
 Zujuck is a member of the Dawnrunner's crew, but he is **not a player character**.
 
 Both siblings worship Hermes. Lilly is a demigod of Hermes and serves as the practical restraint on Zujuck's poor impulse control.
 
-Bix is a male grippli with one red eye and one blue eye. He has served Demidius longer than any other current follower. Bix may be the reincarnation of Demidius's deceased brother, but this remains uncertain and Demidius does not know about the possibility.
+Bix is a male grippli godling of Hermes with one red eye and one blue eye. He has served Demidius longer than any other current follower. The workbook identifies him as an officer and says that his spouse is another member of the standard crew, but does not name them. Bix may be the reincarnation of Demidius's deceased brother, but this remains uncertain and Demidius does not know about the possibility.
+
+The ship also has fourteen additional one-eighth-share petty officers and fifteen general crew members of approximately 3rd level whose names are not recorded in the workbook. See [[Dawnrunner]] for the consolidated vessel and crew record.
 
 ## Group doctrine
 
-The established optimization record treats Maarin, Aristea, and Okeanikos as stronger raw-damage specialists than Demidius. Demidius's role is to expose targets, control tempo, and make their decisive actions succeed rather than compete with their damage output. Amparo's confirmed identity as a life oracle adds a second divine caster whose specialization is preservation rather than Demidius's probability and control emphasis. Their position as first mate of the *Peppermint Mocha* also links the party to the Dawnrunner's sister ship and its command structure.
+The established optimization record treats Maarin, Aristea, and Okeanikos as stronger raw-damage specialists than Demidius. Demidius's role is to expose targets, control tempo, and make their decisive actions succeed rather than compete with their damage output. Okeanikos is Maarin's cohort: the party rescued him as an egg after Maarin foresaw his birth in a dark prophecy, and he now worships Maarin and considers her his sister. Amparo's confirmed identity as a life oracle adds a second divine caster whose specialization is preservation rather than Demidius's probability and control emphasis. Their position as first mate of the *Peppermint Mocha* also links the party to the Dawnrunner's sister ship and its command structure.
 
 Maarin has the group's strongest god-based powers, including extreme weather control and an affinity that draws animals and vermin to her. She commands the *Peppermint Mocha* with Amparo as first mate.
 

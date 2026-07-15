@@ -8,8 +8,8 @@ These assets change what the party can attempt at campaign scale. Their value in
 |---|---|---|---|---|
 | Inherited Demiplane | Infrastructure | Time control, healing, permanent HP, headquarters | Active | Loyalty Fatal Flaw; keyed access |
 | Key of Daedalus | Artifact | Universal unlocking and planar corridors | Active; first-use cost incurred | Paranoia; week-long open corridors |
-| Dawnrunner | Ship and organization | Mobile headquarters and command platform | Active; organization expanding | Officer coverage and campaign-dependent ship rules |
-| *Peppermint Mocha* | Sister ship | Allied command and fleet capacity | Maarin is captain; Amparo is first mate | Capabilities, remaining crew, and assignment not recorded |
+| Dawnrunner | Galleon and organization | Mobile headquarters and command platform | Active; organization expanding | Officer coverage and campaign-dependent ship rules |
+| *Peppermint Mocha* | Galleon and sister ship | Allied command and fleet capacity | AC 44; HP 1,250; 160 crew; 30 officers; developed magical upgrades and siege battery | Current assignment and some officer duties not recorded |
 | Deck of Many Things | Major artifact | Extreme-variance strategic reserve | Untouched | Severe unpredictable outcomes |
 | Glasses of Beaumont | Artifact gift | Alignment intelligence and *true seeing* | Active | Limited daily uses |
 | Hermes's Boots of Speed | Divine gift | Free-action spell acceleration and DC spike | Active | Scarce encounter-defining uses |
@@ -28,11 +28,11 @@ The Key bypasses locks, creates three planar corridors per day to previously vis
 
 ## Dawnrunner
 
-The Dawnrunner combines transport, headquarters, symbol of authority, and organizational center. It is the platform through which Epic Leadership becomes a functioning crew, marine force, and officer corps.
+The Dawnrunner is a galleon that combines transport, headquarters, symbol of authority, and organizational center. It is the platform through which Epic Leadership becomes a functioning crew, marine force, and officer corps. See [[Dawnrunner]] for the consolidated roster and the workbook's explicitly outdated ship-statistics snapshot.
 
 Current development priorities are a dedicated navigator, formal ship's officer or marine commander, logistics and production coverage, and a chain of command that functions when Demidius is absent.
 
-Confirmed Dawnrunner personnel include Demidius as captain, [[Roy]] as first mate, [[Lilly]] as bosun, [[Zujuck]] as lookout, [[Binky]] as gunner and cannon specialist, and [[Bix]] as a crew member whose exact office remains to be confirmed. Lilly and Zujuck both worship Hermes, and Lilly tries to keep her impulsive brother in line. Zujuck's alcohol-to-water proximity effect requires special handling for shipboard alcohol stores and any divine or alchemical alcohol carried aboard, although its exact radius and exceptions are not yet known. Zujuck believes Lilly causes the effect.
+Confirmed Dawnrunner personnel include Demidius as captain, [[Roy]] as first mate, [[Aristea]] as the navigator before her death, [[Lilly]] as bosun and logistics leader, [[Zujuck]] as lookout, [[Binky]] and [[Matthias]] as siege engineers, [[Rurd]] as engineer, and [[Bix]] as an officer. The workbook also identifies healers, musicians, security, a cook, a counter-piracy specialist, and additional unnamed petty officers and crew. Lilly and Zujuck both worship Hermes, and Lilly tries to keep her impulsive brother in line. Zujuck's alcohol-to-water proximity effect requires special handling for shipboard alcohol stores and any divine or alchemical alcohol carried aboard, although its exact radius and exceptions are not yet known. Zujuck believes Lilly causes the effect.
 
 Roy is the group's only pure mortal and an exceptionally talented liar. His first-mate position adds bardic and social capabilities to the Dawnrunner's senior command, though the precise operational use of his deception remains to be documented.
 
@@ -42,7 +42,7 @@ Bix is Demidius's longest-serving follower and therefore represents unusual cont
 
 ## Peppermint Mocha
 
-The *Peppermint Mocha* is the Dawnrunner's sister ship, commanded by [[Maarin]] with [[Amparo Decoris Ignatius]] as first mate. Its existence expands the campaign's naval organization beyond a single vessel. Its remaining officers, crew, capabilities, and assignment remain to be documented. See [[Peppermint Mocha]].
+The *Peppermint Mocha* is a galleon and the Dawnrunner's sister ship, commanded by [[Maarin]] with [[Amparo Decoris Ignatius]] as first mate. Other named officers are [[Okeanikos]], Alley, Tulip, Valax, Aelwyn, Razin, and Filius. Its supplied record gives it AC 44, 1,250 hull points, saves 22, hardness 10, 160 crew, 30 captain/officer positions, magical infrastructure, and a substantial siege battery. See [[Peppermint Mocha]].
 
 ## Information and tempo assets
 

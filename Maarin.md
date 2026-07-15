@@ -1,6 +1,6 @@
 # Maarin
 
-Maarin is a player character and captain of the *Peppermint Mocha*, sister ship to the Dawnrunner. She is a champion of Persephone and possesses the strongest god-based powers in the adventuring group.
+Maarin is a 17th-level undine player character and captain of the *Peppermint Mocha*, sister ship to the Dawnrunner. She is a champion of Persephone and possesses the strongest god-based powers in the adventuring group.
 
 Maarin began with a different divine bloodline as a one-quarter godling. Through later boons she gained the strength of a demigod and was adopted by Persephone.
 
@@ -10,7 +10,9 @@ Maarin began with a different divine bloodline as a one-quarter godling. Through
 |---|---|
 | Name | Maarin |
 | Pronouns | She/her |
+| Ancestry | Undine |
 | Character status | Player character |
+| Current level | 17 |
 | Shipboard position | Captain of the *Peppermint Mocha* |
 | First mate | [[Amparo Decoris Ignatius]] |
 | Divine role | Champion of Persephone |
@@ -19,6 +21,10 @@ Maarin began with a different divine bloodline as a one-quarter godling. Through
 | Current divine strength | Equivalent to a demigod through boons |
 | Divine adoption | Adopted by Persephone |
 | Group distinction | Strongest god-based powers in the group |
+| Defining loss | Her family was killed by a storm created by Poseidon |
+| Life goal | Take revenge and kill Poseidon |
+| Cohort | [[Okeanikos]], a child of Echidna rescued by the party before his birth |
+| Relationship to Okeanikos | Rescuer, leader, object of worship, and chosen sister |
 
 ## Divine progression
 
@@ -49,11 +55,25 @@ Maarin has extreme control over the weather. The scale, range, duration, action 
 
 Animals and vermin are drawn to Maarin. The current record establishes attraction or affinity, not automatic obedience or control. Important unresolved details include range, whether the effect is voluntary, how creatures behave after arriving, and whether magical beasts are included.
 
+## The storm and Maarin's vengeance
+
+Maarin's family was killed by a storm created by [[Gods and Divine Factions#poseidon|Poseidon]]. The record does not yet establish when the disaster occurred, why Poseidon created the storm, or whether her family was its intended target.
+
+Revenge against Poseidon is one of Maarin's defining life goals. She intends not merely to defeat or punish him, but to kill him. This makes her conflict with Poseidon a personal objective distinct from the Dawnrunner group's wider allegiance to the New Gods.
+
+Maarin's extreme command of weather gives the conflict a strong thematic symmetry. The record does not yet establish whether her power developed because of the disaster, was pursued in response to it, or arose independently through her bloodline, boons, and adoption by Persephone.
+
 ## Captain of the Peppermint Mocha
 
 Maarin commands the *Peppermint Mocha*, the Dawnrunner's sister ship. [[Amparo Decoris Ignatius]] serves as her first mate. This places Maarin and Demidius in parallel captaincies within the allied fleet and gives Maarin responsibility for a command separate from the Dawnrunner.
 
-The *Peppermint Mocha*'s exact mission, crew, capabilities, and chain of command beneath Maarin and Amparo remain to be documented.
+The *Peppermint Mocha* has nine named officers: Maarin, [[Okeanikos]], Alley, [[Amparo Decoris Ignatius]], Tulip, Valax, Aelwyn, Razin, and Filius. It also has a substantial recorded crew, magical upgrade suite, and siege battery. Exact duties for several officers and the ship's current mission remain to be documented. See [[Peppermint Mocha]].
+
+## Okeanikos and the dark prophecy
+
+Maarin received a dark prophecy foretelling the birth of [[Okeanikos]], a child of Echidna. Because whoever recovered his egg would exert great influence over what he became, the party hunted for the egg and rescued him before another power could claim it.
+
+Maarin took Okeanikos as her cohort. He later became a worshiper of Maarin and came to think of her as his sister. Maarin is therefore simultaneously his rescuer, commanding character, divine focus, and chosen family. The wording of the prophecy, the rival seekers, and the exact mechanism by which possession of the egg shaped Okeanikos remain unrecorded.
 
 ## Group role
 
@@ -63,7 +83,7 @@ Her exact class, combat routine, damage method, and action economy remain unknow
 
 ## Open character details
 
-- Ancestry, class, archetype, level, and mythic progression.
+- Class, archetype, and mythic progression.
 - Original divine bloodline and ancestor.
 - Exact boons that elevated her to demigod strength.
 - Whether Persephone formally replaced her original bloodline.
@@ -71,8 +91,13 @@ Her exact class, combat routine, damage method, and action economy remain unknow
 - Personality, ideals, bonds, and flaws.
 - Rules for her weather control.
 - Rules for animals and vermin being drawn to her.
+- When Poseidon's storm occurred and why he created it.
+- Whether Maarin's family was deliberately targeted.
+- Maarin's plan, preparation, and required conditions for confronting Poseidon.
 - Duties, vows, and gifts as Persephone's champion.
 - History with Amparo, Demidius, and the *Peppermint Mocha*.
+- Exact wording of the prophecy of Okeanikos and the story of the egg's rescue.
+- How Maarin's influence shaped Okeanikos and how she regards his worship of her.
 - Signature equipment, tactics, and campaign accomplishments.
 
 ## Related pages

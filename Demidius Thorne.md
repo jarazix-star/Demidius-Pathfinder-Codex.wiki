@@ -2,7 +2,7 @@
 
 ![Demidius Thorne character reference sheet](images/demidius-reference-sheet.png)
 
-Demidius Thorne is a Charisma-centered oracle, mythic controller, captain of the Dawnrunner, party face, Suzerain, and demigod of Aphrodite who also serves Hermes. His build is designed around **certainty and leverage**. Where another character may end an encounter through damage, Demidius makes sure that character gets the opportunity to do so.
+Demidius Thorne is a 17th-level Charisma-centered oracle, mythic controller, captain of the Dawnrunner, party face, Suzerain, and demigod of Aphrodite who also serves Hermes. His build is designed around **certainty and leverage**. Where another character may end an encounter through damage, Demidius makes sure that character gets the opportunity to do so.
 
 ## Role in the party
 
@@ -21,6 +21,7 @@ The rapier remains a thematic backup weapon. Personal weapon damage is not the s
 
 | Aspect | Established role |
 |---|---|
+| Current level | 17 |
 | Class identity | Oracle (Spirit Guide) and divine spellcaster |
 | Campaign role | Captain, face, controller, Suzerain, and party enabler |
 | Divine relationships | Demigod of Aphrodite; servant and beneficiary of Hermes |
