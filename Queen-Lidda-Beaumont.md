@@ -1,0 +1,59 @@
+# Queen Lidda Beaumont of Nysia
+
+![Queen Lidda Beaumont visual reference](images/queen-lidda-beaumont-reference.png)
+
+Queen Lidda Beaumont is the ruler of Nysia, the Slayer of War, and a minor goddess of Dueling associated with the War subdomain. At the opening of the Culling, she killed Ares outside Tradegulf and became one of the clearest examples of the campaign's changing divine order.
+
+## Confirmed profile
+
+| Field | Recorded information |
+|---|---|
+| Full name | Queen Lidda Beaumont |
+| Realm | Nysia |
+| Titles | Queen of Nysia; Slayer of War; Minor Goddess of Dueling |
+| Divine association | Dueling; War subdomain |
+| Ascension | Publicly proclaimed by the heavens after killing Ares |
+| Known weapon | Longsword with red tassels; called “our blade” while addressing [[Notable Figures#Perlot|Perlot]] |
+| Connection to Demidius | Gave him the [[Artifacts#Glasses of Beaumont|Glasses of Beaumont]] |
+
+## The death of Ares
+
+On June 28, 2026, outside the port of Tradegulf, Ares challenged Beaumont as the Culling began. She offered him a final opportunity to withdraw and seek reconciliation with the New Gods. Ares refused and attacked.
+
+Beaumont drew a red-tasseled longsword, addressed Perlot while calling it “our blade,” and decapitated Ares with a single strike. The heavens then proclaimed her Queen of Nysia, Slayer of War, and Minor Goddess of Dueling. Her victory demonstrated publicly that gods could be challenged, killed, replaced, or reconciled during the new divine upheaval.
+
+The exact nature of Beaumont's relationship with Perlot, the shared wording surrounding the sword, and whether she already possessed divine power before the duel remain unrecorded.
+
+## Relationship with Demidius
+
+Beaumont later gave Demidius the Glasses of Beaumont. Three times per day, the glasses reveal a creature's alignment unerringly, and three times per day they provide *true seeing*. The circumstances and purpose of the gift have not yet been recorded, but it establishes a continuing alliance, obligation, or relationship between Demidius and the newly ascended queen.
+
+## Appearance
+
+Beaumont's supplied visual reference depicts a short, youthful-looking queen with warm brown skin, curly dark hair, pointed ears, golden eyes, and large bare feet. She wears an ornate gold crown set with purple gemstones and brilliant white-and-gold plate armor over dark mail, accompanied by a white cloak lined in pale lavender.
+
+She carries a tall heater shield decorated with a radiant gold sword or compass-like emblem and a slim longsword with a purple gemstone in its hilt. The white, gold, and lavender palette combines royal, sacred, and martial imagery.
+
+The sword shown in this artwork does not visibly bear the red tassels specified in the account of Ares's death. It may depict the same weapon without its tassels visible, a ceremonial presentation, or different equipment; the artwork does not settle that question. Her crown, shield, armor, and gemstones have no recorded magical properties.
+
+## Information still needed
+
+- Ancestry, class, level, alignment, and abilities before and after ascension.
+- Nysia's geography, government, military, culture, and divine institutions.
+- Beaumont's history before the Culling and the basis of her claim to rule.
+- The nature of her relationship with Perlot and their red-tasseled blade.
+- Whether her slaying of Ares transferred any of his power or authority.
+- When and why she gave the Glasses of Beaumont to Demidius.
+- Her current relationship with the New Gods and other divine factions.
+- Names and properties of her shield, armor, crown, and depicted sword.
+
+## Related pages
+
+- [[Campaign Timeline]]
+- [[Campaign Guide]]
+- [[Ares]]
+- [[Notable Figures#Perlot|Perlot]]
+- [[Demidius Thorne]]
+- [[Artifacts]]
+- [[People and Places]]
+- [[Notable Figures]]

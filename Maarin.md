@@ -1,6 +1,6 @@
 # Maarin
 
-Maarin is a 17th-level undine player character and captain of the *Peppermint Mocha*, sister ship to the Dawnrunner. She is a champion of Persephone and possesses the strongest god-based powers in the adventuring group.
+Maarin is a 17th-level undine player character and captain of the *Matcha Frappuccino*, sister ship to the Dawnrunner. She is a champion of Persephone and possesses the strongest god-based powers in the adventuring group.
 
 Maarin began with a different divine bloodline as a one-quarter godling. Through later boons she gained the strength of a demigod and was adopted by Persephone.
 
@@ -13,7 +13,7 @@ Maarin began with a different divine bloodline as a one-quarter godling. Through
 | Ancestry | Undine |
 | Character status | Player character |
 | Current level | 17 |
-| Shipboard position | Captain of the *Peppermint Mocha* |
+| Shipboard position | Captain of the *Matcha Frappuccino* |
 | First mate | [[Amparo Decoris Ignatius]] |
 | Divine role | Champion of Persephone |
 | Starting divine fraction | One-quarter godling |
@@ -63,11 +63,11 @@ Revenge against Poseidon is one of Maarin's defining life goals. She intends not
 
 Maarin's extreme command of weather gives the conflict a strong thematic symmetry. The record does not yet establish whether her power developed because of the disaster, was pursued in response to it, or arose independently through her bloodline, boons, and adoption by Persephone.
 
-## Captain of the Peppermint Mocha
+## Captain of the Matcha Frappuccino
 
-Maarin commands the *Peppermint Mocha*, the Dawnrunner's sister ship. [[Amparo Decoris Ignatius]] serves as her first mate. This places Maarin and Demidius in parallel captaincies within the allied fleet and gives Maarin responsibility for a command separate from the Dawnrunner.
+Maarin commands the *Matcha Frappuccino*, the Dawnrunner's sister ship. [[Amparo Decoris Ignatius]] serves as her first mate. This places Maarin and Demidius in parallel captaincies within the allied fleet and gives Maarin responsibility for a command separate from the Dawnrunner.
 
-The *Peppermint Mocha* has nine named officers: Maarin, [[Okeanikos]], Alley, [[Amparo Decoris Ignatius]], Tulip, Valax, Aelwyn, Razin, and Filius. It also has a substantial recorded crew, magical upgrade suite, and siege battery. Exact duties for several officers and the ship's current mission remain to be documented. See [[Peppermint Mocha]].
+The *Matcha Frappuccino* has nine named officers: Maarin, [[Okeanikos]], [[Alley]], [[Amparo Decoris Ignatius]], [[Tulip]], Valax, Aelwyn, Razin, and [[Filius]]. Alley is a female goblin rogue, worshiper of Hermes, and Maarin's spymaster; she recently married Tulip. Tulip is the male gnome unicorn-bloodline sorcerer who serves as head chef and healer, and is both a demigod of Aphrodite and Demidius's half-brother. Filius is a very ancient male Oread, mortal god of the World Tree, Mystic Theurge, and current shipboard healer. The vessel also has a substantial recorded crew, magical upgrade suite, and siege battery. Exact duties for several officers and the ship's current mission remain to be documented. See [[Matcha Frappuccino]].
 
 ## Okeanikos and the dark prophecy
 
@@ -95,7 +95,7 @@ Her exact class, combat routine, damage method, and action economy remain unknow
 - Whether Maarin's family was deliberately targeted.
 - Maarin's plan, preparation, and required conditions for confronting Poseidon.
 - Duties, vows, and gifts as Persephone's champion.
-- History with Amparo, Demidius, and the *Peppermint Mocha*.
+- History with Amparo, Demidius, and the *Matcha Frappuccino*.
 - Exact wording of the prophecy of Okeanikos and the story of the egg's rescue.
 - How Maarin's influence shaped Okeanikos and how she regards his worship of her.
 - Signature equipment, tactics, and campaign accomplishments.
@@ -103,7 +103,7 @@ Her exact class, combat routine, damage method, and action economy remain unknow
 ## Related pages
 
 - [[Party Roster]]
-- [[Peppermint Mocha]]
+- [[Matcha Frappuccino]]
 - [[Amparo Decoris Ignatius]]
 - [[Godling Bloodlines]]
 - [[Gods and Divine Factions]]

@@ -61,7 +61,7 @@ Recorded upgrades include a laboratory, two Lightweight upgrades, and Magic Swif
 
 ## Crew stories
 
-The eight full backgrounds extracted from the workbook are preserved on the individual pages for [[Alecia]], [[Unni]], [[Erika]], [[Shas]], [[Zel]], [[Matthias]], [[Rurd]], and [[Jenqa the Green Revenger]].
+The eight full backgrounds extracted from the workbook are preserved on the individual pages for [[Alecia]], [[Unni]], [[Erika]], [[Shas]], [[Zel]], [[Matthias]], [[Rurd]], and [[Jenqa the Green Revenger]]. Each of those pages now includes a full Dawnrunner-format visual reference sheet.
 
 ## Source and reconciliation note
 
@@ -74,4 +74,4 @@ The workbook spells Lilly as “Lily” and Zujuck as “Zujuc.” This wiki ret
 - [[Party Roster]]
 - [[Strategic Assets]]
 - [[Campaign Guide]]
-- [[Peppermint Mocha]]
+- [[Matcha Frappuccino]]

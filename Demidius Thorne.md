@@ -25,11 +25,18 @@ The rapier remains a thematic backup weapon. Personal weapon damage is not the s
 | Class identity | Oracle (Spirit Guide) and divine spellcaster |
 | Campaign role | Captain, face, controller, Suzerain, and party enabler |
 | Divine relationships | Demigod of Aphrodite; servant and beneficiary of Hermes |
+| Family | [[Tulip]], half-brother and fellow demigod of Aphrodite; deceased brother whose demiplane Demidius inherited |
 | Strategic base | The Dawnrunner and inherited demiplane |
 | Signature statistic | Charisma |
 | Signature ability | Seven-Pipped Gem |
 | Legendary item | Eyebrow Piercing of Confidence |
 | Long-term arc | Growth into divine, campaign-scale authority |
+
+## Family connection to Tulip
+
+[[Tulip]], the head chef and healer aboard the *Matcha Frappuccino*, is Demidius's half-brother. Both brothers are demigods of [[Aphrodite]]. The precise nature of their shared parentage, their childhood history, and when they learned of their relationship have not yet been recorded.
+
+This living half-brother is distinct from Demidius's deceased brother, whose demiplane Demidius inherited and whose possible reincarnation as [[Bix]] remains uncertain.
 
 ## Why Charisma matters
 
@@ -68,3 +75,5 @@ These are operational constraints requiring prearranged extraction authority, in
 - [[Charisma Engine]]
 - [[Fatal Flaws]]
 - [[Strategic Assets]]
+- [[Tulip]]
+- [[Aphrodite]]

@@ -1,0 +1,70 @@
+# Filius
+
+![Filius character reference sheet](images/filius-reference-sheet.png)
+
+Filius is a very ancient male Oread, a mortal god of the World Tree, and a Mystic Theurge. After remaining petrified for millennia, he now serves as a healer aboard the *Matcha Frappuccino*.
+
+## Confirmed information
+
+| Field | Recorded information |
+|---|---|
+| Name | Filius |
+| Gender | Male |
+| Ancestry | Oread |
+| Age | Very ancient; exact age not recorded |
+| Divine status | Mortal god of the World Tree |
+| Class | Mystic Theurge; underlying arcane and divine classes not recorded |
+| Ship | [[Matcha Frappuccino]] |
+| Current shipboard role | Healer |
+| Captain | [[Maarin]] |
+| First mate | [[Amparo Decoris Ignatius]] |
+
+## Petrified for millennia
+
+Filius is extremely old, but much of that span was spent petrified. He remained in stone for millennia before returning to active life. The record does not yet establish who or what petrified him, where he stood during those ages, who restored him, or how much awareness he retained while immobile.
+
+His Oread nature makes petrification especially resonant, but the exact relationship between his ancestry and the condition is unknown. His weathered body, cracked surfaces, and enduring demeanor visually preserve the weight of that lost time.
+
+## Mortal god of the World Tree
+
+Filius is a mortal god associated with the World Tree. The tree-and-root emblems on his chest and shield, the living leaves emerging from his staff, and the bark-like channels within his stone body express that divine identity.
+
+The campaign record has not yet defined the World Tree itself, Filius's route to godhood, his divine domains, his worshipers, or whether he serves the tree as guardian, avatar, descendant, priest, or another kind of divine representative.
+
+## Mystic Theurge and healer
+
+As a Mystic Theurge, Filius combines arcane and divine magic. His underlying spellcasting classes, caster levels, favored healing methods, and prepared spells remain to be recorded. For now, he serves as one of the *Matcha Frappuccino*'s healers.
+
+His current duty places his ancient magic in service to the ship and its crew. Whether healing is his formal officer department, a temporary assignment, or simply the most important role he presently fulfills is not yet known.
+
+## Appearance
+
+Filius is a tall, powerfully built male Oread with a bearded face and a body of rugged gray stone crossed by bark-like fissures and root patterns. He carries a twisted wooden staff bearing living green leaves and a large oval shield decorated with a spreading tree and deep roots. A matching World Tree emblem appears on his chest.
+
+His bare stone feet, worn surfaces, living growth, and solemn expression combine extreme age with protection and renewal. The names and magical properties of his staff, shield, armor, and emblems have not yet been recorded.
+
+### Original visual reference
+
+![Filius original visual reference](images/filius-reference.png)
+
+## Information still needed
+
+- Exact age and his history before petrification.
+- Cause, location, and duration of the petrification.
+- Who restored him and how he adjusted to the changed world.
+- Underlying arcane and divine classes, level, alignment, and spell selection.
+- Nature of the World Tree and Filius's relationship to it.
+- Divine domains, worshipers, rites, obligations, and granted powers.
+- Whether healer is his permanent officer department or current assignment.
+- Names and properties of his staff, shield, armor, and World Tree emblems.
+- Relationship with Maarin, Amparo, Okeanikos, and the other officers.
+- How and when he joined the *Matcha Frappuccino*.
+
+## Related pages
+
+- [[Matcha Frappuccino]]
+- [[Maarin]]
+- [[Amparo Decoris Ignatius]]
+- [[Okeanikos]]
+- [[Alley]]
+- [[Tulip]]

@@ -1,0 +1,29 @@
+# Rhea
+
+![Rhea historical artwork](images/deities/rhea.png)
+
+## In Greek myth
+
+Rhea, daughter of Gaia and Uranus, was the mother of the first Olympian generation. She saved Zeus from Cronus by substituting a swaddled stone, enabling the eventual overthrow of the Titans.
+
+**Traditional classification:** Titan goddess.
+
+## Campaign record
+
+| Field | Recorded information |
+|---|---|
+| Post-schism faction or grouping | Lords of Order |
+| Alignment | LG |
+| Domains or status | Healing, Trickery |
+
+> Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
+
+## Artwork and mythology source
+
+- Mythology overview and artwork record: [Rhea (mythology)](https://en.wikipedia.org/wiki/Rhea_(mythology)) on Wikipedia.
+- Locally cached artwork source: [Wikimedia image](https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Rhea_MKL1888.png/330px-Rhea_MKL1888.png). Licensing and attribution details are available through the linked encyclopedia record.
+
+## Related pages
+
+- [[Greek Mythology]]
+- [[Gods and Divine Factions]]

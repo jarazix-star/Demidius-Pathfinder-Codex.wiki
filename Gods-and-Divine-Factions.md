@@ -1,5 +1,9 @@
 # Gods and Divine Factions
 
+![Greek divine pantheon](images/greek-pantheon-banner.png)
+
+See [[Greek Mythology]] for individual pages, traditional histories, and artwork for every figure drawn from Greek myth.
+
 This page records the divine order after Kronos escaped the Underworld and the old pantheon fractured. The Dawnrunner group fights for the **New Gods** and has already fought the **Lords of Order** and the **Dogs of War**.
 
 The source workbook contains two distinct records:
@@ -19,17 +23,17 @@ Kronos's escape from the Underworld triggered a major division among gods, titan
 
 | God | Alignment | Domains |
 |---|---|---|
-| Apollo | LG | Sun, Healing, Strength, Good |
-| Artemis | CG | Liberation, Animal, Purity, Hunting, Moon |
-| Hermes | CG | Trickery, Travel, Community, Liberation, Luck |
+| [[Apollo]] | LG | Sun, Healing, Strength, Good |
+| [[Artemis]] | CG | Liberation, Animal, Purity, Hunting, Moon |
+| [[Hermes]] | CG | Trickery, Travel, Community, Liberation, Luck |
 | Vara | NG | Dream, Espionage, Thought, Memory, Industry, Fate, Imagination, Good |
-| Persephone | NG | Plants, Life, Repose, Seasons, Redemption |
-| Hades | LN | Death, Law, Earth, Darkness |
-| Hestia | NG | Magic, Community, Fire, Healing, Protection, Good |
-| Athena | LG | War, Law, Artifice, Knowledge, Protection |
-| Triton | N | Glory, Water, War, Leadership |
-| Leto | N | Family, Healing, Retribution, Curse |
-| Eleos | NG | Good, Healing, Renewal, Purity |
+| [[Persephone]] | NG | Plants, Life, Repose, Seasons, Redemption |
+| [[Hades]] | LN | Death, Law, Earth, Darkness |
+| [[Hestia]] | NG | Magic, Community, Fire, Healing, Protection, Good |
+| [[Athena]] | LG | War, Law, Artifice, Knowledge, Protection |
+| [[Triton]] | N | Glory, Water, War, Leadership |
+| [[Leto]] | N | Family, Healing, Retribution, Curse |
+| [[Eleos]] | NG | Good, Healing, Renewal, Purity |
 | Pik | CE | Not yet recorded |
 
 ## Lords of Order
@@ -39,25 +43,25 @@ Kronos's escape from the Underworld triggered a major division among gods, titan
 | God | Alignment | Domains |
 |---|---|---|
 | Fel | LE | Magic, Death, Knowledge, Scalykind |
-| Zeus | LN | Nobility, Air, Law, Strength |
-| Hera | LN | Water, Nobility, Law, Glory |
-| Alexander | LN | Earth, Protection, War, Tyranny |
-| Demeter | LG | Community, Healing, Animal, Famine, Plant, Seasons |
-| Nike | LN | Glory, War, Luck, Strength |
-| Rhea | LG | Healing, Trickery |
-| Hypnos | N | Air, Darkness, Protection, Dream |
+| [[Zeus]] | LN | Nobility, Air, Law, Strength |
+| [[Hera]] | LN | Water, Nobility, Law, Glory |
+| [[Alexander]] | LN | Earth, Protection, War, Tyranny |
+| [[Demeter]] | LG | Community, Healing, Animal, Famine, Plant, Seasons |
+| [[Nike]] | LN | Glory, War, Luck, Strength |
+| [[Rhea]] | LG | Healing, Trickery |
+| [[Hypnos]] | N | Air, Darkness, Protection, Dream |
 | The Silent Sister | LE | Protection, Vengeance, Death |
-| Styx | LE | Death, Law, Water |
-| Anteros | LN | Love, Judgment |
+| [[Styx]] | LE | Death, Law, Water |
+| [[Anteros]] | LN | Love, Judgment |
 
 ## Neutral Immortal Alliance
 
 | God | Alignment | Domains |
 |---|---|---|
-| Poseidon | CN | Weather, Water, Chaos, Erosion, Destruction |
-| Amphitrite | CG | Water, Nobility, Animal |
-| Hephaestus | CG | Artifice, Fire, Rune, Solitude, Good |
-| Aphrodite | CN | Charm, Chaos, Flotsam, Glory |
+| [[Poseidon]] | CN | Weather, Water, Chaos, Erosion, Destruction |
+| [[Amphitrite]] | CG | Water, Nobility, Animal |
+| [[Hephaestus]] | CG | Artifice, Fire, Rune, Solitude, Good |
+| [[Aphrodite]] | CN | Charm, Chaos, Flotsam, Glory |
 
 The workbook does not identify this alliance as hostile or allied to the Dawnrunner group.
 
@@ -65,16 +69,16 @@ The workbook does not identify this alliance as hostile or allied to the Dawnrun
 
 | Titan | Alignment | Domains or status |
 |---|---|---|
-| Kronos | LN | Time, Death, Nobility, Espionage, Hubris, Decay, Law, Fate |
-| Atlas | Not recorded | War, Endurance, Strength, Protection, Legend, Rage |
-| Prometheus | NG | Fire, Fate, Knowledge, Magic, Cloud, Solitude |
-| Calypso | Not recorded | Charm, Oceans, Solitude, Curse |
-| Oceanus | Not recorded | Water |
-| Mnemosyne | Not recorded | Not yet recorded |
-| Iapetus | Not recorded | Not yet recorded |
-| Asteria | Not recorded | Not yet recorded |
-| Themis | Not recorded | Not yet recorded |
-| Eos | Not recorded | Not yet recorded |
+| [[Kronos]] | LN | Time, Death, Nobility, Espionage, Hubris, Decay, Law, Fate |
+| [[Atlas]] | Not recorded | War, Endurance, Strength, Protection, Legend, Rage |
+| [[Prometheus]] | NG | Fire, Fate, Knowledge, Magic, Cloud, Solitude |
+| [[Calypso]] | Not recorded | Charm, Oceans, Solitude, Curse |
+| [[Oceanus]] | Not recorded | Water |
+| [[Mnemosyne]] | Not recorded | Not yet recorded |
+| [[Iapetus]] | Not recorded | Not yet recorded |
+| [[Asteria]] | Not recorded | Not yet recorded |
+| [[Themis]] | Not recorded | Not yet recorded |
+| [[Eos]] | Not recorded | Not yet recorded |
 
 Kronos's escape caused the schism, but the exact relationship between the Golden Court and each other faction remains to be documented.
 
@@ -84,16 +88,16 @@ Kronos's escape caused the schism, but the exact relationship between the Golden
 
 | God | Alignment | Domains or status |
 |---|---|---|
-| Ares | CE | War, Chaos, Strength, Destruction, Fortifications, Fear; slain by Queen Beaumont |
-| Eris | CE | Discord, Destruction, Rivalry |
-| Enyo | CE | War, Destruction, Revelry |
-| Typhon | CE | Domains not yet recorded |
-| Hecate | NE | Magic, Undead, Darkness, Evil |
-| Aite | CE | Trickery, Ruin, Madness, Charm |
-| Eros | CN | Charm, Madness, Chaos |
-| Phobos | CE | Madness, Riot, Curse; recorded as being in Tartarus |
-| Deimos | Not recorded | Not yet recorded |
-| Polemos | Not recorded | Not yet recorded |
+| [[Ares]] | CE | War, Chaos, Strength, Destruction, Fortifications, Fear; slain by Queen Beaumont |
+| [[Eris]] | CE | Discord, Destruction, Rivalry |
+| [[Enyo]] | CE | War, Destruction, Revelry |
+| [[Typhon]] | CE | Domains not yet recorded |
+| [[Hecate]] | NE | Magic, Undead, Darkness, Evil |
+| [[Aite]] | CE | Trickery, Ruin, Madness, Charm |
+| [[Eros]] | CN | Charm, Madness, Chaos |
+| [[Phobos]] | CE | Madness, Riot, Curse; recorded as being in Tartarus |
+| [[Deimos]] | Not recorded | Not yet recorded |
+| [[Polemos]] | Not recorded | Not yet recorded |
 
 Ares appears on the faction roster because the workbook records the faction's composition. The campaign timeline supersedes his living status: Queen Lidda Beaumont killed him at the opening of the Culling.
 
@@ -101,24 +105,24 @@ Ares appears on the faction roster because the workbook records the faction's co
 
 | Power | Alignment | Domains or status |
 |---|---|---|
-| Nyx | NE | Darkness, Night, Stars, Thought, Magic |
-| Gaia | N | Earth, Nature, Plants, Animal |
-| Aether | LN | Cloud, Light, Life, Air, Heavens |
-| Hemera | Not recorded | Not yet recorded |
-| Tartarus | Not recorded | Not yet recorded |
-| Ouranos | Not recorded | Not yet recorded |
-| Chronos | Not recorded | Not yet recorded |
-| Ananke | Not recorded | Not yet recorded |
-| Erebus | Not recorded | Not yet recorded |
-| Eros (Primordial) | Not recorded | Not yet recorded |
-| Hydros | Not recorded | Not yet recorded |
-| Phusis | Not recorded | Not yet recorded |
-| Pontus | Not recorded | Not yet recorded |
-| Tethys | Not recorded | Not yet recorded |
-| Thanatos | LE | Death, Repose, Law, Darkness |
-| Morpheus | NG | Air, Protection, Good, Imagination, Night, Dream |
-| The Fates | N | Legend, Fate, Truth, Revelation |
-| Dionysus | CN | Madness, Chaos, Plants, Travel |
+| [[Nyx]] | NE | Darkness, Night, Stars, Thought, Magic |
+| [[Gaia]] | N | Earth, Nature, Plants, Animal |
+| [[Aether]] | LN | Cloud, Light, Life, Air, Heavens |
+| [[Hemera]] | Not recorded | Not yet recorded |
+| [[Tartarus]] | Not recorded | Not yet recorded |
+| [[Ouranos]] | Not recorded | Not yet recorded |
+| [[Chronos]] | Not recorded | Not yet recorded |
+| [[Ananke]] | Not recorded | Not yet recorded |
+| [[Erebus]] | Not recorded | Not yet recorded |
+| [[Eros Primordial|Eros (Primordial)]] | Not recorded | Not yet recorded |
+| [[Hydros]] | Not recorded | Not yet recorded |
+| [[Phusis]] | Not recorded | Not yet recorded |
+| [[Pontus]] | Not recorded | Not yet recorded |
+| [[Tethys]] | Not recorded | Not yet recorded |
+| [[Thanatos]] | LE | Death, Repose, Law, Darkness |
+| [[Morpheus]] | NG | Air, Protection, Good, Imagination, Night, Dream |
+| [[The Fates]] | N | Legend, Fate, Truth, Revelation |
+| [[Dionysus]] | CN | Madness, Chaos, Plants, Travel |
 
 ## Minor gods
 
@@ -127,14 +131,14 @@ The updated workbook lists these minor gods separately without assigning them to
 | God | Alignment | Domains |
 |---|---|---|
 | Ena | CG | Healing, Phoenix, Industry, Home, Cooperation, Liberation |
-| Asclepius | LG | Healing, Education |
+| [[Asclepius]] | LG | Healing, Education |
 | Perlot | LG | Law, War, Community |
-| Muses | N | Artifice, Knowledge, Luck, Charm |
-| Harpocrates | LG | Solitude, Purity, Knowledge |
-| The Furies | LN | Family, Judgment, Ferocity, Blood |
+| [[Muses]] | N | Artifice, Knowledge, Luck, Charm |
+| [[Harpocrates]] | LG | Solitude, Purity, Knowledge |
+| [[The Furies]] | LN | Family, Judgment, Ferocity, Blood |
 | Cleomenes | CG | Scalykind, Fire, Survival |
-| Galatea | N | Water, Captivation, Love |
-| Peitho | N | Charm |
+| [[Galatea]] | N | Water, Captivation, Love |
+| [[Peitho]] | N | Charm |
 | Aetherion | Not recorded | Not yet recorded |
 
 ## Gods tied directly to the party
@@ -171,7 +175,7 @@ Eris is a chaotic-evil member of the Dogs of War with the domains of Discord, De
 
 Aphrodite belongs to the Neutral Immortal Alliance and holds the domains of Charm, Chaos, Flotsam, and Glory. Her favored weapon is the dagger and Charisma is her defining favored statistic.
 
-- The campaign encyclopedia identifies Demidius as her demigod.
+- [[Demidius Thorne]] and [[Tulip]] are half-brothers and both are demigods of Aphrodite.
 
 ### Persephone
 

@@ -1,5 +1,7 @@
 # Seven-Pipped Gem
 
+![Seven-Pipped Gem](images/artifacts/seven-pipped-gem.png)
+
 Seven-Pipped Gem is a divine ability granted through Demidius's custom Hermes progression. Despite its name and appearance, it is **not an artifact**.
 
 ## Current effect at 17 Hit Dice

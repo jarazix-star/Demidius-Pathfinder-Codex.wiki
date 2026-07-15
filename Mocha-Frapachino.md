@@ -1,3 +1,3 @@
 # Mocha Frapachino
 
-The *Mocha Frapachino* is the former name of the [[Peppermint Mocha]]. This page remains to preserve older links and campaign-history references.
+This was an earlier mistaken name for the [[Matcha Frappuccino]]. This compatibility page remains so previously published links still reach the ship's canonical record.

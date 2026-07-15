@@ -1,0 +1,29 @@
+# Hermes
+
+![Hermes historical artwork](images/deities/hermes.jpg)
+
+## In Greek myth
+
+Hermes was the quick-witted son of Zeus and Maia, famous from infancy for stealing Apollo's cattle and inventing the lyre. He served as herald, guide of souls, protector of travelers and merchants, and patron of thieves and clever speech.
+
+**Traditional classification:** Olympian god.
+
+## Campaign record
+
+| Field | Recorded information |
+|---|---|
+| Post-schism faction or grouping | New Gods |
+| Alignment | CG |
+| Domains or status | Trickery, Travel, Community, Liberation, Luck |
+
+> Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
+
+## Artwork and mythology source
+
+- Mythology overview and artwork record: [Hermes](https://en.wikipedia.org/wiki/Hermes) on Wikipedia.
+- Locally cached artwork source: [Wikimedia image](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Hermes_Ingenui_Pio-Clementino_Inv544.jpg/330px-Hermes_Ingenui_Pio-Clementino_Inv544.jpg). Licensing and attribution details are available through the linked encyclopedia record.
+
+## Related pages
+
+- [[Greek Mythology]]
+- [[Gods and Divine Factions]]

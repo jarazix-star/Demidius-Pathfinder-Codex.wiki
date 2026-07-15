@@ -9,7 +9,7 @@ These assets change what the party can attempt at campaign scale. Their value in
 | Inherited Demiplane | Infrastructure | Time control, healing, permanent HP, headquarters | Active | Loyalty Fatal Flaw; keyed access |
 | Key of Daedalus | Artifact | Universal unlocking and planar corridors | Active; first-use cost incurred | Paranoia; week-long open corridors |
 | Dawnrunner | Galleon and organization | Mobile headquarters and command platform | Active; organization expanding | Officer coverage and campaign-dependent ship rules |
-| *Peppermint Mocha* | Galleon and sister ship | Allied command and fleet capacity | AC 44; HP 1,250; 160 crew; 30 officers; developed magical upgrades and siege battery | Current assignment and some officer duties not recorded |
+| *Matcha Frappuccino* | Galleon and sister ship | Allied command and fleet capacity | AC 44; HP 1,250; 160 crew; 30 officers; developed magical upgrades and siege battery | Current assignment and some officer duties not recorded |
 | Deck of Many Things | Major artifact | Extreme-variance strategic reserve | Untouched | Severe unpredictable outcomes |
 | Glasses of Beaumont | Artifact gift | Alignment intelligence and *true seeing* | Active | Limited daily uses |
 | Hermes's Boots of Speed | Divine gift | Free-action spell acceleration and DC spike | Active | Scarce encounter-defining uses |
@@ -40,9 +40,9 @@ Binky's continually upgraded special cannon is an emerging artillery asset. Beca
 
 Bix is Demidius's longest-serving follower and therefore represents unusual continuity and institutional memory within the crew. He may also be the reincarnation of Demidius's deceased brother, though the possibility is unconfirmed and Demidius does not know it.
 
-## Peppermint Mocha
+## Matcha Frappuccino
 
-The *Peppermint Mocha* is a galleon and the Dawnrunner's sister ship, commanded by [[Maarin]] with [[Amparo Decoris Ignatius]] as first mate. Other named officers are [[Okeanikos]], Alley, Tulip, Valax, Aelwyn, Razin, and Filius. Its supplied record gives it AC 44, 1,250 hull points, saves 22, hardness 10, 160 crew, 30 captain/officer positions, magical infrastructure, and a substantial siege battery. See [[Peppermint Mocha]].
+The *Matcha Frappuccino* is a galleon and the Dawnrunner's sister ship, commanded by [[Maarin]] with [[Amparo Decoris Ignatius]] as first mate. Other named officers are [[Okeanikos]], [[Alley]], [[Tulip]], Valax, Aelwyn, Razin, and [[Filius]]. Alley is a female goblin rogue, worshiper of Hermes, and Maarin's spymaster; she recently married Tulip. Tulip is a male gnome unicorn-bloodline sorcerer, exceptional cook, healer, and head chef, as well as a demigod of Aphrodite and Demidius's half-brother. Filius is a very ancient male Oread, mortal god of the World Tree, and Mystic Theurge who currently serves as a healer after spending millennia petrified. The ship's supplied record gives it AC 44, 1,250 hull points, saves 22, hardness 10, 160 crew, 30 captain/officer positions, magical infrastructure, and a substantial siege battery. See [[Matcha Frappuccino]].
 
 ## Information and tempo assets
 

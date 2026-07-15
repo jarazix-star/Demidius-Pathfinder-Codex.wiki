@@ -6,7 +6,7 @@ This chronology separates dated events from verified milestones whose exact camp
 
 ### CY-2026-06-28 — The Culling: Beaumont Slays Ares
 
-Outside the port of Tradegulf, Ares challenged Queen Lidda Beaumont of Nysia. Beaumont offered him a final opportunity to withdraw and seek reconciliation with the New Gods. Ares refused and attacked.
+Outside the port of Tradegulf, Ares challenged [[Queen Lidda Beaumont]] of Nysia. Beaumont offered him a final opportunity to withdraw and seek reconciliation with the New Gods. Ares refused and attacked.
 
 Beaumont drew a longsword with red tassels, referred to it as “our blade” while addressing Perlot, and decapitated Ares in one blow.
 

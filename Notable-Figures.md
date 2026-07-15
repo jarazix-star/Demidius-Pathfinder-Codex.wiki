@@ -8,13 +8,13 @@ Level 17 Charisma-centered oracle, mythic controller, captain, party face, Suzer
 
 ## Amparo Decoris Ignatius
 
-A level 17 nonbinary undine player-character life oracle and first mate of the *Peppermint Mocha*, the Dawnrunner's sister ship. Amparo has vitiligo and a feminine physical appearance. They are blessed of Hestia and were born into Hestia's bloodline as a one-quarter godling. They became a demigod after eating an Apple of Discord, an act that also gave Eris some claim over them. They are related to the minor goddess Ena through marriage. See [[Amparo Decoris Ignatius]].
+A level 17 nonbinary undine player-character life oracle and first mate of the *Matcha Frappuccino*, the Dawnrunner's sister ship. Amparo has vitiligo and a feminine physical appearance. They are blessed of Hestia and were born into Hestia's bloodline as a one-quarter godling. They became a demigod after eating an Apple of Discord, an act that also gave Eris some claim over them. They are related to the minor goddess Ena through marriage. See [[Amparo Decoris Ignatius]].
 
-## Queen Lidda Beaumont of Nysia
+## [[Queen Lidda Beaumont|Queen Lidda Beaumont of Nysia]]
 
 Queen of Nysia, Slayer of War, and Minor Goddess of Dueling. At the opening of the Culling, she offered Ares a chance to withdraw and reconcile with the New Gods. After he attacked, she killed him with a single decapitating strike outside Tradegulf.
 
-Beaumont later gifted Demidius the Glasses of Beaumont. During her duel she addressed Perlot and called her red-tasseled longsword “our blade.”
+Beaumont later gifted Demidius the Glasses of Beaumont. During her duel she addressed Perlot and called her red-tasseled longsword “our blade.” See [[Queen Lidda Beaumont]].
 
 ## Hermes
 
@@ -22,7 +22,7 @@ Chaotic-good major member of the New Gods and deity of Trickery, Travel, Communi
 
 ## Aphrodite
 
-The campaign encyclopedia identifies Demidius as her demigod. Additional details of their relationship remain to be recorded.
+[[Demidius Thorne]] and [[Tulip]] are half-brothers and both are her demigods. Additional details of their shared divine parentage and individual relationships with Aphrodite remain to be recorded.
 
 ## Hestia
 
@@ -74,7 +74,7 @@ Former owner of the inherited demiplane. Bix may be his reincarnation, although 
 
 ## Mentioned associates
 
-The optimization record names level 17 [[Maarin]] and level 15 [[Okeanikos]] as stronger personal damage dealers whom Demidius should enable rather than imitate. Maarin is an undine PC, captain of the *Peppermint Mocha*, champion of Persephone, and the wielder of the group's strongest god-based powers. Poseidon created the storm that killed Maarin's family, and one of her life goals is to take revenge and kill him. Okeanikos is a male mortal god, sorcerer, Dragon Disciple, and child of Echidna. The party rescued his egg after Maarin received a dark prophecy of his birth. He is now Maarin's cohort and worshiper and regards her as his sister.
+The optimization record names level 17 [[Maarin]] and level 15 [[Okeanikos]] as stronger personal damage dealers whom Demidius should enable rather than imitate. Maarin is an undine PC, captain of the *Matcha Frappuccino*, champion of Persephone, and the wielder of the group's strongest god-based powers. Poseidon created the storm that killed Maarin's family, and one of her life goals is to take revenge and kill him. Okeanikos is a male mortal god, sorcerer, Dragon Disciple, and child of Echidna. The party rescued his egg after Maarin received a dark prophecy of his birth. He is now Maarin's cohort and worshiper and regards her as his sister.
 
 ## Related pages
 

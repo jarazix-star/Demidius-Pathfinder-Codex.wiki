@@ -6,26 +6,34 @@ Demidius's signature possessions are not a conventional equipment list. They are
 
 | Asset | Origin | Defining capability | Enduring concern |
 |---|---|---|---|
-| Seven-Pipped Gem | Hermes's custom progression | Post-roll luck on any d20 roll | Immediate-action timing and daily uses |
-| Eyebrow Piercing of Confidence | Legendary item | Raises mental ability scores through luck | Raises Fatal Flaw DCs by 5 |
-| Hermes's Boots of Speed | Gift from Hermes | Free-action quickening and a daily +5 spell DC | Scarce encounter-defining uses |
-| Key of Daedalus | Campaign artifact | Universal unlocking and planar corridors | Permanent Paranoia; open corridors |
-| Glasses of Beaumont | Gift from Queen Beaumont | Alignment revelation and *true seeing* | Limited daily uses |
-| Deck of Many Things | Major artifact | Extreme, reality-altering variance | Untouched for good reason |
+| [[Seven-Pipped Gem]] | Hermes's custom progression | Post-roll luck on any d20 roll | Immediate-action timing and daily uses |
+| [[Eyebrow Piercing of Confidence]] | Legendary item | Raises mental ability scores through luck | Raises Fatal Flaw DCs by 5 |
+| [[Hermes's Boots of Speed]] | Gift from Hermes | Free-action quickening and a daily +5 spell DC | Scarce encounter-defining uses |
+| [[Key of Daedalus]] | Campaign artifact | Universal unlocking and planar corridors | Permanent Paranoia; open corridors |
+| [[Glasses of Beaumont]] | Gift from Queen Beaumont | Alignment revelation and *true seeing* | Limited daily uses |
+| [[Deck of Many Things]] | Major artifact | Extreme, reality-altering variance | Untouched for good reason |
 
 ## Seven-Pipped Gem
+
+![Seven-Pipped Gem](images/artifacts/seven-pipped-gem.png)
 
 Despite its visual form, Seven-Pipped Gem is a **divine ability**, not an artifact. At 17 Hit Dice it grants a campaign-adjusted +10 luck to an ordinary d20 roll or +19 to Gambling and Sleight of Hand. It may be used after seeing the die and before the outcome is announced. Its doctrine is simple: spend certainty only where failure matters.
 
 ## Eyebrow Piercing of Confidence
 
+![Eyebrow Piercing of Confidence](images/artifacts/eyebrow-piercing-of-confidence.png)
+
 Demidius's legendary item grants a +4 luck bonus to Intelligence, Wisdom, and Charisma, increased to +6 by the campaign's luck rulings. It strengthens spellcasting, social authority, Leadership, Will saves, and divine-resource capacity. It also raises the DC of every Fatal Flaw by 5.
 
 ## Hermes's Boots of Speed
 
+![Hermes's Boots of Speed](images/artifacts/hermes-boots-of-speed.png)
+
 Hermes's gift quickens a spell as a free action three times per day and adds +5 to one spell's save DC once per day. The free-action wording preserves Demidius's swift action. The DC increase belongs on a spell that can decide the encounter after protections are checked or removed.
 
 ## Key of Daedalus
+
+![Key of Daedalus](images/artifacts/key-of-daedalus.png)
 
 The brass key opens any mundane or magical lock as a full-round action; godly magical locks require a spell-penetration check. Three times per day it creates an extradimensional corridor to a previously visited plane and location. A corridor lasts one week and is not selective: anyone or anything can use it.
 
@@ -33,9 +41,13 @@ The key also defeats *maze* and grants mastery of exits within the Labyrinth. It
 
 ## Glasses of Beaumont
 
-Queen Lidda Beaumont gave Demidius these glasses after killing Ares during the Culling. Three times per day they reveal a creature's alignment unerringly, and three times per day they provide *true seeing*. Their true value is information superiority in politics, negotiation, investigation, and encounters involving magical deception.
+![Glasses of Beaumont](images/artifacts/glasses-of-beaumont.png)
+
+[[Queen Lidda Beaumont]] gave Demidius these glasses after killing Ares during the Culling. Three times per day they reveal a creature's alignment unerringly, and three times per day they provide *true seeing*. Their true value is information superiority in politics, negotiation, investigation, and encounters involving magical deception.
 
 ## Deck of Many Things
+
+![Deck of Many Things](images/artifacts/deck-of-many-things.png)
 
 Demidius possesses an untouched standard Pathfinder Deck of Many Things. No one has drawn from it. It is the inverse of his normal doctrine: it introduces enormous variance instead of controlling it. It remains a last-resort campaign decision, not routine equipment.
 

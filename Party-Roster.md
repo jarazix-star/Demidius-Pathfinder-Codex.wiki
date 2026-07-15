@@ -7,11 +7,11 @@ This roster tracks player characters, cohorts, and close adventuring companions 
 | Character | Known role | Current status | Page completeness |
 |---|---|---|---|
 | [[Demidius Thorne]] | Level 17 captain, oracle, mythic controller, party face, and Suzerain | Active | Extensive |
-| [[Amparo Decoris Ignatius]] | Level 17 nonbinary undine life oracle; demigod; first mate of the *Peppermint Mocha* | Not recorded | Partial |
+| [[Amparo Decoris Ignatius]] | Level 17 nonbinary undine life oracle; demigod; first mate of the *Matcha Frappuccino* | Not recorded | Partial |
 | [[Roy]] | Level 17 bard; first mate of the Dawnrunner; only pure-mortal PC | Not recorded | Partial |
 | [[Aristea]] | Level 17 neutral-good wizard; Dawnrunner navigator; Demidius's cohort; damage specialist and crafter | Deceased; soul imprisoned in Tartarus | Partial |
-| [[Maarin]] | Level 17 undine captain of the *Peppermint Mocha*; champion of Persephone; divine and damage specialist | Active | Partial |
-| [[Okeanikos]] | Level 15 male mortal god; sorcerer and Dragon Disciple; child of Echidna; Maarin's cohort and worshiper; *Peppermint Mocha* officer; damage specialist | Active status not recorded | Partial |
+| [[Maarin]] | Level 17 undine captain of the *Matcha Frappuccino*; champion of Persephone; divine and damage specialist | Active | Partial |
+| [[Okeanikos]] | Level 15 male mortal god; sorcerer and Dragon Disciple; child of Echidna; Maarin's cohort and worshiper; *Matcha Frappuccino* officer; damage specialist | Active status not recorded | Partial |
 
 Roy is the only pure mortal currently identified in the group. Every other confirmed divine-status character is a godling, demigod, divine champion, or otherwise tied directly to supernatural bloodlines and powers.
 
@@ -48,9 +48,9 @@ The ship also has fourteen additional one-eighth-share petty officers and fiftee
 
 ## Group doctrine
 
-The established optimization record treats Maarin, Aristea, and Okeanikos as stronger raw-damage specialists than Demidius. Demidius's role is to expose targets, control tempo, and make their decisive actions succeed rather than compete with their damage output. Okeanikos is Maarin's cohort: the party rescued him as an egg after Maarin foresaw his birth in a dark prophecy, and he now worships Maarin and considers her his sister. Amparo's confirmed identity as a life oracle adds a second divine caster whose specialization is preservation rather than Demidius's probability and control emphasis. Their position as first mate of the *Peppermint Mocha* also links the party to the Dawnrunner's sister ship and its command structure.
+The established optimization record treats Maarin, Aristea, and Okeanikos as stronger raw-damage specialists than Demidius. Demidius's role is to expose targets, control tempo, and make their decisive actions succeed rather than compete with their damage output. Okeanikos is Maarin's cohort: the party rescued him as an egg after Maarin foresaw his birth in a dark prophecy, and he now worships Maarin and considers her his sister. Amparo's confirmed identity as a life oracle adds a second divine caster whose specialization is preservation rather than Demidius's probability and control emphasis. Their position as first mate of the *Matcha Frappuccino* also links the party to the Dawnrunner's sister ship and its command structure.
 
-Maarin has the group's strongest god-based powers, including extreme weather control and an affinity that draws animals and vermin to her. She commands the *Peppermint Mocha* with Amparo as first mate.
+Maarin has the group's strongest god-based powers, including extreme weather control and an affinity that draws animals and vermin to her. She commands the *Matcha Frappuccino* with Amparo as first mate.
 
 That creates a simple team sequence:
 

@@ -1,0 +1,29 @@
+# Hades
+
+![Hades historical artwork](images/deities/hades.jpg)
+
+## In Greek myth
+
+Hades was the eldest son of Cronus and Rhea and received the Underworld when he and his brothers divided the cosmos. He ruled the dead with stern order and was associated with the hidden wealth beneath the earth.
+
+**Traditional classification:** Underworld god.
+
+## Campaign record
+
+| Field | Recorded information |
+|---|---|
+| Post-schism faction or grouping | New Gods |
+| Alignment | LN |
+| Domains or status | Death, Law, Earth, Darkness |
+
+> Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
+
+## Artwork and mythology source
+
+- Mythology overview and artwork record: [Hades](https://en.wikipedia.org/wiki/Hades) on Wikipedia.
+- Locally cached artwork source: [Wikimedia image](https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Persephone_Hades_BM_Vase_E82_%28cropped%29.jpg/330px-Persephone_Hades_BM_Vase_E82_%28cropped%29.jpg). Licensing and attribution details are available through the linked encyclopedia record.
+
+## Related pages
+
+- [[Greek Mythology]]
+- [[Gods and Divine Factions]]

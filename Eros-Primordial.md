@@ -1,0 +1,25 @@
+# Eros (Primordial)
+
+![Eros (Primordial) historical artwork](images/deities/eros-primordial.jpg)
+
+## In Greek myth
+
+In early cosmogony Eros was not merely Aphrodite's youthful companion but a primordial force of attraction and generation. His emergence allowed separate elements of creation to unite and produce life.
+
+**Traditional classification:** Primordial god.
+
+## Campaign record
+
+The current post-schism faction table does not provide a full profile for this figure. See [[Gods and Divine Factions]] for related campaign notes.
+
+> Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
+
+## Artwork and mythology source
+
+- Mythology overview and artwork record: [Eros](https://en.wikipedia.org/wiki/Eros) on Wikipedia.
+- Locally cached artwork source: [Wikimedia image](https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Eros_Farnese_N%C3%A1poles_05.jpg/330px-Eros_Farnese_N%C3%A1poles_05.jpg). Licensing and attribution details are available through the linked encyclopedia record.
+
+## Related pages
+
+- [[Greek Mythology]]
+- [[Gods and Divine Factions]]

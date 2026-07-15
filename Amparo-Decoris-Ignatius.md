@@ -2,7 +2,7 @@
 
 ![Amparo Decoris Ignatius character reference sheet](images/amparo-reference-sheet.png)
 
-Amparo Decoris Ignatius is a 17th-level player character, life oracle, and first mate of the *Peppermint Mocha*, sister ship to the Dawnrunner. They are blessed of Hestia. Born into Hestia's bloodline as a one-quarter godling, Amparo later ate an Apple of Discord and became a demigod. That transformation also gave Eris a claim over them.
+Amparo Decoris Ignatius is a 17th-level player character, life oracle, and first mate of the *Matcha Frappuccino*, sister ship to the Dawnrunner. They are blessed of Hestia. Born into Hestia's bloodline as a one-quarter godling, Amparo later ate an Apple of Discord and became a demigod. That transformation also gave Eris a claim over them.
 
 Amparo is related to the minor goddess Ena through marriage.
 
@@ -20,8 +20,8 @@ Amparo is related to the minor goddess Ena through marriage.
 | Distinguishing feature | Vitiligo |
 | Class | Oracle |
 | Oracle role | Life oracle |
-| Shipboard position | First mate of the *Peppermint Mocha* |
-| Fleet relationship | The *Peppermint Mocha* is the Dawnrunner's sister ship |
+| Shipboard position | First mate of the *Matcha Frappuccino* |
+| Fleet relationship | The *Matcha Frappuccino* is the Dawnrunner's sister ship |
 | Divine patronage | Blessed of Hestia |
 | Divine ancestry | Hestia's bloodline |
 | Birthright | Born a one-quarter godling |
@@ -71,9 +71,9 @@ Amparo is related to Ena, a minor goddess, through marriage. The identity of the
 
 Amparo is identified as a life oracle. This suggests a central association with healing and preservation, but their exact tactical routine, spell selection, revelations, mystery features, and non-healing specialties still need to be documented.
 
-Amparo also serves as first mate aboard the *Peppermint Mocha*. This gives them an established command role within the Dawnrunner's allied fleet and makes their leadership responsibilities distinct from Demidius's captaincy of the Dawnrunner. The ship has at least nine named officers, though several exact offices remain unrecorded.
+Amparo also serves as first mate aboard the *Matcha Frappuccino*. This gives them an established command role within the Dawnrunner's allied fleet and makes their leadership responsibilities distinct from Demidius's captaincy of the Dawnrunner. The ship has at least nine named officers, though several exact offices remain unrecorded.
 
-[[Maarin]], a champion of Persephone, is captain of the *Peppermint Mocha*. Amparo therefore serves directly beneath Maarin in the ship's command structure.
+[[Maarin]], a champion of Persephone, is captain of the *Matcha Frappuccino*. Amparo therefore serves directly beneath Maarin in the ship's command structure.
 
 Potential areas for the final profile include:
 
@@ -96,7 +96,7 @@ These are documentation categories, not yet confirmed abilities.
 - The nature of Hestia's blessing and bloodline benefits.
 - Spouse's identity and the precise relationship to Ena.
 - The scope of Amparo's first-mate duties and authority.
-- Their working relationship with Maarin and the *Peppermint Mocha*'s crew.
+- Their working relationship with Maarin and the *Matcha Frappuccino*'s crew.
 - History with Demidius and the rest of the party.
 - Signature spells, equipment, and major campaign achievements.
 
@@ -107,4 +107,4 @@ These are documentation categories, not yet confirmed abilities.
 - [[Notable Figures]]
 - [[People and Places]]
 - [[Campaign Guide]]
-- [[Peppermint Mocha]]
+- [[Matcha Frappuccino]]

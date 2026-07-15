@@ -10,11 +10,11 @@ Level 17 oracle, mythic controller, captain of the Dawnrunner, party face, Suzer
 
 ### Amparo Decoris Ignatius
 
-A level 17 nonbinary undine player-character life oracle and first mate of the *Peppermint Mocha*. Amparo has vitiligo and a feminine physical appearance. They are blessed of Hestia and were born into Hestia's bloodline as a one-quarter godling. Eating an Apple of Discord elevated them to demigodhood while giving Eris some claim over them. Amparo is related to the minor goddess Ena through marriage. See [[Amparo Decoris Ignatius]].
+A level 17 nonbinary undine player-character life oracle and first mate of the *Matcha Frappuccino*. Amparo has vitiligo and a feminine physical appearance. They are blessed of Hestia and were born into Hestia's bloodline as a one-quarter godling. Eating an Apple of Discord elevated them to demigodhood while giving Eris some claim over them. Amparo is related to the minor goddess Ena through marriage. See [[Amparo Decoris Ignatius]].
 
-### Queen Lidda Beaumont of Nysia
+### [[Queen Lidda Beaumont|Queen Lidda Beaumont of Nysia]]
 
-Queen of Nysia, Slayer of War, and Minor Goddess of Dueling. She killed Ares at the opening of the Culling and later gave Demidius the Glasses of Beaumont. Her offer of reconciliation before accepting Ares's challenge is one of the few directly recorded clues to her conduct.
+Queen of Nysia, Slayer of War, and Minor Goddess of Dueling. She killed Ares at the opening of the Culling and later gave Demidius the Glasses of Beaumont. Her offer of reconciliation before accepting Ares's challenge is one of the few directly recorded clues to her conduct. See [[Queen Lidda Beaumont]].
 
 ### Hermes
 
@@ -34,7 +34,7 @@ A chaotic-good minor goddess of Healing, Phoenix, Industry, Home, Cooperation, a
 
 ### Aphrodite
 
-The existing campaign encyclopedia identifies Demidius as her demigod. Further details of that divine relationship are not yet recorded in the canonical campaign pages.
+[[Demidius Thorne]] and [[Tulip]] are half-brothers and both are demigods of Aphrodite. Further details of their shared divine parentage and individual relationships with her are not yet recorded.
 
 ### Ares
 
@@ -46,7 +46,7 @@ A level 17 neutral-good wizard of Nereus, shapeshifter, item creator, Demidius's
 
 ### Maarin
 
-A level 17 undine player character, captain of the *Peppermint Mocha*, and champion adopted by Persephone. Maarin began as a one-quarter godling of another bloodline, gained demigod strength through boons, and possesses the group's strongest god-based powers. She exercises extreme control over weather, and animals and vermin are drawn to her. Her family was killed by a storm created by Poseidon; revenge and killing Poseidon are among her life goals. See [[Maarin]].
+A level 17 undine player character, captain of the *Matcha Frappuccino*, and champion adopted by Persephone. Maarin began as a one-quarter godling of another bloodline, gained demigod strength through boons, and possesses the group's strongest god-based powers. She exercises extreme control over weather, and animals and vermin are drawn to her. Her family was killed by a storm created by Poseidon; revenge and killing Poseidon are among her life goals. See [[Maarin]].
 
 ### Okeanikos
 
@@ -86,9 +86,13 @@ The former owner of the inherited demiplane. Bix may be his reincarnation, but t
 
 Demidius's galleon, mobile headquarters, command platform, and center of an expanding organization of officers, crew, marines, cohorts, and followers. The Dawnrunner is both a vehicle and an institution. Its workbook records a developed officer corps and specialist crew spanning navigation, healing, logistics, artillery, engineering, security, music, food, and counter-piracy. See [[Dawnrunner]].
 
-### The Peppermint Mocha
+### The Matcha Frappuccino
 
-A galleon and the Dawnrunner's sister ship. Maarin serves as captain and Amparo Decoris Ignatius as first mate. Its named officers also include Okeanikos, Alley, Tulip, Valax, Aelwyn, Razin, and Filius. Its supplied stat block records AC 44, 1,250 hull points, saves 22, hardness 10, 160 crew, 30 captain/officer positions, and a large siege battery. See [[Peppermint Mocha]].
+A galleon and the Dawnrunner's sister ship. Maarin serves as captain and Amparo Decoris Ignatius as first mate. Its named officers also include Okeanikos, [[Alley]], [[Tulip]], Valax, Aelwyn, Razin, and [[Filius]]. Alley is a female goblin rogue, worshiper of Hermes, and Maarin's spymaster who recently married Tulip. Tulip is a male gnome unicorn-bloodline sorcerer, exceptional cook, healer, head chef, demigod of Aphrodite, and Demidius's half-brother. Filius is a very ancient male Oread, mortal god of the World Tree, Mystic Theurge, and current healer who spent millennia petrified. Its supplied stat block records AC 44, 1,250 hull points, saves 22, hardness 10, 160 crew, 30 captain/officer positions, and a large siege battery. See [[Matcha Frappuccino]].
+
+### Nyssa
+
+Nyssa joined the crew and later betrayed the party. Nyssa dominated [[Tulip]], an event directly connected to Tulip's deathly fear of enchanters. Nyssa's identity, motive, methods, former position, and current status remain unrecorded. See [[Nyssa]].
 
 ### The New Gods
 

@@ -17,7 +17,7 @@ Okeanikos is a 15th-level male mortal god, sorcerer, Dragon Disciple, and one of
 | Prestige class | Dragon Disciple |
 | Group role | Raw-damage specialist |
 | Cohort of | [[Maarin]] |
-| Shipboard status | Named officer of the *Peppermint Mocha*; exact office not recorded |
+| Shipboard status | Named officer of the *Matcha Frappuccino*; exact office not recorded |
 | Worship | Maarin |
 | Relationship to Maarin | Rescuer, leader, object of worship, and chosen sister |
 
@@ -43,7 +43,7 @@ The record does not yet establish the identity of his other parent, how the egg 
 
 After the rescue, Maarin took Okeanikos as her cohort. He has since become her worshiper and thinks of her as his sister. Their bond therefore operates simultaneously as adventuring command, divine devotion, gratitude toward a rescuer, and chosen family.
 
-Okeanikos is also a named officer aboard Maarin's galleon, the [[Peppermint Mocha]]. His exact shipboard department and duties have not yet been recorded.
+Okeanikos is also a named officer aboard Maarin's galleon, the [[Matcha Frappuccino]]. His exact shipboard department and duties have not yet been recorded.
 
 Okeanikos's worship of Maarin is especially significant because Maarin is herself a champion adopted by Persephone and possesses the strongest god-based powers in the group. The exact benefits, rites, obligations, and divine mechanics of his worship remain to be recorded.
 
