@@ -24,10 +24,13 @@ Roy is the only pure mortal currently identified in the group. Every other confi
 | [[Lilly]] | Bosun | Zujuck's sister |
 | [[Zujuck]] | Lookout | Lilly's brother |
 | [[Binky]] | Gunner and cannon specialist | Blessed of Ena; paid in cannon parts |
+| [[Bix]] | Crew member; exact office not yet confirmed | Demidius's longest-serving follower; newlywed |
 
 Zujuck is a member of the Dawnrunner's crew, but he is **not a player character**.
 
 Both siblings worship Hermes. Lilly is a demigod of Hermes and serves as the practical restraint on Zujuck's poor impulse control.
+
+Bix is a male grippli with one red eye and one blue eye. He has served Demidius longer than any other current follower. Bix may be the reincarnation of Demidius's deceased brother, but this remains uncertain and Demidius does not know about the possibility.
 
 ## Group doctrine
 

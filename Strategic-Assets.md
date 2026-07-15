@@ -32,11 +32,13 @@ The Dawnrunner combines transport, headquarters, symbol of authority, and organi
 
 Current development priorities are a dedicated navigator, formal ship's officer or marine commander, logistics and production coverage, and a chain of command that functions when Demidius is absent.
 
-Confirmed Dawnrunner personnel include Demidius as captain, [[Roy]] as first mate, [[Lilly]] as bosun, [[Zujuck]] as lookout, and [[Binky]] as gunner and cannon specialist. Lilly and Zujuck both worship Hermes, and Lilly tries to keep her impulsive brother in line. Zujuck's alcohol-to-water proximity effect requires special handling for shipboard alcohol stores and any divine or alchemical alcohol carried aboard, although its exact radius and exceptions are not yet known. Zujuck believes Lilly causes the effect.
+Confirmed Dawnrunner personnel include Demidius as captain, [[Roy]] as first mate, [[Lilly]] as bosun, [[Zujuck]] as lookout, [[Binky]] as gunner and cannon specialist, and [[Bix]] as a crew member whose exact office remains to be confirmed. Lilly and Zujuck both worship Hermes, and Lilly tries to keep her impulsive brother in line. Zujuck's alcohol-to-water proximity effect requires special handling for shipboard alcohol stores and any divine or alchemical alcohol carried aboard, although its exact radius and exceptions are not yet known. Zujuck believes Lilly causes the effect.
 
 Roy is the group's only pure mortal and an exceptionally talented liar. His first-mate position adds bardic and social capabilities to the Dawnrunner's senior command, though the precise operational use of his deception remains to be documented.
 
 Binky's continually upgraded special cannon is an emerging artillery asset. Because she is paid in cannon parts, her compensation doubles as a direct investment in the Dawnrunner's weapons capability. Its present statistics and mounting remain unrecorded.
+
+Bix is Demidius's longest-serving follower and therefore represents unusual continuity and institutional memory within the crew. He may also be the reincarnation of Demidius's deceased brother, though the possibility is unconfirmed and Demidius does not know it.
 
 ## Peppermint Mocha
 

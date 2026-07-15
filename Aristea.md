@@ -1,5 +1,7 @@
 # Aristea
 
+![Aristea character reference sheet](images/aristea-reference-sheet.png)
+
 Aristea is an ally and adventuring companion of Demidius. The optimization record identifies her as one of the group's major damage specialists and notes campaign-specific crafting and combat rules. She has died, and her soul is currently imprisoned in Tartarus.
 
 ## Current status
@@ -47,13 +49,18 @@ The following details are not present in the repository and should be confirmed 
 
 ## Character and story — incomplete
 
-- Physical appearance and portrait details.
 - Personality, values, and personal flaws.
 - How she met Demidius.
 - Her position aboard or relationship to the Dawnrunner.
 - Circumstances of her death.
 - Identity and motive of whoever imprisoned her soul.
 - What she knows about Tartarus or her captor.
+
+## Appearance
+
+Aristea's confirmed visual reference depicts a poised woman with a luminous pale complexion, bright blue eyes, long pointed ears, and exceptionally long silver-white hair arranged in an elaborate crown braid that flows into heavy braids and curls. She wears an elegant open-backed winter ensemble of deep navy sleeves and mantle panels, a floor-length white skirt, gold filigree fittings, and delicate silver frost-vine embroidery.
+
+The character sheet above preserves this appearance in front, side, and back views and provides winter-court, workshop, and expedition variants. Her ancestry remains unconfirmed; the visual presence of pointed ears is recorded without assigning an ancestry not supplied by the campaign notes.
 
 ## Related pages
 

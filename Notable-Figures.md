@@ -56,6 +56,10 @@ Goblin gun chemist, cannon specialist, and gunner aboard the Dawnrunner. Binky i
 
 Player character, first mate of the Dawnrunner, male bard, and the group's only pure mortal. Roy performs with an ocarina and possesses exceptional talent for telling lies. He is the self-proclaimed “gayest bard ever.” See [[Roy]].
 
+## Bix
+
+Male grippli member of the Dawnrunner's crew, newlywed, and Demidius's longest-serving follower. Bix has one red eye and one blue eye. He may be the reincarnation of Demidius's deceased brother, but this remains uncertain and Demidius does not know about the possibility. See [[Bix]].
+
 ## Ares
 
 God of War slain by Queen Beaumont outside Tradegulf. He refused Beaumont's offer to withdraw and reconcile with the New Gods before initiating the fight.
@@ -66,7 +70,7 @@ Lawful-good minor god of Law, War, and Community. Perlot's favored weapon is the
 
 ## Demidius's deceased brother
 
-Former owner of the inherited demiplane. His name, history, and manner of death are not yet present in the canonical record.
+Former owner of the inherited demiplane. Bix may be his reincarnation, although this remains unconfirmed and unknown to Demidius. His name, history, and manner of death are not yet present in the canonical record.
 
 ## Mentioned associates
 

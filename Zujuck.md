@@ -1,6 +1,6 @@
 # Zujuck
 
-![Zujuck represented by his painted tabletop miniature](images/zujuck-miniature.png)
+![Zujuck character reference sheet](images/zujuck-reference-sheet.png)
 
 Zujuck is a half-air-elemental demigod and a non-player member of the Dawnrunner's crew. He serves as the ship's lookout and is the brother of [[Lilly]], the bosun. Zujuck has a good heart but terrible impulse control. Both siblings worship Hermes.
 

@@ -68,13 +68,17 @@ A female goblin alchemist with the gun chemist archetype who serves as a gunner 
 
 A player character, the Dawnrunner's first mate, a male bard, and the only pure mortal in the group. Roy uses an ocarina, is exceptionally talented at telling lies, and proclaims himself the “gayest bard ever.” See [[Roy]].
 
+### Bix
+
+A male grippli crew member of the Dawnrunner, newlywed, and Demidius's longest-serving follower. Bix has one red eye and one blue eye. He may be the reincarnation of Demidius's deceased brother, although this is unconfirmed and Demidius does not know about the possibility. See [[Bix]].
+
 ### Perlot
 
 A lawful-good minor god of Law, War, and Community whose favored weapon is the longsword. Queen Beaumont addressed Perlot during her duel with Ares and called the red-tasseled longsword “our blade.” The exact relationship among Perlot, Beaumont, and the sword remains unrecorded.
 
 ### Demidius's deceased brother
 
-The former owner of the inherited demiplane. His name, history, and the circumstances of inheritance are not yet recorded.
+The former owner of the inherited demiplane. Bix may be his reincarnation, but the possibility is unconfirmed and unknown to Demidius. His name, history, death, and the circumstances of inheritance are not yet recorded.
 
 ## Organizations and vessels
 

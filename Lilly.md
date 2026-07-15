@@ -1,6 +1,6 @@
 # Lilly
 
-![Lilly represented by her painted tabletop miniature](images/lilly-miniature.png)
+![Lilly character reference sheet](images/lilly-reference-sheet.png)
 
 Lilly is the bosun of the Dawnrunner, a demigod of Hermes, and Zujuck's sister. Both siblings worship Hermes. Lilly does her best to keep her good-hearted but impulsive brother in line.
 

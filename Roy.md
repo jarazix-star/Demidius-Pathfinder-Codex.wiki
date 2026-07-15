@@ -1,6 +1,6 @@
 # Roy
 
-![Roy holding his purple-and-gold ocarina in an ornate performance outfit](images/roy-portrait-ocarina.png)
+![Roy character reference sheet](images/roy-reference-sheet.png)
 
 Roy is a player character, the first mate of the Dawnrunner, and the only pure mortal in the adventuring group. He is a male bard, uses an ocarina, possesses exceptional talent for telling lies, and is the self-proclaimed “gayest bard ever.”
 

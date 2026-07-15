@@ -1,6 +1,6 @@
 # Binky
 
-![Binky represented by her painted tabletop miniature](images/binky-miniature.png)
+![Binky character reference sheet](images/binky-reference-sheet.png)
 
 Binky is a female goblin gunner aboard the Dawnrunner. She is an alchemist with the gun chemist archetype, specializes in cannons, and is blessed by the minor goddess Ena.
 

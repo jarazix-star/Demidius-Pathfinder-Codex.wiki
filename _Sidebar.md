@@ -10,6 +10,7 @@
 - [[Zujuck]]
 - [[Lilly]]
 - [[Binky]]
+- [[Bix]]
 - [[Aristea]]
 - [[Maarin]]
 - [[Okeanikos]]
