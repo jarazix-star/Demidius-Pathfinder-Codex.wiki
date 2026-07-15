@@ -83,6 +83,10 @@ The values below preserve the workbook snapshot for reference. Hull, upgrades, a
 
 Recorded upgrades include a laboratory, two Lightweight upgrades, and Magic Swiftness. The armament ledger lists a Gatling Lightning Ballista, sixteen light ballistae, two standard catapults, and five heavy ballistae. The workbook's own rules derive Armor Class and saves from Profession (sailor) and apply further penalties when the ship is below minimum crew. Current totals therefore require Demidius's current modifier and present staffing level.
 
+## Priority magical support
+
+[[Demidius Thorne]] should take *wandering weather* as soon as possible. Favorable mobile weather could tremendously increase the Dawnrunner's speed, improving voyage time, pursuit, escape, and strategic response throughout the Isles of Berres. Its source, exact mechanics, and interaction with the campaign's ship-speed rules still need to be verified before adding a numerical speed increase to the ship's statistics.
+
 ## Crew stories
 
 The eight full backgrounds extracted from the workbook are preserved on the individual pages for [[Alecia]], [[Unni]], [[Erika]], [[Shas]], [[Zel]], [[Matthias]], [[Rurd]], and [[Jenqa the Green Revenger]]. Each of those pages now includes a full Dawnrunner-format visual reference sheet.

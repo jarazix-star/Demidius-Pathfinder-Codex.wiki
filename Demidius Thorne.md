@@ -25,7 +25,7 @@ The rapier remains a thematic backup weapon. Personal weapon damage is not the s
 | Class identity | Oracle (Spirit Guide) and divine spellcaster |
 | Campaign role | Captain, face, controller, Suzerain, and party enabler |
 | Divine relationships | Demigod of Aphrodite; servant and beneficiary of Hermes |
-| Family | [[Tulip]], half-brother and fellow demigod of Aphrodite; deceased brother whose demiplane Demidius inherited |
+| Family | [[Tulip]], half-brother and fellow demigod of Aphrodite; [[Aelwyn]], half-sister and child of Smokey Roberts; deceased brother whose demiplane Demidius inherited |
 | Strategic base | The Dawnrunner and inherited demiplane |
 | Signature statistic | Charisma |
 | Signature ability | Seven-Pipped Gem |
@@ -37,6 +37,8 @@ The rapier remains a thematic backup weapon. Personal weapon damage is not the s
 [[Tulip]], the head chef and healer aboard the *Matcha Frappuccino*, is Demidius's half-brother. Both brothers are demigods of [[Aphrodite]]. The precise nature of their shared parentage, their childhood history, and when they learned of their relationship have not yet been recorded.
 
 This living half-brother is distinct from Demidius's deceased brother, whose demiplane Demidius inherited and whose possible reincarnation as [[Bix]] remains uncertain.
+
+[[Aelwyn]], a platinum-skinned female paladin and officer aboard the *Matcha Frappuccino*, is Demidius's half-sister. She is a child of [[Council of Seven#Smokey Roberts|Smokey Roberts]]. The exact parent shared by Aelwyn and Demidius and the history of their sibling relationship have not yet been recorded.
 
 ## Why Charisma matters
 
@@ -77,3 +79,4 @@ These are operational constraints requiring prearranged extraction authority, in
 - [[Strategic Assets]]
 - [[Tulip]]
 - [[Aphrodite]]
+- [[Aelwyn]]

@@ -15,6 +15,10 @@ Alexander is a lawful neutral god of Earth, Protection, War, and Tyranny. Follow
 | Post-schism faction | Lords of Order |
 | Campaign relationship | Member of a confirmed enemy faction already fought by the group |
 
+## Curse upon Aelwyn
+
+[[Aelwyn]], an officer aboard the *[[Matcha Frappuccino]]*, killed the daughter of the Iron Tyrant while attacking a lethal slave-labor operation on Ironclaw Isle. The daughter was a quarter-godling of Alexander and the heir of one of his demigods. Alexander cursed Aelwyn in retaliation. The curse's precise powers, symptoms, duration, and removal conditions have not yet been recorded.
+
 ## Appearance
 
 Alexander's supplied visual reference depicts a tall, muscular masculine figure with short golden hair, bright blue eyes, and immense white feathered wings. He wears elaborate gold armor over white garments, with a broad red mantle and cape.
@@ -31,6 +35,7 @@ The artwork confirms Alexander's visual design. It does not yet establish the na
 - Personal relationships with Zeus, Hera, and the faction's other gods.
 - Temples, clergy, worshipers, commandments, and religious practices.
 - Details of the Dawnrunner group's encounters with him or his followers.
+- The nature and mechanical effects of the curse he placed upon Aelwyn.
 - Names and properties of his spear, armor, and divine regalia.
 
 ## Related pages
@@ -38,3 +43,4 @@ The artwork confirms Alexander's visual design. It does not yet establish the na
 - [[Gods and Divine Factions]]
 - [[Gods and Divine Factions#Lords of Order|Lords of Order]]
 - [[Dawnrunner]]
+- [[Aelwyn]]

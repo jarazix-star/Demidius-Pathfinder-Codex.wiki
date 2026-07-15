@@ -78,6 +78,8 @@ Greater powers generally require the lesser version, and master powers require b
 - [[Demidius Thorne]] is identified as a demigod of Aphrodite and advances through custom gifts from Hermes.
 - [[Maarin]] is an undine who began as a one-quarter godling of another bloodline, gained demigod strength through boons, and was adopted by Persephone as her champion.
 
+The campaign's divine [[Boons]] provide the formal advancement route: 5 Boons for adoption by a deity, 5 Boons to advance to Demigod, and 10 Boons to advance to Mortal God. Boons can also purchase and improve templates or buy Mythic Feats.
+
 ## Related pages
 
 - [[Fatal Flaws]]

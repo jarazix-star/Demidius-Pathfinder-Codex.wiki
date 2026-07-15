@@ -24,6 +24,8 @@ The campaign began with the heroes stranded on an unidentified island within the
 
 ## The Shipbreaker Sea
 
+The [[Scepter of Keto]] can bypass Poseidon's navigation spell. The heroes recovered its final required component during the operation at [[Stormspire]], though the artifact's present assembly, custody, activation, and limits remain unrecorded.
+
 Poseidon cursed the **Shipbreaker Sea** approximately five hundred years ago:
 
 - Ordinary compasses and navigational instruments do not function within it.

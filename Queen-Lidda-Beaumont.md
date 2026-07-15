@@ -10,6 +10,7 @@ Queen Lidda Beaumont is the ruler of Nysia, the Slayer of War, and a minor godde
 |---|---|
 | Full name | Queen Lidda Beaumont |
 | Realm | Nysia |
+| Seat of rule | [[Arverdon Palace]] |
 | Titles | Queen of Nysia; Slayer of War; Minor Goddess of Dueling |
 | Divine association | Dueling; War subdomain |
 | Ascension | Publicly proclaimed by the heavens after killing Ares |
@@ -30,11 +31,9 @@ Beaumont later gave Demidius the Glasses of Beaumont. Three times per day, the g
 
 ## Appearance
 
-Beaumont's supplied visual reference depicts a short, youthful-looking queen with warm brown skin, curly dark hair, pointed ears, golden eyes, and large bare feet. She wears an ornate gold crown set with purple gemstones and brilliant white-and-gold plate armor over dark mail, accompanied by a white cloak lined in pale lavender.
+Beaumont's visual reference depicts a short, youthful-looking queen with warm brown skin, curly metallic golden-and-silver hair, pointed ears, golden eyes, and large bare feet. She wears an ornate gold crown set with purple gemstones and brilliant white-and-gold plate armor over dark mail, accompanied by a white cloak lined in pale lavender.
 
-She carries a tall heater shield decorated with a radiant gold sword or compass-like emblem and a slim longsword with a purple gemstone in its hilt. The white, gold, and lavender palette combines royal, sacred, and martial imagery.
-
-The sword shown in this artwork does not visibly bear the red tassels specified in the account of Ares's death. It may depict the same weapon without its tassels visible, a ceremonial presentation, or different equipment; the artwork does not settle that question. Her crown, shield, armor, and gemstones have no recorded magical properties.
+She carries a tall heater shield decorated with a radiant gold sword or compass-like emblem and the full-length longsword described in the account of Ares's death. Its red hilt wrapping and multiple prominent red tassels make the battle weapon unmistakable. The white, gold, lavender, and crimson palette combines royal, sacred, and martial imagery. Her crown, shield, armor, and gemstones have no recorded magical properties.
 
 ## Information still needed
 

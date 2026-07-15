@@ -14,13 +14,15 @@ The *Matcha Frappuccino* is a galleon and the Dawnrunner's sister ship. [[Maarin
 | [[Amparo Decoris Ignatius]] | First mate; level 17 undine life oracle and demigod |
 | [[Tulip]] | Head chef and healer; male gnome unicorn-bloodline sorcerer; demigod of Aphrodite; Demidius's half-brother; newly married to Alley |
 | Valax | Officer; exact office not recorded |
-| Aelwyn | Officer; exact shipboard office not recorded; well-known folk hero in the Sunlit Chain region |
+| [[Aelwyn]] | Platinum-skinned female paladin; child of Smokey Roberts and Demidius's half-sister; regional folk hero hunted by the Sunken Enclave and cursed by Alexander |
 | Razin | Officer; exact office not recorded |
 | [[Filius]] | Healer; male Oread, mortal god of the World Tree, and Mystic Theurge |
 
 The supplied list establishes officer status but does not assign departments or command order beyond Maarin's and Amparo's previously confirmed positions.
 
 After the [[Campaign Timeline|Battle for Tradegulf]], Maarin proposed Aelwyn as [[Dame Mathilda]]'s second should Mathilda agree to become Lord of the leaderless Sunlit Chain. Aelwyn's local reputation would lend the proposed succession credibility. This remains a proposal rather than a confirmed reassignment.
+
+Aelwyn's reputation is rooted partly in her attack on the slaving operation at Ironclaw Isle, where people were being worked to death in a platinum mine. She killed the Iron Tyrant's heir and daughter; the daughter was a quarter-godling of [[Alexander]] and heir of one of his demigods. Alexander cursed Aelwyn afterward. The Sunken Enclave now has a bounty on Aelwyn and the rest of the party, though its reason for targeting the others remains unknown.
 
 ## Ship statistics
 

@@ -4,7 +4,7 @@
 
 **Old Nysia** is the historical Nysian region shown on the supplied map. It contains [[People and Places|Tradegulf]], the city connected to Queen Lidda Beaumont's defeat of Ares and the later battle in which Maarin killed Declan and Aristea died.
 
-The map establishes names and relative geography. It does not establish which settlements survive, the current borders of Nysia, the location of its modern capital, or which sites remain under Queen Lidda Beaumont's authority in 150 P.A.
+The map establishes names and relative geography. Queen Lidda Beaumont rules from [[Arverdon Palace]], confirming that site as her seat of government in 150 P.A. The map does not establish which other settlements survive, the current borders of Nysia, whether Arverdon Palace is also the formal capital, or which other sites remain under Beaumont's authority.
 
 ## Campaign significance
 
@@ -41,7 +41,7 @@ The map depicts roads joining Tradegulf to Greyridge, Glistria, Arverdon Palace,
 
 - **Syrens Tower** — a tall isolated tower north of Tradegulf.
 - **Emvolos Tower** — a matching or related tower on the eastern coast beyond Glistria.
-- **Arverdon Palace** — a major fortified palace southwest of Glistria.
+- **[[Arverdon Palace]]** — a major fortified palace southwest of Glistria and Queen Lidda Beaumont's confirmed seat of rule.
 - **Glistria** — the map's largest urban or monumental concentration, though its governmental status is not identified.
 
 The visual similarities between Syrens Tower and Emvolos Tower may indicate a shared purpose or origin, but that relationship is not confirmed.
@@ -63,7 +63,7 @@ Any future Nyssian campaign needs more than the historical map. The party still 
 
 - Modern borders and governing authorities.
 - Which roads, bridges, ports, towers, and settlements remain usable.
-- The current allegiance and defenses of Tradegulf, Glistria, and Arverdon Palace.
+- The current allegiance and defenses of Tradegulf and Glistria, and the defenses and court structure of Arverdon Palace.
 - Safe arrival points for the Key of Daedalus.
 - Whether the Acis River, Dancing Sea, or coastal settlements can support naval operations.
 - The location of current military forces and the relationship of local communities to Queen Beaumont.
@@ -74,7 +74,7 @@ Any future Nyssian campaign needs more than the historical map. The party still 
 - The relationship between this map and Nysia's current borders in 150 P.A.
 - Nysia's current capital.
 - The functions of Syrens Tower and Emvolos Tower.
-- The ruler, history, and present status of Arverdon Palace.
+- The history, household, governmental structure, and formal-capital status of Arverdon Palace.
 - Which locations were affected by the battles at Tradegulf.
 - Whether the map's roads and waterways remain accurate.
 - The correct intended spelling of Alpamyo Moutain, if the printed form is a cartographic error.

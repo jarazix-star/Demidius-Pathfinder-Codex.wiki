@@ -14,7 +14,7 @@ Maarin began with a different divine bloodline as a one-quarter godling. Through
 | Pronouns | She/her |
 | Ancestry | Mistsoul undine |
 | Skin | Blue |
-| Hair | Aqua; mistlike |
+| Hair | Aqua and mistlike; worn up in a braided floral crown and bun |
 | Eyes | Pink since becoming Persephone's champion |
 | Build | Muscular |
 | Armor | Medium armor covered in living plant growth |
@@ -36,7 +36,7 @@ Maarin began with a different divine bloodline as a one-quarter godling. Through
 
 ## Appearance
 
-Maarin is a muscular mistsoul undine with blue skin and aqua hair whose flowing, mistlike quality reflects her elemental heritage. Her eyes turned pink when she became Persephone's champion.
+Maarin is a muscular mistsoul undine with blue skin and aqua hair whose mistlike quality reflects her elemental heritage. She wears it pinned up in an elaborate braided crown and bun, with flowers and a few controlled mist tendrils woven through the style. Her eyes turned pink when she became Persephone's champion.
 
 She wears practical medium armor covered in living plant growth. Vines, moss, leaves, flowers, and other seasonal life spread across its leather, mail, and plates rather than appearing as separate decoration.
 
@@ -89,7 +89,7 @@ The *Matcha Frappuccino* has nine named officers: Maarin, [[Okeanikos]], [[Alley
 
 Maarin received a dark prophecy foretelling the birth of [[Okeanikos]], a child of Echidna. Because whoever recovered his egg would exert great influence over what he became, the party hunted for the egg and rescued him before another power could claim it.
 
-Maarin took Okeanikos as her cohort. He later became a worshiper of Maarin and came to think of her as his sister. Maarin is therefore simultaneously his rescuer, commanding character, divine focus, and chosen family. The wording of the prophecy, the rival seekers, and the exact mechanism by which possession of the egg shaped Okeanikos remain unrecorded.
+Maarin took Okeanikos as her cohort. He later became a worshiper of Maarin and came to think of her as his sister. Maarin is therefore simultaneously his rescuer, cohort leader, object of worship, and chosen sister. The wording of the prophecy, the rival seekers, and the exact mechanism by which possession of the egg shaped Okeanikos remain unrecorded.
 
 ## Group role
 
@@ -97,11 +97,15 @@ The earlier optimization record identifies Maarin as a major raw-damage speciali
 
 Her exact class, combat routine, damage method, and action economy remain unknown. Until those mechanics are recorded, the wiki should preserve both confirmed roles without assuming how they combine in play.
 
+## Saving Stormspire
+
+During the mission to [[Stormspire]], [[Odysseus]] sabotaged the floating city's flight so it would crash into the settlement below and eliminate an enemy of Nysia and the New Gods. Maarin used her extreme weather control to arrest the city's fall and save the people Odysseus had chosen to sacrifice. The same operation secured the final component needed to complete the [[Scepter of Keto]].
+
 ## Proposal after the Battle for Tradegulf
 
 After killing Declan during the battle in which Aristea died, Maarin assessed the resulting leadership crisis in the Sunlit Chain. Declan had been one of the [[Council of Seven|seven Pirate Kings and Queens]] of the Isles of Berres. Six remain after his death: Smokey Roberts, Bloody Anne, Bluebeard the Valiant, Rosalind Galeheart, Wavelord Santiago, and Morrigan “the Burner” Crossfire. Although Maarin believes the party has the best claim through the killing blow, possession of Declan's Wayfinder, and its origin in the Isles of Berres, she does not believe the heroes can hold the territory against the surviving council members. The Storm King, a separate and powerful storm giant, is an additional regional threat.
 
-Maarin proposed abdicating the claim in favor of [[Dame Mathilda]], a level-50 paladin of Apollo who refused godhood, possesses the Sword of Helios, and has a unique blood-and-ability connection to the Sunlit Chain. Her plan would make Aelwyn Mathilda's second and use the Chain as a base for a Nyssian invasion supported by the Scepter and [[Key of Daedalus]]. The proposal remains pending party approval and Mathilda's consent.
+Maarin proposed abdicating the claim in favor of [[Dame Mathilda]], a level-50 paladin of Apollo who refused godhood, possesses the Sword of Helios, and has a unique blood-and-ability connection to the Sunlit Chain. Her plan would make Aelwyn Mathilda's second and use the Chain as a base for a Nyssian invasion supported by the [[Scepter of Keto]] and [[Key of Daedalus]]. The proposal remains pending party approval and Mathilda's consent.
 
 ## Open character details
 
@@ -127,5 +131,6 @@ Maarin proposed abdicating the claim in favor of [[Dame Mathilda]], a level-50 p
 - [[Matcha Frappuccino]]
 - [[Amparo Decoris Ignatius]]
 - [[Godling Bloodlines]]
+- [[Boons]]
 - [[Gods and Divine Factions]]
 - [[Demidius Thorne]]

@@ -6,6 +6,15 @@ Divine Progression covers Hermes's gifts, demigod abilities, custom obedience pr
 
 The campaign-wide progression is documented in [[Godling Bloodlines]]. The post-schism pantheon and current allegiances are recorded in [[Gods and Divine Factions]].
 
+## Mythic progression formula
+
+Let `G` be unlocked godly powers, `P` be unlocked mythic path powers, and `F` be Mythic Feats.
+
+- `Mythic Tier = G + floor(P / 2)`
+- `Mythic Power points = 2G + 2P + F`
+
+Each godly power grants one tier and two Mythic Power points. Mythic path powers grant a tier for every complete pair, while every individual path power grants two Mythic Power points. Every Mythic Feat grants one Mythic Power point, including feats purchased through [[Boons]].
+
 ## Current divine gifts and divine-linked assets
 
 - Seven-Pipped Gem: divine ability from Hermes progression.
@@ -23,3 +32,4 @@ Choose divine abilities that reinforce Probability, Magical Supremacy, Influence
 - [[Gods and Divine Factions]]
 - [[Fatal Flaws]]
 - [[Divine Abilities]]
+- [[Boons]]

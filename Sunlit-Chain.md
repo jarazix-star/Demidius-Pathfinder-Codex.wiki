@@ -76,7 +76,7 @@ These names give geographic support to Maarin's belief that Mathilda's Apollo-li
 - Raven's Cove
 - Vaelwyn and Vaelwyn Rock
 - White Cay
-- Stormspire
+- [[Stormspire]] — the floating city ruled by [[The Storm King]]
 - Seadrake Fall
 - Apolen
 - Solen

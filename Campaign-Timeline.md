@@ -33,6 +33,16 @@ The heavens proclaimed Lidda Beaumont **Queen of Nysia, Slayer of War, and Minor
 
 ## Verified milestones — date not yet recorded
 
+### The Stormspire operation
+
+The heroes traveled to [[Stormspire]], the floating city ruled by [[The Storm King]]. While the crews distracted its ruler, [[Odysseus]] stole the final component required to complete the [[Scepter of Keto]], which can bypass Poseidon's navigation spell over the Isles of Berres.
+
+Odysseus deliberately sabotaged the city's flight to eliminate an enemy of Nysia and the New Gods, accepting the destruction of the settlement below without its people's consent. [[Maarin]] used her weather power to stop Stormspire's fall and saved the settlement.
+
+### The party recovers Odysseus
+
+The party recovered Odysseus after he had been missing for twenty years. He is a level-30 rogue of an unspecified specialization and a tactical genius whose pursuit of the greater good permits sacrificing others without their consent.
+
 ### The Battle for Tradegulf: Declan falls and Aristea dies
 
 The heroes fought for Tradegulf, a city mapped in [[Old Nysia]]. During the battle, [[Maarin]] killed Declan and the party defeated his forces. [[Aristea]] also died in this battle; her soul was subsequently trapped in Tartarus.

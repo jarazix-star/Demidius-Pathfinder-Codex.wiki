@@ -44,6 +44,8 @@ In battle, Roberts is surrounded by concealing smoke. Witnesses describe a shado
 
 Roberts is said never to have lost a battle he personally chose. Other Pirate Kings seek and sometimes pay for his strategic advice. Rumors claim that his plans are inspired by Athena or that he is her demigod, but no divine relationship is confirmed.
 
+[[Aelwyn]], a platinum-skinned female paladin serving aboard the *[[Matcha Frappuccino]]*, is Smokey Roberts's child. She is also [[Demidius Thorne]]'s half-sister. The exact parentage and the nature of Aelwyn's relationship with Roberts have not yet been recorded.
+
 ## Bloody Anne
 
 **Anne Read**, called **Bloody Anne**, became a Pirate Queen after the Lodingen Empire killed her former husband. She escaped custody and execution by faking a pregnancy. Her father paid for her release and provided a ship to return her to his estate, but Anne and her new first mate, **Salty Bonny**, seized the vessel and sailed for the Isles of Berres. Anne had secretly recovered her late husband's compass, preserving her claim to his seat.

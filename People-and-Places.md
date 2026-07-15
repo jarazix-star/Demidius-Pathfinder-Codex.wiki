@@ -90,7 +90,11 @@ A Pirate Queen whose defenses burned fifteen islands and approximately five hund
 
 ### The Storm King
 
-A powerful storm giant and major regional entity. The Storm King is not one of the Pirate Lords of the Isles of Berres, but Maarin considers him strong enough to threaten anyone attempting to take and hold Declan's former territory.
+A powerful storm giant, ruler of the floating city of [[Stormspire]], and major regional entity. The Storm King is not one of the Pirate Lords of the Isles of Berres, but Maarin considers him strong enough to threaten anyone attempting to take and hold Declan's former territory. See [[The Storm King]].
+
+### Odysseus
+
+A level-30 rogue of an unspecified specialization and tactical genius whom the party recovered after he had been missing for twenty years. During the Stormspire operation he stole the final component needed for the [[Scepter of Keto]], then deliberately sabotaged the city's flight to eliminate an enemy of Nysia and the New Gods. Maarin prevented the resulting crash. Odysseus is willing to sacrifice people without their consent for what he considers the greater good. See [[Odysseus]].
 
 ### Maarin
 
@@ -174,7 +178,11 @@ The cursed sea surrounding or encompassing the Isles of Berres. Ordinary navigat
 
 ### Nysia
 
-A rising semi-constitutional monarchy ruled by Queen Lidda Beaumont. The supplied [[Old Nysia]] map records Tradegulf, Glistria, Arverdon Palace, several other settlements, two prominent towers, mountains, lakes, rivers, and the northeastern Dancing Sea. Its present borders, constitution, representative institutions, and division of authority beyond the queen remain undocumented.
+A rising semi-constitutional monarchy ruled by Queen Lidda Beaumont from [[Arverdon Palace]]. The supplied [[Old Nysia]] map records Tradegulf, Glistria, several other settlements, two prominent towers, mountains, lakes, rivers, and the northeastern Dancing Sea. Its present borders, constitution, representative institutions, and division of authority beyond the queen remain undocumented.
+
+### Arverdon Palace
+
+The seat from which [[Queen Lidda Beaumont]] rules Nysia. The [[Old Nysia]] map depicts it as a major fortified palace southwest of Glistria. Its court, defenses, household, governmental offices, and status as or distinction from the formal capital remain unrecorded. See [[Arverdon Palace]].
 
 ### Old Nysia
 

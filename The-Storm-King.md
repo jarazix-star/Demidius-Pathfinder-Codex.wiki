@@ -1,0 +1,25 @@
+# The Storm King
+
+> **Campaign role:** Ruler of Stormspire and major regional power  
+> **Nature:** Storm giant  
+> **Affiliation:** Enemy of Nysia and the New Gods; not a member of the [[Council of Seven]]
+
+The Storm King rules [[Stormspire]], a floating city in the [[Sunlit Chain]]. Although not one of the Pirate Kings and Queens, the Storm King is powerful enough that [[Maarin]] considers him a serious threat to anyone attempting to hold Declan's former territory.
+
+## The Stormspire operation
+
+During a mission to Stormspire, the crews distracted the Storm King while [[Odysseus]] stole the final component needed to complete the [[Scepter of Keto]]. The operation targeted a ruler opposed to Nysia and the New Gods.
+
+Odysseus secretly sabotaged Stormspire's flight so the floating city would crash into the settlement below. Maarin used her extreme control over weather to arrest the fall and save the people beneath the city.
+
+## Confirmed limits
+
+The record does not yet establish the Storm King's class, level, complete powers, current condition after the operation, or response to the theft and sabotage.
+
+## Related pages
+
+- [[Stormspire]]
+- [[Odysseus]]
+- [[Scepter of Keto]]
+- [[Maarin]]
+- [[Sunlit Chain]]

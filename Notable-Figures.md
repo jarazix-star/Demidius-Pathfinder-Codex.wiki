@@ -16,6 +16,8 @@ Queen of Nysia, Slayer of War, and Minor Goddess of Dueling. At the opening of t
 
 Beaumont later gifted Demidius the Glasses of Beaumont. During her duel she addressed Perlot and called her red-tasseled longsword “our blade.” See [[Queen Lidda Beaumont]].
 
+She rules Nysia from [[Arverdon Palace]], her confirmed seat of government.
+
 ## Hermes
 
 Chaotic-good major member of the New Gods and deity of Trickery, Travel, Community, Liberation, and Luck. Hermes is Demidius's patron and source of his custom divine progression. Confirmed gifts include Seven-Pipped Gem and Hermes's Boots of Speed. Lilly is his demigod; Lilly and Zujuck worship him.
@@ -59,6 +61,10 @@ Level 17 player character, first mate of the Dawnrunner, male bard, Hestia worsh
 ## Bix
 
 Chaotic-good male grippli godling of Hermes, Dawnrunner officer, newlywed to another crew member, and Demidius's longest-serving follower. Bix has one red eye and one blue eye. He may be the reincarnation of Demidius's deceased brother, but this remains uncertain and Demidius does not know about the possibility. See [[Bix]].
+
+## Aelwyn
+
+Platinum-skinned female paladin, officer aboard Maarin's *Matcha Frappuccino*, child of Smokey Roberts, half-sister of Demidius, and a well-known folk hero in the Sunlit Chain. Aelwyn killed slavers, the Iron Tyrant's heir, and the Iron Tyrant's daughter while opposing a platinum mine on Ironclaw Isle where captives were worked to death. Because the daughter was a quarter-godling of Alexander and heir of one of his demigods, Alexander cursed Aelwyn. The Sunken Enclave has placed bounties on Aelwyn and the party. See [[Aelwyn]].
 
 ## Ares
 

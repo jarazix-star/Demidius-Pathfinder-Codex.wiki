@@ -16,7 +16,7 @@ These assets change what the party can attempt at campaign scale. Their value in
 | Eyebrow Piercing of Confidence | Legendary item | Mental ability scores and Charisma scaling | Active | Raises all Fatal Flaw DCs |
 | Seven-Pipped Gem | Divine ability | Post-roll certainty on pivotal d20 checks | Active | Immediate-action conflict and daily limit |
 | Declan's Wayfinder | Magical compass and succession symbol | Functions in the cursed Shipbreaker Sea; supports a claim to the Sunlit Chain | Held by the heroes after Tradegulf | One of only fourteen; rival claimants |
-| The Scepter | Strategic object; exact identity unrecorded | Proposed support for a Nyssian invasion | Available to Maarin's proposal; details unknown | Unknown powers, limits, and political consequences |
+| [[Scepter of Keto]] | Navigation artifact | Bypasses Poseidon's navigation spell over the Isles of Berres | Final required component stolen from Stormspire; assembly and custody unrecorded | Exact activation, limits, custody, and consequences remain unknown |
 
 ## Inherited Demiplane
 
@@ -52,7 +52,7 @@ See [[Sunlit Chain]] for the regional map and cartographic index.
 
 The heroes killed Declan during the Battle for Tradegulf and now possess his Wayfinder. Declan was one of the [[Council of Seven|seven Pirate Kings and Queens]] of the Isles of Berres, leaving six after his death. Maarin believes her decisive blow, the Wayfinder, and the party's origin in the Isles of Berres give the heroes the strongest claim to become lord of the Sunlit Chain.
 
-Maarin nevertheless recommends abdicating the claim because the six surviving Pirate Lords—including Wavelord Santiago and Smokey Roberts—are too powerful for the party to resist directly. The Storm King is a separate storm-giant power and an additional threat. Her preferred strategy is to give the Wayfinder to [[Dame Mathilda]], persuade the level-50 paladin of Apollo to accept the lordship, and install Aelwyn as her locally credible second. The resulting alliance could serve as a launching point for a Nyssian invasion using the Scepter and the [[Key of Daedalus]]. No transfer, appointment, or invasion has yet been approved or completed.
+Maarin nevertheless recommends abdicating the claim because the six surviving Pirate Lords—including Wavelord Santiago and Smokey Roberts—are too powerful for the party to resist directly. The [[The Storm King|Storm King]] is a separate storm-giant power and an additional threat. Her preferred strategy is to give the Wayfinder to [[Dame Mathilda]], persuade the level-50 paladin of Apollo to accept the lordship, and install Aelwyn as her locally credible second. The resulting alliance could serve as a launching point for a Nyssian invasion using the [[Scepter of Keto]] and the [[Key of Daedalus]]. No transfer, appointment, or invasion has yet been approved or completed.
 
 The [[Old Nysia]] map provides a historical geographic framework for that plan, including Tradegulf, the Acis River corridor, Glistria, Arverdon Palace, coastal settlements, and the Dancing Sea. Current reconnaissance is still required before treating those routes or sites as operational.
 
@@ -61,6 +61,10 @@ The [[Old Nysia]] map provides a historical geographic framework for that plan, 
 Poseidon's fourteen Wayfinders are the only recorded compasses that function normally in the Shipbreaker Sea. At the campaign's beginning, the seven Pirate Kings and Queens and their seven seconds each controlled one. Declan's Wayfinder is now held by the heroes.
 
 The instrument provides reliable navigation where ordinary tools fail, can enable routes that otherwise cost 25,000–50,000 gp per passenger to leave from the capital, and carries succession significance. Its security is therefore a strategic priority. See [[Campaign Setting]].
+
+## Scepter of Keto
+
+The [[Scepter of Keto]] can bypass Poseidon's navigation spell over the Isles of Berres. During the [[Stormspire]] operation, the crews distracted [[The Storm King]] while [[Odysseus]] stole the final required component. Whether the Scepter has now been assembled, who carries it, and how broadly it can protect ships or fleets remain unrecorded.
 
 ## Information and tempo assets
 
@@ -75,12 +79,13 @@ The Deck is deliberately excluded from normal procedure. It remains untouched an
 - Keep a corridor ledger for every Key of Daedalus use.
 - Record every demiplane sleep recipient and informed consent.
 - Define Dawnrunner officer roles and succession of command.
+- Have Demidius take *wandering weather* as soon as possible and verify its source and ship-speed interaction; it could tremendously accelerate the Dawnrunner.
 - Reserve daily artifact uses according to mission priority.
 - Keep the Deck untouched unless the situation justifies irreducible risk.
 - Decide whether to approve Maarin's Sunlit Chain proposal before attempting to influence Dame Mathilda.
 - Secure Declan's Wayfinder and record any powers beyond curse-proof navigation.
 - Identify Declan's second and determine who controls the paired Wayfinder.
-- Record the properties of the Scepter.
+- Confirm the Scepter of Keto's assembly, custody, activation, range, and ship or fleet capacity.
 
 ## Related pages
 
