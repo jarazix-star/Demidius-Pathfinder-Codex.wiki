@@ -48,13 +48,13 @@ An ally of Demidius and one of two confirmed recipients of the inherited demipla
 
 A player character, captain of the *Peppermint Mocha*, and champion adopted by Persephone. Maarin began as a one-quarter godling of another bloodline, gained demigod strength through boons, and possesses the group's strongest god-based powers. She exercises extreme control over weather, and animals and vermin are drawn to her. See [[Maarin]].
 
-### The half-dragon cohort
+### Okeanikos
 
-An unnamed cohort identified as another of the group's raw-damage specialists. Name, heritage, build, and controlling character remain to be confirmed. See [[Half-Dragon Cohort]].
+The group's half-dragon cohort and one of its raw-damage specialists. Okeanikos's base ancestry, draconic heritage, build, and controlling character remain to be confirmed. See [[Okeanikos]].
 
 ### Zujuck
 
-A half-air-elemental demigod, worshiper of Hermes, and lookout aboard the Dawnrunner. Zujuck is Lilly's brother, has a good heart and terrible impulse control, and causes all alcohol in his proximity to become water. He believes Lilly causes the transformation. See [[Zujuck]].
+A non-player member of the Dawnrunner's crew, half-air-elemental demigod, worshiper of Hermes, and lookout aboard the ship. Zujuck is Lilly's brother, has a good heart and terrible impulse control, and causes all alcohol in his proximity to become water. He believes Lilly causes the transformation. See [[Zujuck]].
 
 ### Lilly
 
@@ -63,6 +63,10 @@ The Dawnrunner's bosun, a demigod and worshiper of Hermes, and Zujuck's sister. 
 ### Binky
 
 A female goblin alchemist with the gun chemist archetype who serves as a gunner aboard the Dawnrunner. Binky specializes in cannons, continually improves a special cannon of her own, and is paid in cannon parts. She is blessed by Ena. See [[Binky]].
+
+### Roy
+
+A player character, the Dawnrunner's first mate, a male bard, and the only pure mortal in the group. Roy uses an ocarina, is exceptionally talented at telling lies, and proclaims himself the “gayest bard ever.” See [[Roy]].
 
 ### Perlot
 

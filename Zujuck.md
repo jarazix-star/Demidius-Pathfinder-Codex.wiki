@@ -2,7 +2,7 @@
 
 ![Zujuck represented by his painted tabletop miniature](images/zujuck-miniature.png)
 
-Zujuck is a half-air-elemental demigod and serves as lookout aboard the Dawnrunner. He is the brother of [[Lilly]], the ship's bosun. Zujuck has a good heart but terrible impulse control. Both siblings worship Hermes.
+Zujuck is a half-air-elemental demigod and a non-player member of the Dawnrunner's crew. He serves as the ship's lookout and is the brother of [[Lilly]], the bosun. Zujuck has a good heart but terrible impulse control. Both siblings worship Hermes.
 
 All alcohol in proximity to Zujuck becomes water.
 
@@ -12,6 +12,7 @@ All alcohol in proximity to Zujuck becomes water.
 |---|---|
 | Name | Zujuck |
 | Pronouns | He/him |
+| Campaign role | Non-player character; Dawnrunner crew member |
 | Divine status | Demigod |
 | Heritage | Half air elemental |
 | Worship | Hermes |
@@ -56,7 +57,7 @@ Both siblings worship Hermes. Lilly is specifically a demigod of Hermes; Zujuck'
 
 ## Open character details
 
-- Whether Zujuck is a player character, cohort, follower, or other group member.
+- His precise non-player mechanical status: independent crew NPC, cohort, follower, or another campaign category.
 - Base ancestry and the visible relationship between avian and elemental traits.
 - Class, archetype, level, mythic progression, and path to demigodhood.
 - Air-elemental abilities and divine powers.

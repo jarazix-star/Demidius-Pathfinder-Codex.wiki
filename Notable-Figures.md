@@ -42,7 +42,7 @@ Ally of Demidius and recipient of the inherited demiplane's blessing. She has di
 
 ## Zujuck
 
-A half-air-elemental demigod, worshiper of Hermes, and lookout of the Dawnrunner. Zujuck is good-hearted but has terrible impulse control. All alcohol in proximity to him becomes water, though he believes Lilly causes it. See [[Zujuck]].
+A non-player member of the Dawnrunner's crew, half-air-elemental demigod, worshiper of Hermes, and ship's lookout. Zujuck is good-hearted but has terrible impulse control. All alcohol in proximity to him becomes water, though he believes Lilly causes it. See [[Zujuck]].
 
 ## Lilly
 
@@ -51,6 +51,10 @@ Bosun of the Dawnrunner, demigod and worshiper of Hermes, and Zujuck's sister. S
 ## Binky
 
 Goblin gun chemist, cannon specialist, and gunner aboard the Dawnrunner. Binky is blessed by Ena and is continually building and upgrading her own special cannon. Her compensation takes the form of cannon parts. See [[Binky]].
+
+## Roy
+
+Player character, first mate of the Dawnrunner, male bard, and the group's only pure mortal. Roy performs with an ocarina and possesses exceptional talent for telling lies. He is the self-proclaimed “gayest bard ever.” See [[Roy]].
 
 ## Ares
 
@@ -66,7 +70,7 @@ Former owner of the inherited demiplane. His name, history, and manner of death 
 
 ## Mentioned associates
 
-The optimization record names [[Maarin]] and a [[Half-Dragon Cohort]] as stronger personal damage dealers whom Demidius should enable rather than imitate. Maarin is now confirmed as a PC, captain of the *Peppermint Mocha*, champion of Persephone, and the wielder of the group's strongest god-based powers. The half-dragon cohort remains unidentified.
+The optimization record names [[Maarin]] and [[Okeanikos]] as stronger personal damage dealers whom Demidius should enable rather than imitate. Maarin is a PC, captain of the *Peppermint Mocha*, champion of Persephone, and the wielder of the group's strongest god-based powers. Okeanikos is the group's half-dragon cohort.
 
 ## Related pages
 

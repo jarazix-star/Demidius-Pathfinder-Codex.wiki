@@ -71,6 +71,7 @@ Greater powers generally require the lesser version, and master powers require b
 
 ## Character connections
 
+- [[Roy]] is the only confirmed pure mortal in the group.
 - [[Amparo Decoris Ignatius]] was born a one-quarter godling of Hestia's bloodline and later became a demigod through an Apple of Discord.
 - [[Zujuck]] is a half-air-elemental demigod.
 - [[Lilly]] is a demigod of Hermes.
