@@ -17,6 +17,8 @@ Blank alignments, domains, weapons, or favored statistics mean the workbook has 
 
 Kronos's escape from the Underworld triggered a major division among gods, titans, immortals, and primordial beings. The former pantheon no longer functions as a single order. Its members separated into competing factions, an alliance of neutral immortals, a restored Titan court, and an undecided primordial bloc.
 
+P.A. means **Post-Arrival**. Kronos's release is one candidate for the Arrival that defines year 0, but Fel's coming from the Outer Realms is another. The present record does not establish whether the schism and the start of the calendar are the same event.
+
 ## New Gods
 
 **Campaign relationship:** the Dawnrunner group fights for this faction.
@@ -42,7 +44,7 @@ Kronos's escape from the Underworld triggered a major division among gods, titan
 
 | God | Alignment | Domains |
 |---|---|---|
-| Fel | LE | Magic, Death, Knowledge, Scalykind |
+| [[Fel]] | LE | Magic, Death, Knowledge, Scalykind |
 | [[Zeus]] | LN | Nobility, Air, Law, Strength |
 | [[Hera]] | LN | Water, Nobility, Law, Glory |
 | [[Alexander]] | LN | Earth, Protection, War, Tyranny |

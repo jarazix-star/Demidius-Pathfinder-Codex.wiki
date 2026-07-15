@@ -1,6 +1,6 @@
 # Campaign Guide
 
-The Dawnrunner campaign combines Pathfinder 1e, mythic rules, compatible third-party material, custom divine progression, and advancement beyond level 20. Its present shape is defined by divine upheaval, planar rescue, and Demidius's growth from adventuring captain into a campaign-scale power.
+The Dawnrunner campaign takes place in **150 P.A. (Post-Arrival)**, approximately one hundred years after the previous campaign. The Arrival may have been the coming of [[Fel]] from the Outer Realms or the freeing of [[Kronos|Cronus]]; the calendar's origin remains disputed. The campaign combines Pathfinder 1e, mythic rules, compatible third-party material, custom divine progression, and advancement beyond level 20. Its present shape is defined by a transformed political world, divine upheaval, planar rescue, and Demidius's growth from adventuring captain into a campaign-scale power. See [[Campaign Setting]] and [[Zatera]].
 
 ## Present situation
 
@@ -8,6 +8,8 @@ The Dawnrunner campaign combines Pathfinder 1e, mythic rules, compatible third-p
 - **The old pantheon has fractured.** Kronos's escape from the Underworld triggered a schism. The group fights for the New Gods and has already fought the Lords of Order and the Dogs of War.
 - **Aristea is beyond ordinary resurrection.** Her soul is trapped in Tartarus. The party needs an extraction operation, not merely a resurrection spell.
 - **Demidius's reach is outgrowing one adventuring party.** The Dawnrunner, Epic Leadership, divine alliances, inherited demiplane, and planar corridors all require officers, procedures, and security.
+- **Sounon is becoming the crews' shared home.** The island where the campaign began will support both Demidius's and Maarin's crews, although its government, facilities, defenses, and exact anchorage arrangements remain undeveloped in the record.
+- **Travel through Berres is controlled.** Poseidon's curse disables ordinary navigation in the Shipbreaker Sea. The Council's fourteen Wayfinders make navigation, succession, and maritime access parts of the same political problem.
 
 ## The Culling
 
@@ -30,7 +32,7 @@ The Key of Daedalus becomes more useful after a place has already been visited, 
 
 ## The Dawnrunner
 
-The Dawnrunner is a galleon and the center of an expanding organization. It serves as mobile headquarters, command platform, and visible expression of Demidius's influence. Its sister ship, the *Matcha Frappuccino*, is also a galleon with its own developed officer corps, magical upgrades, and siege battery. The Dawnrunner workbook confirms a substantial officer and specialist layer rather than requiring Demidius to provide every function personally; see [[Dawnrunner]] for the consolidated roster and [[Matcha Frappuccino]] for the sister ship.
+The Dawnrunner is a galleon and the center of an expanding organization. It serves as mobile headquarters, command platform, and visible expression of Demidius's influence. Its sister ship, the *Matcha Frappuccino*, is also a galleon with its own developed officer corps, magical upgrades, and siege battery. Their crews will share [[Sounon]]—the island where the campaign began—as their home. The Dawnrunner workbook confirms a substantial officer and specialist layer rather than requiring Demidius to provide every function personally; see [[Dawnrunner]] for the consolidated roster and [[Matcha Frappuccino]] for the sister ship.
 
 High-value positions include a dedicated navigator, a ship's officer or marine commander, a quartermaster or production specialist, and secondary leadership able to preserve operations when Demidius is absent or incapacitated.
 

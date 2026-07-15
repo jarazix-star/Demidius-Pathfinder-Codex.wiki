@@ -13,6 +13,8 @@ This wiki is the reader-facing guide to the campaign. It separates established c
 | Demidius as a character | [[Demidius Thorne]] |
 | The adventuring group | [[Party Roster]] |
 | The campaign's present situation | [[Campaign Guide]] |
+| The world, calendar, and Isles of Berres | [[Campaign Setting]] |
+| The world map of Zatera | [[Zatera]] |
 | The gods and post-schism factions | [[Gods and Divine Factions]] |
 | Custom godling progression | [[Godling Bloodlines]] |
 | The strategic philosophy behind the build | [[Pillars of Demidius]] |
@@ -24,7 +26,7 @@ This wiki is the reader-facing guide to the campaign. It separates established c
 
 Demidius Thorne is a Charisma-centered oracle, mythic controller, captain, party face, and demigod. He serves Hermes, commands the Dawnrunner, and favors certainty and leverage over raw personal damage. His strongest contribution is making decisive rolls reliable, removing hostile magic, preserving allied actions, and shaping the conditions of a conflict before it begins.
 
-The divine upheaval called **the Culling** has begun. At its opening, Queen Lidda Beaumont of Nysia killed Ares outside Tradegulf and ascended as a minor goddess of Dueling. Demidius's own divine progression continues through his relationships with Aphrodite and Hermes, while his strategic reach expands through the Dawnrunner, an inherited demiplane, and the Key of Daedalus.
+The campaign began in **150 P.A. (Post-Arrival)** on the then-unidentified island of [[Sounon]] in the Isles of Berres. The Arrival may refer to [[Fel]]'s coming from the Outer Realms or [[Kronos|Cronus]]'s release. The divine upheaval called **the Culling** has begun. At its opening, Queen Lidda Beaumont of Nysia killed Ares outside Tradegulf and ascended as a minor goddess of Dueling. Demidius's own divine progression continues through his relationships with Aphrodite and Hermes, while his strategic reach expands through the Dawnrunner, an inherited demiplane, and the Key of Daedalus.
 
 The current personal crisis is **Aristea's imprisonment**. Aristea has died and her soul is trapped in Tartarus. Ordinary resurrection cannot solve soul imprisonment; her soul must first be found, reached, and released.
 

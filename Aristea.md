@@ -2,7 +2,7 @@
 
 ![Aristea character reference sheet](images/aristea-reference-sheet.png)
 
-Aristea was Demidius's cohort and the Dawnrunner's navigator. She is a 17th-level neutral-good wizard who worshiped Nereus, created items, and used shapeshifting. The optimization record identifies her as one of the group's major damage specialists and notes campaign-specific crafting and combat rules. She has died, and her soul is currently imprisoned in Tartarus.
+Aristea was Demidius's cohort and the Dawnrunner's navigator. She was a 17th-level neutral-good wizard who worshiped Nereus, created items, and used shapeshifting. The optimization record identifies her as one of the group's major damage specialists and notes campaign-specific crafting and combat rules. She died during the [[Campaign Timeline|Battle for Tradegulf]], and her soul is currently imprisoned in Tartarus.
 
 ## Current status
 
@@ -26,7 +26,8 @@ Aristea was Demidius's cohort and the Dawnrunner's navigator. She is a 17th-leve
 - She benefits from full healing when sleeping in the demiplane.
 - She has campaign-specific crafting acceleration.
 - Her rules include a ×3-time demiplane and special ray/sneak-attack interactions, though the exact table wording still needs reconfirmation.
-- She later died, and her soul became trapped in Tartarus.
+- She died during the Battle for Tradegulf, the same battle in which [[Maarin]] killed Declan.
+- Her soul subsequently became trapped in Tartarus.
 
 ## The Tartarus objective
 
@@ -56,7 +57,7 @@ The following details are not present in the repository and should be confirmed 
 - Personality, values, and personal flaws.
 - How she met Demidius.
 - Who assumed her navigator duties after her death.
-- Circumstances of her death.
+- The exact circumstances and cause of her death during the Battle for Tradegulf.
 - Identity and motive of whoever imprisoned her soul.
 - What she knows about Tartarus or her captor.
 

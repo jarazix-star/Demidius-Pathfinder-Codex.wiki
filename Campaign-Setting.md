@@ -1,0 +1,112 @@
+# Campaign Setting
+
+The current campaign takes place in **150 P.A.**, approximately one hundred years after the previous campaign ended. **P.A. means Post-Arrival**, but the identity of the Arrival remains disputed: it may refer to [[Fel]] coming to Zatera from the Outer Realms or to [[Kronos|Cronus]] being freed from the Underworld. The campaign begins on [[Sounon]], an island whose identity and location within the Isles of Berres were initially unknown to the heroes.
+
+## The world in 150 P.A.
+
+The current year is 150 years after the calendar's disputed Arrival. The world map is titled **Zatera: 150 P.A.** See [[Zatera]] for the continental map and global geography.
+
+The intervening century reshaped the political and divine order:
+
+- New pantheons rose.
+- The Lodingen Republic fell and became the **Lodingen Empire**.
+- The **Fye Empire** fell.
+- **Nysia** rose as a semi-constitutional monarchy.
+- The **Isles of Berres** expanded.
+
+The precise chronology and causes of these transformations have not yet been recorded. The previous campaign therefore appears to have ended around 50 P.A., but that date is an approximation derived from the stated hundred-year interval.
+
+## The Isles of Berres
+
+The Isles form a kingdom of scattered and frequently isolated islands. [[Poseidon]] is their patron deity. His “protection” makes unauthorized movement through the region extraordinarily difficult and gives the ruling [[Council of Seven|Pirate Kings and Queens]] enormous control over travel.
+
+The campaign began with the heroes stranded on an unidentified island within the Isles. That island is now known as Sounon, lies within the [[Sunlit Chain]], and will become the shared home of Demidius's and Maarin's crews.
+
+## The Shipbreaker Sea
+
+Poseidon cursed the **Shipbreaker Sea** approximately five hundred years ago:
+
+- Ordinary compasses and navigational instruments do not function within it.
+- Clouds cover the stars and moon every night.
+- Conventional celestial navigation is therefore impossible after sunset.
+- The sun remains usable for determining direction during the day.
+
+The curse predates the current political order and has shaped life throughout the Isles for centuries.
+
+## The fourteen Wayfinders
+
+Poseidon created exactly **fourteen Wayfinders**, magical compasses that function within the cursed sea. At the campaign's beginning, each of the seven Pirate Kings or Queens possessed one, and each ruler's second-in-command possessed another.
+
+| Holders at campaign start | Wayfinders |
+|---|---:|
+| Seven Pirate Kings and Queens | 7 |
+| Their seven seconds-in-command | 7 |
+| **Total** | **14** |
+
+The distribution of these irreplaceable instruments allows the Council to control reliable long-distance navigation. Compasses are also connected to political succession: Bloody Anne preserved her late husband's claim by hiding his compass, while the heroes' possession of Declan's Wayfinder supports their claim to the Sunlit Chain.
+
+Declan's death leaves six active council members, but it does not reduce the number of Wayfinders. The heroes hold Declan's instrument. The identity of Declan's second-in-command and the custody of that person's Wayfinder remain unknown.
+
+## Cost of leaving the Isles
+
+Passage out of the Isles is exceptionally expensive. Travel from the unnamed capital costs approximately **25,000–50,000 gp per person**. The price reflects both the scarcity of Wayfinder-guided passage and the dangers of the Shipbreaker Sea.
+
+Costs from other islands, cargo rates, ship prices, exemptions, and council tariffs have not been recorded.
+
+## Island isolation
+
+Many islands have existed as isolated communities for more than 150 years, even though the curse itself is roughly five hundred years old. Over time these communities developed distinct:
+
+- Cultures and social structures.
+- Languages and dialects.
+- Myths and legends.
+- Local identities and survival practices.
+
+Contact between two nearby islands therefore does not imply a shared culture, language, government, or historical tradition.
+
+## Navigation without a Wayfinder
+
+Several imperfect methods remain commonly known:
+
+1. **Landmark maps.** Sailors navigate through recognizable islands, coastlines, mountains, ruins, reefs, and other fixed features.
+2. **Line-of-sight island hopping.** A ship sails to an island visible from its current location, then repeats the process.
+3. **Supernatural or instinctive navigation.** Some people possess a natural sense for the sea. Certain abilities can circumvent the curse; for example, an Oracle of the Heavens may possess a revelation that allows them to perceive the stars through the clouds.
+4. **Outpost lanes.** Anchored ships, sea outposts, and floating villages are positioned within roughly one day's sail of one another. Ships follow the sun by day and reach the next station before nightfall.
+
+Outpost lanes remain vulnerable. Pirates frequently attack them, especially when an outpost is independent of the Pirate Kings or belongs to a rival ruler who may be attacked without provoking unified retaliation.
+
+## Strategic consequences
+
+- Navigation is a source of wealth, authority, intelligence, and military power.
+- A Wayfinder can be more strategically important than a conventional treasure or warship.
+- Capturing a Pirate King's compass may affect both travel and succession.
+- Fleets without a Wayfinder are constrained to mapped landmarks, short visible passages, supernatural navigators, or vulnerable outpost lanes.
+- Sounon's development as a shared base depends on establishing repeatable routes that trusted crews can navigate.
+- Any invasion, evacuation, or large-scale trade plan must account for nighttime blindness and the limited number of Wayfinders.
+
+## Open setting details
+
+- Whether the Arrival was Fel's coming, Cronus's release, or another event.
+- The causes and chronology of the Lodingen Republic's fall and imperial transformation.
+- The circumstances surrounding the fall of the Fye Empire.
+- Nysia's constitution, crown, representative institutions, and rise to power.
+- The relationship between the historical [[Old Nysia]] map and Nysia's current borders.
+- The territorial history of Berresian expansion.
+- The name and location of the Isles' capital.
+- The complete map of the Shipbreaker Sea and known outpost lanes.
+- The identity of all seven seconds-in-command and the present custody of their Wayfinders.
+- Whether Wayfinders can be destroyed, duplicated, tracked, stolen, or reassigned.
+
+## Related pages
+
+- [[Sounon]]
+- [[Sunlit Chain]]
+- [[Council of Seven]]
+- [[Campaign Timeline]]
+- [[Campaign Guide]]
+- [[People and Places]]
+- [[Strategic Assets]]
+- [[Poseidon]]
+- [[Old Nysia]]
+- [[Zatera]]
+- [[Fel]]

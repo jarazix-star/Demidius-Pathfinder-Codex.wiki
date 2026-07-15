@@ -1,6 +1,6 @@
 # Matcha Frappuccino
 
-The *Matcha Frappuccino* is a galleon and the Dawnrunner's sister ship. [[Maarin]] is its captain, and [[Amparo Decoris Ignatius]] serves as first mate.
+The *Matcha Frappuccino* is a galleon and the Dawnrunner's sister ship. [[Maarin]] is its captain, and [[Amparo Decoris Ignatius]] serves as first mate. Its crew will share [[Sounon]] as a home with Demidius's crew of the *[[Dawnrunner]]*.
 
 *Matcha Frappuccino* is the ship's current canonical name. Compatibility pages preserve links created under earlier mistaken names.
 
@@ -14,11 +14,13 @@ The *Matcha Frappuccino* is a galleon and the Dawnrunner's sister ship. [[Maarin
 | [[Amparo Decoris Ignatius]] | First mate; level 17 undine life oracle and demigod |
 | [[Tulip]] | Head chef and healer; male gnome unicorn-bloodline sorcerer; demigod of Aphrodite; Demidius's half-brother; newly married to Alley |
 | Valax | Officer; exact office not recorded |
-| Aelwyn | Officer; exact office not recorded |
+| Aelwyn | Officer; exact shipboard office not recorded; well-known folk hero in the Sunlit Chain region |
 | Razin | Officer; exact office not recorded |
 | [[Filius]] | Healer; male Oread, mortal god of the World Tree, and Mystic Theurge |
 
 The supplied list establishes officer status but does not assign departments or command order beyond Maarin's and Amparo's previously confirmed positions.
+
+After the [[Campaign Timeline|Battle for Tradegulf]], Maarin proposed Aelwyn as [[Dame Mathilda]]'s second should Mathilda agree to become Lord of the leaderless Sunlit Chain. Aelwyn's local reputation would lend the proposed succession credibility. This remains a proposal rather than a confirmed reassignment.
 
 ## Ship statistics
 
@@ -79,7 +81,7 @@ The weapon and ammunition ledger consumes **47 cargo spaces**.
 ## Details still needed
 
 - Exact offices and duties of Valax, Aelwyn, and Razin; scope of Alley's spymaster authority; division of healing duties between Tulip and Filius; whether healing is Filius's permanent department or current assignment.
-- Current assignment, home port, appearance, colors, flag, and deck plan.
+- Exact Sounon anchorage or dock, current assignment, appearance, colors, flag, and deck plan.
 - Full unclipped upgrade descriptions and confirmation of ambiguous cargo entries.
 - The Profession (sailor) modifier used for AC 44 and saves 22.
 - Magical statistics for the fire and lightning ballistae.

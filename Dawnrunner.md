@@ -1,6 +1,6 @@
 # Dawnrunner
 
-The **Dawnrunner** is Demidius Thorne's galleon, mobile headquarters, and the center of an expanding command organization. The ship carries a mixed company of player characters, cohorts, godlings, demigods, specialists, officers, and ordinary crew.
+The **Dawnrunner** is Demidius Thorne's galleon, mobile headquarters, and the center of an expanding command organization. The ship carries a mixed company of player characters, cohorts, godlings, demigods, specialists, officers, and ordinary crew. Its crew will call [[Sounon]], where the campaign began, home alongside Maarin's crew of the *[[Matcha Frappuccino]]*.
 
 ## Command
 

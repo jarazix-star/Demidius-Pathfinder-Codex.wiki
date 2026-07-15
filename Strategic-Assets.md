@@ -15,6 +15,8 @@ These assets change what the party can attempt at campaign scale. Their value in
 | Hermes's Boots of Speed | Divine gift | Free-action spell acceleration and DC spike | Active | Scarce encounter-defining uses |
 | Eyebrow Piercing of Confidence | Legendary item | Mental ability scores and Charisma scaling | Active | Raises all Fatal Flaw DCs |
 | Seven-Pipped Gem | Divine ability | Post-roll certainty on pivotal d20 checks | Active | Immediate-action conflict and daily limit |
+| Declan's Wayfinder | Magical compass and succession symbol | Functions in the cursed Shipbreaker Sea; supports a claim to the Sunlit Chain | Held by the heroes after Tradegulf | One of only fourteen; rival claimants |
+| The Scepter | Strategic object; exact identity unrecorded | Proposed support for a Nyssian invasion | Available to Maarin's proposal; details unknown | Unknown powers, limits, and political consequences |
 
 ## Inherited Demiplane
 
@@ -44,6 +46,22 @@ Bix is Demidius's longest-serving follower and therefore represents unusual cont
 
 The *Matcha Frappuccino* is a galleon and the Dawnrunner's sister ship, commanded by [[Maarin]] with [[Amparo Decoris Ignatius]] as first mate. Other named officers are [[Okeanikos]], [[Alley]], [[Tulip]], Valax, Aelwyn, Razin, and [[Filius]]. Alley is a female goblin rogue, worshiper of Hermes, and Maarin's spymaster; she recently married Tulip. Tulip is a male gnome unicorn-bloodline sorcerer, exceptional cook, healer, and head chef, as well as a demigod of Aphrodite and Demidius's half-brother. Filius is a very ancient male Oread, mortal god of the World Tree, and Mystic Theurge who currently serves as a healer after spending millennia petrified. The ship's supplied record gives it AC 44, 1,250 hull points, saves 22, hardness 10, 160 crew, 30 captain/officer positions, magical infrastructure, and a substantial siege battery. See [[Matcha Frappuccino]].
 
+## Sunlit Chain succession opportunity
+
+See [[Sunlit Chain]] for the regional map and cartographic index.
+
+The heroes killed Declan during the Battle for Tradegulf and now possess his Wayfinder. Declan was one of the [[Council of Seven|seven Pirate Kings and Queens]] of the Isles of Berres, leaving six after his death. Maarin believes her decisive blow, the Wayfinder, and the party's origin in the Isles of Berres give the heroes the strongest claim to become lord of the Sunlit Chain.
+
+Maarin nevertheless recommends abdicating the claim because the six surviving Pirate Lords—including Wavelord Santiago and Smokey Roberts—are too powerful for the party to resist directly. The Storm King is a separate storm-giant power and an additional threat. Her preferred strategy is to give the Wayfinder to [[Dame Mathilda]], persuade the level-50 paladin of Apollo to accept the lordship, and install Aelwyn as her locally credible second. The resulting alliance could serve as a launching point for a Nyssian invasion using the Scepter and the [[Key of Daedalus]]. No transfer, appointment, or invasion has yet been approved or completed.
+
+The [[Old Nysia]] map provides a historical geographic framework for that plan, including Tradegulf, the Acis River corridor, Glistria, Arverdon Palace, coastal settlements, and the Dancing Sea. Current reconnaissance is still required before treating those routes or sites as operational.
+
+## Wayfinders and maritime access
+
+Poseidon's fourteen Wayfinders are the only recorded compasses that function normally in the Shipbreaker Sea. At the campaign's beginning, the seven Pirate Kings and Queens and their seven seconds each controlled one. Declan's Wayfinder is now held by the heroes.
+
+The instrument provides reliable navigation where ordinary tools fail, can enable routes that otherwise cost 25,000–50,000 gp per passenger to leave from the capital, and carries succession significance. Its security is therefore a strategic priority. See [[Campaign Setting]].
+
 ## Information and tempo assets
 
 The Glasses of Beaumont provide alignment revelation and *true seeing*. Hermes's Boots preserve action economy through free-action quickening and add a once-daily +5 spell DC. Seven-Pipped Gem converts pivotal failed checks into successes.
@@ -59,6 +77,10 @@ The Deck is deliberately excluded from normal procedure. It remains untouched an
 - Define Dawnrunner officer roles and succession of command.
 - Reserve daily artifact uses according to mission priority.
 - Keep the Deck untouched unless the situation justifies irreducible risk.
+- Decide whether to approve Maarin's Sunlit Chain proposal before attempting to influence Dame Mathilda.
+- Secure Declan's Wayfinder and record any powers beyond curse-proof navigation.
+- Identify Declan's second and determine who controls the paired Wayfinder.
+- Record the properties of the Scepter.
 
 ## Related pages
 
@@ -66,3 +88,8 @@ The Deck is deliberately excluded from normal procedure. It remains untouched an
 - [[Inherited Demiplane]]
 - [[Risk Management Engine]]
 - [[Campaign Guide]]
+- [[Dame Mathilda]]
+- [[Council of Seven]]
+- [[Campaign Setting]]
+- [[Sunlit Chain]]
+- [[Old Nysia]]

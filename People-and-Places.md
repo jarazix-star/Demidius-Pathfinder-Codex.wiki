@@ -42,7 +42,55 @@ The God of War killed by Queen Beaumont outside Tradegulf. He refused an opportu
 
 ### Aristea
 
-A level 17 neutral-good wizard of Nereus, shapeshifter, item creator, Demidius's cohort, and the Dawnrunner's navigator before her death. She is one of two confirmed recipients of the inherited demiplane's sleep blessing. Her soul is trapped in Tartarus and must be released before resurrection can succeed. See [[Aristea]].
+A level 17 neutral-good wizard of Nereus, shapeshifter, item creator, Demidius's cohort, and the Dawnrunner's navigator before her death during the Battle for Tradegulf. She is one of two confirmed recipients of the inherited demiplane's sleep blessing. Her soul is trapped in Tartarus and must be released before resurrection can succeed. See [[Aristea]].
+
+### Dame Mathilda
+
+A level-50 paladin of Apollo who refused godhood and possesses the Sword of Helios. Her blood and abilities uniquely connect her to the Sunlit Chain. Maarin proposes giving her Declan's Wayfinder and persuading her to become the Chain's new lord. See [[Dame Mathilda]].
+
+### Declan
+
+The former lord of the Sunlit Chain. The heroes killed him during the Battle for Tradegulf, with Maarin delivering the decisive blow. His death left the Chain leaderless, and the party now possesses his Wayfinder—one of fourteen magical compasses that function in the Shipbreaker Sea.
+
+### Aelwyn
+
+An officer aboard the *Matcha Frappuccino* and a well-known folk hero in the region around the Sunlit Chain. Maarin proposes Aelwyn as Dame Mathilda's second to provide local credibility. Aelwyn's ancestry, class, level, exact office, and history remain unrecorded.
+
+### Pirate Lords of the Isles of Berres
+
+The Isles of Berres were ruled by the [[Council of Seven]], also called the Seven Pirate Kings. Declan's death reduced their number to six. The surviving rulers are Smokey Roberts, Bloody Anne, Bluebeard the Valiant, Rosalind Galeheart, Wavelord Santiago, and Morrigan “the Burner” Crossfire. Maarin believes these lords are powerful enough to defeat the current heroes if the party attempts to hold the Sunlit Chain directly.
+
+### Sea Serpent Declan
+
+A deceased Pirate King who commanded ocean creatures and could call a kraken. He took his council seat from Calico Bill by confronting a seventy-five-ship fleet with a single uncrewed vessel and letting the kraken crush the opposition. Maarin later killed Declan at Tradegulf, leaving his seat and the Sunlit Chain vacant. See [[Council of Seven]].
+
+### Smokey Roberts
+
+Jack “Smokey” Roberts is a veteran Pirate King, dual-pistol Gun Chemist/Gunslinger, and renowned strategist. He has held his seat for more than fifty years, survived the Culling of Eighteen, and is said never to have lost a battle he chose. See [[Council of Seven]].
+
+### Bloody Anne
+
+Anne Read is a notoriously ruthless Pirate Queen who preserved her late husband's claim by stealing his compass. She earned her title during the Bloody Dawn, when she killed the King of Aevum in a duel and massacred almost everyone aboard the *King's Lance*. See [[Council of Seven]].
+
+### Bluebeard the Valiant
+
+A Pirate King famed for confronting fleets and stealing warships. His deception at Jestin captured one hundred Lodingen ships, and he is believed to have stolen more than four hundred during his career. See [[Council of Seven]].
+
+### Rosalind Galeheart
+
+The Rose of the Sea is a wind-commanding Pirate Queen and legendary archer associated with “the Whistle.” She assassinated Blacksails Ardmore roughly twenty-five years before the supplied account and ended his claim to be the One True Pirate King. See [[Council of Seven]].
+
+### Wavelord Santiago
+
+A young Pirate King who claimed to be Blacksails Ardmore's heir. He killed Steelhook McCoy by tearing the moisture from his body, took his council seat, and lost his left hand when Rosalind rejected his demand for submission. See [[Council of Seven]].
+
+### Morrigan “the Burner” Crossfire
+
+A Pirate Queen whose defenses burned fifteen islands and approximately five hundred ships during the Prathian invasion known as the Day the Seas Burned. Her flames even destroyed vessels enchanted against fire. See [[Council of Seven]].
+
+### The Storm King
+
+A powerful storm giant and major regional entity. The Storm King is not one of the Pirate Lords of the Isles of Berres, but Maarin considers him strong enough to threaten anyone attempting to take and hold Declan's former territory.
 
 ### Maarin
 
@@ -82,6 +130,10 @@ The former owner of the inherited demiplane. Bix may be his reincarnation, but t
 
 ## Organizations and vessels
 
+### Sounon
+
+The tropical island in the Sunlit Chain where the campaign began in 150 P.A. The heroes did not initially know which island they were on. Sounon is the intended shared home of Demidius's and Maarin's crews. Its map identifies the Temple of Springs, Hidden Cove, Village Ruins, an offshore shipwreck, a mountain range, pools, and connecting waterways or paths. See [[Sounon]].
+
 ### The Dawnrunner
 
 Demidius's galleon, mobile headquarters, command platform, and center of an expanding organization of officers, crew, marines, cohorts, and followers. The Dawnrunner is both a vehicle and an institution. Its workbook records a developed officer corps and specialist crew spanning navigation, healing, logistics, artillery, engineering, security, music, food, and counter-piracy. See [[Dawnrunner]].
@@ -100,17 +152,41 @@ A divine grouping or order mentioned in Queen Beaumont's final offer to Ares. Th
 
 ## Places and planes
 
+### Zatera
+
+The world of the campaign. The 150 P.A. world map identifies major lands including Lodingen, Drozag, Yusia, Teecen, Yalta, Polemosland, Hoterra, Prathia, Nysia, Trazac, Salleria, Fritia, and the Isles of Berres. See [[Zatera]].
+
 ### Tradegulf
 
-A port outside which Queen Beaumont fought and killed Ares at the opening of the Culling. No further geography is established.
+A city in [[Old Nysia]] and the site of at least two major conflicts: Queen Beaumont killed Ares outside its port at the opening of the Culling, and the heroes later fought the battle in which Declan and Aristea died. The historical map places it east of Greyridge, north of Weirworth Falls, and west of the Acis River corridor leading toward Glistria. Its present government, condition after the battle, and strategic relationship to the Sunlit Chain remain unrecorded.
+
+### The Sunlit Chain
+
+An island domain within the Isles of Berres formerly ruled by Declan. It contains Sounon, Caldoran, Ironclaw Isle, Volcara Isle, Rylkora, and numerous smaller islands and settlements. Declan's Wayfinder is connected to its lordship or succession. His death left it leaderless, creating both a succession crisis and a possible launching point for an invasion of Nysia. See [[Sunlit Chain]].
+
+### The Isles of Berres
+
+An expanding island kingdom ruled by the [[Council of Seven]] and protected by its patron deity, Poseidon. The god cursed the Shipbreaker Sea so ordinary compasses fail and nightly clouds conceal the stars and moon. Fourteen Wayfinders overcome the curse; at the campaign's start, the seven Pirate Kings and Queens and their seven seconds each held one. There were seven council members before Declan's death and six afterward. Maarin considers the party's origin in the islands, her killing of Declan, and possession of his Wayfinder the basis of its claim to the Sunlit Chain. See [[Campaign Setting]].
+
+### Shipbreaker Sea
+
+The cursed sea surrounding or encompassing the Isles of Berres. Ordinary navigational tools fail, and clouds hide the stars and moon every night. Sailors without a Wayfinder must rely on landmark maps, visible island hopping, supernatural navigators, or vulnerable outpost lanes. See [[Campaign Setting]].
 
 ### Nysia
 
-The realm ruled by Queen Lidda Beaumont. Its geography and government beyond the queen remain undocumented.
+A rising semi-constitutional monarchy ruled by Queen Lidda Beaumont. The supplied [[Old Nysia]] map records Tradegulf, Glistria, Arverdon Palace, several other settlements, two prominent towers, mountains, lakes, rivers, and the northeastern Dancing Sea. Its present borders, constitution, representative institutions, and division of authority beyond the queen remain undocumented.
+
+### Old Nysia
+
+The historical Nysian region shown on the supplied map. Major labeled sites include Tradegulf, Glistria, Arverdon Palace, Greyridge, Griton, Weirworth, Basilia, Greenport, Kettleton, Hapborough, Certair, Fetil, and Heabury. Its relationship to Nysia's current territory in 150 P.A. remains unrecorded. See [[Old Nysia]].
 
 ### Tartarus
 
 The plane or divine prison holding Aristea's soul. Reaching it does not by itself solve her imprisonment.
+
+### The Outer Realms
+
+The place beyond Zatera from which [[Fel]], a primordial dragon, originated. Its cosmology, inhabitants, access routes, and relationship to the known planes remain unrecorded.
 
 ### The Labyrinth
 
@@ -123,11 +199,17 @@ A private sanctuary formerly owned by Demidius's brother. It has adjustable time
 ## Gaps worth recording in play
 
 - Physical descriptions of Demidius and the principal cast.
-- The Dawnrunner's appearance, flag, deck plan, and home port.
+- The Dawnrunner's appearance, flag, deck plan, and exact anchorage or dock on Sounon.
 - Perlot's relationship to Beaumont and the red-tasseled sword.
 - The membership and aims of the New Gods.
 - A map-level description of Nysia and Tradegulf.
 - The deceased brother's name and the history of the demiplane.
 - The exact nature of Aristea's prison in Tartarus.
+- The structure of the Sunlit Chain and the authority conveyed by Declan's Wayfinder.
+- The domains, fleets, alliances, and current objectives of the six surviving Pirate Kings and Queens.
+- The identity and capabilities of the Scepter proposed for the Nyssian invasion.
+- The name and location of the Berresian capital and the known outpost lanes through the Shipbreaker Sea.
+- The present borders, capital, and surviving settlements of Nysia compared with the Old Nysia map.
+- Whether the Post-Arrival calendar begins with Fel's coming or Cronus's release.
 
 See [[Gods and Divine Factions]] for the full pantheon and faction rosters.

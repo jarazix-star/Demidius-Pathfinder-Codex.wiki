@@ -2,6 +2,8 @@
 
 - [[Home]]
 - [[Campaign Guide]]
+- [[Campaign Setting]]
+- [[Zatera]]
 - [[Campaign Timeline]]
 - [[Party Roster]]
 - [[Dawnrunner]]
@@ -30,10 +32,16 @@
 - [[People and Places]]
 - [[Notable Figures]]
 - [[Queen Lidda Beaumont]]
+- [[Dame Mathilda]]
+- [[Council of Seven]]
+- [[Sounon]]
+- [[Sunlit Chain]]
+- [[Old Nysia]]
 - [[Strategic Assets]]
 - [[Gods and Divine Factions]]
 - [[Greek Mythology]]
 - [[Alexander]]
+- [[Fel]]
 
 ## Demidius
 

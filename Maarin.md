@@ -97,6 +97,12 @@ The earlier optimization record identifies Maarin as a major raw-damage speciali
 
 Her exact class, combat routine, damage method, and action economy remain unknown. Until those mechanics are recorded, the wiki should preserve both confirmed roles without assuming how they combine in play.
 
+## Proposal after the Battle for Tradegulf
+
+After killing Declan during the battle in which Aristea died, Maarin assessed the resulting leadership crisis in the Sunlit Chain. Declan had been one of the [[Council of Seven|seven Pirate Kings and Queens]] of the Isles of Berres. Six remain after his death: Smokey Roberts, Bloody Anne, Bluebeard the Valiant, Rosalind Galeheart, Wavelord Santiago, and Morrigan “the Burner” Crossfire. Although Maarin believes the party has the best claim through the killing blow, possession of Declan's Wayfinder, and its origin in the Isles of Berres, she does not believe the heroes can hold the territory against the surviving council members. The Storm King, a separate and powerful storm giant, is an additional regional threat.
+
+Maarin proposed abdicating the claim in favor of [[Dame Mathilda]], a level-50 paladin of Apollo who refused godhood, possesses the Sword of Helios, and has a unique blood-and-ability connection to the Sunlit Chain. Her plan would make Aelwyn Mathilda's second and use the Chain as a base for a Nyssian invasion supported by the Scepter and [[Key of Daedalus]]. The proposal remains pending party approval and Mathilda's consent.
+
 ## Open character details
 
 - Class, archetype, and mythic progression.

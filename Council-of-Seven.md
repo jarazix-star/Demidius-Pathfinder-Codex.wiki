@@ -1,0 +1,127 @@
+# Council of Seven
+
+The **Council of Seven**, also called the **Seven Pirate Kings of the Isles of Berres**, is the ruling council of the [[People and Places|Isles of Berres]]. Its members are also described more generally as the Pirate Lords. The council included Pirate Kings and Pirate Queens; the title did not depend on gender.
+
+Declan's death at the [[Campaign Timeline|Battle for Tradegulf]] left his seat and his island domain, the [[Sunlit Chain]], vacant. Six Pirate Kings and Queens remain.
+
+## Wayfinders and control of the sea
+
+Poseidon cursed the Shipbreaker Sea so that ordinary navigational instruments fail and clouds conceal the stars and moon each night. He also created fourteen magical compasses called **Wayfinders** that function despite the curse. At the beginning of the campaign, each council member held one Wayfinder and each member's second-in-command held another.
+
+This arrangement gives the Council practical control over reliable travel through the Isles. It also makes the instruments symbols of succession. Bloody Anne's history records that hiding her late husband's compass preserved his claim, and the heroes now use their possession of Declan's Wayfinder as part of their claim to his vacant lordship.
+
+Declan's death did not destroy a Wayfinder: the heroes possess his. The identity of his second and the current location of that second Wayfinder remain unrecorded. See [[Campaign Setting]].
+
+## Current roster
+
+| Seat | Pirate King or Queen | Current status | Defining reputation |
+|---:|---|---|---|
+| 1 | Sea Serpent Declan | Deceased; seat vacant | Commanded ocean creatures and could call a kraken |
+| 2 | Smokey Roberts (Jack Roberts) | Active | Veteran gunfighter, strategist, and extraordinarily successful pirate |
+| 3 | Bloody Anne (Anne Read) | Active | Ruthless Pirate Queen remembered for the Bloody Dawn |
+| 4 | Bluebeard the Valiant | Active | Fleet fighter and prolific thief of warships |
+| 5 | Rosalind Galeheart, the Rose of the Sea | Active | Wind-commanding captain and assassin of Blacksails Ardmore |
+| 6 | Wavelord Santiago | Active | Claimed descent from Ardmore and killed Steelhook McCoy for his seat |
+| 7 | Morrigan “the Burner” Crossfire | Active | Incendiary tactician responsible for the Day the Seas Burned |
+
+## Sea Serpent Declan
+
+Declan, called the **Sea Serpent**, was a cunning Pirate King reputed to possess a legendary bond with ocean creatures. A kraken unquestionably answered his call, although the claim that it measured more than 1,000 feet remains rumor.
+
+Declan won his seat from the previous Pirate King, **Calico Bill**. He challenged Bill's fleet of seventy-five ships with only his own ship and no crew. When the fleets met, the kraken lifted Calico Bill's flagship and several other vessels from the water and crushed them. Declan offered the survivors a choice between fighting the kraken and swearing fealty; they accepted him as their new Pirate King.
+
+Maarin killed Declan during the Battle for Tradegulf. The heroes now hold his Wayfinder and claim the right to succeed him as lord of the [[Sunlit Chain]], although [[Maarin]] proposes transferring that claim to [[Dame Mathilda]].
+
+## Smokey Roberts
+
+**Jack Roberts**, better known as **Smokey Roberts**, has also been called the Smoking Man, Demon of the Sea, Demon King, Wolf of Cobeia, the Man Who Can't Fail, and the Gray Death. He has been a Pirate King for more than fifty years and a pirate captain for more than seventy.
+
+Accounts disagree over whether Roberts is a ruthless marauder or a shrewd businessman who treats piracy as one component of a vast commercial empire. His record nevertheless makes him one of the most consistently successful Pirate Kings. He is the only known survivor of the **Culling of Eighteen** who held a council seat both before the rise of Blacksails Ardmore and after Ardmore's fall.
+
+Roberts survived Ardmore's reign by paying the demanded tribute of twenty-five percent of his loot. He defended that decision as a free man's choice to pay on one day so he could survive to collect payments on another.
+
+In battle, Roberts is surrounded by concealing smoke. Witnesses describe a shadowed figure with glowing orange eyes, followed by the crack of a pistol and ominous laughter. He is a **Gun Chemist/Gunslinger** who fights with two pistols.
+
+Roberts is said never to have lost a battle he personally chose. Other Pirate Kings seek and sometimes pay for his strategic advice. Rumors claim that his plans are inspired by Athena or that he is her demigod, but no divine relationship is confirmed.
+
+## Bloody Anne
+
+**Anne Read**, called **Bloody Anne**, became a Pirate Queen after the Lodingen Empire killed her former husband. She escaped custody and execution by faking a pregnancy. Her father paid for her release and provided a ship to return her to his estate, but Anne and her new first mate, **Salty Bonny**, seized the vessel and sailed for the Isles of Berres. Anne had secretly recovered her late husband's compass, preserving her claim to his seat.
+
+Her most notorious deed was the **Bloody Dawn**. Anne's small fleet destroyed the escorts of the *King's Lance*, flagship of the King of Aevum, and demanded its unconditional surrender. The defenders instead proposed an honor duel. Anne personally fought and killed their champion, who proved to be the King of Aevum.
+
+When the crew surrendered after the duel, Anne ruled that the duel itself had violated her demand for an unconditional surrender. She ordered everyone aboard killed, including the queen, crowned prince, princess, and newborn prince. She spared only a young scullery maid, placed her in a dinghy, and sent her ashore to teach others what Anne meant by “unconditional.”
+
+## Bluebeard the Valiant
+
+**Bluebeard the Valiant** is recognized by his legendary blue beard and fearless confrontations with national navies. At the **Battle of Jestin**, he warned the Lodingen Empire that he intended to sack the city. His actual objective was to make the empire concentrate its fleet where he could steal it. Although his pirates never landed, they captured and escaped with one hundred Lodingen warships.
+
+Bluebeard is believed to have stolen more than four hundred operational ships during his career and once possessed the council's largest fleet. He later lost one hundred vessels on the **Day the Seas Burned**.
+
+## Rosalind Galeheart
+
+**Rosalind Galeheart**, the **Rose of the Sea**, is a charismatic captain who commands the wind and inspires extraordinary daring in her crews. Stories equate her beauty with Aphrodite, sometimes claiming that she is the goddess reborn, but Rosalind dismisses that comparison. Her true past remains obscure.
+
+Rosalind became a captain by convincing the entire crew—and the existing captain—that she should command. The former captain willingly became her first mate.
+
+She is also associated with **the Whistle**. Sailors who believe themselves alone at sea reportedly hear a faint whistle immediately before an unseen arrow kills them. This reputation culminated in her assassination of the so-called One True Pirate King.
+
+About twenty-five years before the supplied account, **Blacksails Ardmore**, a demigod of Poseidon, ruled the Isles and demanded twenty-five percent of every pirate's loot. Resistance led to the Culling of Eighteen, in which the Isles went through eighteen Pirate Kings in a single year. After gaining her own seat, Rosalind arranged to deliver tribute to Ardmore, killed him when he heard her whistle, took his treasure, and declared that there was no longer one true Pirate King. Poseidon did not visibly retaliate, and the winds continue to answer her.
+
+## Wavelord Santiago
+
+**Wavelord Santiago** is a comparatively young Pirate King who gained his seat around **149 P.A.** He appeared without an established reputation and claimed the right to rule as heir to Blacksails Ardmore, whom he called the One True Pirate King. He accused Rosalind Galeheart—his “Harlot of the Seas”—of stealing Ardmore's throne.
+
+The council agreed to let Santiago fight for a seat. Smokey Roberts forced the trial to become a single contest: if Santiago won, he would take his opponent's seat; if he lost, everything he owned would pass to the council. Roberts claimed Santiago's blood as his desired stake, while Rosalind claimed his final breath.
+
+Lots selected **Captain Steelhook McCoy**. Santiago initially retreated from Steelhook's attacks, then tore all liquid and moisture from McCoy's body, killing him and taking his seat. Rosalind reportedly told Roberts that this proved Santiago truly was Ardmore's son.
+
+When Santiago demanded that the council bow, Rosalind fired a dark arrow that destroyed his left hand and warned that she would never submit to him. Santiago replaced the hand with an adamantine hook. He now says that he no longer seeks to be heir of the One True Pirate King; he hopes to become king consort of the One True Pirate Queen.
+
+## Morrigan “the Burner” Crossfire
+
+**Morrigan Crossfire**, called **the Burner**, is an unrelenting Pirate Queen famous for incendiary warfare. Her defining victory was the **Day the Seas Burned**, approximately eighteen years before the supplied account.
+
+The Prathian Empire invaded the Isles of Berres through Morrigan's territory. She volunteered to command her own fleet and ships contributed by the other Pirate Kings, then spent months constructing layered defenses. Every one of the fifteen islands on which the empire attempted to land or resupply burned.
+
+The campaign ended with both fleets aflame: approximately three hundred Prathian vessels and two hundred pirate ships were destroyed. Only Morrigan's own vessel and a small number of elite ships survived. Even vessels enchanted against fire burned. Many pirates wanted Morrigan stripped of her title for destroying their fleet and island resources, but no one dared challenge someone capable of burning fire-immune ships.
+
+## Former rulers and displaced seats
+
+### Blacksails Ardmore
+
+A demigod of Poseidon who styled himself the **One True Pirate King**. Ardmore ruled the council, imposed a twenty-five-percent tribute, and killed or displaced so many challengers that eighteen Pirate Kings passed through the council in one year. Rosalind Galeheart assassinated him roughly twenty-five years before the supplied account.
+
+### Calico Bill
+
+The Pirate King who preceded Sea Serpent Declan. His fleet reportedly numbered seventy-five ships. Declan's kraken crushed his flagship and forced the surviving captains to swear fealty.
+
+### Captain Steelhook McCoy
+
+The council member whom Wavelord Santiago challenged for a seat. Santiago killed him by drawing all moisture from his body.
+
+## Political situation after Tradegulf
+
+Declan's seat is vacant, but his Wayfinder is in the heroes' possession. Maarin believes her killing blow, the Wayfinder, and the party's origin in the Isles give them the strongest succession claim. She also believes the party cannot survive a direct contest with the six remaining Pirate Kings and Queens.
+
+Her proposed solution is to abdicate in favor of Dame Mathilda, whose Apollo-linked power and Sword of Helios could deter the surviving council members. Wavelord Santiago and Smokey Roberts are the two Pirate Kings Maarin specifically identified as immediate dangers. The Storm King is an additional regional threat but is not a council member.
+
+## Open details
+
+- The formal laws governing compasses, challenges, inheritance, and vacant seats.
+- The identities of the seven seconds-in-command and the custody of their Wayfinders.
+- The individual territories, fleets, alliances, and present objectives of the six surviving rulers.
+- Whether Bloody Anne's late husband held the same council seat she now occupies.
+- The identity and fate of Calico Bill beyond Declan's challenge.
+- Santiago's exact relationship to Blacksails Ardmore and his current relationship with Rosalind.
+- Whether the relative dates in the supplied histories are measured from the present campaign year.
+
+## Related pages
+
+- [[Dame Mathilda]]
+- [[Maarin]]
+- [[Campaign Timeline]]
+- [[People and Places]]
+- [[Strategic Assets]]
+- [[Campaign Setting]]
+- [[Sunlit Chain]]

@@ -4,6 +4,18 @@ This chronology separates dated events from verified milestones whose exact camp
 
 ## Dated events
 
+### 0 P.A. — The disputed Arrival
+
+P.A. means **Post-Arrival**, but the identity of the event defining year 0 is uncertain. It may be the arrival of [[Fel]], a primordial dragon from the Outer Realms, or the freeing of [[Kronos|Cronus]] from the Underworld. The current record does not establish which interpretation is correct.
+
+Cronus's escape triggered the divine schism, dividing the old pantheon into the New Gods, Lords of Order, Neutral Immortal Alliance, Titans of the Golden Court, Dogs of War, and a group of primordial or undecided powers. That makes the release one candidate for the Arrival, but does not prove the P.A. calendar is reckoned from the schism. See [[Gods and Divine Factions]] and [[Zatera]].
+
+### 150 P.A. — The campaign begins on Sounon
+
+Approximately one hundred years after the previous campaign ended, the current campaign began on an unidentified island in the Isles of Berres. The island is now known as [[Sounon]] and will become the shared home of Demidius's and Maarin's crews.
+
+By this year, new pantheons had risen, the Lodingen Republic had become the Lodingen Empire, the Fye Empire had fallen, Nysia had risen as a semi-constitutional monarchy, and the Isles of Berres had expanded. See [[Campaign Setting]].
+
 ### CY-2026-06-28 — The Culling: Beaumont Slays Ares
 
 Outside the port of Tradegulf, Ares challenged [[Queen Lidda Beaumont]] of Nysia. Beaumont offered him a final opportunity to withdraw and seek reconciliation with the New Gods. Ares refused and attacked.
@@ -21,11 +33,17 @@ The heavens proclaimed Lidda Beaumont **Queen of Nysia, Slayer of War, and Minor
 
 ## Verified milestones — date not yet recorded
 
-### Kronos escapes the Underworld and the pantheon fractures
+### The Battle for Tradegulf: Declan falls and Aristea dies
 
-Kronos escaped the Underworld, triggering a vast schism among the gods and immortals. The old pantheon divided into the New Gods, Lords of Order, Neutral Immortal Alliance, Titans of the Golden Court, Dogs of War, and a group of primordial or undecided powers.
+The heroes fought for Tradegulf, a city mapped in [[Old Nysia]]. During the battle, [[Maarin]] killed Declan and the party defeated his forces. [[Aristea]] also died in this battle; her soul was subsequently trapped in Tartarus.
 
-The Dawnrunner group aligned itself with the New Gods and has since fought both the Lords of Order and the Dogs of War. See [[Gods and Divine Factions]].
+Declan was one of the [[Council of Seven|seven Pirate Kings and Queens]] of the Isles of Berres. His death reduced their number to six and left the Sunlit Chain without a lord. The heroes took possession of his Wayfinder and, because Maarin killed him and the party comes from the Isles of Berres, gained what Maarin regards as the strongest claim to succeed him.
+
+### Maarin proposes Dame Mathilda for the Sunlit Chain
+
+Maarin advised the party not to claim the Sunlit Chain directly because the surviving Pirate Lords—among them Wavelord Santiago and Smokey Roberts—are currently too powerful for the heroes to resist. The Storm King, a separate storm-giant power, presents an additional threat. She proposed abdicating the claim, giving Declan's Wayfinder to [[Dame Mathilda]], and persuading the level-50 paladin of Apollo to become the Chain's new lord. Aelwyn would serve as Mathilda's second and provide local credibility as a regional folk hero.
+
+The proposed succession would create a stronger base for a future Nyssian invasion using the Scepter and the [[Key of Daedalus]]. The party's approval, Mathilda's acceptance, the Wayfinder transfer, and the invasion remain pending.
 
 ### Demidius inherits his brother's demiplane
 
@@ -51,9 +69,9 @@ Its first use permanently imposed the Paranoia Fatal Flaw. The key supports univ
 
 Both slept in the demiplane. Each received full healing, a permanent increase of 50 maximum hit points, and the Loyalty Fatal Flaw directed toward Demidius.
 
-### Aristea dies and her soul is trapped in Tartarus
+### Aristea's soul is trapped in Tartarus after Tradegulf
 
-Resurrection alone cannot return her because her soul is imprisoned. Recovery requires locating, reaching, and releasing it before restoration magic can succeed.
+Aristea died during the Battle for Tradegulf. Resurrection alone cannot return her because her soul is imprisoned. Recovery requires locating, reaching, and releasing it before restoration magic can succeed.
 
 ### Demidius receives the Glasses of Beaumont
 
@@ -72,4 +90,7 @@ Demidius possesses a standard Pathfinder Deck of Many Things. It remains untouch
 - When did Hermes grant each divine gift?
 - When and why did Beaumont present the glasses?
 - When was the Dawnrunner acquired or commissioned?
+- What occurred during the campaign's opening on Sounon, and when did the two crews decide to make it their home?
 - When and where did Poseidon's storm kill Maarin's family?
+- What date did the Battle for Tradegulf occur, and what forces fought there?
+- Will the party approve Maarin's succession proposal, and can Dame Mathilda be persuaded?
