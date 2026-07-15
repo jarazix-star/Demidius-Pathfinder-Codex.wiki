@@ -3,9 +3,19 @@
 - [[Home]]
 - [[Campaign Guide]]
 - [[Campaign Timeline]]
+- [[Party Roster]]
+- [[Amparo Decoris Ignatius]]
+- [[Peppermint Mocha]]
+- [[Zujuck]]
+- [[Lilly]]
+- [[Binky]]
+- [[Aristea]]
+- [[Maarin]]
+- [[Half-Dragon Cohort]]
 - [[People and Places]]
 - [[Notable Figures]]
 - [[Strategic Assets]]
+- [[Gods and Divine Factions]]
 
 ## Demidius
 
@@ -17,6 +27,8 @@
 - [[Seven-Pipped Gem]]
 - [[Inherited Demiplane]]
 - [[Fatal Flaws]]
+- [[Fatal Flaw Catalog]]
+- [[Godling Bloodlines]]
 
 ## Engines
 
@@ -27,6 +39,7 @@
 - [[Divine Progression Engine]]
 - [[Action Economy Engine]]
 - [[Charisma Engine]]
+- [[Charisma Dependency Map]]
 - [[Risk Management Engine]]
 
 ## Reference

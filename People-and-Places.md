@@ -8,13 +8,29 @@ This page collects names in the verified campaign record. When the record does n
 
 Oracle, mythic controller, captain of the Dawnrunner, party face, Suzerain, and demigod. Demidius is associated with Aphrodite and serves Hermes. See [[Demidius Thorne]].
 
+### Amparo Decoris Ignatius
+
+A player-character life oracle and first mate of the *Peppermint Mocha*. Amparo is blessed of Hestia and was born into Hestia's bloodline as a one-quarter godling. Eating an Apple of Discord elevated them to demigodhood while giving Eris some claim over them. Amparo is related to the minor goddess Ena through marriage. See [[Amparo Decoris Ignatius]].
+
 ### Queen Lidda Beaumont of Nysia
 
 Queen of Nysia, Slayer of War, and Minor Goddess of Dueling. She killed Ares at the opening of the Culling and later gave Demidius the Glasses of Beaumont. Her offer of reconciliation before accepting Ares's challenge is one of the few directly recorded clues to her conduct.
 
 ### Hermes
 
-Demidius's patron deity and the source of his custom obedience and divine-power progression, Seven-Pipped Gem, and Hermes's Boots of Speed.
+A chaotic-good major member of the New Gods with the domains of Trickery, Travel, Community, Liberation, and Luck. Hermes is Demidius's patron and the source of his custom divine progression, Seven-Pipped Gem, and Hermes's Boots of Speed. Lilly is his demigod; Lilly and Zujuck both worship him.
+
+### Hestia
+
+A neutral-good major member of the New Gods with the domains of Magic, Community, Fire, Healing, Protection, and Good. Hestia is the divine source of Amparo's bloodline and blessing.
+
+### Eris
+
+A chaotic-evil member of the Dogs of War with the domains of Discord, Destruction, and Rivalry. Eris gained some claim over Amparo after they ate an Apple of Discord. The nature and consequences of the claim are not yet recorded.
+
+### Ena
+
+A chaotic-good minor goddess of Healing, Phoenix, Industry, Home, Cooperation, and Liberation. Ena is related to Amparo through marriage and has blessed Binky. The exact family connection remains to be documented.
 
 ### Aphrodite
 
@@ -26,11 +42,31 @@ The God of War killed by Queen Beaumont outside Tradegulf. He refused an opportu
 
 ### Aristea
 
-An ally of Demidius and one of two confirmed recipients of the inherited demiplane's sleep blessing. She has died, and her soul is trapped in Tartarus. Her soul must be released before resurrection can succeed.
+An ally of Demidius and one of two confirmed recipients of the inherited demiplane's sleep blessing. She has died, and her soul is trapped in Tartarus. Her soul must be released before resurrection can succeed. See [[Aristea]].
+
+### Maarin
+
+A player character, captain of the *Peppermint Mocha*, and champion adopted by Persephone. Maarin began as a one-quarter godling of another bloodline, gained demigod strength through boons, and possesses the group's strongest god-based powers. She exercises extreme control over weather, and animals and vermin are drawn to her. See [[Maarin]].
+
+### The half-dragon cohort
+
+An unnamed cohort identified as another of the group's raw-damage specialists. Name, heritage, build, and controlling character remain to be confirmed. See [[Half-Dragon Cohort]].
+
+### Zujuck
+
+A half-air-elemental demigod, worshiper of Hermes, and lookout aboard the Dawnrunner. Zujuck is Lilly's brother, has a good heart and terrible impulse control, and causes all alcohol in his proximity to become water. He believes Lilly causes the transformation. See [[Zujuck]].
+
+### Lilly
+
+The Dawnrunner's bosun, a demigod and worshiper of Hermes, and Zujuck's sister. Lilly tries to keep her impulsive brother in line as best she can. See [[Lilly]].
+
+### Binky
+
+A female goblin alchemist with the gun chemist archetype who serves as a gunner aboard the Dawnrunner. Binky specializes in cannons, continually improves a special cannon of her own, and is paid in cannon parts. She is blessed by Ena. See [[Binky]].
 
 ### Perlot
 
-A person addressed by Queen Beaumont during her duel with Ares. Beaumont called the red-tasseled longsword “our blade” while speaking to Perlot. The current record supplies no further verified identity or relationship.
+A lawful-good minor god of Law, War, and Community whose favored weapon is the longsword. Queen Beaumont addressed Perlot during her duel with Ares and called the red-tasseled longsword “our blade.” The exact relationship among Perlot, Beaumont, and the sword remains unrecorded.
 
 ### Demidius's deceased brother
 
@@ -41,6 +77,10 @@ The former owner of the inherited demiplane. His name, history, and the circumst
 ### The Dawnrunner
 
 Demidius's ship, mobile headquarters, command platform, and center of an expanding organization of officers, crew, marines, cohorts, and followers. The Dawnrunner is both a vehicle and an institution.
+
+### The Peppermint Mocha
+
+The Dawnrunner's sister ship. Maarin serves as captain and Amparo Decoris Ignatius as first mate. Its design, remaining crew, and operational role are not yet recorded. See [[Peppermint Mocha]].
 
 ### The New Gods
 
@@ -72,8 +112,10 @@ A private sanctuary formerly owned by Demidius's brother. It has adjustable time
 
 - Physical descriptions of Demidius and the principal cast.
 - The Dawnrunner's class, appearance, flag, deck plan, and home port.
-- Perlot's identity and relationship to Beaumont or her sword.
+- Perlot's relationship to Beaumont and the red-tasseled sword.
 - The membership and aims of the New Gods.
 - A map-level description of Nysia and Tradegulf.
 - The deceased brother's name and the history of the demiplane.
 - The exact nature of Aristea's prison in Tartarus.
+
+See [[Gods and Divine Factions]] for the full pantheon and faction rosters.

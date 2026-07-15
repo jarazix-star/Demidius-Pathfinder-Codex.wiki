@@ -9,6 +9,7 @@ These assets change what the party can attempt at campaign scale. Their value in
 | Inherited Demiplane | Infrastructure | Time control, healing, permanent HP, headquarters | Active | Loyalty Fatal Flaw; keyed access |
 | Key of Daedalus | Artifact | Universal unlocking and planar corridors | Active; first-use cost incurred | Paranoia; week-long open corridors |
 | Dawnrunner | Ship and organization | Mobile headquarters and command platform | Active; organization expanding | Officer coverage and campaign-dependent ship rules |
+| *Peppermint Mocha* | Sister ship | Allied command and fleet capacity | Maarin is captain; Amparo is first mate | Capabilities, remaining crew, and assignment not recorded |
 | Deck of Many Things | Major artifact | Extreme-variance strategic reserve | Untouched | Severe unpredictable outcomes |
 | Glasses of Beaumont | Artifact gift | Alignment intelligence and *true seeing* | Active | Limited daily uses |
 | Hermes's Boots of Speed | Divine gift | Free-action spell acceleration and DC spike | Active | Scarce encounter-defining uses |
@@ -30,6 +31,14 @@ The Key bypasses locks, creates three planar corridors per day to previously vis
 The Dawnrunner combines transport, headquarters, symbol of authority, and organizational center. It is the platform through which Epic Leadership becomes a functioning crew, marine force, and officer corps.
 
 Current development priorities are a dedicated navigator, formal ship's officer or marine commander, logistics and production coverage, and a chain of command that functions when Demidius is absent.
+
+Confirmed Dawnrunner personnel include Demidius as captain, [[Lilly]] as bosun, [[Zujuck]] as lookout, and [[Binky]] as gunner and cannon specialist. Lilly and Zujuck both worship Hermes, and Lilly tries to keep her impulsive brother in line. Zujuck's alcohol-to-water proximity effect requires special handling for shipboard alcohol stores and any divine or alchemical alcohol carried aboard, although its exact radius and exceptions are not yet known. Zujuck believes Lilly causes the effect.
+
+Binky's continually upgraded special cannon is an emerging artillery asset. Because she is paid in cannon parts, her compensation doubles as a direct investment in the Dawnrunner's weapons capability. Its present statistics and mounting remain unrecorded.
+
+## Peppermint Mocha
+
+The *Peppermint Mocha* is the Dawnrunner's sister ship, commanded by [[Maarin]] with [[Amparo Decoris Ignatius]] as first mate. Its existence expands the campaign's naval organization beyond a single vessel. Its remaining officers, crew, capabilities, and assignment remain to be documented. See [[Peppermint Mocha]].
 
 ## Information and tempo assets
 

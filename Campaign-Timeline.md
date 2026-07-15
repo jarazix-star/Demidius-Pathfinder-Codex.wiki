@@ -21,6 +21,12 @@ The heavens proclaimed Lidda Beaumont **Queen of Nysia, Slayer of War, and Minor
 
 ## Verified milestones — date not yet recorded
 
+### Kronos escapes the Underworld and the pantheon fractures
+
+Kronos escaped the Underworld, triggering a vast schism among the gods and immortals. The old pantheon divided into the New Gods, Lords of Order, Neutral Immortal Alliance, Titans of the Golden Court, Dogs of War, and a group of primordial or undecided powers.
+
+The Dawnrunner group aligned itself with the New Gods and has since fought both the Lords of Order and the Dogs of War. See [[Gods and Divine Factions]].
+
 ### Demidius inherits his brother's demiplane
 
 After his brother's death, Demidius inherited a private demiplane with adjustable time, a stone-circle gate, a Dionysian nexus, and a sleep blessing. The inheritance provided a strategic base and made its Loyalty effect an ethical and security concern.

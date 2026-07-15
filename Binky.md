@@ -1,0 +1,70 @@
+# Binky
+
+![Binky represented by her painted tabletop miniature](images/binky-miniature.png)
+
+Binky is a female goblin gunner aboard the Dawnrunner. She is an alchemist with the gun chemist archetype, specializes in cannons, and is blessed by the minor goddess Ena.
+
+Binky continually builds and upgrades a special cannon of her own. She is paid in cannon parts.
+
+## Character identity
+
+| Field | Confirmed information |
+|---|---|
+| Name | Binky |
+| Pronouns | She/her |
+| Ancestry | Goblin |
+| Class | Alchemist |
+| Archetype | Gun chemist |
+| Shipboard position | Gunner aboard the Dawnrunner |
+| Specialization | Cannons |
+| Divine relationship | Blessed of Ena |
+| Ongoing project | A continually improved special cannon |
+| Compensation | Paid in cannon parts |
+
+## Appearance
+
+Binky's confirmed miniature depicts a green-skinned goblin with large pointed ears, sharp teeth, bright red hair, and brass goggles worn above her eyes. She wears a battered dark naval coat over layered red-and-black clothing, with belts of colorful alchemical bottles and tools.
+
+The miniature shows her standing triumphantly on a cannon surrounded by cannonballs, powder or supply barrels, crates, rope, and glass bottles. She holds a smoking fuse or cord in one hand and a bottle in the other, visually combining her alchemical training with her artillery role.
+
+## Gunner of the Dawnrunner
+
+Binky is the Dawnrunner's cannon specialist. Her gun-chemist training joins alchemical experimentation to firearm and artillery work, while her shipboard position places her within the vessel's combat crew.
+
+The exact boundaries of her authority—whether she commands a full gun crew, maintains all shipboard artillery, or focuses primarily on her personal cannon—remain to be documented.
+
+## Binky's special cannon
+
+Binky is continually building and upgrading a particular cannon. The cannon is an ongoing personal project rather than a finished static item. Its name, current construction, ammunition, alchemical payloads, magical properties, and game statistics have not yet been recorded.
+
+Because Binky is paid in cannon parts, compensation directly advances both her personal craft and the Dawnrunner's artillery capability. Useful future records include:
+
+- Each major upgrade and the session in which it was installed.
+- Parts received as payment and their source.
+- Current ammunition and alchemical payloads.
+- Misfire, maintenance, and repair requirements.
+- Crew needed to aim, load, and fire it.
+- Whether the cannon is fixed to the Dawnrunner or portable.
+- Its name, appearance, and any personality Binky attributes to it.
+
+## Blessing of Ena
+
+Binky is blessed by Ena, a minor goddess who is also related to [[Amparo Decoris Ignatius]] through marriage. The source, terms, benefits, obligations, and visible signs of Binky's blessing remain to be documented.
+
+## Open character details
+
+- Whether Binky is a player character, cohort, follower, or NPC.
+- Level, discoveries, feats, mythic status, and ability scores.
+- Personality, ideals, bonds, and flaws.
+- How she joined the Dawnrunner.
+- Her relationship with Demidius, Lilly, Zujuck, and the gun crew.
+- How she became blessed by Ena.
+- The cannon's name and current capabilities.
+- Major battles, experiments, accidents, and achievements.
+
+## Related pages
+
+- [[Party Roster]]
+- [[Strategic Assets]]
+- [[Amparo Decoris Ignatius]]
+- [[People and Places]]

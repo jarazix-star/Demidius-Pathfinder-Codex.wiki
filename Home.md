@@ -11,7 +11,10 @@ This wiki is the reader-facing guide to the campaign. It separates established c
 | To understand… | Read… |
 |---|---|
 | Demidius as a character | [[Demidius Thorne]] |
+| The adventuring group | [[Party Roster]] |
 | The campaign's present situation | [[Campaign Guide]] |
+| The gods and post-schism factions | [[Gods and Divine Factions]] |
+| Custom godling progression | [[Godling Bloodlines]] |
 | The strategic philosophy behind the build | [[Pillars of Demidius]] |
 | Divine gifts and dangerous relics | [[Artifacts]] and [[Divine Abilities]] |
 | The cast and known locations | [[People and Places]] |
@@ -36,10 +39,13 @@ The current personal crisis is **Aristea's imprisonment**. Aristea has died and 
 ## Campaign reference
 
 - [[Campaign Timeline]]
+- [[Party Roster]]
 - [[Notable Figures]]
 - [[Strategic Assets]]
 - [[Inherited Demiplane]]
 - [[Fatal Flaws]]
+- [[Gods and Divine Factions]]
+- [[Godling Bloodlines]]
 - [[Mythic Spell Research]]
 
 ## Reading the evidence

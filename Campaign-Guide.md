@@ -5,6 +5,7 @@ The Dawnrunner campaign combines Pathfinder 1e, mythic rules, compatible third-p
 ## Present situation
 
 - **The Culling has begun.** Gods may be challenged, killed, replaced, or reconciled with the New Gods. Queen Beaumont's defeat of Ares proves that the divine order is changing in public and permanent ways.
+- **The old pantheon has fractured.** Kronos's escape from the Underworld triggered a schism. The group fights for the New Gods and has already fought the Lords of Order and the Dogs of War.
 - **Aristea is beyond ordinary resurrection.** Her soul is trapped in Tartarus. The party needs an extraction operation, not merely a resurrection spell.
 - **Demidius's reach is outgrowing one adventuring party.** The Dawnrunner, Epic Leadership, divine alliances, inherited demiplane, and planar corridors all require officers, procedures, and security.
 
@@ -13,6 +14,8 @@ The Dawnrunner campaign combines Pathfinder 1e, mythic rules, compatible third-p
 The first dated event in the record occurred outside Tradegulf on 2026-06-28. Ares challenged Queen Lidda Beaumont of Nysia. Beaumont offered him a final chance to withdraw and reconcile with the New Gods. When he refused and attacked, she drew a red-tasseled longsword, addressed Perlot while calling it “our blade,” and decapitated Ares in one blow.
 
 The heavens proclaimed her **Queen of Nysia, Slayer of War, and Minor Goddess of Dueling (War Subdomain)**. Her later gift of the Glasses of Beaumont places Demidius in a direct relationship with one of the newly ascended powers.
+
+See [[Gods and Divine Factions]] for the post-schism faction map.
 
 ## The Aristea objective
 

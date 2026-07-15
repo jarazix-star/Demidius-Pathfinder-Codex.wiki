@@ -1,27 +1,70 @@
-<!-- GENERATED FILE: edit the canonical repository source, not this wiki page. -->
-
 # Fatal Flaws
 
-## Save DC
+Fatal Flaws are the costs attached to divine bloodline progression, artifacts, blessings, and campaign events. They can be numerical penalties, compulsions, behavioral restrictions, phobias, or permanent supernatural bonds.
 
-Demigod Fatal Flaw DC is 20 + caster level. The Eyebrow Piercing of Confidence adds 5, so at caster level 17 the DC is 42.
+## General bloodline rule
 
-## FF-01 — Daily Gambling
+The `Bloodlines` sheet defines the general save DC as character level plus a modifier determined by divine fraction:
 
-Demidius must gamble each day. Satisfy this under controlled conditions before critical missions.
+| Bloodline fraction | Fatal Flaw DC |
+|---|---|
+| 1/8 godling | Character level + 10 |
+| 1/4 godling | Character level + 15 |
+| Demigod | Character level + 20 |
+| Mortal god | Character level + 25 |
+| Additional unlabeled tier | Character level + 30 |
 
-## FF-02 — Battle Commitment
+The progression grants more flaws and powers at different levels according to divine fraction. See [[Godling Bloodlines]].
 
-After entering a fight, Demidius must save to voluntarily stop. Establish party extraction authority and prearranged disengagement procedures.
+## Demidius's character-specific DC
 
-## FF-03 — Misjudging Intentions
+Demidius's confirmed campaign rule uses `20 + caster level`. The Eyebrow Piercing of Confidence adds 5, producing `25 + caster level`; at caster level 17, the DC is 42.
 
-Demidius takes -20 when judging the intentions of women or effeminate men. Important conclusions require independent verification.
+This character-specific ruling remains authoritative for Demidius.
 
-## FF-04 — Paranoia
+## Demidius's recorded flaws
 
-Source: Key of Daedalus. On a failed save Demidius must act on paranoia, such as spying or taking excessive precautions.
+### FF-01 — Daily Gambling
 
-## FF-05 — Loyalty
+Demidius must gamble each day. Satisfy this under controlled conditions before critical missions. This corresponds closely to **Gambling Addict**, entry 20 in the general catalog.
 
-Source: sleeping in the inherited demiplane. Triggered only in relation to the owner, Demidius. Confirmed for Demidius and Aristea.
+### FF-02 — Battle Commitment
+
+After entering a fight, Demidius must save to voluntarily stop. Establish party extraction authority and prearranged disengagement procedures. This corresponds closely to **Never Back Down**, entry 71.
+
+### FF-03 — Misjudging Intentions
+
+Demidius takes −20 when judging the intentions of women or effeminate men. Important conclusions require independent verification. This is a character-specific flaw not represented verbatim in the numbered catalog.
+
+### FF-04 — Paranoia
+
+Source: Key of Daedalus. On a failed save, Demidius must act on paranoia, such as spying or taking excessive precautions. This is an artifact-granted character-specific flaw.
+
+### FF-05 — Loyalty
+
+Source: sleeping in the inherited demiplane. Triggered only in relation to the owner, Demidius. Confirmed for Demidius and Aristea. This is a supernatural bond outside the numbered catalog.
+
+## Full selection table
+
+The campaign workbook contains 100 numbered options. See the [[Fatal Flaw Catalog]] for their mechanical effects.
+
+## Operational doctrine
+
+- Record each flaw's source, DC, trigger, and exact effect.
+- Agree on ambiguous terms before the flaw becomes relevant in play.
+- Establish party authority for withdrawal, restraint, and emergency intervention.
+- Treat flaws created by artifacts and locations as additions to the bloodline progression, not replacements, unless the GM rules otherwise.
+- Recalculate DC whenever level, caster level, divine fraction, or a DC-modifying artifact changes.
+
+## Source
+
+`Godling Campaign Homebrew Bloodlines_Fatal Flaw Rules.xlsx`, sheets `Fatal Flaws` and `Bloodlines`, reconciled with Demidius's confirmed character-specific campaign rules.
+
+## Related pages
+
+- [[Fatal Flaw Catalog]]
+- [[Godling Bloodlines]]
+- [[Campaign Rules]]
+- [[Risk Management Engine]]
+- [[Inherited Demiplane]]
+- [[Artifacts]]

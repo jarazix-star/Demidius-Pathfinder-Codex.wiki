@@ -1,0 +1,195 @@
+# Gods and Divine Factions
+
+This page records the divine order after Kronos escaped the Underworld and the old pantheon fractured. The Dawnrunner group fights for the **New Gods** and has already fought the **Lords of Order** and the **Dogs of War**.
+
+The source workbook contains two distinct records:
+
+- **Gods:** the pantheon as it existed before the schism.
+- **Updated Gods:** the post-schism factions and revised divine profiles used here.
+
+Blank alignments, domains, weapons, or favored statistics mean the workbook has not yet defined them.
+
+## The schism
+
+Kronos's escape from the Underworld triggered a major division among gods, titans, immortals, and primordial beings. The former pantheon no longer functions as a single order. Its members separated into competing factions, an alliance of neutral immortals, a restored Titan court, and an undecided primordial bloc.
+
+## New Gods
+
+**Campaign relationship:** the Dawnrunner group fights for this faction.
+
+| God | Alignment | Domains |
+|---|---|---|
+| Apollo | LG | Sun, Healing, Strength, Good |
+| Artemis | CG | Liberation, Animal, Purity, Hunting, Moon |
+| Hermes | CG | Trickery, Travel, Community, Liberation, Luck |
+| Vara | NG | Dream, Espionage, Thought, Memory, Industry, Fate, Imagination, Good |
+| Persephone | NG | Plants, Life, Repose, Seasons, Redemption |
+| Hades | LN | Death, Law, Earth, Darkness |
+| Hestia | NG | Magic, Community, Fire, Healing, Protection, Good |
+| Athena | LG | War, Law, Artifice, Knowledge, Protection |
+| Triton | N | Glory, Water, War, Leadership |
+| Leto | N | Family, Healing, Retribution, Curse |
+| Eleos | NG | Good, Healing, Renewal, Purity |
+| Pik | CE | Not yet recorded |
+
+## Lords of Order
+
+**Campaign relationship:** confirmed enemy faction already fought by the group.
+
+| God | Alignment | Domains |
+|---|---|---|
+| Fel | LE | Magic, Death, Knowledge, Scalykind |
+| Zeus | LN | Nobility, Air, Law, Strength |
+| Hera | LN | Water, Nobility, Law, Glory |
+| Alexander | LN | Earth, Protection, War, Tyranny |
+| Demeter | LG | Community, Healing, Animal, Famine, Plant, Seasons |
+| Nike | LN | Glory, War, Luck, Strength |
+| Rhea | LG | Healing, Trickery |
+| Hypnos | N | Air, Darkness, Protection, Dream |
+| The Silent Sister | LE | Protection, Vengeance, Death |
+| Styx | LE | Death, Law, Water |
+| Anteros | LN | Love, Judgment |
+
+## Neutral Immortal Alliance
+
+| God | Alignment | Domains |
+|---|---|---|
+| Poseidon | CN | Weather, Water, Chaos, Erosion, Destruction |
+| Amphitrite | CG | Water, Nobility, Animal |
+| Hephaestus | CG | Artifice, Fire, Rune, Solitude, Good |
+| Aphrodite | CN | Charm, Chaos, Flotsam, Glory |
+
+The workbook does not identify this alliance as hostile or allied to the Dawnrunner group.
+
+## Titans — the Golden Court
+
+| Titan | Alignment | Domains or status |
+|---|---|---|
+| Kronos | LN | Time, Death, Nobility, Espionage, Hubris, Decay, Law, Fate |
+| Atlas | Not recorded | War, Endurance, Strength, Protection, Legend, Rage |
+| Prometheus | NG | Fire, Fate, Knowledge, Magic, Cloud, Solitude |
+| Calypso | Not recorded | Charm, Oceans, Solitude, Curse |
+| Oceanus | Not recorded | Water |
+| Mnemosyne | Not recorded | Not yet recorded |
+| Iapetus | Not recorded | Not yet recorded |
+| Asteria | Not recorded | Not yet recorded |
+| Themis | Not recorded | Not yet recorded |
+| Eos | Not recorded | Not yet recorded |
+
+Kronos's escape caused the schism, but the exact relationship between the Golden Court and each other faction remains to be documented.
+
+## Dogs of War
+
+**Campaign relationship:** confirmed enemy faction already fought by the group.
+
+| God | Alignment | Domains or status |
+|---|---|---|
+| Ares | CE | War, Chaos, Strength, Destruction, Fortifications, Fear; slain by Queen Beaumont |
+| Eris | CE | Discord, Destruction, Rivalry |
+| Enyo | CE | War, Destruction, Revelry |
+| Typhon | CE | Domains not yet recorded |
+| Hecate | NE | Magic, Undead, Darkness, Evil |
+| Aite | CE | Trickery, Ruin, Madness, Charm |
+| Eros | CN | Charm, Madness, Chaos |
+| Phobos | CE | Madness, Riot, Curse; recorded as being in Tartarus |
+| Deimos | Not recorded | Not yet recorded |
+| Polemos | Not recorded | Not yet recorded |
+
+Ares appears on the faction roster because the workbook records the faction's composition. The campaign timeline supersedes his living status: Queen Lidda Beaumont killed him at the opening of the Culling.
+
+## Primordials and undecided powers
+
+| Power | Alignment | Domains or status |
+|---|---|---|
+| Nyx | NE | Darkness, Night, Stars, Thought, Magic |
+| Gaia | N | Earth, Nature, Plants, Animal |
+| Aether | LN | Cloud, Light, Life, Air, Heavens |
+| Hemera | Not recorded | Not yet recorded |
+| Tartarus | Not recorded | Not yet recorded |
+| Ouranos | Not recorded | Not yet recorded |
+| Chronos | Not recorded | Not yet recorded |
+| Ananke | Not recorded | Not yet recorded |
+| Erebus | Not recorded | Not yet recorded |
+| Eros (Primordial) | Not recorded | Not yet recorded |
+| Hydros | Not recorded | Not yet recorded |
+| Phusis | Not recorded | Not yet recorded |
+| Pontus | Not recorded | Not yet recorded |
+| Tethys | Not recorded | Not yet recorded |
+| Thanatos | LE | Death, Repose, Law, Darkness |
+| Morpheus | NG | Air, Protection, Good, Imagination, Night, Dream |
+| The Fates | N | Legend, Fate, Truth, Revelation |
+| Dionysus | CN | Madness, Chaos, Plants, Travel |
+
+## Minor gods
+
+The updated workbook lists these minor gods separately without assigning them to a post-schism faction.
+
+| God | Alignment | Domains |
+|---|---|---|
+| Ena | CG | Healing, Phoenix, Industry, Home, Cooperation, Liberation |
+| Asclepius | LG | Healing, Education |
+| Perlot | LG | Law, War, Community |
+| Muses | N | Artifice, Knowledge, Luck, Charm |
+| Harpocrates | LG | Solitude, Purity, Knowledge |
+| The Furies | LN | Family, Judgment, Ferocity, Blood |
+| Cleomenes | CG | Scalykind, Fire, Survival |
+| Galatea | N | Water, Captivation, Love |
+| Peitho | N | Charm |
+| Aetherion | Not recorded | Not yet recorded |
+
+## Gods tied directly to the party
+
+### Hermes
+
+Hermes is a major New God with the domains of Trickery, Travel, Community, Liberation, and Luck. His favored weapon is the rapier and his favored statistics are Dexterity and Charisma.
+
+- Demidius serves Hermes and receives divine gifts through a custom progression.
+- Lilly is a demigod of Hermes and worships him.
+- Zujuck worships Hermes.
+
+### Hestia
+
+Hestia is a major New God with the domains of Magic, Community, Fire, Healing, Protection, and Good. Her favored weapon is the axe and her favored statistics are Wisdom and Charisma.
+
+- Amparo is born of Hestia's bloodline.
+- Amparo is separately blessed by Hestia.
+
+### Ena
+
+Ena is a chaotic-good minor goddess of Healing, Phoenix, Industry, Home, Cooperation, and Liberation. Her favored weapon is the crossbow and her favored statistics are Intelligence and Dexterity.
+
+- Amparo is related to Ena through marriage.
+- Binky is blessed by Ena.
+
+### Eris
+
+Eris is a chaotic-evil member of the Dogs of War with the domains of Discord, Destruction, and Rivalry. Her favored weapon is the light pick and her favored statistics are Strength and Intelligence.
+
+- Eris gained some claim over Amparo after Amparo ate an Apple of Discord.
+
+### Aphrodite
+
+Aphrodite belongs to the Neutral Immortal Alliance and holds the domains of Charm, Chaos, Flotsam, and Glory. Her favored weapon is the dagger and Charisma is her defining favored statistic.
+
+- The campaign encyclopedia identifies Demidius as her demigod.
+
+### Persephone
+
+Persephone is a neutral-good major member of the New Gods with the domains of Plants, Life, Repose, Seasons, and Redemption. Her favored weapon is the scimitar and her favored statistics are Wisdom and Dexterity.
+
+- Maarin is Persephone's adopted champion.
+- Maarin began with another bloodline as a one-quarter godling and gained demigod strength through boons before or alongside that adoption.
+
+## Source and change control
+
+Source workbook: `Godling Campaign Homebrew Bloodlines_Fatal Flaw Rules.xlsx`, sheets `Gods` and `Updated Gods`.
+
+The original `Gods` sheet is historical. Current faction membership should be updated from `Updated Gods` and then reconciled with later campaign events such as Ares's death.
+
+## Related pages
+
+- [[Campaign Guide]]
+- [[Campaign Timeline]]
+- [[Notable Figures]]
+- [[Godling Bloodlines]]
+- [[Divine Progression Engine]]

@@ -200,7 +200,7 @@ This appendix is the canonical source for campaign-specific rulings used through
 | CR-12 | Leadership Engine |
 | CR-13 | Post-20 and mythic planning |
 | CR-14 | Recommendation and retraining priorities |
-| CR-15 | Charisma Dependency Map, Will saves, Fatal Flaw Defense |
+| CR-15 | [[Charisma Dependency Map]], Will saves, Fatal Flaw Defense |
 | CR-16–CR-17 | Fatal Flaw Defense, risk management, party procedures |
 | CR-18 | Artifact Compendium, planar operations, Fatal Flaw Defense |
 | CR-19–CR-21 | Infrastructure Engine, inherited demiplane, Loyalty registry |
