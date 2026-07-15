@@ -1,10 +1,12 @@
-<!-- GENERATED FILE: edit the canonical repository source, not this wiki page. -->
-
 # Inherited Demiplane
+
+![The inherited demiplane, stone gate, and Dionysian nexus](images/inherited-demiplane.png)
+
+Formerly owned by Demidius's deceased brother, the inherited demiplane is a strategic sanctuary with powerful restorative magic and a permanent ethical cost.
 
 ## Time control
 
-Time may run three times faster or three times slower than outside time.
+Time may run three times faster or three times slower than outside time. This makes the plane useful for recovery, preparation, and schedule control.
 
 ## Dionysian nexus
 
@@ -12,17 +14,19 @@ The demiplane appears partly built around a bottle of Dionysus's full-strength w
 
 ## Gate
 
-- Stone circle.
-- Radius: 10 feet.
-- Requires the key to open.
+- Ancient stone circle.
+- Ten-foot radius.
+- Requires its key to open.
 
 ## Sleep blessing
 
 A creature sleeping in the demiplane:
 
-- becomes fully healed;
-- permanently gains +50 maximum hit points the first time only;
+- becomes fully healed after every sleep;
+- permanently gains +50 maximum hit points after the first sleep only;
 - permanently gains the Loyalty Fatal Flaw, triggered only in relation to the owner.
+
+Because the benefit and Loyalty effect are inseparable, allowing someone to sleep here requires informed consent and a record of recipients.
 
 ## Confirmed recipients
 
@@ -30,3 +34,20 @@ A creature sleeping in the demiplane:
 |---|---|---:|---|
 | Demidius | Yes | Yes | Demidius |
 | Aristea | Yes | Yes | Demidius |
+
+## Operational concerns
+
+- Control the physical key and establish an access list.
+- Explain the Loyalty cost before any first sleep.
+- Record every recipient and date where known.
+- Decide whether accelerated or slowed time is active before each visit.
+- Do not treat the sanctuary as ordinary lodging.
+
+*The illustration is interpretive and does not establish the plane's exact architecture.*
+
+## Related pages
+
+- [[Campaign Guide]]
+- [[Strategic Assets]]
+- [[Fatal Flaws]]
+- [[Campaign Rules]]

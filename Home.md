@@ -1,18 +1,54 @@
 # Dawnrunner Campaign Encyclopedia
 
-Welcome to the canonical reference for the Dawnrunner campaign.
+![The Key of Daedalus, Seven-Pipped Gem, and Glasses of Beaumont aboard the Dawnrunner](images/demidius-codex-banner.png)
 
-## The Five Pillars
-- Probability
-- Magical Supremacy
-- Influence
-- Infrastructure
-- Divinity
+> A campaign encyclopedia and operating manual for Demidius Thorne, the Dawnrunner, mythic play, and the road beyond level 20.
 
-## Quick Links
-- [[Getting Started]]
-- [[Editorial Standards]]
-- [[Scope & Design Philosophy]]
-- [[Probability Engine]]
-- [[Demidius Thorne]]
-- [[Campaign Rules]]
+This wiki is the reader-facing guide to the campaign. It separates established campaign facts from optimization advice and connects Demidius's character build to the people, places, artifacts, and events that shape the story.
+
+## Start here
+
+| To understand… | Read… |
+|---|---|
+| Demidius as a character | [[Demidius Thorne]] |
+| The campaign's present situation | [[Campaign Guide]] |
+| The strategic philosophy behind the build | [[Pillars of Demidius]] |
+| Divine gifts and dangerous relics | [[Artifacts]] and [[Divine Abilities]] |
+| The cast and known locations | [[People and Places]] |
+| Exact table rulings | [[Campaign Rules]] |
+
+## The campaign in brief
+
+Demidius Thorne is a Charisma-centered oracle, mythic controller, captain, party face, and demigod. He serves Hermes, commands the Dawnrunner, and favors certainty and leverage over raw personal damage. His strongest contribution is making decisive rolls reliable, removing hostile magic, preserving allied actions, and shaping the conditions of a conflict before it begins.
+
+The divine upheaval called **the Culling** has begun. At its opening, Queen Lidda Beaumont of Nysia killed Ares outside Tradegulf and ascended as a minor goddess of Dueling. Demidius's own divine progression continues through his relationships with Aphrodite and Hermes, while his strategic reach expands through the Dawnrunner, an inherited demiplane, and the Key of Daedalus.
+
+The current personal crisis is **Aristea's imprisonment**. Aristea has died and her soul is trapped in Tartarus. Ordinary resurrection cannot solve soul imprisonment; her soul must first be found, reached, and released.
+
+## The five pillars
+
+1. **Probability — Control the die.** Reserve luck for results that change the encounter or campaign.
+2. **Magical Supremacy — Decide whose magic works.** Remove protections, stop recovery, and exploit the opening.
+3. **Influence — Build trust, organizations, and authority.** Turn Charisma into campaign-scale reach.
+4. **Infrastructure — Control the conditions.** Use ships, gates, time, logistics, and sanctuaries to prepare the field.
+5. **Divinity — Approach apotheosis without losing the moral center.** Treat divine gifts and Fatal Flaws as parts of the same progression.
+
+## Campaign reference
+
+- [[Campaign Timeline]]
+- [[Notable Figures]]
+- [[Strategic Assets]]
+- [[Inherited Demiplane]]
+- [[Fatal Flaws]]
+- [[Mythic Spell Research]]
+
+## Reading the evidence
+
+- **Verified Campaign Fact:** confirmed as true in play.
+- **Verified Campaign Rule:** the table's current ruling.
+- **Verified Source Option:** the published source text was inspected.
+- **Recommended:** an optimization conclusion, not a campaign fact.
+- **GM Review:** a new application or edge case still requires adjudication.
+- **Pending:** identified but not fully verified.
+
+Artwork is interpretive illustration and does not establish new campaign facts.

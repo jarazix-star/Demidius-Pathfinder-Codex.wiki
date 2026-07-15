@@ -1,1 +1,1 @@
-Generated from the Dawnrunner Campaign Encyclopedia project.
+Part of the Dawnrunner Campaign Encyclopedia. Artwork is interpretive and does not establish campaign facts.

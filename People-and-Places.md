@@ -1,0 +1,79 @@
+# People and Places
+
+This page collects names in the verified campaign record. When the record does not provide a biography, appearance, geography, or motive, the wiki leaves that space open rather than turning inference into fact.
+
+## People and powers
+
+### Demidius Thorne
+
+Oracle, mythic controller, captain of the Dawnrunner, party face, Suzerain, and demigod. Demidius is associated with Aphrodite and serves Hermes. See [[Demidius Thorne]].
+
+### Queen Lidda Beaumont of Nysia
+
+Queen of Nysia, Slayer of War, and Minor Goddess of Dueling. She killed Ares at the opening of the Culling and later gave Demidius the Glasses of Beaumont. Her offer of reconciliation before accepting Ares's challenge is one of the few directly recorded clues to her conduct.
+
+### Hermes
+
+Demidius's patron deity and the source of his custom obedience and divine-power progression, Seven-Pipped Gem, and Hermes's Boots of Speed.
+
+### Aphrodite
+
+The existing campaign encyclopedia identifies Demidius as her demigod. Further details of that divine relationship are not yet recorded in the canonical campaign pages.
+
+### Ares
+
+The God of War killed by Queen Beaumont outside Tradegulf. He refused an opportunity to withdraw and reconcile with the New Gods before attacking.
+
+### Aristea
+
+An ally of Demidius and one of two confirmed recipients of the inherited demiplane's sleep blessing. She has died, and her soul is trapped in Tartarus. Her soul must be released before resurrection can succeed.
+
+### Perlot
+
+A person addressed by Queen Beaumont during her duel with Ares. Beaumont called the red-tasseled longsword “our blade” while speaking to Perlot. The current record supplies no further verified identity or relationship.
+
+### Demidius's deceased brother
+
+The former owner of the inherited demiplane. His name, history, and the circumstances of inheritance are not yet recorded.
+
+## Organizations and vessels
+
+### The Dawnrunner
+
+Demidius's ship, mobile headquarters, command platform, and center of an expanding organization of officers, crew, marines, cohorts, and followers. The Dawnrunner is both a vehicle and an institution.
+
+### The New Gods
+
+A divine grouping or order mentioned in Queen Beaumont's final offer to Ares. The record confirms the name and the possibility of reconciliation with them but does not yet define membership, doctrine, or hierarchy.
+
+## Places and planes
+
+### Tradegulf
+
+A port outside which Queen Beaumont fought and killed Ares at the opening of the Culling. No further geography is established.
+
+### Nysia
+
+The realm ruled by Queen Lidda Beaumont. Its geography and government beyond the queen remain undocumented.
+
+### Tartarus
+
+The plane or divine prison holding Aristea's soul. Reaching it does not by itself solve her imprisonment.
+
+### The Labyrinth
+
+A place over which the Key of Daedalus has special authority. Within it, the key's wielder may open any door and declare it to be the exit.
+
+### The inherited demiplane
+
+A private sanctuary formerly owned by Demidius's brother. It has adjustable time, a locked stone-circle gate, a Dionysian nexus, and a sleep blessing with a permanent loyalty cost. See [[Inherited Demiplane]].
+
+## Gaps worth recording in play
+
+- Physical descriptions of Demidius and the principal cast.
+- The Dawnrunner's class, appearance, flag, deck plan, and home port.
+- Perlot's identity and relationship to Beaumont or her sword.
+- The membership and aims of the New Gods.
+- A map-level description of Nysia and Tradegulf.
+- The deceased brother's name and the history of the demiplane.
+- The exact nature of Aristea's prison in Tartarus.

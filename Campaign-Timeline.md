@@ -1,21 +1,59 @@
-<!-- GENERATED FILE: edit the canonical repository source, not this wiki page. -->
-
 # Campaign Timeline
 
-## CY-2026-06-28 — The Culling: Beaumont Slays Ares
+This chronology separates dated events from verified milestones whose exact campaign dates have not yet been recorded.
 
-Outside the port of Tradegulf, Ares challenged Queen Lidda Beaumont of Nysia. Beaumont offered him a final opportunity to withdraw and seek reconciliation with the New Gods. Ares refused and attacked. Beaumont drew a longsword with red tassels, referred to it as "our blade" while addressing Perlot, and decapitated Ares in one blow.
+## Dated events
+
+### CY-2026-06-28 — The Culling: Beaumont Slays Ares
+
+Outside the port of Tradegulf, Ares challenged Queen Lidda Beaumont of Nysia. Beaumont offered him a final opportunity to withdraw and seek reconciliation with the New Gods. Ares refused and attacked.
+
+Beaumont drew a longsword with red tassels, referred to it as “our blade” while addressing Perlot, and decapitated Ares in one blow.
 
 The heavens proclaimed Lidda Beaumont **Queen of Nysia, Slayer of War, and Minor Goddess of Dueling (War Subdomain)**.
 
-### Consequences
+#### Consequences
 
-- Ares was slain during the Culling.
-- Beaumont ascended as a minor goddess.
-- Her alliance with Demidius later included the gift of the Glasses of Beaumont.
+- Ares died at the opening of the Culling.
+- Beaumont ascended as a minor goddess and acquired the title Slayer of War.
+- A change in the divine order became a witnessed campaign fact rather than a distant prophecy.
+- Beaumont later gave Demidius the Glasses of Beaumont.
 
-## Other campaign milestones tracked elsewhere
+## Verified milestones — date not yet recorded
 
-- Demidius inherited his deceased brother's demiplane.
-- The Key of Daedalus was acquired and used, permanently granting Paranoia.
-- Aristea died and her soul became trapped in Tartarus.
+### Demidius inherits his brother's demiplane
+
+After his brother's death, Demidius inherited a private demiplane with adjustable time, a stone-circle gate, a Dionysian nexus, and a sleep blessing. The inheritance provided a strategic base and made its Loyalty effect an ethical and security concern.
+
+### Demidius receives Hermes's gifts
+
+Through the campaign's custom Hermes progression, Demidius gained Seven-Pipped Gem and Hermes's Boots of Speed, reinforcing his roles as probability controller and encounter-defining spellcaster.
+
+### The Key of Daedalus is acquired and first used
+
+Its first use permanently imposed the Paranoia Fatal Flaw. The key supports universal unlocking, planar corridor creation, and mastery of exits within the Labyrinth.
+
+### Demidius and Aristea receive the demiplane's blessing
+
+Both slept in the demiplane. Each received full healing, a permanent increase of 50 maximum hit points, and the Loyalty Fatal Flaw directed toward Demidius.
+
+### Aristea dies and her soul is trapped in Tartarus
+
+Resurrection alone cannot return her because her soul is imprisoned. Recovery requires locating, reaching, and releasing it before restoration magic can succeed.
+
+### Demidius receives the Glasses of Beaumont
+
+Queen Beaumont gifted Demidius an artifact capable of unerring alignment revelation and *true seeing*.
+
+### Demidius takes custody of the Deck of Many Things
+
+Demidius possesses a standard Pathfinder Deck of Many Things. It remains untouched.
+
+## Open chronology questions
+
+- When did Demidius's brother die and the inheritance occur?
+- Was the Key acquired before or after the demiplane?
+- When did Aristea die relative to the opening of the Culling?
+- When did Hermes grant each divine gift?
+- When and why did Beaumont present the glasses?
+- When was the Dawnrunner acquired or commissioned?
