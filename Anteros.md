@@ -1,6 +1,6 @@
 # Anteros
 
-![Anteros historical artwork](images/deities/anteros.jpg)
+![Anteros, winged god of reciprocity and requited devotion](images/deities/anteros-arrival-v2.png)
 
 ## In Greek myth
 

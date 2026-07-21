@@ -1,6 +1,6 @@
 # Rhea
 
-![Rhea historical artwork](images/deities/rhea.png)
+![Rhea, Titan mother and goddess of ordered family](images/deities/rhea-arrival-v2.png)
 
 ## In Greek myth
 

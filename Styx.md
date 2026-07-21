@@ -1,6 +1,6 @@
 # Styx
 
-![Styx historical artwork](images/deities/styx.jpg)
+![Styx, goddess of the binding underworld river](images/deities/styx-arrival-v2.png)
 
 ## In Greek myth
 

@@ -1,6 +1,6 @@
 # Persephone
 
-![Persephone historical artwork](images/deities/persephone.jpg)
+![Persephone, goddess of plants, life, repose, seasons, and redemption](images/deities/persephone-arrival-v2.png)
 
 ## In Greek myth
 

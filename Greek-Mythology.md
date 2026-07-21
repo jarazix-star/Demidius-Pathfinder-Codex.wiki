@@ -36,7 +36,7 @@ Campaign-original gods and powers are intentionally excluded. Monsters and perso
 
 ## Other figures
 
-[[Eros Primordial|Eros (Primordial)]] | [[Echidna]] | [[Nereus]]
+[[Eros Primordial|Eros (Primordial)]] | [[Keto]] | [[Echidna]] | [[Nereus]]
 
 ## Editorial rule
 
@@ -47,3 +47,4 @@ Traditional mythology is context rather than binding campaign canon. The campaig
 - [[Gods and Divine Factions]]
 - [[Campaign Timeline]]
 - [[Notable Figures]]
+- [[The Mother's Lament|The-Mothers-Lament]]

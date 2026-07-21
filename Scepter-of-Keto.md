@@ -21,3 +21,5 @@ If the Scepter works for ships or fleets rather than only its bearer, it could b
 - [[Stormspire]]
 - [[Odysseus]]
 - [[Poseidon]]
+- [[Keto]]
+- [[The Mother's Lament|The-Mothers-Lament]]

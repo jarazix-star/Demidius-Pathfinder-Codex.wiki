@@ -1,6 +1,6 @@
 # Demeter
 
-![Demeter historical artwork](images/deities/demeter.jpg)
+![Demeter, goddess of harvest, seasons, and famine](images/deities/demeter-arrival-v2.png)
 
 ## In Greek myth
 

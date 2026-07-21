@@ -88,7 +88,7 @@ The Tagata Fetu lorekeeper called “Star Spirit.” Fetu’mana's vision redire
 
 ### Siopi and Paradox
 
-[[Siopi]] is Demidius's half-sibling and [[Paradox]] is his half-brother. Both are among the scattered siblings he seeks through the Isles.
+[[Siopi]] is Demidius's half-sibling and [[Paradox]] is his half-brother. Both are children of [[Council of Seven#Smokey Roberts|Smokey Roberts]], were once party mates, and are among the scattered siblings Demidius seeks through the Isles. Paradox has seven reported wives and six reported biological children spread across seven regions. See [[Paradox]] for the family record.
 
 ### Bloody Anne
 
@@ -145,6 +145,18 @@ A level 17 player character, the Dawnrunner's first mate, a male bard and Hestia
 ### Bix
 
 A chaotic-good male grippli godling of Hermes, Dawnrunner officer, newlywed to another crew member, and Demidius's longest-serving follower. Bix has one red eye and one blue eye. He may be the reincarnation of Demidius's deceased brother, although this is unconfirmed and Demidius does not know about the possibility. See [[Bix]].
+
+### Vornix Drazgul
+
+A male kobold petty officer hired by Demidius for the Dawnrunner. Vornix calls Demidius the “great, scaleless, pink lizard.” He proposes working with the [[Maker's Knot|Makers Knot]] to raid corrupt businesses, sell their goods cheaply, donate every coin to charity and displaced workers, and fund the ship separately through ordinary adventures. The proposal has not yet been accepted or implemented. See [[Vornix Drazgul]].
+
+### Qarvel Drah'kar
+
+A male sea elf petty officer hired by Demidius. Qarvel proposes hunting large sea game for trade and hunting pirates, with recovered goods benefiting struggling communities after a 10% Dawnrunner acquisition fee. See [[Qarvel Drah'kar|Qarvel-Drahkar]].
+
+### Zephyra Coralshade
+
+A female sea elf petty officer hired by Demidius. Zephyra proposes a safe luxury passenger service in which every 500-gp fare subsidizes one free passage for a person in need. See [[Zephyra Coralshade]].
 
 ### Perlot
 

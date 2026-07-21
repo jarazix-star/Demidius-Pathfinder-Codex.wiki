@@ -1,6 +1,6 @@
 # Nike
 
-![Nike historical artwork](images/deities/nike.jpg)
+![Nike, winged goddess of victory](images/deities/nike-arrival-v2.png)
 
 ## In Greek myth
 

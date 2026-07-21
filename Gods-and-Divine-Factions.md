@@ -28,7 +28,7 @@ P.A. means **Post-Arrival**. Kronos's release is one candidate for the Arrival t
 | [[Apollo]] | LG | Sun, Healing, Strength, Good |
 | [[Artemis]] | CG | Liberation, Animal, Purity, Hunting, Moon |
 | [[Hermes]] | CG | Trickery, Travel, Community, Liberation, Luck |
-| Vara | NG | Dream, Espionage, Thought, Memory, Industry, Fate, Imagination, Good |
+| [[Vara]] | NG | Dream, Espionage, Thought, Memory, Industry, Fate, Imagination, Good |
 | [[Persephone]] | NG | Plants, Life, Repose, Seasons, Redemption |
 | [[Hades]] | LN | Death, Law, Earth, Darkness |
 | [[Hestia]] | NG | Magic, Community, Fire, Healing, Protection, Good |
@@ -36,11 +36,24 @@ P.A. means **Post-Arrival**. Kronos's release is one candidate for the Arrival t
 | [[Triton]] | N | Glory, Water, War, Leadership |
 | [[Leto]] | N | Family, Healing, Retribution, Curse |
 | [[Eleos]] | NG | Good, Healing, Renewal, Purity |
-| Pik | CE | Not yet recorded |
+| [[Pik]] | CE | Not yet recorded |
 
 ## Lords of Order
 
 **Campaign relationship:** confirmed enemy faction already fought by the group.
+
+### The Four Lords
+
+Four primary gods define the faction through an elemental division of the world:
+
+| Primary god | Lordship | Further nature |
+|---|---|---|
+| [[Zeus]] | Lord of the Air | — |
+| [[Hera]] | Lord of the Sea | — |
+| [[Fel]] | Lord of the Underworld | Primordial blue dragon |
+| [[Alexander]] | Lord of the Earth | Primordial silver dragon; ruled Lodingen for centuries through his mortal avatar |
+
+The remaining members listed below belong to the Lords of Order but are not among these four primary gods.
 
 | God | Alignment | Domains |
 |---|---|---|
@@ -52,7 +65,7 @@ P.A. means **Post-Arrival**. Kronos's release is one candidate for the Arrival t
 | [[Nike]] | LN | Glory, War, Luck, Strength |
 | [[Rhea]] | LG | Healing, Trickery |
 | [[Hypnos]] | N | Air, Darkness, Protection, Dream |
-| The Silent Sister | LE | Protection, Vengeance, Death |
+| [[The Silent Sister]] | LE | Protection, Vengeance, Death |
 | [[Styx]] | LE | Death, Law, Water |
 | [[Anteros]] | LN | Love, Judgment |
 
@@ -198,6 +211,10 @@ Poseidon is a chaotic-neutral member of the Neutral Immortal Alliance with the d
 ### Echidna
 
 Echidna is the mother of [[Okeanikos]], a male mortal god with a gorgon-like serpentine lower body who became Maarin's cohort and worshiper. Her faction, domains, motives, relationship with Okeanikos, and role in the prophecy surrounding his birth have not yet been recorded.
+
+### Keto and the Mothers of Monsters
+
+The banned artifact *[[The Mother's Lament|The-Mothers-Lament]]* presents [[Keto]], [[Echidna]], and [[Gaia]] as three Mothers of Monsters whose children suffered divine assault, transformation, killing, and enslavement. After the Titans fell, the Olympian Council banned the book because it feared declining worship for Hades, Zeus, and Poseidon and increasing worship of the three mothers. The mothers' present alliance, organized cults, and relationship to the current divine factions remain unrecorded.
 
 ## Source and change control
 

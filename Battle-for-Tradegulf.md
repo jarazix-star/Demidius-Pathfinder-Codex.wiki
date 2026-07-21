@@ -1,5 +1,9 @@
 # Battle for Tradegulf
 
+![The aftermath of the Battle for Tradegulf: Maarin stands over the defeated Declan as Eris reveals herself and Aristea and Sly lie dead](images/events/battle-for-tradegulf-arrival.png)
+
+*Campaign illustration of Maarin's victory over Declan, Eris's intervention, and the deaths that triggered the Culling.*
+
 The **Battle for Tradegulf** was the conflict in [[Old Nysia]] in which [[Maarin]] killed Sea Serpent Declan, the heroes defeated his forces, and [[Eris]] killed [[Aristea]] and [[Sly]]. It left the [[Sunlit Chain]] without a Pirate Lord and created the party's present succession claim.
 
 ## Principal outcomes

@@ -1,6 +1,6 @@
 # Eleos
 
-![Eleos historical artwork](images/greek-pantheon-banner.png)
+![Eleos, New Goddess of good, healing, renewal, and purity](images/deities/eleos-arrival-v2.png)
 
 ## In Greek myth
 

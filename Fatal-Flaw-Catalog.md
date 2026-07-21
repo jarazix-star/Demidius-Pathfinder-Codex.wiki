@@ -109,6 +109,10 @@ This catalog summarizes the 100-option campaign table in `Godling Campaign Homeb
 
 ## Interpretation cautions
 
+### Recorded Dark Prophecy manifestation
+
+Maarin rolled entry 55, Dark Prophecy, and received her first vision shortly after returning from Yuletown. The vision led the party to Filius and warned that his future death could lead to Gaia's awakening, destruction of the pantheons, collapse of the Material Plane, and a cosmic reset. See [[Maarin's First Dark Prophecy|Maarins-First-Dark-Prophecy]]. The record does not state whether Maarin failed the associated Fortitude save or was stunned for 1d6 rounds.
+
 - The catalog mixes permanent penalties, compulsions, phobias, and triggered behaviors.
 - Entries that say only “Will save” need the general bloodline DC or a character-specific DC ruling.
 - Terms such as “fear checks,” “treasure checks,” “worse weapon,” and “once per session doubts” need table adjudication.

@@ -1,6 +1,6 @@
 # Apollo
 
-![Apollo historical artwork](images/deities/apollo.jpg)
+![Apollo, god of the sun, healing, strength, and goodness](images/deities/apollo-arrival-v2.png)
 
 ## In Greek myth
 

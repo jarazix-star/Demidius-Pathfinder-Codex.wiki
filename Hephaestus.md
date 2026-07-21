@@ -1,6 +1,6 @@
 # Hephaestus
 
-![Hephaestus historical artwork](images/deities/hephaestus.jpg)
+![Hephaestus, god of forge and invention](images/deities/hephaestus-arrival-v2.png)
 
 ## In Greek myth
 

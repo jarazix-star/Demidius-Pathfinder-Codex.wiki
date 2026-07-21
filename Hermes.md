@@ -1,6 +1,6 @@
 # Hermes
 
-![Hermes historical artwork](images/deities/hermes.jpg)
+![Hermes, god of trickery, travel, community, liberation, and luck](images/deities/hermes-arrival-v2.png)
 
 ## In Greek myth
 

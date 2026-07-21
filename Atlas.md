@@ -1,6 +1,6 @@
 # Atlas
 
-![Atlas historical artwork](images/deities/atlas.jpg)
+![Atlas of the Golden Court, Titan of endurance and strength](images/deities/atlas-arrival-v2.png)
 
 ## In Greek myth
 

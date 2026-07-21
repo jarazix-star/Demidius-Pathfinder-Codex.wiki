@@ -1,6 +1,6 @@
 # Leto
 
-![Leto historical artwork](images/deities/leto.jpg)
+![Leto, New Goddess of family, healing, retribution, and curse](images/deities/leto-arrival-v2.png)
 
 ## In Greek myth
 

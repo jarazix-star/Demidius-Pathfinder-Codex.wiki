@@ -13,6 +13,14 @@ This roster tracks player characters, cohorts, and close adventuring companions 
 | [[Maarin]] | Level 17 undine captain of the *Matcha Frappuccino*; champion of Persephone; divine and damage specialist | Active | Partial |
 | [[Okeanikos]] | Level 15 male mortal god; sorcerer and Dragon Disciple; child of Echidna; Maarin's cohort and worshiper; *Matcha Frappuccino* officer; damage specialist | Active status not recorded | Partial |
 
+## Deceased former party members
+
+| Character | Known role | Current status | Page completeness |
+|---|---|---|---|
+| [[Kaelen Thorne]] | Elven druid; student of the elder Ylvara; defender of animals and the balance of nature | Deceased | Substantial backstory; mechanics and death unrecorded |
+
+Kaelen's shared surname does not by itself establish her relationship to Demidius or the wider Thorne family. The circumstances of her death have not yet been recorded.
+
 Roy is the only pure mortal currently identified in the group. Every other confirmed divine-status character is a godling, demigod, divine champion, or otherwise tied directly to supernatural bloodlines and powers.
 
 ## Dawnrunner officers and crew
@@ -37,6 +45,9 @@ Roy is the only pure mortal currently identified in the group. Every other confi
 | Pete | Petty officer; duty not recorded | No further details recorded |
 | Crystal | Petty officer; duty not recorded | Worships Artemis |
 | Gideon | Petty officer; duty not recorded | Worships Apollo |
+| [[Vornix Drazgul]] | Petty officer; exact duty not recorded | Male kobold hired by Demidius; proposes charitable anti-corruption operations with the Maker's Knot |
+| [[Qarvel Drah'kar|Qarvel-Drahkar]] | Petty officer; exact duty not recorded | Male sea elf; proposes sea-game commerce and pirate hunting with a 10% acquisition fee |
+| [[Zephyra Coralshade]] | Petty officer; exact duty not recorded | Female sea elf; proposes paired-fare luxury passage with one free passenger per paying passenger |
 
 Zujuck is a member of the Dawnrunner's crew, but he is **not a player character**.
 
@@ -44,7 +55,7 @@ Both siblings worship Hermes. Lilly is a demigod of Hermes and serves as the pra
 
 Bix is a male grippli godling of Hermes with one red eye and one blue eye. He has served Demidius longer than any other current follower. The workbook identifies him as an officer and says that his spouse is another member of the standard crew, but does not name them. Bix may be the reincarnation of Demidius's deceased brother, but this remains uncertain and Demidius does not know about the possibility.
 
-The ship also has fourteen additional one-eighth-share petty officers and fifteen general crew members of approximately 3rd level whose names are not recorded in the workbook. See [[Dawnrunner]] for the consolidated vessel and crew record.
+Vornix, Qarvel, and Zephyra were confirmed separately from the workbook roster. Their crew shares and whether any were previously counted among the fourteen unnamed one-eighth-share petty officers remain unknown. The ship also has fourteen additional one-eighth-share petty-officer entries and fifteen general crew members of approximately 3rd level whose names are not recorded in the workbook. See [[Dawnrunner]] for the consolidated vessel and crew record.
 
 ## Group doctrine
 

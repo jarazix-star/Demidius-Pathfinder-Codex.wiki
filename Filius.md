@@ -31,6 +31,12 @@ Filius is a mortal god associated with the World Tree. The tree-and-root emblems
 
 The campaign record has not yet defined the World Tree itself, Filius's route to godhood, his divine domains, his worshipers, or whether he serves the tree as guardian, avatar, descendant, priest, or another kind of divine representative.
 
+## Maarin's first Dark Prophecy
+
+[[Maarin]] found Filius because her first vision from the Dark Prophecy Fatal Flaw showed a stone-covered man wielding a staff that appeared to be made from a branch of Yggdrasil. A cloaked figure with a golden scythe killed the man, triggering Gaia's awakening, a primordial war against every pantheon, the collapse of the Material Plane, and the erasure and recreation of the cosmos by an unidentified observer outside reality.
+
+The vision's stone-covered man is identified with Filius because it led the party to him. Filius remains alive, so his prophesied death and its consequences have not occurred. The vision does not establish that his actual staff is literally a branch of Yggdrasil. See [[Maarin's First Dark Prophecy|Maarins-First-Dark-Prophecy]].
+
 ## Mystic Theurge and healer
 
 As a Mystic Theurge, Filius combines arcane and divine magic. His underlying spellcasting classes, caster levels, favored healing methods, and prepared spells remain to be recorded. For now, he serves as one of the *Matcha Frappuccino*'s healers.
@@ -58,7 +64,7 @@ His bare stone feet, worn surfaces, living growth, and solemn expression combine
 - Whether healer is his permanent officer department or current assignment.
 - Names and properties of his staff, shield, armor, and World Tree emblems.
 - Relationship with Maarin, Amparo, Okeanikos, and the other officers.
-- How and when he joined the *Matcha Frappuccino*.
+- The exact operation by which the party found him after Maarin's prophecy and how he joined the *Matcha Frappuccino*.
 
 ## Related pages
 
@@ -68,3 +74,4 @@ His bare stone feet, worn surfaces, living growth, and solemn expression combine
 - [[Okeanikos]]
 - [[Alley]]
 - [[Tulip]]
+- [[Maarin's First Dark Prophecy|Maarins-First-Dark-Prophecy]]

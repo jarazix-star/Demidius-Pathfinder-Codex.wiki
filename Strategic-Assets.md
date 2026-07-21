@@ -17,10 +17,20 @@ These assets change what the party can attempt at campaign scale. Their value in
 | Seven-Pipped Gem | Divine ability | Post-roll certainty on pivotal d20 checks | Active | Immediate-action conflict and daily limit |
 | Declan's Wayfinder | Magical compass and succession symbol | Functions in the cursed Shipbreaker Sea; supports a claim to the Sunlit Chain | Held by the heroes after Tradegulf | One of only fourteen; rival claimants |
 | [[Scepter of Keto]] | Navigation artifact | Bypasses Poseidon's navigation spell over the Isles of Berres | Final required component stolen from Stormspire; assembly and custody unrecorded | Exact activation, limits, custody, and consequences remain unknown |
+| [[Blood of the Lernaean Hydra]] | Unique campaign poison | Opening save versus death followed by extreme Constitution damage | Demidius holds 2 doses; account identifies 10 vials | Catastrophic contamination and unresolved adjudication details |
+| [[The Mother's Lament|The-Mothers-Lament]] | Banned campaign artifact | Religious history capable of shifting worship and divine legitimacy | Existence confirmed; custody and powers unknown | Olympian suppression, legal exposure, divine retaliation, textual manipulation |
 
 ## Inherited Demiplane
 
 The demiplane controls time, recovery, and preparation. Every sleep fully heals; the first also grants +50 maximum hit points and permanent Loyalty toward the owner. Benefit and cost make access an ethical and security decision. Confirmed recipients are Demidius and Aristea.
+
+## Blood of the Lernaean Hydra
+
+Demidius possesses two doses of this unique poison. Its DC 40 opening save is versus death, and even a success deals 1d6 Constitution damage. It then deals 2d6 Constitution damage per round for ten rounds and requires three consecutive saves to end. The larger account identifies ten vials, but the relationship between vials and doses and custody of the remainder are unknown. See [[Blood of the Lernaean Hydra]] for unresolved adjudication and handling questions.
+
+## The Mother's Lament
+
+*[[The Mother's Lament|The-Mothers-Lament]]* is a world-famous banned book recounting the suffering of Keto, Echidna, Gaia, and their children at the hands of the gods. The Olympian Council banned it after the fall of the Titans because it threatened worship of Hades, Zeus, and Poseidon while potentially strengthening the three Mothers of Monsters. Its custody, magical powers, surviving copies, and present enforcement regime remain unknown, but even a mundane copy could be a major religious, diplomatic, and propaganda asset.
 
 ## Key of Daedalus
 
@@ -41,6 +51,18 @@ Roy is the group's only pure mortal and an exceptionally talented liar. His firs
 Binky's continually upgraded special cannon is an emerging artillery asset. Because she is paid in cannon parts, her compensation doubles as a direct investment in the Dawnrunner's weapons capability. Its present statistics and mounting remain unrecorded.
 
 Bix is Demidius's longest-serving follower and therefore represents unusual continuity and institutional memory within the crew. He may also be the reincarnation of Demidius's deceased brother, though the possibility is unconfirmed and Demidius does not know it.
+
+## Vornix's charitable privateering proposal
+
+[[Vornix Drazgul]] proposes a partnership with the [[Maker's Knot|Makers Knot]] to target corrupt businesses and warehouses. Seized goods would be sold inexpensively, but every coin of proceeds would go to charity and assistance for displaced workers rather than the Dawnrunner. The officers would fund the ship through unrelated adventures between such operations. This proposal creates a potential anti-corruption and community-development mission for the organization, but it has not yet been approved and requires safeguards for proof, restitution, accounting, worker protection, and replacement employment.
+
+## Qarvel's hunting and recovery proposal
+
+[[Qarvel Drah'kar|Qarvel-Drahkar]] proposes two related revenue activities: hunting large sea game for merchant goods and hunting pirates. Pirate goods would be directed to struggling communities, while the Dawnrunner would retain a 10% acquisition fee. The proposal is not yet approved. Its implementation would require ecological limits, legal target identification, original-owner claims, transparent valuation, and a precise definition of the acquisition-fee basis.
+
+## Zephyra's paired-fare passage proposal
+
+[[Zephyra Coralshade]] proposes using the Dawnrunner as a luxurious and secure passenger vessel. Each passenger paying 500 gp would subsidize free passage for one person in need. Her example of 300 total passengers consists of 150 paying passengers and 150 free passengers, producing 75,000 gp in gross fares before expenses. The proposal is not yet approved and would require capacity, route, eligibility, security, hospitality, and operating-cost rules.
 
 ## Matcha Frappuccino
 

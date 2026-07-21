@@ -1,6 +1,6 @@
 # Athena
 
-![Athena historical artwork](images/deities/athena.jpg)
+![Athena holding her shield in a defensive guard](images/deities/athena-arrival-v2.png)
 
 ## In Greek myth
 
@@ -16,6 +16,8 @@ Athena sprang fully armed from Zeus's head and became patron of wisdom, skilled 
 | Alignment | LG |
 | Domains or status | War, Law, Artifice, Knowledge, Protection |
 
+*[[The Mother's Lament|The-Mothers-Lament]]* says Athena cursed Medusa after Poseidon raped her. The book uses Medusa's story as one example of the gods punishing the victims and children associated with the Mothers of Monsters. This is a confirmed claim made by the banned artifact; Athena's response and the account's contested status remain unrecorded.
+
 > Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
 
 ## Artwork and mythology source
@@ -27,3 +29,4 @@ Athena sprang fully armed from Zeus's head and became patron of wisdom, skilled 
 
 - [[Greek Mythology]]
 - [[Gods and Divine Factions]]
+- [[The Mother's Lament|The-Mothers-Lament]]

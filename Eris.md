@@ -1,6 +1,6 @@
 # Eris
 
-![Eris historical artwork](images/deities/eris.jpg)
+![Eris, goddess of discord, destruction, and rivalry](images/deities/eris-arrival-v2.png)
 
 ## In Greek myth
 

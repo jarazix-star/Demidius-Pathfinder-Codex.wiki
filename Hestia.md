@@ -1,6 +1,6 @@
 # Hestia
 
-![Hestia historical artwork](images/deities/hestia.jpg)
+![Hestia, goddess of magic, community, fire, healing, and protection](images/deities/hestia-arrival-v2.png)
 
 ## In Greek myth
 

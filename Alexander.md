@@ -1,19 +1,26 @@
 # Alexander
 
-![Alexander visual reference](images/alexander-reference.png)
+![Alexander, winged god of protection, war, and tyranny](images/deities/alexander-arrival-v2.png)
 
-Alexander is a lawful neutral god of Earth, Protection, War, and Tyranny. Following the divine schism caused by Kronos's escape from the Underworld, he is recorded as a member of the [[Gods and Divine Factions#Lords of Order|Lords of Order]], a faction the Dawnrunner group has already fought.
+> This campaign portrait preserves Alexander's established red, white, and gold winged design. The original supplied reference remains archived at [images/alexander-reference.png](images/alexander-reference.png).
+
+Alexander is a lawful neutral **primordial silver dragon**, the **Lord of the Earth**, and one of the four primary gods of the [[Gods and Divine Factions#Lords of Order|Lords of Order]]. His mortal avatar served as Emperor of Lodingen for hundreds of years.
 
 ## Divine profile
 
 | Field | Recorded information |
 |---|---|
 | Name | Alexander |
-| Status | God |
+| Status | God; primordial silver dragon |
+| Rank and title | Primary god of the Lords of Order; Lord of the Earth |
 | Alignment | Lawful neutral |
 | Domains | Earth, Protection, War, Tyranny |
 | Post-schism faction | Lords of Order |
 | Campaign relationship | Member of a confirmed enemy faction already fought by the group |
+
+## Emperor of Lodingen
+
+Alexander acted in the mortal world through an avatar who stood as **Emperor of Lodingen for hundreds of years**. This avatar retained Alexander's mortal appearance from life: a **half-celestial aasimar**, rather than the visible form of a silver dragon. The winged humanoid appearance in the supplied reference and campaign portrait represents this mortal avatar.
 
 ## Curse upon Aelwyn
 
@@ -21,22 +28,23 @@ Alexander is a lawful neutral god of Earth, Protection, War, and Tyranny. Follow
 
 ## Appearance
 
-Alexander's supplied visual reference depicts a tall, muscular masculine figure with short golden hair, bright blue eyes, and immense white feathered wings. He wears elaborate gold armor over white garments, with a broad red mantle and cape.
+Alexander's supplied visual reference depicts his half-celestial aasimar avatar as a tall, muscular masculine figure with short golden hair, bright blue eyes, and immense white feathered wings. He wears elaborate gold armor over white garments, with a broad red mantle and cape.
 
 He carries a long, dark-shafted spear or ceremonial polearm whose silver head contains dark and amber-colored stones. Circular golden emblems decorate his cloak clasp, breastplate, and belt. The red, white, and gold palette gives him a martial and imperial presentation consistent with his recorded War, Protection, and Tyranny domains.
 
-The artwork confirms Alexander's visual design. It does not yet establish the name or magical properties of his weapon and armor, whether his wings are a permanent physical feature, or the meaning of his emblems and gemstones.
+The supplied reference confirms the visual design of Alexander's mortal avatar. It does not yet establish the name or magical properties of his weapon and armor, the appearance of his primordial silver-dragon form, or the meaning of his emblems and gemstones.
 
 ## Information still needed
 
 - Titles, epithets, holy symbol, favored weapon, and sacred colors.
-- History before and after the schism.
+- His life before divinity and the chronology of his centuries as Emperor of Lodingen.
 - Reasons for joining the Lords of Order.
 - Personal relationships with Zeus, Hera, and the faction's other gods.
 - Temples, clergy, worshipers, commandments, and religious practices.
 - Details of the Dawnrunner group's encounters with him or his followers.
 - The nature and mechanical effects of the curse he placed upon Aelwyn.
 - Names and properties of his spear, armor, and divine regalia.
+- The appearance and powers of his primordial silver-dragon form.
 
 ## Related pages
 

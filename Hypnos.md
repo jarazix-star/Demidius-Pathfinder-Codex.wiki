@@ -1,6 +1,6 @@
 # Hypnos
 
-![Hypnos historical artwork](images/deities/hypnos.jpg)
+![Hypnos, god of sleep and dreams](images/deities/hypnos-arrival-v2.png)
 
 ## In Greek myth
 

@@ -1,5 +1,9 @@
 # The Culling
 
+![The Culling begins as the ocean splits beneath Tradegulf, Maarin's storm dissolves, and the heavens fracture](images/events/the-culling-arrival.png)
+
+*Campaign illustration of the world-scale rupture that announced the beginning of the Culling.*
+
 The **Culling** is the campaign's current divine upheaval. It began early because enough people died during the [[Battle for Tradegulf]]. The battle and its associated auction produced a final death toll of **55**, satisfying the condition for the Culling to begin ahead of its expected time.
 
 The Culling started immediately after Declan died. The world shook, the ocean split open, Maarin's active storm faded, and the heavens broke. Its opening confrontation then occurred outside Tradegulf, where [[Ares]] challenged [[Queen Lidda Beaumont]]. Beaumont offered Ares a final chance to withdraw and reconcile with the New Gods. When he attacked, she decapitated him with one stroke and was proclaimed Queen of Nysia, Slayer of War, and Minor Goddess of Dueling.

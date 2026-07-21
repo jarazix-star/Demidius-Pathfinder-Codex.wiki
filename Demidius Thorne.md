@@ -55,7 +55,7 @@ He has wandered the Isles ever since, relying on charm and wit more often than h
 
 ## Family
 
-[[Philomela Thorne]] is Demidius's mother. [[Council of Seven#Smokey Roberts|Smokey Roberts]] is his father. [[Siopi]] is a half-sibling, [[Paradox]] is a half-brother, and [[Tulip]] is another half-brother and fellow demigod of Aphrodite.
+[[Philomela Thorne]] is Demidius's mother. [[Council of Seven#Smokey Roberts|Smokey Roberts]] is his father. [[Siopi]] and [[Paradox]] are also children of Smokey Roberts and were once party mates; Siopi is Demidius's half-sibling and Paradox his half-brother. Paradox has seven reported wives and six reported biological children across the Isles. [[Tulip]] is another half-brother and fellow demigod of Aphrodite.
 
 [[Aelwyn]], a platinum-skinned female paladin and officer aboard the *Matcha Frappuccino*, is Demidius's paternal half-sister because she is also a child of Smokey Roberts. The history of their sibling relationship has not yet been recorded.
 
@@ -84,6 +84,10 @@ Epic Leadership, a reported Leadership score of 49, the Dawnrunner's officers an
 ### Planar logistics
 
 The Key of Daedalus and inherited demiplane give Demidius exceptional reach and preparation capacity. They also create persistent risks: corridors remain open for a week and can be used by anyone, while the demiplane's sleep blessing imposes permanent Loyalty toward its owner.
+
+### Blood of the Lernaean Hydra
+
+Demidius possesses two doses of [[Blood of the Lernaean Hydra]], an extraordinarily lethal campaign poison. The larger account identifies ten vials, although the relationship between vials and doses and the custody of the remainder remain unknown. Its use requires GM clarification and extreme contamination precautions.
 
 ## Current optimization priorities
 

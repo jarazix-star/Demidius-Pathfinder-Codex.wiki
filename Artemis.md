@@ -1,6 +1,6 @@
 # Artemis
 
-![Artemis historical artwork](images/deities/artemis.jpg)
+![Artemis, goddess of liberation, animals, purity, hunting, and the moon](images/deities/artemis-arrival-v2.png)
 
 ## In Greek myth
 

@@ -85,9 +85,15 @@ Maarin commands the *Matcha Frappuccino*, the Dawnrunner's sister ship. [[Amparo
 
 The *Matcha Frappuccino* has nine named officers: Maarin, [[Okeanikos]], [[Alley]], [[Amparo Decoris Ignatius]], [[Tulip]], Valax, Aelwyn, Razin, and [[Filius]]. Alley is a female goblin rogue, worshiper of Hermes, and Maarin's spymaster; she recently married Tulip. Tulip is the male gnome unicorn-bloodline sorcerer who serves as head chef and healer, and is both a demigod of Aphrodite and Demidius's half-brother. Filius is a very ancient male Oread, mortal god of the World Tree, Mystic Theurge, and current shipboard healer. The vessel also has a substantial recorded crew, magical upgrade suite, and siege battery. Exact duties for several officers and the ship's current mission remain to be documented. See [[Matcha Frappuccino]].
 
-## Okeanikos and the dark prophecy
+## First Dark Prophecy and Filius
 
-Maarin received a dark prophecy foretelling the birth of [[Okeanikos]], a child of Echidna. Because whoever recovered his egg would exert great influence over what he became, the party hunted for the egg and rescued him before another power could claim it.
+Shortly after returning from Yuletown, Maarin experienced her first vision from the Dark Prophecy Fatal Flaw. She saw a future ten years ahead in which a cloaked figure with a golden scythe killed a stone-covered man carrying a staff resembling a branch of Yggdrasil. The death awakened Gaia, unleashed serpentine-limbed giants and the Primordials against every pantheon, destabilized the Material Plane, and ended with a galaxy-eyed observer erasing and restarting creation.
+
+The prophecy led the party to [[Filius]], identifying him with the stone-covered victim. Filius is currently alive aboard the *Matcha Frappuccino*, so the catastrophic sequence remains a warned future rather than completed history. See [[Maarin's First Dark Prophecy|Maarins-First-Dark-Prophecy]].
+
+## Okeanikos and a later prophecy
+
+Maarin later received a prophecy foretelling the birth of [[Okeanikos]], a child of Echidna. Because whoever recovered his egg would exert great influence over what he became, the party hunted for the egg and rescued him before another power could claim it. The exact relationship between this later prophecy and her Dark Prophecy Fatal Flaw remains unrecorded.
 
 Maarin took Okeanikos as her cohort. He later became a worshiper of Maarin and came to think of her as his sister. Maarin is therefore simultaneously his rescuer, cohort leader, object of worship, and chosen sister. The wording of the prophecy, the rival seekers, and the exact mechanism by which possession of the egg shaped Okeanikos remain unrecorded.
 
@@ -125,7 +131,7 @@ Maarin proposed abdicating the claim in favor of [[Dame Mathilda]], a level-50 p
 - Maarin's plan, preparation, and required conditions for confronting Poseidon.
 - Duties, vows, and gifts as Persephone's champion.
 - History with Amparo, Demidius, and the *Matcha Frappuccino*.
-- Exact wording of the prophecy of Okeanikos and the story of the egg's rescue.
+- Exact wording and source of the later prophecy of Okeanikos and the story of the egg's rescue.
 - How Maarin's influence shaped Okeanikos and how she regards his worship of her.
 - Signature equipment, tactics, and campaign accomplishments.
 

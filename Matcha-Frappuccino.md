@@ -4,6 +4,24 @@ The *Matcha Frappuccino* is a galleon and the Dawnrunner's sister ship. [[Maarin
 
 *Matcha Frappuccino* is the ship's current canonical name. Compatibility pages preserve links created under earlier mistaken names.
 
+## Flag, heraldry, and colors
+
+![Canonical flag of the Matcha Frappuccino](images/matcha-frappuccino/flag-canonical.png)
+
+This is the canonical flag and visual identity of the *Matcha Frappuccino*. Its principal palette is **deep black-green, matcha green, olive and moss, cream and ivory, aged silver or pewter, sea green, rope tan, and natural wood brown**.
+
+The flag's defining heraldic elements are:
+
+- a ceremonial cup of matcha topped with green-and-cream foam;
+- a leaf emblem on the cup;
+- two crossed oars;
+- curling sea waves;
+- matcha leaves and botanical scrollwork;
+- rope knots at the lower sides; and
+- a small anchor beneath the name ribbon.
+
+The dark field is dominant. Matcha and olive greens provide the ship's identifying color, while cream, ivory, and aged metal create readable trim and ornament. Rope and wood tones ground the scheme in its identity as a working galleon. Future ship, sail, uniform, officer, interior, and equipment artwork should draw from this palette and motif set unless a scene-specific need requires otherwise.
+
 ## Officers
 
 | Officer | Confirmed information |
@@ -83,7 +101,7 @@ The weapon and ammunition ledger consumes **47 cargo spaces**.
 ## Details still needed
 
 - Exact offices and duties of Valax, Aelwyn, and Razin; scope of Alley's spymaster authority; division of healing duties between Tulip and Filius; whether healing is Filius's permanent department or current assignment.
-- Exact Sounon anchorage or dock, current assignment, appearance, colors, flag, and deck plan.
+- Exact Sounon anchorage or dock, current assignment, overall hull and sail appearance, and deck plan. The canonical flag and color scheme are now recorded above.
 - Full unclipped upgrade descriptions and confirmation of ambiguous cargo entries.
 - The Profession (sailor) modifier used for AC 44 and saves 22.
 - Magical statistics for the fire and lightning ballistae.

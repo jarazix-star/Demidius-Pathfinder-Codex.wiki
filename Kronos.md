@@ -1,6 +1,6 @@
 # Kronos
 
-![Kronos historical artwork](images/deities/kronos.jpg)
+![Kronos of the Golden Court, Titan of time, death, fate, and decay](images/deities/kronos-arrival-v2.png)
 
 ## In Greek myth
 

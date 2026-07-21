@@ -44,6 +44,10 @@ A minor goddess connected to Amparo through marriage.
 
 A level 17 neutral-good elven wizard of Nereus, water-and-cold specialist, merchant-mage, shapeshifter, item creator, Demidius's cohort, and the Dawnrunner's navigator before her death. Through pilgrimages and divine boons she gained the [[Animal Lord of the Tides]] mantle, sacred narwhal form, and the island-mystic epithet “Silver Tusk of Nereus.” Eris killed her with *death knell* at the [[Battle for Tradegulf]], made her appear alive but unconscious, and pulled her soul into Tartarus. See [[Aristea]].
 
+## Kaelen Thorne
+
+A deceased former player character, elven druid, and student of the elven elder Ylvara. Kaelen was raised by an herbalist and a ranger, learned the languages of the forest, and developed an exceptionally deep bond with animals after comforting a dying beaver and raising its orphaned pup. She believed the balance between civilization and nature sometimes had to be enforced. Her relationship to the wider Thorne family and the circumstances of her death are not yet recorded. See [[Kaelen Thorne]].
+
 ## Sly
 
 Declan's second-in-command. Eris killed Sly with *death knell* during the [[Battle for Tradegulf]]. The current custody of the Wayfinder associated with his office is unknown. See [[Sly]].
@@ -67,6 +71,22 @@ Level 17 player character, first mate of the Dawnrunner, male bard, Hestia worsh
 ## Bix
 
 Chaotic-good male grippli godling of Hermes, Dawnrunner officer, newlywed to another crew member, and Demidius's longest-serving follower. Bix has one red eye and one blue eye. He may be the reincarnation of Demidius's deceased brother, but this remains uncertain and Demidius does not know about the possibility. See [[Bix]].
+
+## Vornix Drazgul
+
+A male kobold petty officer aboard the Dawnrunner, personally hired by Demidius. Vornix calls his captain the “great, scaleless, pink lizard.” He proposes working with the Maker's Knot to raid corrupt commercial enterprises, sell their goods cheaply, and direct every coin of proceeds to charity and displaced workers. He insists that the ship must instead earn its operating money through ordinary adventures between those missions. See [[Vornix Drazgul]].
+
+## Qarvel Drah'kar
+
+A male sea elf and one of Demidius's newer petty officers. Qarvel proposes hunting large sea game for merchant goods and pursuing pirates. Goods recovered from pirates would support struggling communities, with the Dawnrunner retaining a 10% acquisition fee. See [[Qarvel Drah'kar|Qarvel-Drahkar]].
+
+## Zephyra Coralshade
+
+A female sea elf and one of Demidius's newer petty officers. Zephyra proposes operating the Dawnrunner as a secure luxury passenger vessel: each 500-gp fare would subsidize one free passage for a person in need. Her example carries 150 paying and 150 free passengers for 75,000 gp in gross fares. See [[Zephyra Coralshade]].
+
+## Paradox and Siopi
+
+Paradox and Siopi are children of [[Council of Seven#Smokey Roberts|Smokey Roberts]], half-siblings of Demidius, and former party mates. Paradox has one red eye and one blue eye with matching red-and-blue hair. His seven reported wives and six biological children are spread across seven regions and tied to mercantile, military, pirate-court, resistance, divine, espionage, and archaeological interests. See [[Paradox]] and [[Siopi]].
 
 ## Aelwyn
 

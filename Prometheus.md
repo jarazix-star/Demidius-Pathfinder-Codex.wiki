@@ -1,6 +1,6 @@
 # Prometheus
 
-![Prometheus historical artwork](images/deities/prometheus.jpg)
+![Prometheus of the Golden Court, Titan of fire, fate, knowledge, and magic](images/deities/prometheus-arrival-v2.png)
 
 ## In Greek myth
 

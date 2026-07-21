@@ -1,6 +1,6 @@
 # Artifacts and Divine Gifts
 
-Demidius's signature possessions are not a conventional equipment list. They are relationships, strategic capabilities, and permanent risks expressed as objects or divine abilities.
+This index covers Demidius's signature possessions and other campaign-defining artifacts. They are relationships, strategic capabilities, political forces, and permanent risks expressed as objects, texts, or divine abilities. Inclusion does not imply that Demidius owns every listed artifact.
 
 ## At a glance
 
@@ -12,6 +12,11 @@ Demidius's signature possessions are not a conventional equipment list. They are
 | [[Key of Daedalus]] | Campaign artifact | Universal unlocking and planar corridors | Permanent Paranoia; open corridors |
 | [[Glasses of Beaumont]] | Gift from Queen Beaumont | Alignment revelation and *true seeing* | Limited daily uses |
 | [[Deck of Many Things]] | Major artifact | Extreme, reality-altering variance | Untouched for good reason |
+| [[The Mother's Lament|The-Mothers-Lament]] | Banned campaign artifact | Suppressed history of Keto, Echidna, and Gaia | Custody, powers, and surviving copies unknown |
+
+## Dangerous consumables
+
+[[Blood of the Lernaean Hydra]] is recorded separately as a unique campaign poison rather than automatically classified as an artifact. Demidius holds two doses. Its lethal mechanics, ten-vial account, and unresolved handling questions are recorded on its dedicated page.
 
 ## Seven-Pipped Gem
 

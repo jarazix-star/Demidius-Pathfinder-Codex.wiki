@@ -1,6 +1,6 @@
 # Hades
 
-![Hades historical artwork](images/deities/hades.jpg)
+![Hades, god of death, law, earth, and darkness](images/deities/hades-arrival-v2.png)
 
 ## In Greek myth
 
@@ -16,6 +16,8 @@ Hades was the eldest son of Cronus and Rhea and received the Underworld when he 
 | Alignment | LN |
 | Domains or status | Death, Law, Earth, Darkness |
 
+*[[The Mother's Lament|The-Mothers-Lament]]* describes Cerberus being dragged from the Underworld and held by mortals until Hades recovered him. The Olympian Council nevertheless feared the broader book would reduce Hades's worship alongside that of Zeus and Poseidon. The reason Hades supported or was protected by the ban beyond this concern remains unrecorded.
+
 > Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
 
 ## Artwork and mythology source
@@ -27,3 +29,4 @@ Hades was the eldest son of Cronus and Rhea and received the Underworld when he 
 
 - [[Greek Mythology]]
 - [[Gods and Divine Factions]]
+- [[The Mother's Lament|The-Mothers-Lament]]

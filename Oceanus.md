@@ -1,6 +1,6 @@
 # Oceanus
 
-![Oceanus historical artwork](images/deities/oceanus.jpg)
+![Oceanus of the Golden Court, Titan of the world-encircling waters](images/deities/oceanus-arrival-v2.png)
 
 ## In Greek myth
 

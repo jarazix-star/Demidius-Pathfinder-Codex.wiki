@@ -1,6 +1,6 @@
 # Triton
 
-![Triton historical artwork](images/deities/triton.jpg)
+![Triton, New God of glory, water, war, and leadership](images/deities/triton-arrival-v2.png)
 
 ## In Greek myth
 

@@ -1,6 +1,6 @@
 # Nyx
 
-![Nyx historical artwork](images/deities/nyx.jpg)
+![Nyx, primordial power of darkness, night, stars, thought, and magic](images/deities/nyx-arrival-v2.png)
 
 ## In Greek myth
 
