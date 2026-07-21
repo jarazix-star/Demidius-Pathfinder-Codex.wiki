@@ -85,6 +85,12 @@ Epic Leadership, a reported Leadership score of 49, the Dawnrunner's officers an
 
 The Key of Daedalus and inherited demiplane give Demidius exceptional reach and preparation capacity. They also create persistent risks: corridors remain open for a week and can be used by anyone, while the demiplane's sleep blessing imposes permanent Loyalty toward its owner.
 
+## Current optimization priorities
+
+Demidius should acquire *wandering weather* as soon as possible for mobile weather control aboard the [[Dawnrunner]]. The third-party spell *billow the sail* is the strongest direct propulsion candidate if the GM approves it, because it explicitly increases sailing speed by 25%. *Calculated luck* is an A-rated conditional setup for encounters involving several caster-level checks, but Seven-Pipped Gem remains better for one pivotal check.
+
+See [[Demidius Optimization Update]] for the full decision boundaries, interaction questions, and citations.
+
 ## Divine costs
 
 Demidius's progress is not free. Known Fatal Flaws require daily gambling, make disengaging from battle difficult, impair some judgments of intent, and impose paranoia after use of the Key of Daedalus. The inherited demiplane adds a Loyalty Fatal Flaw to those who receive its sleep blessing.
@@ -94,6 +100,7 @@ These are operational constraints requiring prearranged extraction authority, in
 ## Related pages
 
 - [[Build Philosophy]]
+- [[Demidius Optimization Update]]
 - [[Probability Engine]]
 - [[Charisma Engine]]
 - [[Fatal Flaws]]

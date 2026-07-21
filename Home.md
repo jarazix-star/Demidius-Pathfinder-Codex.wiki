@@ -49,6 +49,7 @@ The current personal crisis is **Aristea's imprisonment**. Aristea has died and 
 - [[Gods and Divine Factions]]
 - [[Godling Bloodlines]]
 - [[Mythic Spell Research]]
+- [[Demidius Optimization Update]]
 - [[Epic Spells]]
 
 ## Reading the evidence
