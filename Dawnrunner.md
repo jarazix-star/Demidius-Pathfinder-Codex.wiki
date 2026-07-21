@@ -85,7 +85,13 @@ Recorded upgrades include a laboratory, two Lightweight upgrades, and Magic Swif
 
 ## Priority magical support
 
-[[Demidius Thorne]] should take *wandering weather* as soon as possible. Favorable mobile weather could tremendously increase the Dawnrunner's speed, improving voyage time, pursuit, escape, and strategic response throughout the Isles of Berres. Its source, exact mechanics, and interaction with the campaign's ship-speed rules still need to be verified before adding a numerical speed increase to the ship's statistics.
+[[Demidius Thorne]] should take *wandering weather* as soon as possible. *Ultimate Wilderness* verifies it as an 8th-level spell that functions as *control weather* and can remain centered on the caster while the caster moves. That mobile center is ideal for carrying favorable weather with the Dawnrunner. A numerical speed increase still requires a campaign ruling connecting the selected wind to the ship workbook's movement formula.
+
+**Source:** *Ultimate Wilderness* (PZO1140), PDF p. 238 / printed p. 237; [d20PFSRD spell entry](https://www.d20pfsrd.com/magic/all-spells/w/wandering-weather/).
+
+A stronger direct propulsion candidate is the third-party spell *billow the sail*. It supplies continual favorable wind to one ship for 1 hour per caster level and explicitly increases sailing speed by 25%. If the GM approves Frog God Games material, Demidius can access it through the campaign's wizard-spell ruling. The GM must still decide where the percentage enters the Dawnrunner workbook, and favorable-wind effects should not be assumed to stack.
+
+**Third-party source:** *Book of Lost Spells* (Frog God Games), PDF p. 26 / printed p. 25; [d20PFSRD spell entry](https://www.d20pfsrd.com/magic/3rd-party-spells/frog-god-games/billow-the-sail/).
 
 ## Crew stories
 

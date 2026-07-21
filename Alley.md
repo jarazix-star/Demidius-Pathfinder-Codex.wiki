@@ -43,6 +43,12 @@ Alley's supplied visual reference depicts a compact, athletic female goblin with
 
 She wears layered black and dark-brown leather, cloth, straps, buckles, and piecemeal armor, with ragged edges and muted red accents. Alley fights in a low, mobile stance while wielding two broad, forward-curving blades of different sizes. The names and properties of those blades and her other equipment have not yet been recorded.
 
+## Mechanical research lead
+
+*Scrying familiarity* is an official rogue talent with an unusually good fit for a spymaster. It allows rolling twice and taking the better result on saves against scrying effects, Perception checks to notice scrying sensors, and caster-level checks to overcome spell resistance with scrying. After noticing a sensor, it also enables a Stealth check opposed by the hostile caster's caster-level check to avoid detection. Alley's existing talents and access should be audited before recommending a retrain.
+
+**Source:** *Pathfinder Player Companion: Spymaster's Handbook* (PZO9469), PDF p. 25 / printed p. 23; [d20PFSRD talent entry](https://www.d20pfsrd.com/classes/core-classes/rogue/rogue-talents/paizo-rogue-talents/scrying-familiarity-ex/).
+
 ## Information still needed
 
 - Rogue archetype, level, alignment, and mechanical specialties.

@@ -79,7 +79,8 @@ The Deck is deliberately excluded from normal procedure. It remains untouched an
 - Keep a corridor ledger for every Key of Daedalus use.
 - Record every demiplane sleep recipient and informed consent.
 - Define Dawnrunner officer roles and succession of command.
-- Have Demidius take *wandering weather* as soon as possible and verify its source and ship-speed interaction; it could tremendously accelerate the Dawnrunner.
+- Have Demidius take *wandering weather* as soon as possible. Its mobile *control weather* effect is verified in *Ultimate Wilderness* (PZO1140), PDF p. 238 / printed p. 237; only the numerical ship-speed interaction still requires a campaign ruling.
+- Seek GM approval for *billow the sail* from Frog God Games. It gives one sailing ship continual favorable wind and an explicit 25% speed increase for 1 hour per caster level, making it the clearest direct Dawnrunner propulsion option found in the d20PFSRD pass.
 - Reserve daily artifact uses according to mission priority.
 - Keep the Deck untouched unless the situation justifies irreducible risk.
 - Decide whether to approve Maarin's Sunlit Chain proposal before attempting to influence Dame Mathilda.
