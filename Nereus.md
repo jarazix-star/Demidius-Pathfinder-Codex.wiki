@@ -1,6 +1,6 @@
 # Nereus
 
-![Nereus historical artwork](images/deities/nereus.jpg)
+![Nereus, the Old Man of the Sea](images/deities/nereus-arrival-v2.png)
 
 ## In Greek myth
 
@@ -16,8 +16,9 @@ Aristea undertook pilgrimages to forgotten reefs, drowned shrines, tide-locked c
 
 > Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
 
-## Artwork and mythology source
+## Artwork and mythology sources
 
+- Campaign portrait: original generated artwork created for *The Arrival* wiki.
 - Mythology overview and artwork record: [Nereus](https://en.wikipedia.org/wiki/Nereus) on Wikipedia.
 - Locally cached artwork source: [Wikimedia image](https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Altar_P%C3%A9rgamo_Nereo_07.JPG/330px-Altar_P%C3%A9rgamo_Nereo_07.JPG). Licensing and attribution details are available through the linked encyclopedia record.
 

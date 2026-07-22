@@ -1,6 +1,6 @@
 # The Fates
 
-![The Fates historical artwork](images/deities/the-fates.jpg)
+![Clotho, Lachesis, and Atropos, the three Fates](images/deities/the-fates-arrival-v2.png)
 
 ## In Greek myth
 
@@ -18,8 +18,9 @@ The Moirai—Clotho, Lachesis, and Atropos—spun, measured, and cut the thread 
 
 > Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
 
-## Artwork and mythology source
+## Artwork and mythology sources
 
+- Campaign portrait: original generated artwork created for *The Arrival* wiki.
 - Mythology overview and artwork record: [Moirai](https://en.wikipedia.org/wiki/Moirai) on Wikipedia.
 - Locally cached artwork source: [Wikimedia image](https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Paphos_Haus_des_Theseus_-_Mosaik_Achilles_3_Moiren.jpg/330px-Paphos_Haus_des_Theseus_-_Mosaik_Achilles_3_Moiren.jpg). Licensing and attribution details are available through the linked encyclopedia record.
 

@@ -1,6 +1,6 @@
 # Tartarus
 
-![Tartarus historical artwork](images/deities/tartarus.jpg)
+![Tartarus, primordial living abyss](images/deities/tartarus-arrival-v2.png)
 
 ## In Greek myth
 
@@ -18,8 +18,9 @@ Tartarus was both a primordial being and the deepest abyss beneath the Underworl
 
 > Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
 
-## Artwork and mythology source
+## Artwork and mythology sources
 
+- Campaign portrait: original generated artwork created for *The Arrival* wiki.
 - Mythology overview and artwork record: [Tartarus](https://en.wikipedia.org/wiki/Tartarus) on Wikipedia.
 - Locally cached artwork source: [Wikimedia image](https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Nekyia_Staatliche_Antikensammlungen_1494_n2.jpg/330px-Nekyia_Staatliche_Antikensammlungen_1494_n2.jpg). Licensing and attribution details are available through the linked encyclopedia record.
 

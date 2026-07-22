@@ -18,8 +18,9 @@ Hephaestus was the divine smith and master of fire, metalwork, and ingenious dev
 
 > Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
 
-## Artwork and mythology source
+## Artwork and mythology sources
 
+- Campaign portrait: original generated artwork created for *The Arrival* wiki.
 - Mythology overview and artwork record: [Hephaestus](https://en.wikipedia.org/wiki/Hephaestus) on Wikipedia.
 - Locally cached artwork source: [Wikimedia image](https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Hephaistos_Thetis_at_Kylix_by_the_Foundry_Painter_Antikensammlung_Berlin_F2294.jpg/330px-Hephaistos_Thetis_at_Kylix_by_the_Foundry_Painter_Antikensammlung_Berlin_F2294.jpg). Licensing and attribution details are available through the linked encyclopedia record.
 

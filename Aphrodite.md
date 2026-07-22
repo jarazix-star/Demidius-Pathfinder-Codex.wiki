@@ -22,8 +22,9 @@ Aphrodite governed desire, beauty, sexuality, and attraction; one famous traditi
 
 > Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
 
-## Artwork and mythology source
+## Artwork and mythology sources
 
+- Campaign portrait: original generated artwork created for *The Arrival* wiki.
 - Mythology overview and artwork record: [Aphrodite](https://en.wikipedia.org/wiki/Aphrodite) on Wikipedia.
 - Locally cached artwork source: [Wikimedia image](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Cnidus_Aphrodite_Altemps_Inv8619.jpg/330px-Cnidus_Aphrodite_Altemps_Inv8619.jpg). Licensing and attribution details are available through the linked encyclopedia record.
 

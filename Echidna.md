@@ -1,6 +1,6 @@
 # Echidna
 
-![Echidna historical artwork](images/deities/echidna.jpg)
+![Echidna, Mother of Monsters](images/deities/echidna-arrival-v2.png)
 
 ## In Greek myth
 
@@ -16,8 +16,9 @@ The banned artifact *[[The Mother's Lament|The-Mothers-Lament]]* identifies Echi
 
 > Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
 
-## Artwork and mythology source
+## Artwork and mythology sources
 
+- Campaign portrait: original generated artwork created for *The Arrival* wiki.
 - Mythology overview and artwork record: [Echidna (mythology)](https://en.wikipedia.org/wiki/Echidna_(mythology)) on Wikipedia.
 - Locally cached artwork source: [Wikimedia image](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Echidna_-_Parco_dei_Mostri_-_Bomarzo%2C_Italy_-_DSC02642.jpg/330px-Echidna_-_Parco_dei_Mostri_-_Bomarzo%2C_Italy_-_DSC02642.jpg). Licensing and attribution details are available through the linked encyclopedia record.
 

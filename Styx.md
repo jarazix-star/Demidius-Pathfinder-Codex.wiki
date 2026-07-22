@@ -18,8 +18,9 @@ Styx was both an Oceanid goddess and the dreadful river that marked the boundary
 
 > Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
 
-## Artwork and mythology source
+## Artwork and mythology sources
 
+- Campaign portrait: original generated artwork created for *The Arrival* wiki.
 - Mythology overview and artwork record: [Styx](https://en.wikipedia.org/wiki/Styx) on Wikipedia.
 - Locally cached artwork source: [Wikimedia image](https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Eleutherna_relief_achilles_cropped.jpg/330px-Eleutherna_relief_achilles_cropped.jpg). Licensing and attribution details are available through the linked encyclopedia record.
 

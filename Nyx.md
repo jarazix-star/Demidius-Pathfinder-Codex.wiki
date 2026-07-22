@@ -18,8 +18,9 @@ Nyx was the primordial Night, born near the beginning of creation and mother of 
 
 > Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
 
-## Artwork and mythology source
+## Artwork and mythology sources
 
+- Campaign portrait: original generated artwork created for *The Arrival* wiki.
 - Mythology overview and artwork record: [Nyx](https://en.wikipedia.org/wiki/Nyx) on Wikipedia.
 - Locally cached artwork source: [Wikimedia image](https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Terracotta_lekythos_%28oil_flask%29_MET_DP225322_%28cropped%29.jpg/330px-Terracotta_lekythos_%28oil_flask%29_MET_DP225322_%28cropped%29.jpg). Licensing and attribution details are available through the linked encyclopedia record.
 

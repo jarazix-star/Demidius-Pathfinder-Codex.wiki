@@ -18,8 +18,9 @@ Leto, daughter of the Titans Coeus and Phoebe, bore Apollo and Artemis to Zeus. 
 
 > Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
 
-## Artwork and mythology source
+## Artwork and mythology sources
 
+- Campaign portrait: original generated artwork created for *The Arrival* wiki.
 - Mythology overview and artwork record: [Leto](https://en.wikipedia.org/wiki/Leto) on Wikipedia.
 - Locally cached artwork source: [Wikimedia image](https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Tityos_Leto_Louvre_G42.jpg/330px-Tityos_Leto_Louvre_G42.jpg). Licensing and attribution details are available through the linked encyclopedia record.
 

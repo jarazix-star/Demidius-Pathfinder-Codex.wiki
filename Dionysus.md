@@ -1,6 +1,6 @@
 # Dionysus
 
-![Dionysus historical artwork](images/deities/dionysus.jpg)
+![Dionysus, god of wine, ecstasy, and liberation](images/deities/dionysus-arrival-v2.png)
 
 ## In Greek myth
 
@@ -18,8 +18,9 @@ Dionysus was the god of wine, ecstasy, theater, and transformed identity, born f
 
 > Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
 
-## Artwork and mythology source
+## Artwork and mythology sources
 
+- Campaign portrait: original generated artwork created for *The Arrival* wiki.
 - Mythology overview and artwork record: [Dionysus](https://en.wikipedia.org/wiki/Dionysus) on Wikipedia.
 - Locally cached artwork source: [Wikimedia image](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Dionysos_Louvre_Ma87_n2.jpg/330px-Dionysos_Louvre_Ma87_n2.jpg). Licensing and attribution details are available through the linked encyclopedia record.
 

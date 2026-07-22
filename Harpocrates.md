@@ -1,6 +1,6 @@
 # Harpocrates
 
-![Harpocrates historical artwork](images/deities/harpocrates.png)
+![Harpocrates, god of silence and secrets](images/deities/harpocrates-arrival-v2.png)
 
 ## In Greek myth
 
@@ -18,8 +18,9 @@ Harpocrates was the Greek and Roman adaptation of the Egyptian child Horus. A mi
 
 > Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
 
-## Artwork and mythology source
+## Artwork and mythology sources
 
+- Campaign portrait: original generated artwork created for *The Arrival* wiki.
 - Mythology overview and artwork record: [Harpocrates](https://en.wikipedia.org/wiki/Harpocrates) on Wikipedia.
 - Locally cached artwork source: [Wikimedia image](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Horus_the_child.svg/330px-Horus_the_child.svg.png). Licensing and attribution details are available through the linked encyclopedia record.
 

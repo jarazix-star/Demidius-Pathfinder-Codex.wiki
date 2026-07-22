@@ -1,6 +1,6 @@
 # Phobos
 
-![Phobos historical artwork](images/greek-pantheon-banner.png)
+![Phobos, god of panic](images/deities/phobos-arrival-v2.png)
 
 ## In Greek myth
 
@@ -18,8 +18,9 @@ Phobos personified panic and fear and accompanied his father Ares into battle. W
 
 > Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
 
-## Artwork and mythology source
+## Artwork and mythology sources
 
+- Campaign portrait: original generated artwork created for *The Arrival* wiki.
 - Mythology overview and artwork record: [Phobos (mythology)](https://en.wikipedia.org/wiki/Phobos_%28mythology%29) on Wikipedia.
 - No suitable encyclopedia thumbnail was available during generation; the campaign pantheon banner is used as fallback artwork.
 

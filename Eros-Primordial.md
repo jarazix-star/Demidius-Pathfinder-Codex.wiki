@@ -1,6 +1,6 @@
 # Eros (Primordial)
 
-![Eros (Primordial) historical artwork](images/deities/eros-primordial.jpg)
+![Primordial Eros, cosmic power of attraction and creation](images/deities/eros-primordial-arrival-v2.png)
 
 ## In Greek myth
 
@@ -14,8 +14,9 @@ The current post-schism faction table does not provide a full profile for this f
 
 > Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
 
-## Artwork and mythology source
+## Artwork and mythology sources
 
+- Campaign portrait: original generated artwork created for *The Arrival* wiki.
 - Mythology overview and artwork record: [Eros](https://en.wikipedia.org/wiki/Eros) on Wikipedia.
 - Locally cached artwork source: [Wikimedia image](https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Eros_Farnese_N%C3%A1poles_05.jpg/330px-Eros_Farnese_N%C3%A1poles_05.jpg). Licensing and attribution details are available through the linked encyclopedia record.
 

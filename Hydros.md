@@ -1,6 +1,6 @@
 # Hydros
 
-![Hydros historical artwork](images/greek-pantheon-banner.png)
+![Hydros, primordial embodiment of the first waters](images/deities/hydros-arrival-v2.png)
 
 ## In Greek myth
 
@@ -18,8 +18,9 @@ Hydros was the primordial water in some Orphic cosmogonies. Together with earth 
 
 > Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
 
-## Artwork and mythology source
+## Artwork and mythology sources
 
+- Campaign portrait: original generated artwork created for *The Arrival* wiki.
 - Mythology overview and artwork record: [Hydros](https://en.wikipedia.org/wiki/Hydros) on Wikipedia.
 - No suitable encyclopedia thumbnail was available during generation; the campaign pantheon banner is used as fallback artwork.
 

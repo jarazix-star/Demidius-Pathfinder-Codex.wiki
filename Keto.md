@@ -1,5 +1,7 @@
 # Keto
 
+![Keto, primordial sea goddess and Mother of Sea Monsters](images/deities/keto-arrival-v2.png)
+
 **Keto** is one of the three Mothers of Monsters honored and defended by the banned artifact *[[The Mother's Lament|The-Mothers-Lament]]*.
 
 ## The Mother's Lament

@@ -18,8 +18,9 @@ Persephone, daughter of Demeter, became queen of the Underworld after Hades carr
 
 > Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
 
-## Artwork and mythology source
+## Artwork and mythology sources
 
+- Campaign portrait: original generated artwork created for *The Arrival* wiki.
 - Mythology overview and artwork record: [Persephone](https://en.wikipedia.org/wiki/Persephone) on Wikipedia.
 - Locally cached artwork source: [Wikimedia image](https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/AMI_-_Isis-Persephone.jpg/330px-AMI_-_Isis-Persephone.jpg). Licensing and attribution details are available through the linked encyclopedia record.
 

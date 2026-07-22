@@ -1,6 +1,6 @@
 # Ananke
 
-![Ananke historical artwork](images/deities/ananke.jpg)
+![Ananke, primordial power of necessity](images/deities/ananke-arrival-v2.png)
 
 ## In Greek myth
 
@@ -18,8 +18,9 @@ Ananke personified necessity, inevitability, and compulsion. In Orphic thought s
 
 > Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
 
-## Artwork and mythology source
+## Artwork and mythology sources
 
+- Campaign portrait: original generated artwork created for *The Arrival* wiki.
 - Mythology overview and artwork record: [Ananke](https://en.wikipedia.org/wiki/Ananke) on Wikipedia.
 - Locally cached artwork source: [Wikimedia image](https://upload.wikimedia.org/wikipedia/commons/f/fa/Ananke_by_Platone.jpg). Licensing and attribution details are available through the linked encyclopedia record.
 

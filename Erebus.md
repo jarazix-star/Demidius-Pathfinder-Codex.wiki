@@ -1,6 +1,6 @@
 # Erebus
 
-![Erebus historical artwork](images/greek-pantheon-banner.png)
+![Erebus, primordial power of deep darkness](images/deities/erebus-arrival-v2.png)
 
 ## In Greek myth
 
@@ -18,8 +18,9 @@ Erebus personified deep darkness and was one of the first beings to emerge from 
 
 > Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
 
-## Artwork and mythology source
+## Artwork and mythology sources
 
+- Campaign portrait: original generated artwork created for *The Arrival* wiki.
 - Mythology overview and artwork record: [Erebus](https://en.wikipedia.org/wiki/Erebus) on Wikipedia.
 - No suitable encyclopedia thumbnail was available during generation; the campaign pantheon banner is used as fallback artwork.
 

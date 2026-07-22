@@ -18,8 +18,9 @@ Eleos personified mercy, compassion, and pity. Her altar at Athens was remembere
 
 > Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
 
-## Artwork and mythology source
+## Artwork and mythology sources
 
+- Campaign portrait: original generated artwork created for *The Arrival* wiki.
 - Mythology overview and artwork record: [Eleos](https://en.wikipedia.org/wiki/Eleos) on Wikipedia.
 - No suitable encyclopedia thumbnail was available during generation; the campaign pantheon banner is used as fallback artwork.
 

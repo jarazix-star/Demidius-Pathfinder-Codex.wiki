@@ -1,6 +1,6 @@
 # Morpheus
 
-![Morpheus historical artwork](images/deities/morpheus.jpg)
+![Morpheus, god of dreams](images/deities/morpheus-arrival-v2.png)
 
 ## In Greek myth
 
@@ -18,8 +18,9 @@ Morpheus was a divine shaper of dreams who specialized in appearing in human for
 
 > Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
 
-## Artwork and mythology source
+## Artwork and mythology sources
 
+- Campaign portrait: original generated artwork created for *The Arrival* wiki.
 - Mythology overview and artwork record: [Morpheus](https://en.wikipedia.org/wiki/Morpheus) on Wikipedia.
 - Locally cached artwork source: [Wikimedia image](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Restout_-_Morpheus.jpg/330px-Restout_-_Morpheus.jpg). Licensing and attribution details are available through the linked encyclopedia record.
 

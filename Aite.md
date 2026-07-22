@@ -1,6 +1,6 @@
 # Aite
 
-![Aite historical artwork](images/greek-pantheon-banner.png)
+![Aite, goddess of ruinous delusion](images/deities/aite-arrival-v2.png)
 
 ## In Greek myth
 
@@ -18,8 +18,9 @@ Ate personified ruinous delusion, reckless impulse, and the blindness that leads
 
 > Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
 
-## Artwork and mythology source
+## Artwork and mythology sources
 
+- Campaign portrait: original generated artwork created for *The Arrival* wiki.
 - Mythology overview and artwork record: [Atë](https://en.wikipedia.org/wiki/At%C3%AB) on Wikipedia.
 - No suitable encyclopedia thumbnail was available during generation; the campaign pantheon banner is used as fallback artwork.
 

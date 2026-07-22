@@ -1,6 +1,6 @@
 # Eos
 
-![Eos historical artwork](images/greek-pantheon-banner.png)
+![Eos, Titan goddess of dawn](images/deities/eos-arrival-v2.png)
 
 ## In Greek myth
 
@@ -18,8 +18,9 @@ Eos was the rosy-fingered goddess of dawn who opened heaven for the sun each mor
 
 > Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
 
-## Artwork and mythology source
+## Artwork and mythology sources
 
+- Campaign portrait: original generated artwork created for *The Arrival* wiki.
 - Mythology overview and artwork record: [Eos](https://en.wikipedia.org/wiki/Eos) on Wikipedia.
 - No suitable encyclopedia thumbnail was available during generation; the campaign pantheon banner is used as fallback artwork.
 

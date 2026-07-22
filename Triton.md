@@ -18,8 +18,9 @@ Triton was the sea-born son of Poseidon and Amphitrite, commonly shown with a hu
 
 > Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
 
-## Artwork and mythology source
+## Artwork and mythology sources
 
+- Campaign portrait: original generated artwork created for *The Arrival* wiki.
 - Mythology overview and artwork record: [Triton (mythology)](https://en.wikipedia.org/wiki/Triton_(mythology)) on Wikipedia.
 - Locally cached artwork source: [Wikimedia image](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Herakles_Triton_Met_06.1021.48.jpg/330px-Herakles_Triton_Met_06.1021.48.jpg). Licensing and attribution details are available through the linked encyclopedia record.
 

@@ -1,6 +1,6 @@
 # The Furies
 
-![The Furies historical artwork](images/deities/the-furies.jpg)
+![Alecto, Megaera, and Tisiphone, the three Furies](images/deities/the-furies-arrival-v2.png)
 
 ## In Greek myth
 
@@ -18,8 +18,9 @@ The Erinyes, later commonly numbered as Alecto, Megaera, and Tisiphone, pursued 
 
 > Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
 
-## Artwork and mythology source
+## Artwork and mythology sources
 
+- Campaign portrait: original generated artwork created for *The Arrival* wiki.
 - Mythology overview and artwork record: [Erinyes](https://en.wikipedia.org/wiki/Erinyes) on Wikipedia.
 - Locally cached artwork source: [Wikimedia image](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Klytaimnestra_Erinyes_Louvre_Cp710.jpg/330px-Klytaimnestra_Erinyes_Louvre_Cp710.jpg). Licensing and attribution details are available through the linked encyclopedia record.
 

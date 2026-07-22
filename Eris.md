@@ -28,8 +28,9 @@ The Dungeon Master's summary states that Amparo helped sow discord into the worl
 
 > Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
 
-## Artwork and mythology source
+## Artwork and mythology sources
 
+- Campaign portrait: original generated artwork created for *The Arrival* wiki.
 - Mythology overview and artwork record: [Eris (mythology)](https://en.wikipedia.org/wiki/Eris_(mythology)) on Wikipedia.
 - Locally cached artwork source: [Wikimedia image](https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Eris_Antikensammlung_Berlin_F1775.jpg/330px-Eris_Antikensammlung_Berlin_F1775.jpg). Licensing and attribution details are available through the linked encyclopedia record.
 

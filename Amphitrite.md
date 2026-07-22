@@ -20,8 +20,9 @@ Amphitrite was a Nereid or Oceanid who became queen of the sea and wife of Posei
 
 > Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
 
-## Artwork and mythology source
+## Artwork and mythology sources
 
+- Campaign portrait: original generated artwork created for *The Arrival* wiki.
 - Mythology overview and artwork record: [Amphitrite](https://en.wikipedia.org/wiki/Amphitrite) on Wikipedia.
 - Locally cached artwork source: [Wikimedia image](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Amphitrite_Penteskouphia_Louvre_MNC208.jpg/330px-Amphitrite_Penteskouphia_Louvre_MNC208.jpg). Licensing and attribution details are available through the linked encyclopedia record.
 
