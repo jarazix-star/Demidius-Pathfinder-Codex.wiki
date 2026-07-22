@@ -1,5 +1,9 @@
 # People and Places
 
+![Tulip, Alley, and Filius sharing an evening in the Matcha Frappuccino galley](images/scenes/matcha-galley-evening.png)
+
+*Interpretive scene: Tulip serves dinner while Alley samples the meal and Filius tends the ship's herbs.*
+
 This page collects names in the verified campaign record. When the record does not provide a biography, appearance, geography, or motive, the wiki leaves that space open rather than turning inference into fact.
 
 ## People and powers
@@ -88,7 +92,7 @@ The Tagata Fetu lorekeeper called “Star Spirit.” Fetu’mana's vision redire
 
 ### Siopi and Paradox
 
-[[Siopi]] is Demidius's half-sibling and [[Paradox]] is his half-brother. Both are children of [[Council of Seven#Smokey Roberts|Smokey Roberts]], were once party mates, and are among the scattered siblings Demidius seeks through the Isles. Paradox has seven reported wives and six reported biological children spread across seven regions. See [[Paradox]] for the family record.
+[[Siopi]] was Demidius's nonbinary, femininely presenting half-sibling, and [[Paradox]] was his half-brother. Both were children of [[Council of Seven#Smokey Roberts|Smokey Roberts]], former party members, and adventuring companions. Both are now deceased, although the circumstances remain unrecorded. Siopi helped decipher the map in [[The Mother's Lament|The-Mothers-Lament]]. Paradox left seven reported wives and six reported biological children spread across seven regions. See their individual pages for the memorial and family records.
 
 ### Bloody Anne
 
@@ -152,7 +156,7 @@ A male kobold petty officer hired by Demidius for the Dawnrunner. Vornix calls D
 
 ### Qarvel Drah'kar
 
-A male sea elf petty officer hired by Demidius. Qarvel proposes hunting large sea game for trade and hunting pirates, with recovered goods benefiting struggling communities after a 10% Dawnrunner acquisition fee. See [[Qarvel Drah'kar|Qarvel-Drahkar]].
+A male sea elf petty officer hired by Demidius. Qarvel proposes hunting large sea game for trade and hunting pirates, with recovered goods benefiting struggling communities after a 10% Dawnrunner acquisition fee. See [[Qarvel Drah'kar]].
 
 ### Zephyra Coralshade
 

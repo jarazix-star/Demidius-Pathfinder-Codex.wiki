@@ -1,11 +1,71 @@
 # Siopi
 
-Siopi is a child of [[Council of Seven#Smokey Roberts|Smokey Roberts]], a half-sibling of [[Demidius Thorne]], and one of the scattered siblings he left [[Motu Leilani]] to find. Siopi was also a party mate of [[Paradox]], another child of Smokey Roberts. [[Philomela Thorne]] gave Demidius some knowledge of his kin before his departure, but the current record does not specify what he knows about Siopi.
+![Siopi working carefully with a mallet and chisel beside two barrels](images/characters/siopi-arrival-portrait-v1.png)
 
-Siopi's gender, other parent, ancestry, appearance, abilities, location, and present relationships with Demidius and Paradox remain unrecorded.
+**Siopi** was a nonbinary, femininely presenting former party member, a child of [[Council of Seven#Smokey Roberts|Smokey Roberts]], and a half-sibling of [[Demidius Thorne]]. They adventured alongside [[Paradox]], another child of Smokey Roberts. Both Siopi and Paradox are now deceased.
+
+## Character profile
+
+| Field | Recorded information |
+|---|---|
+| Name | Siopi |
+| Gender | Nonbinary |
+| Pronouns | They/them |
+| Presentation | Feminine |
+| Father | Smokey Roberts |
+| Half-siblings | [[Demidius Thorne]], [[Paradox]], and other children of Smokey Roberts |
+| Known adventuring relationship | Former party mate of Paradox |
+| Known accomplishment | Worked with [[Nyssa]] to decipher the map in [[The Mother's Lament|The-Mothers-Lament]] |
+| Ancestry and class | Not yet recorded |
+| Current status | Deceased |
+
+## Appearance
+
+Siopi's surviving visual reference depicts a slender, lavender-skinned person with long pointed ears and a feminine presentation. They wear their white hair in a large, carefully arranged high bun and use angular gold-framed spectacles.
+
+Their clothing is practical rather than ceremonial: a dark fitted tunic, brown leather shoulder protection, crossing harnesses, reinforced bracers and gloves, a utility belt, fitted trousers, and sturdy boots. The reference shows Siopi seated between two barrels while working with a wooden mallet and a small chisel. These tools establish that they performed careful hands-on work, but the record does not yet identify a profession, craft specialty, class, or shipboard office.
+
+## The map in The Mother's Lament
+
+With assistance from [[Nyssa]], Siopi deciphered the map contained in *The Mother's Lament*. Their translation revealed that the [[Scepter of Keto]] had been broken into three pieces, with each piece entrusted to a different guardian.
+
+The immortal Gorgon sisters guarded the connector or mounting piece within a grand temple on Sarpedon. The island sank about 160 years ago during the Sundering of Lodingen, part of [[Campaign Setting|the Arrival]]. Old charts placed Sarpedon south-southwest of Dreadtide, suggesting that a coral reef south of Dreadtide may conceal the island and temple ruins.
+
+This translation became especially important after Nyssa betrayed the crew and stole *The Mother's Lament*.
+
+## Family and Demidius's search
+
+Before Demidius left [[Motu Leilani]], [[Philomela Thorne]] shared some of what she knew about his scattered siblings. Siopi was one of the named siblings Demidius set out to find.
+
+The current record does not establish when Siopi and Demidius met, how much time they spent together, or the exact nature of their relationship. Siopi's earlier partnership with Paradox connected two branches of Smokey Roberts's extensive family before both former party members died.
+
+## Death and legacy
+
+Siopi is confirmed deceased. The date, location, cause, witnesses, and consequences of their death have not yet been recorded. Their deciphering of *The Mother's Lament* remains their clearest documented contribution to the current campaign: it preserved the trail to the Scepter of Keto even after Nyssa stole the book.
+
+No memorial, burial place, surviving equipment, will, divine afterlife, or possibility of resurrection has yet been established.
+
+## Artwork record
+
+- [Original miniature reference](images/characters/siopi-mini-reference.png)
+- The miniature establishes Siopi's lavender skin, pointed ears, feminine presentation, white bun, gold spectacles, work gear, mallet, chisel, and barrels.
+- The finished wiki portrait preserves those features while placing them in a harbor-side working environment.
+
+## Information still needed
+
+- Other parent, ancestry, class, level, alignment, abilities, and divine relationships.
+- Profession or craft represented by the mallet, chisel, and barrels.
+- History with Paradox and the rest of their former party.
+- Circumstances under which they met Demidius.
+- Date, place, and cause of death.
+- Fate of their equipment, remains, soul, and unfinished obligations.
 
 ## Related pages
 
 - [[Demidius Thorne]]
 - [[Paradox]]
+- [[Nyssa]]
+- [[The Mother's Lament|The-Mothers-Lament]]
+- [[Scepter of Keto]]
 - [[Philomela Thorne]]
+- [[Council of Seven#Smokey Roberts|Smokey Roberts]]

@@ -2,7 +2,7 @@
 
 ![Paradox, with divided red-and-blue hair and matching heterochromia](images/characters/paradox-arrival-portrait-v2.png)
 
-**Paradox** is a son of [[Council of Seven#Smokey Roberts|Smokey Roberts]], a half-brother of [[Demidius Thorne]], and one of the scattered siblings Demidius has sought throughout the Isles of Berres. His former party mate [[Siopi]] is also a child of Smokey Roberts.
+**Paradox** was a male former party member, a son of [[Council of Seven#Smokey Roberts|Smokey Roberts]], and a half-brother of [[Demidius Thorne]]. He was one of the scattered siblings Demidius sought throughout the Isles of Berres. His former party mate [[Siopi]] was also a child of Smokey Roberts. Both are now deceased.
 
 ## Character profile
 
@@ -16,7 +16,7 @@
 | Marriages | Seven reported wives across seven kingdoms or regions |
 | Reported biological children | Perseus, Aella, Echo, Hera, Phrixus, and Daphne |
 | Ancestry and class | Not yet recorded |
-| Current location and condition | Not yet recorded |
+| Current status | Deceased; circumstances not yet recorded |
 
 ## Appearance
 
@@ -42,16 +42,23 @@ The following information records the supplied ten-year family report. Reference
 
 The report identifies six biological children of Paradox and two adopted children whom Phoebe presents as his nephews. Several wives and children now occupy politically sensitive positions connected to resistance movements, pirate courts, divine factions, espionage, or ancient artifacts. Their exact locations, loyalties, and knowledge of one another have not been established.
 
+## Death and legacy
+
+Paradox is confirmed deceased. The date, location, cause, witnesses, and consequences of his death remain unrecorded. His death leaves seven reported wives, six reported biological children, and two adopted nephew figures distributed across politically unstable regions and competing pirate territories.
+
+It is not yet known which members of his extended family know he is dead, whether he left a will or inheritance, what became of his crescent weapon, or whether any divine or magical path to his return exists. His death also leaves Demidius without another of the scattered siblings he originally set out to find.
+
 ## Unresolved questions
 
-- Paradox's ancestry, class, level, divine status, abilities, and current goals.
+- Paradox's ancestry, class, level, divine status, abilities, and goals before his death.
 - Whether all seven marriages remain legally or personally active and whether the wives know about one another.
 - Why Paradox was absent for the reported ten-year period.
 - The correct ages of Echo and Hera, who are called twins but listed as eight and ten.
 - The identities of the Pirate Kings connected to Thalassa, Lyra, Hekateia, Kalliopeia, and Phoebe's recent histories.
 - The identity of Dione's darker patron or faction.
 - The tomb and artifact sought by Nemea.
-- Paradox's present relationship with Siopi, Demidius, his wives, and his children.
+- The date, place, cause, and consequences of Paradox's death.
+- The state of Paradox's relationships with Siopi, Demidius, his wives, and his children before his death.
 - The name and powers of his crescent weapon.
 
 ## Artwork record

@@ -2,6 +2,10 @@
 
 # Campaign Assumptions
 
+![Demidius, Roy, Lilly, Zujuck, and Bix enjoying Dawnrunner shore leave](images/scenes/dawnrunner-tavern-shore-leave-v2.png)
+
+*Interpretive scene: the Dawnrunner companions relax ashore while Zujuck discovers that his drink has become water.*
+
 - Pathfinder 1e with mythic rules and extensive compatible third-party material.
 - Progression continues beyond level 20.
 - Demidius can cast wizard spells as divine spells (CR-09).

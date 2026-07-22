@@ -1,5 +1,7 @@
 # Scepter of Keto
 
+![Demidius and Aristea examining the still-separated components of the Scepter of Keto](images/scenes/aristea-demidius-scepter-keto.png)
+
 > **Type:** Navigation artifact  
 > **Strategic function:** Bypasses Poseidon's navigation spell over the Isles of Berres  
 > **State:** Final required component recovered; assembly and custody unrecorded

@@ -1,5 +1,9 @@
 # Strategic Assets
 
+![Maarin, Amparo, Alley, and Aelwyn conducting an intelligence briefing aboard the Matcha Frappuccino](images/scenes/matcha-intelligence-chartroom.png)
+
+*Interpretive scene: Matcha Frappuccino officers place intelligence markers across an island chart.*
+
 These assets change what the party can attempt at campaign scale. Their value includes access, intelligence, recovery, authority, and the risks they create.
 
 ## Asset register
@@ -58,7 +62,7 @@ Bix is Demidius's longest-serving follower and therefore represents unusual cont
 
 ## Qarvel's hunting and recovery proposal
 
-[[Qarvel Drah'kar|Qarvel-Drahkar]] proposes two related revenue activities: hunting large sea game for merchant goods and hunting pirates. Pirate goods would be directed to struggling communities, while the Dawnrunner would retain a 10% acquisition fee. The proposal is not yet approved. Its implementation would require ecological limits, legal target identification, original-owner claims, transparent valuation, and a precise definition of the acquisition-fee basis.
+[[Qarvel Drah'kar]] proposes two related revenue activities: hunting large sea game for merchant goods and hunting pirates. Pirate goods would be directed to struggling communities, while the Dawnrunner would retain a 10% acquisition fee. The proposal is not yet approved. Its implementation would require ecological limits, legal target identification, original-owner claims, transparent valuation, and a precise definition of the acquisition-fee basis.
 
 ## Zephyra's paired-fare passage proposal
 

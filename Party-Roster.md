@@ -1,5 +1,9 @@
 # Party Roster
 
+![Demidius, Maarin, Amparo, Roy, and Aristea together in a tavern before Tradegulf](images/scenes/party-tavern-before-tradegulf.png)
+
+*Historical interpretive scene: the player characters share a lighter evening with Aristea before the Battle for Tradegulf.*
+
 This roster tracks player characters, cohorts, and close adventuring companions named in the campaign record. It distinguishes confirmed facts from details still awaiting player notes.
 
 ## Core group
@@ -42,11 +46,11 @@ Roy is the only pure mortal currently identified in the group. Every other confi
 | [[Matthias]] | Siege engineer | Level 7 human hunter of Artemis; partially immortal |
 | [[Rurd]] | Engineer | Level 7 gnome wizard of Hephaestus |
 | [[Jenqa the Green Revenger]] | Counter-piracy | Level 10 goblin zealot of Athena |
-| Pete | Petty officer; duty not recorded | No further details recorded |
-| Crystal | Petty officer; duty not recorded | Worships Artemis |
-| Gideon | Petty officer; duty not recorded | Worships Apollo |
+| [[Pete]] | Petty officer; duty not recorded | No further details recorded |
+| [[Crystal]] | Petty officer; duty not recorded | Worships Artemis |
+| [[Gideon]] | Petty officer; duty not recorded | Worships Apollo |
 | [[Vornix Drazgul]] | Petty officer; exact duty not recorded | Male kobold hired by Demidius; proposes charitable anti-corruption operations with the Maker's Knot |
-| [[Qarvel Drah'kar|Qarvel-Drahkar]] | Petty officer; exact duty not recorded | Male sea elf; proposes sea-game commerce and pirate hunting with a 10% acquisition fee |
+| [[Qarvel Drah'kar]] | Petty officer; exact duty not recorded | Male sea elf; proposes sea-game commerce and pirate hunting with a 10% acquisition fee |
 | [[Zephyra Coralshade]] | Petty officer; exact duty not recorded | Female sea elf; proposes paired-fare luxury passage with one free passenger per paying passenger |
 
 Zujuck is a member of the Dawnrunner's crew, but he is **not a player character**.

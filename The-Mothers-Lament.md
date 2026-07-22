@@ -1,5 +1,7 @@
 # The Mother's Lament
 
+![Demidius and Aristea reading the forbidden Mother's Lament in a concealed archive](images/scenes/aristea-demidius-mothers-lament.png)
+
 > **Content warning:** This page discusses sexual violence, divine abuse, transformation, killing, enslavement, and violence against children and descendants.
 
 ***The Mother's Lament*** is a famous book banned across the world and an important campaign artifact. It tells the stories of three Mothers of Monsters—[[Keto]], [[Echidna]], and [[Gaia]]—and the tragedies that the gods, especially the sea gods, inflicted upon them and their children.

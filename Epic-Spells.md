@@ -1,5 +1,9 @@
 # Epic Spells
 
+![Demidius, Amparo, and Maarin studying epic spell formulae in a secure shipboard cabin](images/scenes/epic-spell-cabin-study.png)
+
+*Interpretive scene: the heroes compare divine, arcane, and weather magic while reviewing epic spell research.*
+
 This section preserves the campaign's custom level 10 and level 11 arcane and divine spells from `Epic_Spell_Compendium_Second_Pass.docx`. The source is a second-pass transcription and conservative Pathfinder 1e stat-block reconstruction prepared from five handwritten campaign-reference pages.
 
 The compendium contains **58 unique spells** represented by **78 source-list entries**. Shared arcane/divine spells are consolidated below because their repeated stat blocks are identical.

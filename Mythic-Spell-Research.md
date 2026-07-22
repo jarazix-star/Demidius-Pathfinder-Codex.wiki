@@ -2,6 +2,8 @@
 
 # Mythic Spell Selection Engine
 
+![Demidius and Aristea researching mythic magic within the accelerated demiplane](images/scenes/aristea-demidius-mythic-research.png)
+
 ## Selection rule
 
 Demidius should select spells based on **problem solved per action**, not damage per slot.

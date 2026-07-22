@@ -1,5 +1,7 @@
 # Zephyra Coralshade
 
+![Interpretive Dawnrunner crew reference for Zephyra Coralshade](images/zephyra-coralshade-reference-sheet.png)
+
 **Zephyra Coralshade** is a sea elf petty officer aboard the *[[Dawnrunner]]*. She supports Demidius's newer hiring practices and Pete's suggestions, and proposes turning the Dawnrunner into a luxury passenger vessel with a built-in free-passage program for people in need.
 
 ## Crew profile
@@ -31,7 +33,7 @@ This is Zephyra's proposal, not a confirmed Dawnrunner policy or active passenge
 
 ## Appearance
 
-Only Zephyra's sea elf ancestry and female identity are recorded. No canonical portrait has yet been created.
+Only Zephyra's sea elf ancestry and female identity are recorded. The reference sheet is interpretive: its coloration, facial details, clothing, equipment, and other distinguishing features do not become canon without confirmation.
 
 ## Related pages
 

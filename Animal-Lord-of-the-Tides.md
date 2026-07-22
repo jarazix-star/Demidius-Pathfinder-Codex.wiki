@@ -1,5 +1,7 @@
 # Animal Lord of the Tides
 
+![Aristea receiving the sacred narwhal mantle while Demidius witnesses her trial](images/scenes/aristea-demidius-tidal-mantle.png)
+
 > **Type:** Sacred template and divine mantle  
 > **Bearer:** [[Aristea]]  
 > **Source:** Boons from [[Nereus]]

@@ -1,15 +1,16 @@
 # Pik
 
-![An interpretive portrait of the masked New God Pik](images/deities/pik-arrival-v2.png)
+![Pik, the fungus-leshy god, beneath his enormous mushroom cap](images/deities/pik-arrival-v3.png)
 
-Pik is a chaotic evil deity recorded among the [[Gods and Divine Factions#New Gods|New Gods]]. Pik's domains, history, appearance, worship, and role within that coalition have not yet been documented.
+Pik is a chaotic evil fungus-leshy deity recorded among the [[Gods and Divine Factions#New Gods|New Gods]]. His head is crowned by a single enormous mushroom cap, giving him an unmistakably fungal silhouette. Pik's domains, history, worship, and precise role within that coalition have not yet been documented.
 
 ## Divine profile
 
 | Field | Recorded information |
 |---|---|
 | Name | Pik |
-| Status | God; precise nature not yet recorded |
+| Status | God; fungus leshy |
+| Appearance | Plant-and-fungus body with a large mushroom cap atop his head |
 | Alignment | Chaotic evil |
 | Domains | Not yet recorded |
 | Post-schism faction | New Gods |
@@ -18,11 +19,11 @@ Pik is a chaotic evil deity recorded among the [[Gods and Divine Factions#New Go
 
 Pik's presence is an important reminder that the New Gods are a post-schism faction rather than a single moral alignment. No motive should yet be assigned to Pik's membership, and no relationship with the faction's other gods is currently established.
 
-## Artwork note
+## Appearance
 
-Because Pik's appearance and portfolio are unknown, the portrait is deliberately masked and interpretive. It does not establish Pik's gender, anatomy, holy symbol, domains, or canonical appearance.
+Pik is not a masked humanoid. He is a fungus leshy whose body is formed from plant and fungal matter, and his most prominent feature is the great mushroom cap that tops his head. Details beyond this defining anatomy—including exact coloration, size, clothing, holy symbol, and manifestations—remain unrecorded.
 
 ## Related pages
 
 - [[Gods and Divine Factions]]
-- [[The Arrival]]
+- [[Home|The Arrival]]

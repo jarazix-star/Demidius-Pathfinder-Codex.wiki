@@ -43,7 +43,7 @@ The workbook lists the following quarter-share petty officers:
 
 | Crew member | Recorded position or specialty | Level | Ancestry or status | Alignment | Deity |
 |---|---|---:|---|---|---|
-| Pete | Not recorded | — | — | — | — |
+| [[Pete]] | Not recorded | — | — | — | — |
 | [[Bix]] | Officer | — | Grippli godling | CG | Hermes |
 | [[Lilly]] | Bosun and logistics | — | Demigod | — | Hermes |
 | [[Zujuck]] | Lookout | 15 | Demigod; air bloodline | CN | Hermes |
@@ -56,13 +56,13 @@ The workbook lists the following quarter-share petty officers:
 | [[Rurd]] | Engineer | 7 | Gnome wizard | LG | Hephaestus |
 | [[Jenqa the Green Revenger]] | Counter-piracy | 10 | Goblin | LG/LN | Athena |
 | [[Binky]] | Siege engineer and cannon specialist | — | Goblin alchemist | — | Ena |
-| Crystal | Not recorded | — | — | — | Artemis |
-| Gideon | Not recorded | — | — | — | Apollo |
+| [[Crystal]] | Not recorded | — | — | — | Artemis |
+| [[Gideon]] | Not recorded | — | — | — | Apollo |
 | [[Vornix Drazgul]] | Petty officer; advocate for charitable anti-corruption operations | Not recorded | Male kobold | Not recorded | Not recorded |
-| [[Qarvel Drah'kar|Qarvel-Drahkar]] | Petty officer; proposes sea-game commerce and community-focused counter-piracy | Not recorded | Male sea elf | Not recorded | Not recorded |
+| [[Qarvel Drah'kar]] | Petty officer; proposes sea-game commerce and community-focused counter-piracy | Not recorded | Male sea elf | Not recorded | Not recorded |
 | [[Zephyra Coralshade]] | Petty officer; proposes paired-fare luxury passage | Not recorded | Female sea elf | Not recorded | Not recorded |
 
-Pete, Crystal, and Gideon are confirmed named crew, but the workbook does not provide enough information for full character pages. Vornix Drazgul, Qarvel Drah'kar, and Zephyra Coralshade were confirmed separately by the user as petty officers hired by Demidius; their shares, levels, classes, exact duties, and possible correspondence to unnamed workbook entries are not recorded. The workbook also contains an incomplete entry for an unnamed paladin of Hermes, which remains unassigned rather than being treated as a separate confirmed person.
+Pete, Crystal, and Gideon are confirmed named crew, but the workbook does not provide enough information for detailed character profiles. Their individual pages preserve what is known and explicitly mark the remaining fields as unknown. Vornix Drazgul, Qarvel Drah'kar, and Zephyra Coralshade were confirmed separately by the user as petty officers hired by Demidius; their shares, levels, classes, exact duties, and possible correspondence to unnamed workbook entries are not recorded. The workbook also contains an incomplete entry for an unnamed paladin of Hermes, which remains unassigned rather than being treated as a separate confirmed person.
 
 ## Additional crew
 

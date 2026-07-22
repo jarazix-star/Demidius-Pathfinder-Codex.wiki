@@ -26,7 +26,7 @@ The rapier remains a thematic backup weapon. Personal weapon damage is not the s
 | Campaign role | Captain, face, controller, Suzerain, and party enabler |
 | Divine relationships | Demigod of Aphrodite; servant and beneficiary of Hermes |
 | Parents | [[Philomela Thorne]], mother; [[Council of Seven#Smokey Roberts|Smokey Roberts]], father |
-| Siblings | [[Siopi]], [[Paradox]], [[Tulip]], [[Aelwyn]], a deceased brother, and others not yet identified |
+| Siblings | Deceased siblings [[Siopi]] and [[Paradox]]; [[Tulip]], [[Aelwyn]], another deceased brother, and others not yet identified |
 | Birthplace | Lodingen |
 | Childhood home | [[Motu Leilani]] |
 | Strategic base | The Dawnrunner and inherited demiplane |
@@ -51,11 +51,11 @@ The Tagata Fetu taught Demidius spirit and tribal magic through juju chants and 
 
 The vision led to a tearful parting. Philomela confessed that she had hidden the craft that carried her to Motu Leilani years before and entrusted Demidius with what she knew about some of his kin. Demidius left the island ten years before the present account.
 
-He has wandered the Isles ever since, relying on charm and wit more often than his blade. He recently recovered a long-lost vessel that had vanished at sea a decade earlier. The backstory does not explicitly identify that vessel as the Dawnrunner, so the record leaves its identity open. Demidius continues searching for [[Siopi]], [[Paradox]], and other siblings while the threat of the Godclaw follows behind him.
+He has wandered the Isles ever since, relying on charm and wit more often than his blade. He recently recovered a long-lost vessel that had vanished at sea a decade earlier. The backstory does not explicitly identify that vessel as the Dawnrunner, so the record leaves its identity open. His search led him toward [[Siopi]], [[Paradox]], and other siblings while the threat of the Godclaw followed behind him. Siopi and Paradox are now deceased, although the circumstances of their deaths remain unrecorded.
 
 ## Family
 
-[[Philomela Thorne]] is Demidius's mother. [[Council of Seven#Smokey Roberts|Smokey Roberts]] is his father. [[Siopi]] and [[Paradox]] are also children of Smokey Roberts and were once party mates; Siopi is Demidius's half-sibling and Paradox his half-brother. Paradox has seven reported wives and six reported biological children across the Isles. [[Tulip]] is another half-brother and fellow demigod of Aphrodite.
+[[Philomela Thorne]] is Demidius's mother. [[Council of Seven#Smokey Roberts|Smokey Roberts]] is his father. [[Siopi]] and [[Paradox]] were also children of Smokey Roberts, former party members, and adventuring companions; Siopi was Demidius's nonbinary half-sibling and Paradox his half-brother. Both are deceased. Paradox left seven reported wives and six reported biological children across the Isles. [[Tulip]] is another half-brother and fellow demigod of Aphrodite.
 
 [[Aelwyn]], a platinum-skinned female paladin and officer aboard the *Matcha Frappuccino*, is Demidius's paternal half-sister because she is also a child of Smokey Roberts. The history of their sibling relationship has not yet been recorded.
 

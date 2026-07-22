@@ -1,5 +1,9 @@
 # Maker's Knot
 
+![Vornix presenting his charitable anti-corruption proposal to Demidius and masked Maker's Knot representatives](images/scenes/makers-knot-tavern-meeting.png)
+
+*Interpretive scene: Vornix explains how seized goods might be redirected to struggling communities.*
+
 The **Maker's Knot** is an organization that [[Vornix Drazgul]] believes could work with Demidius and the *[[Dawnrunner]]* against corrupt businesses and warehouses.
 
 ## Vornix's proposed partnership

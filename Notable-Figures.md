@@ -78,7 +78,7 @@ A male kobold petty officer aboard the Dawnrunner, personally hired by Demidius.
 
 ## Qarvel Drah'kar
 
-A male sea elf and one of Demidius's newer petty officers. Qarvel proposes hunting large sea game for merchant goods and pursuing pirates. Goods recovered from pirates would support struggling communities, with the Dawnrunner retaining a 10% acquisition fee. See [[Qarvel Drah'kar|Qarvel-Drahkar]].
+A male sea elf and one of Demidius's newer petty officers. Qarvel proposes hunting large sea game for merchant goods and pursuing pirates. Goods recovered from pirates would support struggling communities, with the Dawnrunner retaining a 10% acquisition fee. See [[Qarvel Drah'kar]].
 
 ## Zephyra Coralshade
 
@@ -86,7 +86,7 @@ A female sea elf and one of Demidius's newer petty officers. Zephyra proposes op
 
 ## Paradox and Siopi
 
-Paradox and Siopi are children of [[Council of Seven#Smokey Roberts|Smokey Roberts]], half-siblings of Demidius, and former party mates. Paradox has one red eye and one blue eye with matching red-and-blue hair. His seven reported wives and six biological children are spread across seven regions and tied to mercantile, military, pirate-court, resistance, divine, espionage, and archaeological interests. See [[Paradox]] and [[Siopi]].
+Paradox and Siopi were children of [[Council of Seven#Smokey Roberts|Smokey Roberts]], half-siblings of Demidius, former party members, and adventuring companions. Both are deceased, with the circumstances of their deaths still unrecorded. Siopi was nonbinary, used they/them pronouns, presented femininely, and helped decipher the map in [[The Mother's Lament|The-Mothers-Lament]]. Paradox had one red eye and one blue eye with matching red-and-blue hair. His seven reported wives and six biological children are spread across seven regions and tied to mercantile, military, pirate-court, resistance, divine, espionage, and archaeological interests. See [[Paradox]] and [[Siopi]].
 
 ## Aelwyn
 

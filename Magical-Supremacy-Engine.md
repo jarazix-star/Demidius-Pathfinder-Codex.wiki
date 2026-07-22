@@ -2,6 +2,8 @@
 
 # Magical Supremacy Engine
 
+![Demidius strips an enemy ward as Aristea follows with water and frost control](images/scenes/aristea-demidius-magical-supremacy.png)
+
 Magical Supremacy is the broader successor to the Dispel Engine. It covers dispelling, counterspelling, spell resistance, true seeing, action economy, save-DC spikes, and follow-up control.
 
 ## Signature sequence

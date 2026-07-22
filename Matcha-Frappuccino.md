@@ -22,6 +22,24 @@ The flag's defining heraldic elements are:
 
 The dark field is dominant. Matcha and olive greens provide the ship's identifying color, while cream, ivory, and aged metal create readable trim and ornament. Rope and wood tones ground the scheme in its identity as a working galleon. Future ship, sail, uniform, officer, interior, and equipment artwork should draw from this palette and motif set unless a scene-specific need requires otherwise.
 
+## Proposed casual uniform system
+
+> **Concept status:** The following designs are visual proposals rather than established campaign canon. They deliberately give the *Matcha Frappuccino* a relaxed, practical identity that contrasts with the Dawnrunner's formal naval dress.
+
+![Proposed casual officer and crew uniforms of the Matcha Frappuccino](images/matcha-frappuccino/casual-officer-and-crew-uniforms-proposal.png)
+
+The shared look is built from loose cream shirts, cropped or divided black-green trousers, short vests and wrap jackets, matcha scarves or sashes, rope belts, and flat shipboard footwear. Officers do not require a separate ceremonial cut. Instead, rank can be shown through a pewter leaf-and-anchor pin, one or two narrow stripes on a sash, or a distinctive scarf knot. Even the captain's version remains a short, comfortable working jacket.
+
+![Proposed deck and specialist workwear of the Matcha Frappuccino](images/matcha-frappuccino/deck-and-specialist-workwear-proposal.png)
+
+Specialists personalize the same basic wardrobe rather than changing into rigid uniforms. Deckhands add rope loops and reinforced canvas; navigators use compact satchels and weather scarves; cooks use short split aprons; healers and alchemists carry organized herb-and-bottle bags; and engineers wear tool rolls and patched work vests. Waxed hoods, knit caps, gloves, and short overcoats provide foul-weather layers without obscuring the ship's colors.
+
+![Proposed rescue and security gear of the Matcha Frappuccino](images/matcha-frappuccino/rescue-and-security-gear-proposal.png)
+
+Storm rescue, night watch, shore parties, and boarding defense use modular equipment over ordinary clothing: adjustable rope harnesses, hooded sea-green ponchos, quilted vests, lantern slings, compact bucklers, boarding hooks, and emergency medical rolls. This is protective working gear rather than a standing marine uniform. Cup-and-leaf, crossed-oar, wave, and anchor marks appear as small badges or embroidery, keeping the crew recognizable without making them look regimented.
+
+Across all three proposals, individual ancestry, body shape, personal accessories, and professional needs remain visible. The intended effect is a capable found-family crew with a common visual language, not a parade formation.
+
 ## Officers
 
 | Officer | Confirmed information |

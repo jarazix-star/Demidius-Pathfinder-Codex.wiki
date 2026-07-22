@@ -2,6 +2,10 @@
 
 # Infrastructure Engine
 
+![Binky and Lilly directing a Dawnrunner gunnery drill](images/scenes/dawnrunner-gunnery-drill.png)
+
+*Interpretive scene: Binky's enthusiasm meets Lilly's discipline during a Dawnrunner gun-deck exercise.*
+
 Infrastructure determines where the party rests, crafts, travels, stores assets, heals, trains, and mobilizes followers.
 
 ## Inherited demiplane

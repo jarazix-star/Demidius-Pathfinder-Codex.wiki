@@ -1,5 +1,7 @@
 # Qarvel Drah'kar
 
+![Interpretive Dawnrunner crew reference for Qarvel Drah'kar](images/qarvel-drahkar-reference-sheet.png)
+
 **Qarvel Drah'kar** is a sea elf petty officer aboard the *[[Dawnrunner]]*. He advocates a commercial model built around sustainable sea hunting, counter-piracy, and limited compensation for recovering stolen goods.
 
 ## Crew profile
@@ -35,7 +37,7 @@ This is Qarvel's proposal, not a confirmed Dawnrunner policy or completed operat
 
 ## Appearance
 
-Only Qarvel's sea elf ancestry and male identity are recorded. No canonical portrait has yet been created.
+Only Qarvel's sea elf ancestry and male identity are recorded. The reference sheet is interpretive: its coloration, facial details, clothing, equipment, and other distinguishing features do not become canon without confirmation.
 
 ## Related pages
 

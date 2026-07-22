@@ -2,6 +2,10 @@
 
 # Influence Engine
 
+![Demidius addressing Lilly, Zujuck, Bix, and the assembled Dawnrunner crew at sunrise](images/scenes/dawnrunner-officer-muster.png)
+
+*Interpretive scene: Demidius and the Dawnrunner officer corps conduct a morning muster.*
+
 Influence combines Charisma, diplomacy, leadership, divine reputation, social magic, political alliances, and loyalty relationships.
 
 ## Primary components

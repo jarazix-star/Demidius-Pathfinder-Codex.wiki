@@ -1,5 +1,9 @@
 # The Arrival — Campaign Timeline
 
+![Demidius, Maarin, Amparo, and Roy planning the rescue of Aristea's soul from Tartarus](images/scenes/party-planar-rescue-map.png)
+
+*Interpretive present-day scene: Aristea is represented by her portrait within the supernatural map rather than appearing alive at the table.*
+
 This chronology separates dated events from verified milestones whose exact campaign dates have not yet been recorded.
 
 ## Dated events

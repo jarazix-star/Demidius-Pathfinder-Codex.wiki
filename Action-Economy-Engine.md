@@ -2,6 +2,10 @@
 
 # Action Economy Engine
 
+![Maarin, Amparo, and Okeanikos coordinating the Matcha Frappuccino through a storm](images/scenes/matcha-storm-quarterdeck-v2.png)
+
+*Interpretive scene: the Matcha Frappuccino's command team acts in concert during severe weather.*
+
 ## Primary assets
 
 - Hermes's Boots of Speed: free-action quicken 3/day.

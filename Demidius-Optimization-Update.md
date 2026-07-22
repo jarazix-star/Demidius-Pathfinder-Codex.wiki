@@ -1,5 +1,9 @@
 # Demidius Optimization Update
 
+![Demidius, Lilly, and Bix studying weather and sailing charts aboard the Dawnrunner](images/scenes/dawnrunner-weather-chart.png)
+
+*Interpretive scene: Dawnrunner officers evaluate a moving weather front and the ship's possible route.*
+
 The d20PFSRD content-level review produced three spell decisions that strengthen Demidius's existing Probability, Magical Supremacy, and Infrastructure engines without changing his Oracle/Spirit Guide/Juju foundation.
 
 ## Current priorities

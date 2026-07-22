@@ -1,5 +1,9 @@
 # Maarin's First Dark Prophecy
 
+![Maarin, Okeanikos, Filius, and Amparo discussing the golden-scythe prophecy aboard the Matcha Frappuccino](images/scenes/filius-prophecy-council.png)
+
+*Interpretive scene: the Matcha Frappuccino officers consider the warned future after Filius has been found.*
+
 Shortly after returning from **Yuletown**, [[Maarin]] experienced her first vision from the **Dark Prophecy** Fatal Flaw. The vision led the party to [[Filius]], but the catastrophic future it depicted has not occurred and should not be treated as inevitable.
 
 ## The vision

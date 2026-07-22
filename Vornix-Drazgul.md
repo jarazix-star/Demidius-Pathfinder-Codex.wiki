@@ -1,5 +1,7 @@
 # Vornix Drazgul
 
+![Interpretive Dawnrunner crew reference for Vornix Drazgul](images/vornix-drazgul-reference-sheet.png)
+
 **Vornix Drazgul** is a male kobold petty officer aboard the *[[Dawnrunner]]*. He was personally hired by [[Demidius Thorne]] and has developed a forceful proposal for using the ship against corrupt commercial interests without enriching its crew through theft.
 
 ## Crew profile
@@ -53,7 +55,7 @@ The proposal remains an idea rather than a confirmed agreement or active policy.
 
 ## Appearance
 
-Only Vornix's kobold ancestry and male identity are currently recorded. His scale color, build, clothing, equipment, and other distinguishing features remain unknown, so no canonical portrait has yet been created.
+Only Vornix's kobold ancestry and male identity are currently recorded. The reference sheet is interpretive: its scale color, build, clothing, equipment, and other distinguishing features do not become canon without confirmation.
 
 ## Related pages
 
