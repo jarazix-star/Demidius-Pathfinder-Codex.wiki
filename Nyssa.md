@@ -4,7 +4,7 @@
 
 *During a celebration aboard the Dawnrunner, Nyssa firmly but calmly rejects Demidius's romantic advances.*
 
-Nyssa was once [[Demidius Thorne|Demidius's]] cohort and a trusted associate of the party. Demidius pursued a romance with her, but she rejected his advances. She later betrayed the crew, disappeared with two crew members, and stole [[The Mother's Lament|The-Mothers-Lament]].
+Nyssa was once [[Demidius's|Demidius Thorne]] cohort and a trusted associate of the party. Demidius pursued a romance with her, but she rejected his advances. She later betrayed the crew, disappeared with two crew members, and stole [[The Mother's Lament|The-Mothers-Lament]].
 
 ## Confirmed information
 
@@ -35,13 +35,13 @@ Nyssa used the glove to control [[Tulip]] for a period of time. The experience l
 
 With Nyssa's assistance, [[Siopi]] deciphered a map hidden in [[The Mother's Lament|The-Mothers-Lament]]. The translation revealed that the [[Scepter of Keto]] had been broken into three pieces and entrusted to three different guardians.
 
-The immortal Gorgon sisters guarded the connector or mounting piece in a grand temple on their home island of Sarpedon. Sarpedon sank about 160 years ago during the Sundering of Lodingen, part of [[Campaign Setting|The Arrival]]. Old sea charts placed the island south-southwest of Dreadtide, raising the possibility that the coral reef south of Dreadtide grew over the drowned island and temple.
+The immortal Gorgon sisters guarded the connector or mounting piece in a grand temple on their home island of Sarpedon. Sarpedon sank about 160 years ago during the Sundering of Lodingen, part of [[The Arrival|Campaign-Setting]]. Old sea charts placed the island south-southwest of Dreadtide, raising the possibility that the coral reef south of Dreadtide grew over the drowned island and temple.
 
 ## Disappearance and theft
 
 After three days at sea, the party encountered a strange glowing city off the coast of Ironclaw Isle. The following morning, Nyssa and two crew members were missing, and *The Mother's Lament* had been stolen.
 
-At the same time, an ominous smoke cloud that had followed the ship overtook it. Falling ash accumulated inches deep on the deck and stained the surrounding ocean grey. With the daytime sky completely obscured, celestial navigation became impossible. Because ordinary navigational instruments do not function reliably within the [[Campaign Setting|Isles of Berres]], the ship faced the choice of waiting beneath the ashfall or attempting to navigate nearly blind.
+At the same time, an ominous smoke cloud that had followed the ship overtook it. Falling ash accumulated inches deep on the deck and stained the surrounding ocean grey. With the daytime sky completely obscured, celestial navigation became impossible. Because ordinary navigational instruments do not function reliably within the [[Isles of Berres|Campaign-Setting]], the ship faced the choice of waiting beneath the ashfall or attempting to navigate nearly blind.
 
 It remains unknown whether Nyssa created, arranged, exploited, or was merely coincidentally connected to the smoke and ash.
 
@@ -64,4 +64,4 @@ It remains unknown whether Nyssa created, arranged, exploited, or was merely coi
 - [[Zeus]]
 - [[The Mother's Lament|The-Mothers-Lament]]
 - [[Scepter of Keto]]
-- [[Campaign Setting|The Arrival and the Isles of Berres]]
+- [[The Arrival and the Isles of Berres|Campaign-Setting]]

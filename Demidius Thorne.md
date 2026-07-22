@@ -61,6 +61,10 @@ He has wandered the Isles ever since, relying on charm and wit more often than h
 
 Demidius's deceased brother, whose demiplane he inherited and whose possible reincarnation as [[Bix]] remains uncertain, is a separate sibling. Other siblings remain unidentified and are the object of Demidius's continuing search.
 
+## Romantic history
+
+Demidius's romantic life has included a mutual and renewed love with [[Aristea]], rejected courtship of his former cohort [[Nyssa]], and a magically imposed fixation on the Pirate Queen Rosalind Galeheart. The last of these was caused by an Aphroditean curse and ended when the curse was lifted; Demidius and Rosalind have never met. See [[Demidius Romantic History]] for the complete account.
+
 ## Why Charisma matters
 
 For Demidius, Charisma is infrastructure rather than merely a spellcasting statistic. It supports oracle spell DCs and bonus spells, social authority, Leadership, Seven-Pipped Gem uses, all Will saves under the campaign's Steadfast Personality ruling, and resistance to Fatal Flaws.
@@ -80,6 +84,8 @@ Demidius specializes in exposing protected enemies. Dispel checks, anti-recovery
 ### Command and influence
 
 Epic Leadership, a reported Leadership score of 49, the Dawnrunner's officers and crew, divine alliances, and social magic make Demidius more than an adventurer. His influence can operate through people and institutions even when he is not personally present.
+
+His enhanced Suzerain power can distribute powers to **every ally within 250 feet**. The 250 value is a range, not a recipient limit, so a sufficiently dense allied formation may contain more than 250 beneficiaries. Demidius can also distribute while hidden or invisible, and can distribute telepathically within 30 feet.
 
 ### Planar logistics
 
@@ -108,6 +114,7 @@ These are operational constraints requiring prearranged extraction authority, in
 - [[Probability Engine]]
 - [[Charisma Engine]]
 - [[Fatal Flaws]]
+- [[Demidius Romantic History]]
 - [[Strategic Assets]]
 - [[Tulip]]
 - [[Aphrodite]]

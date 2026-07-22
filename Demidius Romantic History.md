@@ -1,0 +1,47 @@
+# Demidius Thorne: Romantic History
+
+Demidius Thorne's romantic history has repeatedly become entangled with divine influence, adventure, and betrayal. Three people are central to that history: [[Aristea]], [[Nyssa]], and [[Rosalind Galeheart|Council-of-Seven#rosalind-galeheart]]. Their connections to Demidius were profoundly different, and not all three should be understood as mutual romances.
+
+## Aristea: the unfinished tide
+
+Aristea was Demidius's first and most enduring love. They were romantically involved in their youth and, after time and separate journeys changed them both, renewed their relationship during the current campaign. Their bond was thoughtful and restrained: Demidius chose to wait until marriage before sexual intimacy, and Aristea respected that choice without hesitation.
+
+Aristea later became Demidius's cohort. She also received the inherited demiplane's supernatural Loyalty toward Demidius, but that imposed effect should not be confused with the genuine love they shared before it. The precise effect of the Loyalty Fatal Flaw on their renewed relationship remains unresolved.
+
+Their reunion was cut short during the [[Battle for Tradegulf]]. [[Eris]] killed Aristea and drew her soul into [[Tartarus]], leaving Demidius's most important romance unfinished and making the recovery of Aristea's soul an urgent personal objective.
+
+## Nyssa: rejected courtship and betrayal
+
+[[Nyssa]] became Demidius's cohort, and Demidius developed romantic feelings for her. During a celebration held by the crew, he openly pursued those feelings, but Nyssa rejected his advances. The rejection itself was direct and should be distinguished from what happened later.
+
+Nyssa subsequently betrayed the crew. She disappeared with two crew members and stole [[The Mother's Lament|The-Mothers-Lament]], an important banned book containing information about the [[Scepter of Keto]]. She had also used an artifact glove empowered by Zeus to dominate [[Tulip]], leaving Tulip with a lasting fear of enchanters—including Demidius.
+
+Nyssa's betrayal transformed an unrequited courtship into a much broader wound involving trust, command, and the safety of Demidius's family and crew. Her motives, current allegiance, and whereabouts remain uncertain.
+
+## Rosalind Galeheart: Aphrodite's curse
+
+Demidius has never met [[Rosalind Galeheart|Council-of-Seven#rosalind-galeheart]], the Pirate Queen known as the Rose of the Sea. Nevertheless, [[Aphrodite]] cursed him with overwhelming love for her.
+
+Because the attachment was divinely imposed, unreciprocated, and formed without a meeting, it was not a relationship in the ordinary sense. It is recorded here because it shaped Demidius's emotional life and illustrates how divine power can intrude on consent and personal judgment. The curse has since been lifted.
+
+## Recurring themes
+
+Demidius's romantic history reflects several recurring pressures in his life:
+
+- **Divine interference:** Aphrodite directly imposed his fixation on Rosalind, while the inherited demiplane complicated his later relationship with Aristea.
+- **Trust and command:** Both Aristea and Nyssa became cohorts, making personal feelings inseparable from party authority and responsibility.
+- **Consent and enchantment:** Magical influence repeatedly complicates relationships around Demidius. Genuine affection, rejected affection, and imposed affection must remain clearly distinguished.
+- **Loss and unfinished obligations:** Aristea's imprisonment in Tartarus leaves Demidius with both grief and a concrete rescue objective.
+
+Demidius's romantic-intentions [[Fatal Flaw|Fatal-Flaws]] may make some intentions harder for him to judge, but it does not by itself explain or excuse the choices of the people around him.
+
+## Related pages
+
+- [[Demidius Thorne]]
+- [[Aristea]]
+- [[Nyssa]]
+- [[Aphrodite]]
+- [[Rosalind Galeheart|Council-of-Seven#rosalind-galeheart]]
+- [[Battle for Tradegulf]]
+- [[Tartarus]]
+- [[Fatal Flaws]]
