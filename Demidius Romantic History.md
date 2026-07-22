@@ -1,5 +1,9 @@
 # Demidius Thorne: Romantic History
 
+![Three chapters of Demidius Thorne's romantic history: Nyssa's rejection, Aristea's mutual love, and the broken divine compulsion toward Rosalind Galeheart](images/scenes/demidius-romantic-history-triptych.png)
+
+*A symbolic triptych: Nyssa establishes a firm boundary, Aristea and Demidius share genuine affection, and the broken rose-thread across the sea represents Aphrodite's lifted compulsion toward the distant Rosalind Galeheart.*
+
 Demidius Thorne's romantic history has repeatedly become entangled with divine influence, adventure, and betrayal. Three people are central to that history: [[Aristea]], [[Nyssa]], and [[Rosalind Galeheart|Council-of-Seven#rosalind-galeheart]]. Their connections to Demidius were profoundly different, and not all three should be understood as mutual romances.
 
 ## Aristea: the unfinished tide
