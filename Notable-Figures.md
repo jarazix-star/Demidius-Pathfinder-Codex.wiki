@@ -1,5 +1,9 @@
 # Notable Figures
 
+![Several notable figures of The Arrival gathered around a map before Tradegulf](images/scenes/party-tavern-before-tradegulf.png)
+
+*Several of The Arrival's notable figures share a rare quiet moment over charts before the Battle for Tradegulf.*
+
 Only confirmed relationships and campaign facts are recorded here. Unknown biography, motive, and appearance remain unspecified.
 
 ## Demidius Thorne

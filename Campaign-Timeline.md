@@ -10,7 +10,7 @@ This chronology separates dated events from verified milestones whose exact camp
 
 ### 0 P.A. — The disputed Arrival
 
-P.A. means **Post-Arrival**, but the identity of the event defining year 0 is uncertain. It may be the arrival of [[Fel]], a primordial dragon from the Outer Realms, or the freeing of [[Kronos|Cronus]] from the Underworld. The current record does not establish which interpretation is correct.
+P.A. means **Post-Arrival**, but the identity of the event defining year 0 is uncertain. It may be the arrival of [[Fel]], a primordial dragon from the Outer Realms, or the freeing of [[Kronos]] from the Underworld. The current record does not establish which interpretation is correct.
 
 Cronus's escape triggered the divine schism, dividing the old pantheon into the New Gods, Lords of Order, Neutral Immortal Alliance, Titans of the Golden Court, Dogs of War, and a group of primordial or undecided powers. That makes the release one candidate for the Arrival, but does not prove the P.A. calendar is reckoned from the schism. See [[Gods and Divine Factions]] and [[Zatera]].
 
@@ -65,7 +65,7 @@ The party recovered Odysseus after he had been missing for twenty years. He is a
 
 ### The Battle for Tradegulf: Declan falls and Eris intervenes
 
-The heroes fought for Tradegulf, a city mapped in [[Old Nysia]]. During the [[Battle for Tradegulf|battle]], [[Maarin]] killed Declan and the party defeated his forces. Declan's second-in-command was [[Sly]]. [[Eris]] used *death knell* to kill both Sly and [[Aristea]], made Aristea appear alive but unconscious, and pulled her soul into Tartarus.
+The heroes fought for Tradegulf, a city mapped in [[Old Nysia]]. During the [[battle|Battle-for-Tradegulf]], [[Maarin]] killed Declan and the party defeated his forces. Declan's second-in-command was [[Sly]]. [[Eris]] used *death knell* to kill both Sly and [[Aristea]], made Aristea appear alive but unconscious, and pulled her soul into Tartarus.
 
 Immediately after Declan fell, [[Pat]] stood, assumed the appearance of a six-foot-tall woman, and revealed Eris's presence. Eris addressed [[Amparo Decoris Ignatius]] as her future champion and declared the battle Amparo's first trial. After Eris vanished in a blinding flash, the party discovered that Aristea and Sly were dead. Eris then whispered to Amparo that they would meet again. The Dungeon Master's summary confirms that Amparo helped sow discord and completed the first trial toward becoming Eris's champion.
 
@@ -75,7 +75,7 @@ Those 55 deaths were sufficient to trigger [[The Culling]] early. It began immed
 
 The witnessed onset occurred as soon as Declan died: the world shook, the ocean split open, [[Maarin]]'s storm faded, and the heavens broke. The Eris-and-Pat revelation also belongs to this immediate aftermath, but the available accounts do not establish their exact second-by-second sequence.
 
-Declan was one of the [[Council of Seven|seven Pirate Kings and Queens]] of the Isles of Berres. His death reduced their number to six and left the Sunlit Chain without a lord. The heroes took possession of his Wayfinder and, because Maarin killed him and the party comes from the Isles of Berres, gained what Maarin regards as the strongest claim to succeed him.
+Declan was one of the [[seven Pirate Kings and Queens|Council-of-Seven]] of the Isles of Berres. His death reduced their number to six and left the Sunlit Chain without a lord. The heroes took possession of his Wayfinder and, because Maarin killed him and the party comes from the Isles of Berres, gained what Maarin regards as the strongest claim to succeed him.
 
 ### Maarin proposes Dame Mathilda for the Sunlit Chain
 

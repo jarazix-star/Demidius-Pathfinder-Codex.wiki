@@ -1,6 +1,6 @@
 # The Arrival — Campaign Setting
 
-**The Arrival** takes place in **150 P.A.**, approximately one hundred years after the previous campaign ended. **P.A. means Post-Arrival**, but the identity of the calendar's Arrival remains disputed: it may refer to [[Fel]] coming to Zatera from the Outer Realms or to [[Kronos|Cronus]] being freed from the Underworld. The campaign begins on [[Sounon]], an island whose identity and location within the Isles of Berres were initially unknown to the heroes.
+**The Arrival** takes place in **150 P.A.**, approximately one hundred years after the previous campaign ended. **P.A. means Post-Arrival**, but the identity of the calendar's Arrival remains disputed: it may refer to [[Fel]] coming to Zatera from the Outer Realms or to [[Kronos]] being freed from the Underworld. The campaign begins on [[Sounon]], an island whose identity and location within the Isles of Berres were initially unknown to the heroes.
 
 ## The world in 150 P.A.
 
@@ -26,7 +26,7 @@ The precise chronology and causes of these transformations have not yet been rec
 
 [[Motu Leilani]], the Heavenly Island, is a secluded island deep within the Isles and the childhood home of [[Demidius Thorne]]. Its people, the [[Tagata Fetu]], sheltered Demidius and [[Philomela Thorne]] after their escape from Lodingen. Its precise location and navigation route remain unrecorded.
 
-The Isles form a kingdom of scattered and frequently isolated islands. [[Poseidon]] is their patron deity. His “protection” makes unauthorized movement through the region extraordinarily difficult and gives the ruling [[Council of Seven|Pirate Kings and Queens]] enormous control over travel.
+The Isles form a kingdom of scattered and frequently isolated islands. [[Poseidon]] is their patron deity. His “protection” makes unauthorized movement through the region extraordinarily difficult and gives the ruling [[Pirate Kings and Queens|Council-of-Seven]] enormous control over travel.
 
 The campaign began with the heroes stranded on an unidentified island within the Isles. That island is now known as Sounon, lies within the [[Sunlit Chain]], and will become the shared home of Demidius's and Maarin's crews.
 

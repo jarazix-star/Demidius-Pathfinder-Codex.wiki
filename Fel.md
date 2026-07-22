@@ -2,7 +2,7 @@
 
 ![Fel, primordial blue dragon and Lord of the Underworld](images/deities/fel-arrival-v3-blue-dragon.png)
 
-**Fel** is a **primordial blue dragon** from the **Outer Realms**, the **Lord of the Underworld**, and one of the four primary gods of the [[Gods and Divine Factions#Lords of Order|Lords of Order]]. The campaign's divine roster records Fel as lawful evil and associates Fel with Magic, Death, Knowledge, and Scalykind.
+**Fel** is a **primordial blue dragon** from the **Outer Realms**, the **Lord of the Underworld**, and one of the four primary gods of the [[Lords of Order|Gods-and-Divine-Factions#lords-of-order]]. The campaign's divine roster records Fel as lawful evil and associates Fel with Magic, Death, Knowledge, and Scalykind.
 
 ## Confirmed identity
 
@@ -17,7 +17,7 @@
 
 ## The disputed Arrival
 
-P.A. means **Post-Arrival**, but the event defining year 0 remains uncertain. One possibility is Fel's arrival in Zatera from the Outer Realms. The other currently identified possibility is the freeing of [[Kronos|Cronus]] from the Underworld.
+P.A. means **Post-Arrival**, but the event defining year 0 remains uncertain. One possibility is Fel's arrival in Zatera from the Outer Realms. The other currently identified possibility is the freeing of [[Kronos]] from the Underworld.
 
 Fel's arrival date, purpose, route into Zatera, actions after arrival, and connection to the later divine schism have not yet been recorded. The wiki therefore treats Fel as a candidate for the calendar-defining Arrival rather than its confirmed subject.
 

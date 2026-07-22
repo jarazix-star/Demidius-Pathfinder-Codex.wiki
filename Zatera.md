@@ -4,7 +4,7 @@
 
 **Zatera** is the world of the campaign. The supplied world map depicts it in **150 P.A.**, or **150 Post-Arrival**.
 
-The event called the **Arrival** is not settled in the current record. It may refer to the coming of [[Fel]], a primordial dragon from the Outer Realms, or to the freeing of [[Kronos|Cronus]] from the Underworld. Until that history is confirmed, the wiki does not equate year 0 P.A. with either event definitively.
+The event called the **Arrival** is not settled in the current record. It may refer to the coming of [[Fel]], a primordial dragon from the Outer Realms, or to the freeing of [[Kronos]] from the Underworld. Until that history is confirmed, the wiki does not equate year 0 P.A. with either event definitively.
 
 ## Major mapped lands
 

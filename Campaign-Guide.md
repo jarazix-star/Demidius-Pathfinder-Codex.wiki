@@ -1,6 +1,10 @@
 # The Arrival — Campaign Guide
 
-**The Arrival** takes place in **150 P.A. (Post-Arrival)**, approximately one hundred years after the previous campaign. The calendar's Arrival may have been the coming of [[Fel]] from the Outer Realms or the freeing of [[Kronos|Cronus]]; its origin remains disputed. The campaign combines Pathfinder 1e, mythic rules, compatible third-party material, custom divine progression, and advancement beyond level 20. Its present shape is defined by a transformed political world, divine upheaval, planar rescue, and Demidius's growth from adventuring captain into a campaign-scale power. See [[Campaign Setting]] and [[Zatera]].
+![The heroes and ships of The Arrival](images/party-arrival-ensemble-v2-matcha-flag.png)
+
+*The heroes of The Arrival stand between the Dawnrunner and Matcha Frappuccino as the divine and political order of Zatera changes around them.*
+
+**The Arrival** takes place in **150 P.A. (Post-Arrival)**, approximately one hundred years after the previous campaign. The calendar's Arrival may have been the coming of [[Fel]] from the Outer Realms or the freeing of [[Kronos]]; its origin remains disputed. The campaign combines Pathfinder 1e, mythic rules, compatible third-party material, custom divine progression, and advancement beyond level 20. Its present shape is defined by a transformed political world, divine upheaval, planar rescue, and Demidius's growth from adventuring captain into a campaign-scale power. See [[Campaign Setting]] and [[Zatera]].
 
 ## Present situation
 
