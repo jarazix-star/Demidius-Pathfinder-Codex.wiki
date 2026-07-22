@@ -25,7 +25,7 @@ The rapier remains a thematic backup weapon. Personal weapon damage is not the s
 | Class identity | Oracle (Spirit Guide) and divine spellcaster |
 | Campaign role | Captain, face, controller, Suzerain, and party enabler |
 | Divine relationships | Demigod of Aphrodite; servant and beneficiary of Hermes |
-| Parents | [[Philomela Thorne]], mother; [[Council of Seven#Smokey Roberts|Smokey Roberts]], father |
+| Parents | [[Philomela Thorne]], mother; [[Smokey Roberts|Council-of-Seven#smokey-roberts]], father |
 | Siblings | Deceased siblings [[Siopi]] and [[Paradox]]; [[Tulip]], [[Aelwyn]], another deceased brother, and others not yet identified |
 | Birthplace | Lodingen |
 | Childhood home | [[Motu Leilani]] |
@@ -45,7 +45,7 @@ Philomela later told him that they had escaped the [[Hellknight Order of the God
 
 Mother and son fled deep into the Isles of Berres and found sanctuary on [[Motu Leilani]], the Heavenly Island. The secluded island was home to the [[Tagata Fetu]], the People of the Stars. There Demidius and Philomela finally became close, and she revealed that [[Aphrodite]] was Demidius's great-grandmother and that her divine blood flowed in his veins.
 
-The Tagata Fetu taught Demidius spirit and tribal magic through juju chants and dances. His natural aptitude led many to believe he would inherit the oracle's mantle from [[Fetumana|Fetu’mana]], the tribe's lorekeeper and “Star Spirit.” Fetu’mana instead received a vision that Demidius's destiny lay beyond Motu Leilani in a search for his scattered siblings.
+The Tagata Fetu taught Demidius spirit and tribal magic through juju chants and dances. His natural aptitude led many to believe he would inherit the oracle's mantle from [[Fetu’mana|Fetumana]], the tribe's lorekeeper and “Star Spirit.” Fetu’mana instead received a vision that Demidius's destiny lay beyond Motu Leilani in a search for his scattered siblings.
 
 ## Departure and sibling search
 
@@ -55,7 +55,7 @@ He has wandered the Isles ever since, relying on charm and wit more often than h
 
 ## Family
 
-[[Philomela Thorne]] is Demidius's mother. [[Council of Seven#Smokey Roberts|Smokey Roberts]] is his father. [[Siopi]] and [[Paradox]] were also children of Smokey Roberts, former party members, and adventuring companions; Siopi was Demidius's nonbinary half-sibling and Paradox his half-brother. Both are deceased. Paradox left seven reported wives and six reported biological children across the Isles. [[Tulip]] is another half-brother and fellow demigod of Aphrodite.
+[[Philomela Thorne]] is Demidius's mother. [[Smokey Roberts|Council-of-Seven#smokey-roberts]] is his father. [[Siopi]] and [[Paradox]] were also children of Smokey Roberts, former party members, and adventuring companions; Siopi was Demidius's nonbinary half-sibling and Paradox his half-brother. Both are deceased. Paradox left seven reported wives and six reported biological children across the Isles. [[Tulip]] is another half-brother and fellow demigod of Aphrodite.
 
 [[Aelwyn]], a platinum-skinned female paladin and officer aboard the *Matcha Frappuccino*, is Demidius's paternal half-sister because she is also a child of Smokey Roberts. The history of their sibling relationship has not yet been recorded.
 
@@ -115,7 +115,7 @@ These are operational constraints requiring prearranged extraction authority, in
 - [[Philomela Thorne]]
 - [[Motu Leilani]]
 - [[Tagata Fetu]]
-- [[Fetumana|Fetu’mana]]
+- [[Fetu’mana|Fetumana]]
 - [[Siopi]]
 - [[Paradox]]
 - [[Hellknight Order of the Godclaw]]

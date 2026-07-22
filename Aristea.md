@@ -2,7 +2,7 @@
 
 ![Aristea character reference sheet](images/aristea-reference-sheet.png)
 
-Aristea of the Shifting Tides was an elven island wizard, sea-devotee, merchant-mage, item creator, shapeshifter, Demidius's cohort, and the Dawnrunner's navigator. She was a 17th-level neutral-good wizard devoted to [[Nereus]], specializing in water, cold, and controlled transformation. [[Eris]] killed her with *death knell* during the [[Battle for Tradegulf]], concealed the death by making Aristea appear alive but unconscious, and pulled her soul into Tartarus.
+Aristea of the Shifting Tides was a mythic half-elven island wizard, sea-devotee, merchant-mage, item creator, shapeshifter, Demidius's cohort, and the Dawnrunner's navigator and chief engineer. Her verified level-17 build is **Exploiter Wizard 9 / Crossblooded Wildblooded Sorcerer 1 / Arcane Trickster 7**. She was neutral good and devoted to [[Nereus]], specializing in water, cold, controlled transformation, crafting, healing, and a campaign-specific sneak-attack ray engine. [[Eris]] killed her with *death knell* during the [[Battle for Tradegulf]], concealed the death by making Aristea appear alive but unconscious, and pulled her soul into Tartarus.
 
 ## Current status
 
@@ -12,15 +12,15 @@ Aristea of the Shifting Tides was an elven island wizard, sea-devotee, merchant-
 | Soul status | Imprisoned in Tartarus |
 | Resurrection status | Blocked until the soul is released |
 | Relationship to Demidius | Cohort and ally; affected by Loyalty toward Demidius |
-| Class and level | Wizard 17 |
-| Ancestry | Elf |
+| Class and level | Level 17: Exploiter Wizard 9 / Crossblooded Wildblooded Sorcerer 1 / Arcane Trickster 7 |
+| Ancestry | Mythic half-elf |
 | Alignment | Neutral good |
 | Deity | Nereus |
 | Divine mantle | [[Animal Lord of the Tides]] |
 | Sacred form | Narwhal |
 | Epithet | The Silver Tusk of Nereus, among some island mystics |
-| Shipboard position | Navigator of the Dawnrunner before her death |
-| Group role | Damage specialist; item creator; shapeshifter; merchant-mage |
+| Shipboard position | Navigator and chief engineer of the Dawnrunner before her death |
+| Group role | Ray striker; water-and-cold controller; healer; item creator; shapeshifter; merchant-mage |
 
 ## Confirmed campaign facts
 
@@ -100,14 +100,11 @@ The Key of Daedalus can create return corridors to locations that have already b
 
 ## Mechanical identity — incomplete
 
-The following details are not present in the repository and should be confirmed before expanding her mechanical profile:
+The current Hero Lab sheet supplied on 22 July 2026 confirms Intelligence 34; effective Wizard casting 16; 8th-level Wizard spells; and the class split recorded above. It lists +6d6 sneak attack, while an artifact adds an additional +5d6 that Hero Lab cannot represent, making the actual current total **+11d6**.
 
-- Any multiclass levels.
-- Archetype, mythic path, and mythic tier.
-- Ability scores and primary attack routine.
-- Crafting feats and exact acceleration rules.
-- Exact ray and sneak-attack ruling.
-- Signature spells, items, and defenses.
+Her signature routine uses Benthic Spell, Merciful Spell, *scorching ray*, Sap Adept, Sap Master, Spell Perfection, and the campaign's multi-ray sneak-attack ruling. Sap Master still requires a genuinely flat-footed opponent unless the GM rules otherwise. Hero Lab also uses Shoreborn/shark Animal Lord abilities as implementation placeholders because it cannot select her canonical narwhal form.
+
+The remaining mechanical unknowns are her current mythic tier under the campaign formula, the complete text and identity of the +5d6 artifact, the final narwhal substitution mechanics, and a complete audit of her mythic path abilities and defenses.
 
 ## Character and story — incomplete
 

@@ -8,7 +8,7 @@ The **Dawnrunner** is Demidius Thorne's galleon, mobile headquarters, and the ce
 |---|---|---|
 | [[Demidius Thorne]] | Captain | Level 17; neutral good; serves Hermes |
 | [[Roy]] | First mate | Level 17 bard; pure mortal; worships Hestia; legendary liar and trusted morale leader |
-| [[Aristea]] | Navigator | Level 17 neutral-good elven wizard; worships Nereus; water-and-cold specialist, merchant-mage, [[Animal Lord of the Tides]], item creator, shapeshifter, and Demidius's cohort |
+| [[Aristea]] | Navigator and chief engineer before her death | Level 17 neutral-good mythic half-elf; Exploiter Wizard 9 / Crossblooded Wildblooded Sorcerer 1 / Arcane Trickster 7; worships Nereus; water-and-cold specialist, merchant-mage, [[Animal Lord of the Tides]], item creator, shapeshifter, healer, and Demidius's cohort |
 | [[Lilly]] | Bosun | Demigod of Hermes; runs logistics and helps keep Zujuck in line |
 
 Aristea's entry describes her position before her death and imprisonment in Tartarus. The current navigator and any changes to the command structure after her death have not been recorded.
@@ -43,7 +43,7 @@ The workbook lists the following quarter-share petty officers:
 
 | Crew member | Recorded position or specialty | Level | Ancestry or status | Alignment | Deity |
 |---|---|---:|---|---|---|
-| [[Pete]] | Not recorded | — | — | — | — |
+| [[Pete]] | Skilled artificer and mystery-box merchant | — | — | — | Male gnome; owns a portal-linked shop in Glistria; partner of Fizz, an avatar of Hermes |
 | [[Bix]] | Officer | — | Grippli godling | CG | Hermes |
 | [[Lilly]] | Bosun and logistics | — | Demigod | — | Hermes |
 | [[Zujuck]] | Lookout | 15 | Demigod; air bloodline | CN | Hermes |
@@ -62,7 +62,9 @@ The workbook lists the following quarter-share petty officers:
 | [[Qarvel Drah'kar]] | Petty officer; proposes sea-game commerce and community-focused counter-piracy | Not recorded | Male sea elf | Not recorded | Not recorded |
 | [[Zephyra Coralshade]] | Petty officer; proposes paired-fare luxury passage | Not recorded | Female sea elf | Not recorded | Not recorded |
 
-Pete, Crystal, and Gideon are confirmed named crew, but the workbook does not provide enough information for detailed character profiles. Their individual pages preserve what is known and explicitly mark the remaining fields as unknown. Vornix Drazgul, Qarvel Drah'kar, and Zephyra Coralshade were confirmed separately by the user as petty officers hired by Demidius; their shares, levels, classes, exact duties, and possible correspondence to unnamed workbook entries are not recorded. The workbook also contains an incomplete entry for an unnamed paladin of Hermes, which remains unassigned rather than being treated as a separate confirmed person.
+Pete is a male gnome and skilled artificer who sells mystery boxes in every port; Demidius is his best customer. Pete owns a shop in [[Glistria]] with portals to both the *Dawnrunner* and the *[[Matcha Frappuccino]]*. He is in a relationship with [[Fizz]], an avatar of [[Hermes]]. The portals' mechanics and security remain unrecorded.
+
+Crystal and Gideon are confirmed named crew, but the workbook does not provide enough information for detailed character profiles. Their individual pages preserve what is known and explicitly mark the remaining fields as unknown. Vornix Drazgul, Qarvel Drah'kar, and Zephyra Coralshade were confirmed separately by the user as petty officers hired by Demidius; their shares, levels, classes, exact duties, and possible correspondence to unnamed workbook entries are not recorded. The workbook also contains an incomplete entry for an unnamed paladin of Hermes, which remains unassigned rather than being treated as a separate confirmed person.
 
 ## Additional crew
 

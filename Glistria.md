@@ -52,6 +52,8 @@ The map confirms these names but not their present clergy, divine allegiance, ow
 
 Prominent named establishments include the Merchant's Guild, Thilymneus' Masonry, Parthesim's Pottery, the Yellow Tankard, the Hooded Jester, the Flickering Candle, the Cracked Chalice, Potent Potables, the Curious Crone, the Broken Sword, Posima's Forge, and Demon's Carvings.
 
+[[Pete]], a male gnome artificer and petty officer of the *[[Dawnrunner]]*, owns a shop somewhere in Glistria. He sells mystery boxes to the crews in every port, with [[Demidius Thorne]] as his best customer. The shop contains portals to both the *Dawnrunner* and the *[[Matcha Frappuccino]]*. Its name, district, mapped building, portal mechanics, and security remain unrecorded.
+
 The map also marks **Lover's Park** and **the Rose Pavilion** as public or landscaped spaces. These labels suggest a highly specialized urban economy, but no current proprietors, prices, services, or factional affiliations have been recorded.
 
 ## Campaign relevance

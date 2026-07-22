@@ -16,6 +16,8 @@ Hermes was the quick-witted son of Zeus and Maia, famous from infancy for steali
 | Alignment | CG |
 | Domains or status | Trickery, Travel, Community, Liberation, Luck |
 
+Hermes has a gnome avatar named [[Fizz]]. Fizz is in a relationship with [[Pete]], the gnome artificer and Dawnrunner petty officer. Fizz's powers, divine duties, and degree of independence from Hermes have not yet been recorded.
+
 > Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
 
 ## Artwork and mythology sources
@@ -28,3 +30,5 @@ Hermes was the quick-witted son of Zeus and Maia, famous from infancy for steali
 
 - [[Greek Mythology]]
 - [[Gods and Divine Factions]]
+- [[Fizz]]
+- [[Pete]]

@@ -47,7 +47,7 @@ During Demidius's childhood, armored figures monitored and tested him in Lodinge
 
 ### Demidius leaves Motu Leilani
 
-Ten years before the present account, [[Fetumana|Fetu’mana]] received a vision that Demidius must leave the island and seek his scattered siblings. Philomela revealed the craft she had hidden and entrusted him with what she knew of some of his kin. Demidius began searching the Isles for [[Siopi]], [[Paradox]], and others still unknown.
+Ten years before the present account, [[Fetu’mana|Fetumana]] received a vision that Demidius must leave the island and seek his scattered siblings. Philomela revealed the craft she had hidden and entrusted him with what she knew of some of his kin. Demidius began searching the Isles for [[Siopi]], [[Paradox]], and others still unknown.
 
 ### Demidius recovers a long-lost vessel
 

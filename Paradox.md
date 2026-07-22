@@ -2,7 +2,7 @@
 
 ![Paradox, with divided red-and-blue hair and matching heterochromia](images/characters/paradox-arrival-portrait-v2.png)
 
-**Paradox** was a male former party member, a son of [[Council of Seven#Smokey Roberts|Smokey Roberts]], and a half-brother of [[Demidius Thorne]]. He was one of the scattered siblings Demidius sought throughout the Isles of Berres. His former party mate [[Siopi]] was also a child of Smokey Roberts. Both are now deceased.
+**Paradox** was a male former party member, a son of [[Smokey Roberts|Council-of-Seven#smokey-roberts]], and a half-brother of [[Demidius Thorne]]. He was one of the scattered siblings Demidius sought throughout the Isles of Berres. His former party mate [[Siopi]] was also a child of Smokey Roberts. Both are now deceased.
 
 ## Character profile
 
@@ -72,5 +72,5 @@ It is not yet known which members of his extended family know he is dead, whethe
 
 - [[Demidius Thorne]]
 - [[Siopi]]
-- [[Council of Seven#Smokey Roberts|Smokey Roberts]]
+- [[Smokey Roberts|Council-of-Seven#smokey-roberts]]
 - [[People and Places]]

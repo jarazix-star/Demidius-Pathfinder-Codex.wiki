@@ -6,13 +6,13 @@ Only confirmed relationships and campaign facts are recorded here. Unknown biogr
 
 Level 17 Charisma-centered oracle, mythic controller, captain, party face, Suzerain, and demigod. Demidius is associated with Aphrodite, serves Hermes, and commands the Dawnrunner. His doctrine emphasizes certainty, magical defense removal, action-economy control, party enablement, influence, and infrastructure rather than personal weapon damage.
 
-Demidius was born in Lodingen to [[Philomela Thorne]] and [[Council of Seven#Smokey Roberts|Smokey Roberts]]. Philomela rescued him from the [[Hellknight Order of the Godclaw]] and raised him among the [[Tagata Fetu]] on [[Motu Leilani]]. He left ten years ago after [[Fetumana|Fetu’mana]] foresaw that he must seek his scattered siblings, including [[Siopi]] and [[Paradox]].
+Demidius was born in Lodingen to [[Philomela Thorne]] and [[Smokey Roberts|Council-of-Seven#smokey-roberts]]. Philomela rescued him from the [[Hellknight Order of the Godclaw]] and raised him among the [[Tagata Fetu]] on [[Motu Leilani]]. He left ten years ago after [[Fetu’mana|Fetumana]] foresaw that he must seek his scattered siblings, including [[Siopi]] and [[Paradox]].
 
 ## Amparo Decoris Ignatius
 
 A level 17 nonbinary undine player-character life oracle and first mate of the *Matcha Frappuccino*, the Dawnrunner's sister ship. Amparo has vitiligo and a feminine physical appearance. They are blessed of Hestia and were born into Hestia's bloodline as a one-quarter godling. They became a demigod after eating an Apple of Discord. At the [[Battle for Tradegulf]], Eris called Amparo her future champion and confirmed that Amparo had completed a first trial by helping sow discord into the world. They are related to the minor goddess Ena through marriage. See [[Amparo Decoris Ignatius]].
 
-## [[Queen Lidda Beaumont|Queen Lidda Beaumont of Nysia]]
+## [[Queen Lidda Beaumont|Queen-Lidda-Beaumont]]
 
 Queen of Nysia, Slayer of War, and Minor Goddess of Dueling. At the opening of the Culling, she offered Ares a chance to withdraw and reconcile with the New Gods. After he attacked, she killed him with a single decapitating strike outside Tradegulf.
 
@@ -23,6 +23,14 @@ She rules Nysia from [[Arverdon Palace]], her confirmed seat of government.
 ## Hermes
 
 Chaotic-good major member of the New Gods and deity of Trickery, Travel, Community, Liberation, and Luck. Hermes is Demidius's patron and source of his custom divine progression. Confirmed gifts include Seven-Pipped Gem and Hermes's Boots of Speed. Lilly is his demigod; Lilly and Zujuck worship him.
+
+## Pete
+
+Male gnome, skilled artificer, mystery-box merchant, and Dawnrunner petty officer. Pete sells mystery boxes to the crew in every port, and Demidius is his best customer. His Glistria shop contains portals to both the Dawnrunner and Matcha Frappuccino. Pete is in a relationship with [[Fizz]], an avatar of Hermes. See [[Pete]].
+
+## Fizz
+
+A gnome avatar of [[Hermes]], a distinct person with an orange goatee, and Pete's partner. Fizz's other appearance details, pronouns, powers, divine duties, and degree of independence from Hermes remain unrecorded. See [[Fizz]].
 
 ## Aphrodite
 
@@ -42,7 +50,7 @@ A minor goddess connected to Amparo through marriage.
 
 ## Aristea
 
-A level 17 neutral-good elven wizard of Nereus, water-and-cold specialist, merchant-mage, shapeshifter, item creator, Demidius's cohort, and the Dawnrunner's navigator before her death. Through pilgrimages and divine boons she gained the [[Animal Lord of the Tides]] mantle, sacred narwhal form, and the island-mystic epithet “Silver Tusk of Nereus.” Eris killed her with *death knell* at the [[Battle for Tradegulf]], made her appear alive but unconscious, and pulled her soul into Tartarus. See [[Aristea]].
+A level 17 neutral-good mythic half-elf whose verified build is Exploiter Wizard 9 / Crossblooded Wildblooded Sorcerer 1 / Arcane Trickster 7. Aristea is a water-and-cold specialist, merchant-mage, shapeshifter, healer, primary crafter, Demidius's cohort, and the Dawnrunner's former navigator and chief engineer. Through pilgrimages and divine boons she gained the [[Animal Lord of the Tides]] mantle, sacred narwhal form, and the island-mystic epithet “Silver Tusk of Nereus.” Eris killed her with *death knell* at the [[Battle for Tradegulf]], made her appear alive but unconscious, and pulled her soul into Tartarus. See [[Aristea]].
 
 ## Kaelen Thorne
 
@@ -86,7 +94,7 @@ A female sea elf and one of Demidius's newer petty officers. Zephyra proposes op
 
 ## Paradox and Siopi
 
-Paradox and Siopi were children of [[Council of Seven#Smokey Roberts|Smokey Roberts]], half-siblings of Demidius, former party members, and adventuring companions. Both are deceased, with the circumstances of their deaths still unrecorded. Siopi was nonbinary, used they/them pronouns, presented femininely, and helped decipher the map in [[The Mother's Lament|The-Mothers-Lament]]. Paradox had one red eye and one blue eye with matching red-and-blue hair. His seven reported wives and six biological children are spread across seven regions and tied to mercantile, military, pirate-court, resistance, divine, espionage, and archaeological interests. See [[Paradox]] and [[Siopi]].
+Paradox and Siopi were children of [[Smokey Roberts|Council-of-Seven#smokey-roberts]], half-siblings of Demidius, former party members, and adventuring companions. Both are deceased, with the circumstances of their deaths still unrecorded. Siopi was nonbinary, used they/them pronouns, presented femininely, and helped decipher the map in [[The Mother's Lament|The-Mothers-Lament]]. Paradox had one red eye and one blue eye with matching red-and-blue hair. His seven reported wives and six biological children are spread across seven regions and tied to mercantile, military, pirate-court, resistance, divine, espionage, and archaeological interests. See [[Paradox]] and [[Siopi]].
 
 ## Aelwyn
 

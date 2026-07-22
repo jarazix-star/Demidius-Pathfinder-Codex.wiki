@@ -2,7 +2,7 @@
 
 ![Siopi working carefully with a mallet and chisel beside two barrels](images/characters/siopi-arrival-portrait-v1.png)
 
-**Siopi** was a nonbinary, femininely presenting former party member, a child of [[Council of Seven#Smokey Roberts|Smokey Roberts]], and a half-sibling of [[Demidius Thorne]]. They adventured alongside [[Paradox]], another child of Smokey Roberts. Both Siopi and Paradox are now deceased.
+**Siopi** was a nonbinary, femininely presenting former party member, a child of [[Smokey Roberts|Council-of-Seven#smokey-roberts]], and a half-sibling of [[Demidius Thorne]]. They adventured alongside [[Paradox]], another child of Smokey Roberts. Both Siopi and Paradox are now deceased.
 
 ## Character profile
 
@@ -29,7 +29,7 @@ Their clothing is practical rather than ceremonial: a dark fitted tunic, brown l
 
 With assistance from [[Nyssa]], Siopi deciphered the map contained in *The Mother's Lament*. Their translation revealed that the [[Scepter of Keto]] had been broken into three pieces, with each piece entrusted to a different guardian.
 
-The immortal Gorgon sisters guarded the connector or mounting piece within a grand temple on Sarpedon. The island sank about 160 years ago during the Sundering of Lodingen, part of [[Campaign Setting|the Arrival]]. Old charts placed Sarpedon south-southwest of Dreadtide, suggesting that a coral reef south of Dreadtide may conceal the island and temple ruins.
+The immortal Gorgon sisters guarded the connector or mounting piece within a grand temple on Sarpedon. The island sank about 160 years ago during the Sundering of Lodingen, part of [[the Arrival|Campaign-Setting]]. Old charts placed Sarpedon south-southwest of Dreadtide, suggesting that a coral reef south of Dreadtide may conceal the island and temple ruins.
 
 This translation became especially important after Nyssa betrayed the crew and stole *The Mother's Lament*.
 
@@ -68,4 +68,4 @@ No memorial, burial place, surviving equipment, will, divine afterlife, or possi
 - [[The Mother's Lament|The-Mothers-Lament]]
 - [[Scepter of Keto]]
 - [[Philomela Thorne]]
-- [[Council of Seven#Smokey Roberts|Smokey Roberts]]
+- [[Smokey Roberts|Council-of-Seven#smokey-roberts]]

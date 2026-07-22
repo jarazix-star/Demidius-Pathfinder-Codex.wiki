@@ -8,7 +8,7 @@ Philomela Thorne is Demidius's mother. During his early childhood in Lodingen sh
 
 Philomela later told Demidius that they had fled the [[Hellknight Order of the Godclaw]], but never explained why the order pursued his bloodline. She carried him deep into the Isles of Berres aboard a craft she later concealed and found sanctuary among the [[Tagata Fetu]] on Motu Leilani.
 
-On the island, mother and son became close. Philomela revealed that [[Aphrodite]] was Demidius's great-grandmother and that divine blood flowed through him. When [[Fetumana|Fetu’mana]] foresaw that Demidius must seek his scattered siblings, Philomela revealed the hidden craft and entrusted him with what she knew of some of his kin.
+On the island, mother and son became close. Philomela revealed that [[Aphrodite]] was Demidius's great-grandmother and that divine blood flowed through him. When [[Fetu’mana|Fetumana]] foresaw that Demidius must seek his scattered siblings, Philomela revealed the hidden craft and entrusted him with what she knew of some of his kin.
 
 Her ancestry, abilities, present location, knowledge of the Godclaw, and current relationship with Smokey Roberts remain unrecorded.
 

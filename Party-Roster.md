@@ -13,7 +13,7 @@ This roster tracks player characters, cohorts, and close adventuring companions 
 | [[Demidius Thorne]] | Level 17 captain, oracle, mythic controller, party face, and Suzerain | Active | Extensive |
 | [[Amparo Decoris Ignatius]] | Level 17 nonbinary undine life oracle; demigod; first mate of the *Matcha Frappuccino* | Not recorded | Partial |
 | [[Roy]] | Level 17 bard; first mate of the Dawnrunner; only pure-mortal PC | Not recorded | Partial |
-| [[Aristea]] | Level 17 neutral-good elven wizard; Dawnrunner navigator; Demidius's cohort; water-and-cold specialist, [[Animal Lord of the Tides]], merchant-mage, shapeshifter, damage specialist, and crafter | Deceased; soul imprisoned in Tartarus | Substantial backstory; mechanics partial |
+| [[Aristea]] | Level 17 neutral-good mythic half-elf; Exploiter Wizard 9 / Crossblooded Wildblooded Sorcerer 1 / Arcane Trickster 7; Dawnrunner navigator and chief engineer; Demidius's cohort; water-and-cold specialist, [[Animal Lord of the Tides]], ray striker, healer, merchant-mage, shapeshifter, and primary crafter | Deceased; soul imprisoned in Tartarus | Substantial backstory and current sheet reconciliation |
 | [[Maarin]] | Level 17 undine captain of the *Matcha Frappuccino*; champion of Persephone; divine and damage specialist | Active | Partial |
 | [[Okeanikos]] | Level 15 male mortal god; sorcerer and Dragon Disciple; child of Echidna; Maarin's cohort and worshiper; *Matcha Frappuccino* officer; damage specialist | Active status not recorded | Partial |
 
@@ -50,7 +50,7 @@ Roy is the only pure mortal currently identified in the group. Every other confi
 | [[Matthias]] | Siege engineer | Level 7 human hunter of Artemis; partially immortal |
 | [[Rurd]] | Engineer | Level 7 gnome wizard of Hephaestus |
 | [[Jenqa the Green Revenger]] | Counter-piracy | Level 10 goblin zealot of Athena |
-| [[Pete]] | Petty officer; duty not recorded | No further details recorded |
+| [[Pete]] | Petty officer; skilled gnome artificer and mystery-box merchant | Owns a Glistria shop with portals to both sister ships; partner of Fizz, Hermes's avatar |
 | [[Crystal]] | Petty officer; duty not recorded | Worships Artemis |
 | [[Gideon]] | Petty officer; duty not recorded | Worships Apollo |
 | [[Vornix Drazgul]] | Petty officer; exact duty not recorded | Male kobold hired by Demidius; proposes charitable anti-corruption operations with the Maker's Knot |

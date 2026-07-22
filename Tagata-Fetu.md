@@ -6,7 +6,7 @@
 
 The Tagata Fetu are the small tribe that sheltered [[Philomela Thorne]] and [[Demidius Thorne]] after their flight from Lodingen. They became Demidius's people, teachers, and community during his youth.
 
-Demidius showed a natural aptitude for their spirit magic. Many expected him to inherit the oracle's mantle from their lorekeeper, [[Fetumana|Fetu’mana]], until a vision redirected his destiny toward his scattered siblings.
+Demidius showed a natural aptitude for their spirit magic. Many expected him to inherit the oracle's mantle from their lorekeeper, [[Fetu’mana|Fetumana]], until a vision redirected his destiny toward his scattered siblings.
 
 The tribe's leadership, language, religious practice, numbers, current condition, and relationship with powers elsewhere in the Isles remain unrecorded.
 
@@ -15,4 +15,4 @@ The tribe's leadership, language, religious practice, numbers, current condition
 - [[Motu Leilani]]
 - [[Demidius Thorne]]
 - [[Philomela Thorne]]
-- [[Fetumana|Fetu’mana]]
+- [[Fetu’mana|Fetumana]]

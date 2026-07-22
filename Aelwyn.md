@@ -6,7 +6,7 @@ Aelwyn is a member and officer of [[Maarin]]'s crew aboard the *[[Matcha Frappuc
 
 ## Identity and family
 
-Aelwyn is a platinum-skinned female paladin. She and [[Demidius Thorne]] are paternal half-siblings: both are children of [[Council of Seven#Smokey Roberts|Smokey Roberts]].
+Aelwyn is a platinum-skinned female paladin. She and [[Demidius Thorne]] are paternal half-siblings: both are children of [[Smokey Roberts|Council-of-Seven#smokey-roberts]].
 
 ## Ironclaw Isle
 
@@ -38,4 +38,4 @@ Aelwyn remains a member of Maarin's crew. Following Declan's death, Maarin propo
 - [[Sunlit Chain]]
 - [[Dame Mathilda]]
 - [[Demidius Thorne]]
-- [[Council of Seven#Smokey Roberts|Smokey Roberts]]
+- [[Smokey Roberts|Council-of-Seven#smokey-roberts]]

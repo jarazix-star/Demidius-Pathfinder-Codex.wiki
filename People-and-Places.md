@@ -24,6 +24,10 @@ Queen of Nysia, Slayer of War, and Minor Goddess of Dueling. She killed Ares at 
 
 A chaotic-good major member of the New Gods with the domains of Trickery, Travel, Community, Liberation, and Luck. Hermes is Demidius's patron and the source of his custom divine progression, Seven-Pipped Gem, and Hermes's Boots of Speed. Lilly is his demigod; Lilly and Zujuck both worship him.
 
+### Fizz
+
+Fizz is a gnome, a distinct person, and an avatar of [[Hermes]], not a separate listing for the god himself. He has an orange goatee and is in a relationship with [[Pete]], the Dawnrunner's gnome artificer and mystery-box merchant. See [[Fizz]].
+
 ### Hestia
 
 A neutral-good major member of the New Gods with the domains of Magic, Community, Fire, Healing, Protection, and Good. Hestia is the divine source of Amparo's bloodline and blessing.
@@ -50,7 +54,7 @@ The God of War killed by Queen Beaumont outside Tradegulf. He refused an opportu
 
 ### Aristea
 
-A level 17 neutral-good elven wizard of Nereus, water-and-cold specialist, merchant-mage, shapeshifter, item creator, Demidius's cohort, and the Dawnrunner's navigator before her death during the [[Battle for Tradegulf]]. Nereus granted her the [[Animal Lord of the Tides]] mantle and sacred narwhal form after years of pilgrimage and accumulated boons. Eris killed her with *death knell*, made her appear alive but unconscious, and pulled her soul into Tartarus. See [[Aristea]].
+A level 17 neutral-good mythic half-elf with the verified class split Exploiter Wizard 9 / Crossblooded Wildblooded Sorcerer 1 / Arcane Trickster 7. Aristea is a water-and-cold specialist, merchant-mage, shapeshifter, healer, primary crafter, Demidius's cohort, and the Dawnrunner's former navigator and chief engineer. Nereus granted her the [[Animal Lord of the Tides]] mantle and sacred narwhal form after years of pilgrimage and accumulated boons. Eris killed her with *death knell*, made her appear alive but unconscious, and pulled her soul into Tartarus. See [[Aristea]].
 
 ### Dame Mathilda
 
@@ -88,11 +92,11 @@ Demidius's radiant and enigmatic mother. She fled Lodingen with him, found refug
 
 ### Fetu’mana
 
-The Tagata Fetu lorekeeper called “Star Spirit.” Fetu’mana's vision redirected Demidius from inheriting the tribal oracle's mantle toward finding his scattered siblings. See [[Fetumana|Fetu’mana]].
+The Tagata Fetu lorekeeper called “Star Spirit.” Fetu’mana's vision redirected Demidius from inheriting the tribal oracle's mantle toward finding his scattered siblings. See [[Fetu’mana|Fetumana]].
 
 ### Siopi and Paradox
 
-[[Siopi]] was Demidius's nonbinary, femininely presenting half-sibling, and [[Paradox]] was his half-brother. Both were children of [[Council of Seven#Smokey Roberts|Smokey Roberts]], former party members, and adventuring companions. Both are now deceased, although the circumstances remain unrecorded. Siopi helped decipher the map in [[The Mother's Lament|The-Mothers-Lament]]. Paradox left seven reported wives and six reported biological children spread across seven regions. See their individual pages for the memorial and family records.
+[[Siopi]] was Demidius's nonbinary, femininely presenting half-sibling, and [[Paradox]] was his half-brother. Both were children of [[Smokey Roberts|Council-of-Seven#smokey-roberts]], former party members, and adventuring companions. Both are now deceased, although the circumstances remain unrecorded. Siopi helped decipher the map in [[The Mother's Lament|The-Mothers-Lament]]. Paradox left seven reported wives and six reported biological children spread across seven regions. See their individual pages for the memorial and family records.
 
 ### Bloody Anne
 
