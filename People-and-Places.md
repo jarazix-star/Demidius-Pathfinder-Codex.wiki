@@ -16,7 +16,7 @@ Level 17 oracle, mythic controller, captain of the Dawnrunner, party face, Suzer
 
 A level 17 nonbinary undine player-character life oracle and first mate of the *Matcha Frappuccino*. Amparo has vitiligo and a feminine physical appearance. They are blessed of Hestia and were born into Hestia's bloodline as a one-quarter godling. Eating an Apple of Discord elevated them to demigodhood. Eris now calls Amparo her future champion, and the Battle for Tradegulf completed Amparo's first trial toward that path. Amparo is related to the minor goddess Ena through marriage. See [[Amparo Decoris Ignatius]].
 
-### [[Queen Lidda Beaumont|Queen Lidda Beaumont of Nysia]]
+### [[Queen Lidda Beaumont of Nysia|Queen Lidda Beaumont]]
 
 Queen of Nysia, Slayer of War, and Minor Goddess of Dueling. She killed Ares at the opening of the Culling and later gave Demidius the Glasses of Beaumont. Her offer of reconciliation before accepting Ares's challenge is one of the few directly recorded clues to her conduct. See [[Queen Lidda Beaumont]].
 
