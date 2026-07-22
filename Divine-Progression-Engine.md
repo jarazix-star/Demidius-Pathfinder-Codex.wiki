@@ -2,6 +2,8 @@
 
 # Divine Progression Engine
 
+![The ascent from godling blood to divine power](images/engines/divine-progression.png)
+
 Divine Progression covers Hermes's gifts, demigod abilities, custom obedience progression, legendary-item development, apotheosis, and the costs imposed by Fatal Flaws.
 
 The campaign-wide progression is documented in [[Godling Bloodlines]]. The post-schism pantheon and current allegiances are recorded in [[Gods and Divine Factions]].

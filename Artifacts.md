@@ -1,5 +1,7 @@
 # Artifacts and Divine Gifts
 
+![A reliquary of campaign-defining artifacts](images/artifacts/artifacts-reliquary-overview.png)
+
 This index covers Demidius's signature possessions and other campaign-defining artifacts. They are relationships, strategic capabilities, political forces, and permanent risks expressed as objects, texts, or divine abilities. Inclusion does not imply that Demidius owns every listed artifact.
 
 ## At a glance

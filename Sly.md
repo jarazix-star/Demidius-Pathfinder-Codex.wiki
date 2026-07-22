@@ -1,5 +1,7 @@
 # Sly
 
+![Sly, Declan's fallen second-in-command](images/characters/sly.png)
+
 Sly was [[Sea Serpent Declan|Council of Seven#Sea Serpent Declan]]'s second-in-command. Eris killed Sly during the [[Battle for Tradegulf]] using *death knell*.
 
 ## Battle for Tradegulf

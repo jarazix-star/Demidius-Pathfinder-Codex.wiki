@@ -1,5 +1,7 @@
 # Motu Leilani
 
+![Motu Leilani, the Heavenly Island](images/locations/motu-leilani.png)
+
 > **Meaning:** Heavenly Island  
 > **Region:** A secluded island deep in the Isles of Berres  
 > **People:** [[Tagata Fetu]], the People of the Stars

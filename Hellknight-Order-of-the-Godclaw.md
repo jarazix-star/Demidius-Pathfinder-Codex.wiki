@@ -1,5 +1,7 @@
 # Hellknight Order of the Godclaw
 
+![The Godclaw examining a divine-blooded child](images/factions/hellknight-order-godclaw.png)
+
 > **Campaign role:** Pursuers connected to Demidius's bloodline  
 > **Origin of record:** Demidius's fragmented childhood memories and Philomela's account
 

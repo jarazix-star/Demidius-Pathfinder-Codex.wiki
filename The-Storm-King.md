@@ -1,5 +1,7 @@
 # The Storm King
 
+![The Storm King above his floating city](images/characters/storm-king.png)
+
 > **Campaign role:** Ruler of Stormspire and major regional power  
 > **Nature:** Storm giant  
 > **Affiliation:** Enemy of Nysia and the New Gods; not a member of the [[Council of Seven]]

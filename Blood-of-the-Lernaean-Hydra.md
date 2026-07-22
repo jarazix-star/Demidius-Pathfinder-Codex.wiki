@@ -1,5 +1,7 @@
 # Blood of the Lernaean Hydra
 
+![Two sealed doses of the Blood of the Lernaean Hydra](images/artifacts/blood-lernaean-hydra.png)
+
 The **Blood of the Lernaean Hydra** is an exceptionally lethal campaign poison taken from the true Hydra of Greek mythology. Demidius currently possesses two doses.
 
 ## Mythic history

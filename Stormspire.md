@@ -1,5 +1,7 @@
 # Stormspire
 
+![Stormspire suspended above the sea during its near fall](images/locations/stormspire.png)
+
 > **Type:** Floating city  
 > **Region:** [[Sunlit Chain]], Isles of Berres  
 > **Ruler:** [[The Storm King]]

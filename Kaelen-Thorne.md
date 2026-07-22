@@ -1,5 +1,7 @@
 # Kaelen Thorne
 
+![Kaelen Thorne listening to the forest beside a beaver](images/characters/kaelen-thorne.png)
+
 **Kaelen Thorne** was an elven druid and a now-deceased former member of the adventuring party. Quiet by nature, she preferred animals and the stillness of the wild to most people.
 
 ## Character profile

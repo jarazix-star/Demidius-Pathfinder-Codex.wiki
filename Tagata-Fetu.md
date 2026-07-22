@@ -1,5 +1,7 @@
 # Tagata Fetu
 
+![The Tagata Fetu gathered beneath the stars](images/factions/tagata-fetu.png)
+
 > **Meaning:** People of the Stars  
 > **Home:** [[Motu Leilani]]  
 > **Tradition:** Spirit and tribal magic expressed through juju chants and dances

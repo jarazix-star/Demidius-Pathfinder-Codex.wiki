@@ -1,6 +1,6 @@
 # Gods and Divine Factions
 
-![Greek divine pantheon](images/greek-pantheon-banner.png)
+![The divine factions arrayed after the Schism](images/factions/divine-factions-schism.png)
 
 See [[Greek Mythology]] for individual pages, traditional histories, and artwork for every figure drawn from Greek myth.
 

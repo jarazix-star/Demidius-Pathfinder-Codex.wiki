@@ -1,5 +1,7 @@
 # Fatal Flaw Catalog
 
+![A lorekeeper's catalog of supernatural flaws](images/systems/fatal-flaw-catalog.png)
+
 This catalog summarizes the 100-option campaign table in `Godling Campaign Homebrew Bloodlines_Fatal Flaw Rules.xlsx`. It records mechanical effects for quick reference; the source workbook remains authoritative for flavor text and ambiguous wording.
 
 “Will save” and “Fortitude save” use the character's applicable Fatal Flaw DC unless a character-specific ruling says otherwise. Several entries contain informal or incomplete wording in the source and should receive GM review before a new character selects them.

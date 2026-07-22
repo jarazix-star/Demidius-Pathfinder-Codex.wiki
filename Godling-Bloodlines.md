@@ -1,5 +1,7 @@
 # Godling Bloodlines
 
+![Divine bloodlines branching through mortal generations](images/systems/godling-bloodlines.png)
+
 The campaign's bloodline system determines a character's divine fraction, ancestor type, progression of powers and Fatal Flaws, and eventual access to immortality, minor godhood, and divine domains.
 
 Source: `Godling Campaign Homebrew Bloodlines_Fatal Flaw Rules.xlsx`, sheet `Bloodlines` and the associated bloodline-power sheets.

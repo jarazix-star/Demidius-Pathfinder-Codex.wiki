@@ -2,6 +2,8 @@
 
 # Probability Engine
 
+![A d20 at the center of branching possible outcomes](images/engines/probability-engine.png)
+
 The Probability Engine replaces the former Luck Engine. It includes luck bonuses, post-roll intervention, rerolls, bonus conversion, resource timing, and any effect that changes the probability of a pivotal outcome.
 
 ## Core sequence

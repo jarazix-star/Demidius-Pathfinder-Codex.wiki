@@ -1,8 +1,8 @@
 # Notable Figures
 
-![Several notable figures of The Arrival gathered around a map before Tradegulf](images/scenes/party-tavern-before-tradegulf.png)
+![A gallery of notable figures connected across The Arrival](images/people/notable-figures-gallery.png)
 
-*Several of The Arrival's notable figures share a rare quiet moment over charts before the Battle for Tradegulf.*
+*Heroes, rulers, allies, enemies, and divine agents form the living history of the campaign.*
 
 Only confirmed relationships and campaign facts are recorded here. Unknown biography, motive, and appearance remain unspecified.
 

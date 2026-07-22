@@ -2,6 +2,8 @@
 
 # Risk Management Engine
 
+![Demidius and his companions planning around dangerous choices](images/engines/risk-management.png)
+
 Risk management covers Fatal Flaws, artifact drawbacks, the Deck of Many Things, open planar corridors, and decisions where expected value matters more than nominal power.
 
 ## Deck doctrine

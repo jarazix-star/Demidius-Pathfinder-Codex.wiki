@@ -1,5 +1,7 @@
 # Fatal Flaws
 
+![Heroes bearing the visible costs of divine power](images/systems/fatal-flaws.png)
+
 Fatal Flaws are the costs attached to divine bloodline progression, artifacts, blessings, and campaign events. They can be numerical penalties, compulsions, behavioral restrictions, phobias, or permanent supernatural bonds.
 
 ## General bloodline rule

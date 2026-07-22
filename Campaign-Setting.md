@@ -1,5 +1,7 @@
 # The Arrival — Campaign Setting
 
+![A panoramic view of Zatera in the era of The Arrival](images/locations/zatera-setting-panorama.png)
+
 **The Arrival** takes place in **150 P.A.**, approximately one hundred years after the previous campaign ended. **P.A. means Post-Arrival**, but the identity of the calendar's Arrival remains disputed: it may refer to [[Fel]] coming to Zatera from the Outer Realms or to [[Kronos]] being freed from the Underworld. The campaign begins on [[Sounon]], an island whose identity and location within the Isles of Berres were initially unknown to the heroes.
 
 ## The world in 150 P.A.

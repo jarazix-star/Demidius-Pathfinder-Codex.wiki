@@ -1,5 +1,7 @@
 # Arverdon Palace
 
+![Arverdon Palace at dawn](images/locations/arverdon-palace.png)
+
 > **Type:** Royal palace and seat of rule  
 > **Realm:** Nysia  
 > **Ruler:** [[Queen Lidda Beaumont]]

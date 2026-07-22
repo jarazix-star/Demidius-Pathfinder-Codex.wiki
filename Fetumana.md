@@ -1,5 +1,7 @@
 # Fetu’mana
 
+![Fetu'mana, lorekeeper of the Tagata Fetu](images/characters/fetumana.png)
+
 > **Meaning:** Star Spirit  
 > **Role:** Lorekeeper of the [[Tagata Fetu]]
 

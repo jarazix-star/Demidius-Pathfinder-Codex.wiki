@@ -1,5 +1,7 @@
 # Council of Seven
 
+![The Council of Seven with Declan's throne standing empty](images/factions/council-of-seven.png)
+
 The **Council of Seven**, also called the **Seven Pirate Kings of the Isles of Berres**, is the ruling council of the [[People and Places|Isles of Berres]]. Its members are also described more generally as the Pirate Lords. The council included Pirate Kings and Pirate Queens; the title did not depend on gender.
 
 Declan's death at the [[Campaign Timeline|Battle for Tradegulf]] left his seat and his island domain, the [[Sunlit Chain]], vacant. Six Pirate Kings and Queens remain.

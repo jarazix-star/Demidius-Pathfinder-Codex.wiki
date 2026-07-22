@@ -1,5 +1,7 @@
 # Dame Mathilda
 
+![Dame Mathilda, paladin of Apollo](images/characters/dame-mathilda.png)
+
 **Dame Mathilda** is a level-50 paladin of [[Apollo]] whose divine strength and connection to the Sunlit Chain make her Maarin's preferred candidate to succeed Declan as its lord. Mathilda was offered godhood and refused it.
 
 ## Confirmed identity

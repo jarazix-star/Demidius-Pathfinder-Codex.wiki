@@ -1,5 +1,7 @@
 # Odysseus
 
+![Odysseus studying a tactical sea chart](images/characters/odysseus.png)
+
 > **Level:** 30  
 > **Class:** Rogue of an unspecified specialization  
 > **Role:** Tactical genius and recovered ally
