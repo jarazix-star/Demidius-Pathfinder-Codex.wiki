@@ -1,8 +1,8 @@
 # Vornix Drazgul
 
-![Interpretive Dawnrunner crew reference for Vornix Drazgul](images/vornix-drazgul-reference-sheet.png)
+![Vornix Drazgul, Dawnrunner quartermaster](images/characters/vornix-drazgul-quartermaster-v2.png)
 
-**Vornix Drazgul** is a male kobold petty officer aboard the *[[Dawnrunner]]*. He was personally hired by [[Demidius Thorne]] and has developed a forceful proposal for using the ship against corrupt commercial interests without enriching its crew through theft.
+**Vornix Drazgul** is the male kobold quartermaster and a petty officer aboard the *[[Dawnrunner]]*. He was personally hired by [[Demidius Thorne]] and has developed a forceful proposal for using the ship against corrupt commercial interests without enriching its crew through theft.
 
 ## Crew profile
 
@@ -11,9 +11,22 @@
 | Name | Vornix Drazgul |
 | Ancestry | Kobold |
 | Pronouns | He/him |
-| Position | Dawnrunner petty officer |
+| Position | Dawnrunner quartermaster and petty officer |
 | Recruitment | Hired by Demidius |
-| Level, class, duties, and crew share | Not yet recorded |
+| Level, class, and crew share | Not yet recorded |
+
+## Distinctive appearance
+
+Vornix has several consistent visual quirks:
+
+- Warm bronze-brown scales with darker umber ridge scales.
+- Bright amber eyes.
+- One swept-back brow horn repaired with a fitted brass cap.
+- Three narrow brass inventory rings worn around his tail near its tip.
+- Faint blue-black ledger ink staining the tips of the claws on his right hand.
+- A quartermaster's belt cluster holding ship keys, red wax seals, a folding tally rule, and a compact black ledger satchel.
+
+His Dawnrunner coat is practical rather than courtly, reinforced at the elbows and tailored around his tail. These details are now part of Vornix's established appearance and should recur in future artwork.
 
 ## The great, scaleless, pink lizard
 
@@ -53,9 +66,9 @@ The proposal remains an idea rather than a confirmed agreement or active policy.
 - How the Dawnrunner prevents personal enrichment, hidden skimming, or political misuse.
 - Whether Demidius, the Maker's Knot, or another body has accepted any part of the plan.
 
-## Appearance
+## Artwork note
 
-Only Vornix's kobold ancestry and male identity are currently recorded. The reference sheet is interpretive: its scale color, build, clothing, equipment, and other distinguishing features do not become canon without confirmation.
+The reference sheet establishes Vornix's bronze-brown scales, amber eyes, brass-capped horn, three tail rings, ink-stained right claws, quartermaster tools, and practical Dawnrunner coat. His precise facial proportions, build, and any equipment not described above remain interpretive.
 
 ## Related pages
 

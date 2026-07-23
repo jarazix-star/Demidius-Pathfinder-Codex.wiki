@@ -16,7 +16,7 @@
 
 Philomela Thorne is Demidius's mother, a musetouched aasimar, and a demigod of Aphrodite. She is exceptionally beautiful but lives and dresses simply as an islander rather than presenting herself through divine or courtly grandeur. During Demidius's early childhood in Lodingen she seemed distant, but both were being watched and tested by stern armored figures. She eventually spirited Demidius away, and he remembers the fear on her face during their escape.
 
-Philomela later told Demidius that they had fled the [[Hellknight Order of the Godclaw]], but never explained why the order pursued his bloodline. She carried him deep into the Isles of Berres aboard a craft she later concealed and found sanctuary among the [[Tagata Fetu]] on Motu Leilani.
+Philomela later told Demidius that they had fled the [[Hellknight Order of the Godclaw]], but never explained why the order pursued his bloodline. She carried him deep into the Isles of Berres aboard a craft she later concealed and found sanctuary among the kobold [[Tagata Fetu]] on Motu Leilani. She and Demidius were the community's only known non-kobold residents.
 
 On the island, mother and son became close. Philomela revealed that [[Aphrodite]] was Demidius's great-grandmother and that divine blood flowed through him. When [[Fetu’mana|Fetumana]] foresaw that Demidius must seek his scattered siblings, Philomela revealed the hidden craft and entrusted him with what she knew of some of his kin.
 

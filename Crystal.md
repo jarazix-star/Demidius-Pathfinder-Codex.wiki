@@ -2,17 +2,17 @@
 
 ![Interpretive Dawnrunner crew reference for Crystal](images/crystal-reference-sheet.png)
 
-**Crystal** is a named petty officer aboard the *[[Dawnrunner]]* and a worshiper of [[Artemis]]. The surviving crew ledger does not record Crystal's ancestry, gender, pronouns, class, level, exact duty, appearance, or history.
+**Crystal** is a named petty officer who works as an **Elite** aboard the *[[Dawnrunner]]* and worships [[Artemis]]. Crystal's specific responsibilities as an Elite, ancestry, gender, pronouns, class, level, appearance, and history remain unrecorded.
 
 ## Crew profile
 
 | Field | Recorded information |
 |---|---|
 | Name | Crystal |
-| Position | Dawnrunner petty officer |
+| Position | Dawnrunner petty officer; Elite |
 | Crew share | One quarter |
 | Deity | Artemis |
-| Other details | Not yet recorded |
+| Other details | Specific Elite responsibilities not yet recorded |
 
 ## Artwork note
 

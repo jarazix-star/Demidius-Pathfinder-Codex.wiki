@@ -50,12 +50,12 @@ Roy is the only pure mortal currently identified in the group. Every other confi
 | [[Matthias]] | Siege engineer | Level 7 human hunter of Artemis; partially immortal |
 | [[Rurd]] | Engineer | Level 7 gnome wizard of Hephaestus |
 | [[Jenqa the Green Revenger]] | Counter-piracy | Level 10 goblin zealot of Athena |
-| [[Pete]] | Petty officer; skilled gnome artificer and mystery-box merchant | Owns a Glistria shop with portals to both sister ships; partner of Fizz, Hermes's avatar |
-| [[Crystal]] | Petty officer; duty not recorded | Worships Artemis |
-| [[Gideon]] | Petty officer; duty not recorded | Worships Apollo |
-| [[Vornix Drazgul]] | Petty officer; exact duty not recorded | Male kobold hired by Demidius; proposes charitable anti-corruption operations with the Maker's Knot |
-| [[Qarvel Drah'kar]] | Petty officer; exact duty not recorded | Male sea elf; proposes sea-game commerce and pirate hunting with a 10% acquisition fee |
-| [[Zephyra Coralshade]] | Petty officer; exact duty not recorded | Female sea elf; proposes paired-fare luxury passage with one free passenger per paying passenger |
+| [[Pete]] | Shopkeeper; petty officer; skilled gnome artificer and mystery-box merchant | Owns a Glistria shop with portals to both sister ships; partner of Fizz, Hermes's avatar |
+| [[Crystal]] | Petty officer; Elite | Worships Artemis |
+| [[Gideon]] | Petty officer; Elite; archer-bard | Male; probably blond; worships Apollo; plays his bowstring like a harp |
+| [[Vornix Drazgul]] | Quartermaster; petty officer | Male kobold hired by Demidius; proposes charitable anti-corruption operations with the Maker's Knot |
+| [[Qarvel Drah'kar]] | Petty officer; siege engineer | Male sea elf; proposes sea-game commerce and pirate hunting with a 10% acquisition fee |
+| [[Zephyra Coralshade]] | Petty officer; siege engineer | Female sea elf; proposes paired-fare luxury passage with one free passenger per paying passenger |
 
 Zujuck is a member of the Dawnrunner's crew, but he is **not a player character**.
 

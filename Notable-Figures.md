@@ -10,11 +10,11 @@ Only confirmed relationships and campaign facts are recorded here. Unknown biogr
 
 Level 17 Charisma-centered oracle, mythic controller, captain, party face, Suzerain, and demigod. Demidius is associated with Aphrodite, serves Hermes, and commands the Dawnrunner. His doctrine emphasizes certainty, magical defense removal, action-economy control, party enablement, influence, and infrastructure rather than personal weapon damage.
 
-Demidius was born in Lodingen to [[Philomela Thorne]] and [[Smokey Roberts|Council-of-Seven#smokey-roberts]]. Philomela rescued him from the [[Hellknight Order of the Godclaw]] and raised him among the [[Tagata Fetu]] on [[Motu Leilani]]. He left ten years ago after [[Fetu’mana|Fetumana]] foresaw that he must seek his scattered siblings, including [[Siopi]] and [[Paradox]].
+Demidius was born in Lodingen to [[Philomela Thorne]] and [[Smokey Roberts|Council-of-Seven#smokey-roberts]]. Philomela rescued him from the [[Hellknight Order of the Godclaw]] and raised him among the kobold [[Tagata Fetu]] on [[Motu Leilani]], where mother and son were the community's only known non-kobold residents. He left ten years ago after the kobold lorekeeper [[Fetu’mana|Fetumana]] foresaw that he must seek his scattered siblings, including [[Siopi]] and [[Paradox]].
 
 ## Amparo Decoris Ignatius
 
-A level 17 nonbinary undine player-character life oracle and first mate of the *Matcha Frappuccino*, the Dawnrunner's sister ship. Amparo has vitiligo and a feminine physical appearance. They are blessed of Hestia and were born into Hestia's bloodline as a one-quarter godling. They became a demigod after eating an Apple of Discord. At the [[Battle for Tradegulf]], Eris called Amparo her future champion and confirmed that Amparo had completed a first trial by helping sow discord into the world. They are related to the minor goddess Ena through marriage. See [[Amparo Decoris Ignatius]].
+A level 17 nonbinary undine player-character life oracle and first mate of the *Matcha Frappuccino*, the Dawnrunner's sister ship. Amparo has vitiligo and a feminine physical appearance. They are blessed of Hestia and were born into Hestia's bloodline as a one-quarter godling. They became a demigod after eating an Apple of Discord. At the [[Battle for Tradegulf]], Eris called Amparo her future champion and confirmed that Amparo had completed a first trial by helping sow discord into the world. Amparo and the minor goddess Ena share the same father and are half-sisters. See [[Amparo Decoris Ignatius]].
 
 ## [[Queen Lidda Beaumont|Queen-Lidda-Beaumont]]
 
@@ -30,11 +30,11 @@ Chaotic-good major member of the New Gods and deity of Trickery, Travel, Communi
 
 ## Pete
 
-Male gnome, skilled artificer, mystery-box merchant, and Dawnrunner petty officer. Pete sells mystery boxes to the crew in every port, and Demidius is his best customer. His Glistria shop contains portals to both the Dawnrunner and Matcha Frappuccino. Pete is in a relationship with [[Fizz]], an avatar of Hermes. See [[Pete]].
+Male gnome, skilled artificer, mystery-box merchant, Dawnrunner shopkeeper, and petty officer. Pete sells mystery boxes to the crew in every port, and Demidius is his best customer. His Glistria shop contains portals to both the Dawnrunner and Matcha Frappuccino. Pete is in a relationship with [[Fizz]], an avatar of Hermes. See [[Pete]].
 
 ## Fizz
 
-A gnome avatar of [[Hermes]], a distinct person with an orange goatee, and Pete's partner. Fizz's other appearance details, pronouns, powers, divine duties, and degree of independence from Hermes remain unrecorded. See [[Fizz]].
+A distinctly gnomish avatar of [[Hermes]], a separate person with vivid purple hair, a full orange beard and mustache, compact proportions, and Pete's partner. Fizz's pronouns, powers, divine duties, and degree of independence from Hermes remain unrecorded. See [[Fizz]].
 
 ## Aphrodite
 
@@ -50,7 +50,7 @@ Holds a claim over Amparo arising from the Apple of Discord and is pursuing them
 
 ## Ena
 
-A minor goddess connected to Amparo through marriage.
+A minor goddess and Amparo's half-sister through their shared father.
 
 ## Aristea
 
@@ -86,15 +86,15 @@ Chaotic-good male grippli godling of Hermes, Dawnrunner officer, newlywed to ano
 
 ## Vornix Drazgul
 
-A male kobold petty officer aboard the Dawnrunner, personally hired by Demidius. Vornix calls his captain the “great, scaleless, pink lizard.” He proposes working with the Maker's Knot to raid corrupt commercial enterprises, sell their goods cheaply, and direct every coin of proceeds to charity and displaced workers. He insists that the ship must instead earn its operating money through ordinary adventures between those missions. See [[Vornix Drazgul]].
+A male kobold quartermaster and petty officer aboard the Dawnrunner, personally hired by Demidius. Vornix calls his captain the “great, scaleless, pink lizard.” He proposes working with the Maker's Knot to raid corrupt commercial enterprises, sell their goods cheaply, and direct every coin of proceeds to charity and displaced workers. He insists that the ship must instead earn its operating money through ordinary adventures between those missions. See [[Vornix Drazgul]].
 
 ## Qarvel Drah'kar
 
-A male sea elf and one of Demidius's newer petty officers. Qarvel proposes hunting large sea game for merchant goods and pursuing pirates. Goods recovered from pirates would support struggling communities, with the Dawnrunner retaining a 10% acquisition fee. See [[Qarvel Drah'kar]].
+A male sea elf, siege engineer, and one of Demidius's newer petty officers. Qarvel proposes hunting large sea game for merchant goods and pursuing pirates. Goods recovered from pirates would support struggling communities, with the Dawnrunner retaining a 10% acquisition fee. See [[Qarvel Drah'kar]].
 
 ## Zephyra Coralshade
 
-A female sea elf and one of Demidius's newer petty officers. Zephyra proposes operating the Dawnrunner as a secure luxury passenger vessel: each 500-gp fare would subsidize one free passage for a person in need. Her example carries 150 paying and 150 free passengers for 75,000 gp in gross fares. See [[Zephyra Coralshade]].
+A female sea elf, siege engineer, and one of Demidius's newer petty officers. Zephyra proposes operating the Dawnrunner as a secure luxury passenger vessel: each 500-gp fare would subsidize one free passage for a person in need. Her example carries 150 paying and 150 free passengers for 75,000 gp in gross fares. See [[Zephyra Coralshade]].
 
 ## Paradox and Siopi
 

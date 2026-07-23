@@ -1,8 +1,8 @@
 # Pete
 
-![Interpretive Dawnrunner crew reference for Pete](images/pete-reference-sheet.png)
+![Pete, Dawnrunner shopkeeper and artificer](images/characters/pete-shopkeeper-artificer-v2.png)
 
-**Pete** is a male gnome, skilled artificer, merchant, and named petty officer aboard the *[[Dawnrunner]]*. He sells mystery boxes to the crew in every port, and [[Demidius Thorne]] is his best customer.
+**Pete** is the *[[Dawnrunner]]*'s shopkeeper, as well as a male gnome, skilled artificer, merchant, and named petty officer. He sells mystery boxes to the crew in every port, and [[Demidius Thorne]] is his best customer.
 
 Pete also operates a shop in [[Glistria]]. The shop contains portals connecting it to both the *Dawnrunner* and the *[[Matcha Frappuccino]]*, making Pete and his business a shared logistical link between the two crews. The portals' construction, limits, security, activation requirements, and exact destinations aboard the ships have not yet been recorded.
 
@@ -15,9 +15,9 @@ Pete is in a relationship with [[Fizz]], an avatar of [[Hermes]].
 | Name | Pete |
 | Ancestry | Gnome |
 | Gender | Male |
-| Position | Dawnrunner petty officer |
+| Position | Dawnrunner shopkeeper and petty officer |
 | Crew share | One quarter |
-| Profession | Skilled artificer and merchant |
+| Profession | Shopkeeper, skilled artificer, and merchant |
 | Business | Sells mystery boxes to the crew in every port; owns a shop in Glistria |
 | Best customer | Demidius Thorne |
 | Strategic asset | Shop portals to the Dawnrunner and Matcha Frappuccino |
@@ -38,7 +38,7 @@ Pete's partner, Fizz, is a gnome avatar of Hermes. Fizz's pronouns, powers, duti
 
 ## Artwork note
 
-The crew reference is interpretive. Pete's identity as a male gnome and skilled artificer is canon, but the image's precise face, body, clothing, tools, and uniform details have not been confirmed.
+The reference sheet preserves Pete's confirmed identity as a male gnome, artificer, merchant, Dawnrunner shopkeeper, Glistria shop owner, and seller of surprise boxes. His precise face, hair, mustache, goggles, clothing, tools, shop interior, box designs, and portal-device details remain interpretive unless confirmed separately.
 
 ## Related pages
 

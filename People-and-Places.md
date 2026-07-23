@@ -14,7 +14,7 @@ Level 17 oracle, mythic controller, captain of the Dawnrunner, party face, Suzer
 
 ### Amparo Decoris Ignatius
 
-A level 17 nonbinary undine player-character life oracle and first mate of the *Matcha Frappuccino*. Amparo has vitiligo and a feminine physical appearance. They are blessed of Hestia and were born into Hestia's bloodline as a one-quarter godling. Eating an Apple of Discord elevated them to demigodhood. Eris now calls Amparo her future champion, and the Battle for Tradegulf completed Amparo's first trial toward that path. Amparo is related to the minor goddess Ena through marriage. See [[Amparo Decoris Ignatius]].
+A level 17 nonbinary undine player-character life oracle and first mate of the *Matcha Frappuccino*. Amparo has vitiligo and a feminine physical appearance. They are blessed of Hestia and were born into Hestia's bloodline as a one-quarter godling. Eating an Apple of Discord elevated them to demigodhood. Eris now calls Amparo her future champion, and the Battle for Tradegulf completed Amparo's first trial toward that path. Amparo and the minor goddess Ena share the same father and are half-sisters. See [[Amparo Decoris Ignatius]].
 
 ### [[Queen Lidda Beaumont of Nysia|Queen Lidda Beaumont]]
 
@@ -26,7 +26,7 @@ A chaotic-good major member of the New Gods with the domains of Trickery, Travel
 
 ### Fizz
 
-Fizz is a gnome, a distinct person, and an avatar of [[Hermes]], not a separate listing for the god himself. He has an orange goatee and is in a relationship with [[Pete]], the Dawnrunner's gnome artificer and mystery-box merchant. See [[Fizz]].
+Fizz is a distinctly gnomish separate person and an avatar of [[Hermes]], not another listing for the god himself. He has vivid purple hair, a full orange beard and mustache, compact proportions, and is in a relationship with [[Pete]], the Dawnrunner's gnome shopkeeper, artificer, and mystery-box merchant. See [[Fizz]].
 
 ### Hestia
 
@@ -42,7 +42,7 @@ The identity or form through which Eris appeared at the end of the [[Battle for 
 
 ### Ena
 
-A chaotic-good minor goddess of Healing, Phoenix, Industry, Home, Cooperation, and Liberation. Ena is related to Amparo through marriage and has blessed Binky. The exact family connection remains to be documented.
+A chaotic-good minor goddess of Healing, Phoenix, Industry, Home, Cooperation, and Liberation. Ena and Amparo share the same father and are half-sisters. Ena has blessed Binky. Their father's identity and the maternal branches of Ena and Amparo's family remain unrecorded.
 
 ### Aphrodite
 
@@ -92,7 +92,7 @@ Demidius's radiant and enigmatic mother. She fled Lodingen with him, found refug
 
 ### Fetu’mana
 
-The Tagata Fetu lorekeeper called “Star Spirit.” Fetu’mana's vision redirected Demidius from inheriting the tribal oracle's mantle toward finding his scattered siblings. See [[Fetu’mana|Fetumana]].
+The kobold Tagata Fetu lorekeeper called “Star Spirit.” Fetu’mana's vision redirected Demidius from inheriting the tribal oracle's mantle toward finding his scattered siblings. See [[Fetu’mana|Fetumana]].
 
 ### Siopi and Paradox
 
@@ -156,15 +156,15 @@ A chaotic-good male grippli godling of Hermes, Dawnrunner officer, newlywed to a
 
 ### Vornix Drazgul
 
-A male kobold petty officer hired by Demidius for the Dawnrunner. Vornix calls Demidius the “great, scaleless, pink lizard.” He proposes working with the [[Maker's Knot|Makers Knot]] to raid corrupt businesses, sell their goods cheaply, donate every coin to charity and displaced workers, and fund the ship separately through ordinary adventures. The proposal has not yet been accepted or implemented. See [[Vornix Drazgul]].
+A male kobold quartermaster and petty officer hired by Demidius for the Dawnrunner. Vornix calls Demidius the “great, scaleless, pink lizard.” He proposes working with the [[Maker's Knot|Makers Knot]] to raid corrupt businesses, sell their goods cheaply, donate every coin to charity and displaced workers, and fund the ship separately through ordinary adventures. The proposal has not yet been accepted or implemented. See [[Vornix Drazgul]].
 
 ### Qarvel Drah'kar
 
-A male sea elf petty officer hired by Demidius. Qarvel proposes hunting large sea game for trade and hunting pirates, with recovered goods benefiting struggling communities after a 10% Dawnrunner acquisition fee. See [[Qarvel Drah'kar]].
+A male sea elf petty officer and siege engineer hired by Demidius. Qarvel proposes hunting large sea game for trade and hunting pirates, with recovered goods benefiting struggling communities after a 10% Dawnrunner acquisition fee. See [[Qarvel Drah'kar]].
 
 ### Zephyra Coralshade
 
-A female sea elf petty officer hired by Demidius. Zephyra proposes a safe luxury passenger service in which every 500-gp fare subsidizes one free passage for a person in need. See [[Zephyra Coralshade]].
+A female sea elf petty officer and siege engineer hired by Demidius. Zephyra proposes a safe luxury passenger service in which every 500-gp fare subsidizes one free passage for a person in need. See [[Zephyra Coralshade]].
 
 ### Perlot
 
@@ -182,15 +182,15 @@ The tropical island in the Sunlit Chain where the campaign began in 150 P.A. The
 
 ### Motu Leilani
 
-The Heavenly Island, a secluded refuge deep in the Isles of Berres and Demidius's childhood home. It is inhabited by the [[Tagata Fetu]], who taught him spirit and tribal magic. See [[Motu Leilani]].
+The Heavenly Island, a secluded refuge deep in the Isles of Berres and Demidius's childhood home. It is inhabited by the kobold [[Tagata Fetu]]; Demidius and Philomela were the community's only known non-kobold residents. See [[Motu Leilani]].
 
 ### Tagata Fetu
 
-The People of the Stars, a small tribe on Motu Leilani who sheltered Philomela and Demidius and became his community and teachers. See [[Tagata Fetu]].
+The People of the Stars, a kobold tribe on Motu Leilani who sheltered Philomela and Demidius and became his community and teachers. Demidius and Philomela were their only known non-kobold residents. See [[Tagata Fetu]].
 
 ### The Dawnrunner
 
-Demidius's galleon, mobile headquarters, command platform, and center of an expanding organization of officers, crew, marines, cohorts, and followers. The Dawnrunner is both a vehicle and an institution. Its workbook records a developed officer corps and specialist crew spanning navigation, healing, logistics, artillery, engineering, security, music, food, and counter-piracy. See [[Dawnrunner]].
+Demidius's galleon, mobile headquarters, command platform, and center of an expanding organization of officers, crew, **Thorne Knights**, cohorts, and followers. Every soldier aboard the ship bears the title Thorne Knight. The Dawnrunner is both a vehicle and an institution. Its workbook records a developed officer corps and specialist crew spanning navigation, healing, logistics, artillery, engineering, security, music, food, and counter-piracy. See [[Dawnrunner]].
 
 ### The Matcha Frappuccino
 
@@ -241,6 +241,10 @@ The historical Nysian region shown on the supplied map. Major labeled sites incl
 ### Glistria
 
 A large fortified coastal city in [[Old Nysia]], east of Tradegulf along the Acis River corridor and beside Alpamyo Mountain. Its detailed map shows a central Keep, ten named districts or quarters, markets, guilds, shrines, gates, parks, workshops, and ruins. Its current government, population, allegiance, and relationship to Arverdon Palace remain unrecorded. See [[Glistria]].
+
+### Kiss from a Rose
+
+A hostel owned by [[Demidius Thorne]] in a suburb of Glistria. [[Siopi]] donated half of its opening money, and simulacra of Demidius and [[Aristea]] run it in humble clothing. Its specific suburb, capacity, prices, services, security, and finances remain unrecorded. See [[Kiss from a Rose]].
 
 ### Misthold
 

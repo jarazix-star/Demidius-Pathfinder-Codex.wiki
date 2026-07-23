@@ -53,6 +53,7 @@
 - [[Sunlit Chain]]
 - [[Old Nysia]]
 - [[Glistria]]
+- [[Kiss from a Rose]]
 - [[Misthold]]
 - [[Stormspire]]
 - [[The Storm King]]

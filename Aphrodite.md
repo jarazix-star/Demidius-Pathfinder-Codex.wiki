@@ -1,6 +1,6 @@
 # Aphrodite
 
-![Aphrodite, goddess of charm, chaos, flotsam, and glory](images/deities/aphrodite-arrival-v2.png)
+![Aphrodite, goddess of charm, chaos, flotsam, and glory](images/deities/aphrodite-arrival-v3.png)
 
 ## In Greek myth
 

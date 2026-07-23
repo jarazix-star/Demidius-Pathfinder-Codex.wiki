@@ -38,7 +38,7 @@ The Key of Daedalus becomes more useful after a place has already been visited, 
 
 The Dawnrunner is a galleon and the center of an expanding organization. It serves as mobile headquarters, command platform, and visible expression of Demidius's influence. Its sister ship, the *Matcha Frappuccino*, is also a galleon with its own developed officer corps, magical upgrades, and siege battery. Their crews will share [[Sounon]]—the island where the campaign began—as their home. The Dawnrunner workbook confirms a substantial officer and specialist layer rather than requiring Demidius to provide every function personally; see [[Dawnrunner]] for the consolidated roster and [[Matcha Frappuccino]] for the sister ship.
 
-High-value positions include a dedicated navigator, a ship's officer or marine commander, a quartermaster or production specialist, and secondary leadership able to preserve operations when Demidius is absent or incapacitated.
+High-value positions include a dedicated navigator, a ship's officer or Thorne Knight commander, a quartermaster or production specialist, and secondary leadership able to preserve operations when Demidius is absent or incapacitated.
 
 ## The inherited demiplane
 

@@ -86,6 +86,8 @@ Aristea and [[Demidius Thorne]] shared a thoughtful, restrained love. Demidius c
 
 The backstory frames a possible reunion as two people reshaped by gods and fate rather than uncertain youths. The later campaign record confirms that Aristea became Demidius's cohort and received supernatural Loyalty toward him from the inherited demiplane, but it does not yet establish when they reunited or how their earlier romance related to that later bond.
 
+A simulacrum of Aristea now helps a simulacrum of Demidius run [[Kiss from a Rose]], Demidius's hostel in a suburb of [[Glistria]]. Both duplicates dress humbly. The record does not yet establish how Aristea's death and soul imprisonment affect her simulacrum.
+
 ## The Tartarus objective
 
 Ordinary resurrection cannot overcome soul imprisonment. Recovering Aristea requires the group to:
@@ -130,5 +132,6 @@ The character sheet above preserves this appearance in front, side, and back vie
 - [[Fatal Flaws]]
 - [[Nereus]]
 - [[Animal Lord of the Tides]]
+- [[Kiss from a Rose]]
 - [[Battle for Tradegulf]]
 - [[Eris]]

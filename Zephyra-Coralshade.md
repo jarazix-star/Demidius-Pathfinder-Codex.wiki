@@ -2,7 +2,7 @@
 
 ![Interpretive Dawnrunner crew reference for Zephyra Coralshade](images/zephyra-coralshade-reference-sheet.png)
 
-**Zephyra Coralshade** is a sea elf petty officer aboard the *[[Dawnrunner]]*. She supports Demidius's newer hiring practices and Pete's suggestions, and proposes turning the Dawnrunner into a luxury passenger vessel with a built-in free-passage program for people in need.
+**Zephyra Coralshade** is a sea elf petty officer and siege engineer aboard the *[[Dawnrunner]]*. She supports Demidius's newer hiring practices and Pete's suggestions, and proposes turning the Dawnrunner into a luxury passenger vessel with a built-in free-passage program for people in need.
 
 ## Crew profile
 
@@ -10,10 +10,10 @@
 |---|---|
 | Name | Zephyra Coralshade |
 | Ancestry | Sea elf |
-| Position | Dawnrunner petty officer |
+| Position | Dawnrunner petty officer and siege engineer |
 | Recruitment status | One of Demidius's newer petty officers |
 | Pronouns | She/her |
-| Level, class, exact duty, and crew share | Not yet recorded |
+| Level, class, and crew share | Not yet recorded |
 
 ## The pleasure-cruise proposal
 

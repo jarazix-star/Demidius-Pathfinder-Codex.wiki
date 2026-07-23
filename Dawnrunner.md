@@ -13,7 +13,7 @@ The **Dawnrunner** is Demidius Thorne's galleon, mobile headquarters, and the ce
 
 Aristea's entry describes her position before her death and imprisonment in Tartarus. The current navigator and any changes to the command structure after her death have not been recorded.
 
-## Uniforms, heraldry, and Royal Marines
+## Uniforms, heraldry, and Thorne Knights
 
 ![Dawnrunner officer and crew uniforms](images/dawnrunner/officer-and-crew-uniforms.png)
 
@@ -29,13 +29,17 @@ Officer clothing combines naval tailoring with reinforced shoulders, fitted prot
 
 The illustrated uniform silhouettes are visual references rather than a rule that every named officer wears the depicted outfit at all times. Individual character sheets remain authoritative for ancestry and personal appearance.
 
-### Dawnrunner Royal Marines
+### Thorne Knights
 
-![Dawnrunner Royal Marines](images/dawnrunner/royal-marines.png)
+![Canonical Thorne Knight armor and heraldry reference](images/dawnrunner/thorne-knights-reference-sheet.png)
 
-The Dawnrunner Royal Marines are presented as elite shipboard protectors chosen for loyalty, discipline, and skill. Their black-and-silver armor carries the winged fleur-de-lis, roses, thorns, and crimson accents. The reference shows command, veteran, standard marine, and recruit distinctions, along with a marine saber, pavise shield, and Dawnrunner musket.
+All soldiers aboard the Dawnrunner bear the title **Thorne Knights**. They are elite shipboard protectors chosen for loyalty, discipline, and skill.
 
-These images establish heraldry, uniforms, armor styling, and the existence of a Royal Marine tradition. Exact troop numbers, ranks, weapon statistics, armor statistics, training, and command relationships have not yet been recorded as campaign mechanics.
+The supplied grayscale miniature establishes their canonical armor model: a deep hood over a narrow faceted full-face helmet, layered rib-like chest armor, heavy asymmetrical plate, a long straight sword wrapped in sculpted thorns, and a tall pavise-like shield bearing a raised winged fleur-de-lis within thorn branches.
+
+In service, this equipment uses the Dawnrunner palette. Armor, leather, and the cape exterior are raven black; edges and heraldry are silver; cloth panels and cape lining are deep crimson; and restrained brass fittings add warmth. The cape is richly detailed with a large silver winged fleur-de-lis, silver thorn-vine embroidery, and dark crimson roses concentrated around the hem and shoulders.
+
+The reference represents shared Thorne Knight equipment rather than one soldier's ancestry or gender. The older “Dawnrunner Royal Marines” image remains a historical design source, but its title and differing armor silhouettes are no longer the primary visual model. Exact troop numbers, ranks, weapon statistics, armor statistics, training, and command relationships have not yet been recorded as campaign mechanics.
 
 ## Named petty officers and specialists
 
@@ -43,7 +47,7 @@ The workbook lists the following quarter-share petty officers:
 
 | Crew member | Recorded position or specialty | Level | Ancestry or status | Alignment | Deity |
 |---|---|---:|---|---|---|
-| [[Pete]] | Skilled artificer and mystery-box merchant | — | — | — | Male gnome; owns a portal-linked shop in Glistria; partner of Fizz, an avatar of Hermes |
+| [[Pete]] | Shopkeeper; skilled artificer and mystery-box merchant | — | Male gnome | — | Owns a portal-linked shop in Glistria; partner of Fizz, an avatar of Hermes |
 | [[Bix]] | Officer | — | Grippli godling | CG | Hermes |
 | [[Lilly]] | Bosun and logistics | — | Demigod | — | Hermes |
 | [[Zujuck]] | Lookout | 15 | Demigod; air bloodline | CN | Hermes |
@@ -56,19 +60,39 @@ The workbook lists the following quarter-share petty officers:
 | [[Rurd]] | Engineer | 7 | Gnome wizard | LG | Hephaestus |
 | [[Jenqa the Green Revenger]] | Counter-piracy | 10 | Goblin | LG/LN | Athena |
 | [[Binky]] | Siege engineer and cannon specialist | — | Goblin alchemist | — | Ena |
-| [[Crystal]] | Not recorded | — | — | — | Artemis |
-| [[Gideon]] | Not recorded | — | — | — | Apollo |
-| [[Vornix Drazgul]] | Petty officer; advocate for charitable anti-corruption operations | Not recorded | Male kobold | Not recorded | Not recorded |
-| [[Qarvel Drah'kar]] | Petty officer; proposes sea-game commerce and community-focused counter-piracy | Not recorded | Male sea elf | Not recorded | Not recorded |
-| [[Zephyra Coralshade]] | Petty officer; proposes paired-fare luxury passage | Not recorded | Female sea elf | Not recorded | Not recorded |
+| [[Crystal]] | Elite | — | — | — | Artemis |
+| [[Gideon]] | Elite; archer-bard | — | Male; probably blond | Plays his bowstring like a harp | Apollo |
+| [[Vornix Drazgul]] | Quartermaster; petty officer; advocate for charitable anti-corruption operations | Not recorded | Male kobold; bronze-brown scales, amber eyes, brass-capped horn, three brass tail rings | Not recorded | Not recorded |
+| [[Qarvel Drah'kar]] | Petty officer; siege engineer; proposes sea-game commerce and community-focused counter-piracy | Not recorded | Male sea elf | Not recorded | Not recorded |
+| [[Zephyra Coralshade]] | Petty officer; siege engineer; proposes paired-fare luxury passage | Not recorded | Female sea elf | Not recorded | Not recorded |
 
-Pete is a male gnome and skilled artificer who sells mystery boxes in every port; Demidius is his best customer. Pete owns a shop in [[Glistria]] with portals to both the *Dawnrunner* and the *[[Matcha Frappuccino]]*. He is in a relationship with [[Fizz]], an avatar of [[Hermes]]. The portals' mechanics and security remain unrecorded.
+Pete is the Dawnrunner's shopkeeper, a male gnome, and a skilled artificer who sells mystery boxes in every port; Demidius is his best customer. Pete owns a shop in [[Glistria]] with portals to both the *Dawnrunner* and the *[[Matcha Frappuccino]]*. He is in a relationship with [[Fizz]], an avatar of [[Hermes]]. The portals' mechanics and security remain unrecorded.
 
-Crystal and Gideon are confirmed named crew, but the workbook does not provide enough information for detailed character profiles. Their individual pages preserve what is known and explicitly mark the remaining fields as unknown. Vornix Drazgul, Qarvel Drah'kar, and Zephyra Coralshade were confirmed separately by the user as petty officers hired by Demidius; their shares, levels, classes, exact duties, and possible correspondence to unnamed workbook entries are not recorded. The workbook also contains an incomplete entry for an unnamed paladin of Hermes, which remains unassigned rather than being treated as a separate confirmed person.
+Crystal and Gideon are confirmed named petty officers who work as Elites aboard the Dawnrunner. Gideon is a male archer-bard, probably blond, who plays his bowstring like a harp; his exact class split and specific Elite responsibilities remain unrecorded. Crystal's specific Elite responsibilities and other character details remain unknown. Vornix Drazgul, Qarvel Drah'kar, and Zephyra Coralshade were confirmed separately by the user as petty officers hired by Demidius. Vornix is the ship's quartermaster, while Qarvel and Zephyra serve as siege engineers. Their shares, levels, classes, and possible correspondence to unnamed workbook entries remain unrecorded. The workbook also contains an incomplete entry for an unnamed paladin of Hermes, which remains unassigned rather than being treated as a separate confirmed person.
 
 ## Additional crew
 
 The crew sheet records fourteen additional one-eighth-share petty officers and fifteen general crew members of approximately 3rd level. Their names and duties are not recorded in this workbook.
+
+## Shipboard conduct rules
+
+The *Dawnrunner* prohibits rum and any drugs while a crew member is on duty. The ship places no blanket restriction on shore leave. No exception for medicine or other therapeutic use has yet been recorded.
+
+The *Dawnrunner* uses drink rations that crew members may save and spend while off duty. The exact allowance of **one alcohol ration per meal remains provisional rather than final**. The record does not yet establish whether saved rations expire, may be transferred, or are subject to a storage limit.
+
+### Dimensional speakeasy
+
+Because all alcohol in [[Zujuck|Zujuck's]] proximity becomes water, the *Dawnrunner* provides access to an extradimensional off-duty drinking space—a dimensional “speakeasy”—where crew members can redeem or spend their saved drink rations beyond the reach of his proximity effect.
+
+The speakeasy's formal name, entrance, location relative to the ship, creator, planar nature, capacity, staff, inventory, security, opening hours, and rules for guests remain unrecorded. Its confirmed purpose is to let off-duty crew use their drink rations without Zujuck turning the alcohol into water.
+
+| Recorded infraction | Consequence |
+|---|---|
+| First | Docked pay; the amount or duration is not yet recorded |
+| Second | Grounds for dismissal; dismissal is permitted but not automatic |
+| Third | Dismissal |
+
+The disciplinary scale applies to violations of the shipboard alcohol-and-drug policy. Adjudicating authority, appeal procedure, treatment or rehabilitation options, and treatment of other kinds of misconduct remain unrecorded.
 
 ## Workbook ship-statistics snapshot
 

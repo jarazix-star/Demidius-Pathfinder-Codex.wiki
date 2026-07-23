@@ -1,22 +1,26 @@
 # Gideon
 
-![Interpretive Dawnrunner crew reference for Gideon](images/gideon-reference-sheet.png)
+![Gideon, Dawnrunner archer-bard and Elite](images/characters/gideon-archer-bard-v3.png)
 
-**Gideon** is a named petty officer aboard the *[[Dawnrunner]]* and a worshiper of [[Apollo]]. The surviving crew ledger does not record Gideon's ancestry, gender, pronouns, class, level, exact duty, appearance, or history.
+**Gideon** is a male archer-bard, named petty officer, and **Elite** aboard the *[[Dawnrunner]]*. He worships [[Apollo]] and can play his bowstring like a harp.
 
 ## Crew profile
 
 | Field | Recorded information |
 |---|---|
 | Name | Gideon |
-| Position | Dawnrunner petty officer |
+| Position | Dawnrunner petty officer; Elite |
+| Gender | Male |
+| Role | Archer-bard |
 | Crew share | One quarter |
 | Deity | Apollo |
-| Other details | Not yet recorded |
+| Appearance | Probably blond |
+| Signature technique | Plays his bowstring like a harp |
+| Unrecorded details | Exact class split, level, ancestry, pronouns, specific Elite responsibilities, and other history |
 
 ## Artwork note
 
-The crew reference is interpretive. Its body, face, ancestry, gender presentation, equipment, and Apollo-associated details do not become canon without confirmation.
+The reference sheet depicts Gideon's confirmed male identity, archer-bard role, and bowstring-as-harp technique. Blond hair is probable rather than fully confirmed. His face, ancestry, precise equipment, uniform details, and Apollo-associated ornament remain interpretive.
 
 ## Related pages
 

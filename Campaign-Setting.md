@@ -26,7 +26,7 @@ The precise chronology and causes of these transformations have not yet been rec
 
 ## The Isles of Berres
 
-[[Motu Leilani]], the Heavenly Island, is a secluded island deep within the Isles and the childhood home of [[Demidius Thorne]]. Its people, the [[Tagata Fetu]], sheltered Demidius and [[Philomela Thorne]] after their escape from Lodingen. Its precise location and navigation route remain unrecorded.
+[[Motu Leilani]], the Heavenly Island, is a secluded island deep within the Isles and the childhood home of [[Demidius Thorne]]. Its people, the kobold [[Tagata Fetu]], sheltered Demidius and [[Philomela Thorne]] after their escape from Lodingen; mother and son were the community's only known non-kobold residents. Its precise location and navigation route remain unrecorded.
 
 The Isles form a kingdom of scattered and frequently isolated islands. [[Poseidon]] is their patron deity. His “protection” makes unauthorized movement through the region extraordinarily difficult and gives the ruling [[Pirate Kings and Queens|Council-of-Seven]] enormous control over travel.
 

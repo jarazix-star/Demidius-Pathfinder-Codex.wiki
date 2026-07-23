@@ -56,7 +56,7 @@ Across all three proposals, individual ancestry, body shape, personal accessorie
 
 The supplied list establishes officer status but does not assign departments or command order beyond Maarin's and Amparo's previously confirmed positions.
 
-The *Matcha Frappuccino* is connected by portal to [[Pete]]'s artificer shop in [[Glistria]]. Pete is a male gnome, Dawnrunner petty officer, and mystery-box merchant. The portal's exact location aboard the ship, operating rules, and security have not yet been recorded.
+The *Matcha Frappuccino* is connected by portal to [[Pete]]'s artificer shop in [[Glistria]]. Pete is the Dawnrunner's male gnome shopkeeper, a petty officer, and a mystery-box merchant. The portal's exact location aboard the ship, operating rules, and security have not yet been recorded.
 
 After the [[Campaign Timeline|Battle for Tradegulf]], Maarin proposed Aelwyn as [[Dame Mathilda]]'s second should Mathilda agree to become Lord of the leaderless Sunlit Chain. Aelwyn's local reputation would lend the proposed succession credibility. This remains a proposal rather than a confirmed reassignment.
 

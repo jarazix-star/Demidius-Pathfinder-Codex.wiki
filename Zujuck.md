@@ -51,6 +51,8 @@ Important questions include:
 
 Until those points are confirmed, the wiki should not assume exceptions or additional effects.
 
+The *[[Dawnrunner]]* works around the problem by providing access to an extradimensional off-duty drinking space described as a dimensional “speakeasy.” Crew members can spend their saved drink rations there beyond the reach of Zujuck's proximity effect. This confirms a spatial workaround rather than an immunity: the alcohol remains outside Zujuck's proximity. The speakeasy's name, entrance, creator, planar mechanics, capacity, staff, security, and precise relationship to the ship remain unrecorded.
+
 ## Family
 
 Zujuck is Lilly's brother. Lilly serves as bosun aboard the same ship, placing both siblings in important operational positions on the Dawnrunner: Zujuck watches beyond the ship while Lilly oversees work and discipline aboard it.

@@ -13,6 +13,7 @@ These assets change what the party can attempt at campaign scale. Their value in
 | Inherited Demiplane | Infrastructure | Time control, healing, permanent HP, headquarters | Active | Loyalty Fatal Flaw; keyed access |
 | Key of Daedalus | Artifact | Universal unlocking and planar corridors | Active; first-use cost incurred | Paranoia; week-long open corridors |
 | Dawnrunner | Galleon and organization | Mobile headquarters and command platform | Active; organization expanding | Officer coverage and campaign-dependent ship rules |
+| [[Kiss from a Rose]] | Hostel and fixed Glistria foothold | Lodging and permanent local presence | Active; run by simulacra of Demidius and Aristea | Capacity, finances, security, and simulacrum mechanics unrecorded |
 | *Matcha Frappuccino* | Galleon and sister ship | Allied command and fleet capacity | AC 44; HP 1,250; 160 crew; 30 officers; developed magical upgrades and siege battery | Current assignment and some officer duties not recorded |
 | Deck of Many Things | Major artifact | Extreme-variance strategic reserve | Untouched | Severe unpredictable outcomes |
 | Glasses of Beaumont | Artifact gift | Alignment intelligence and *true seeing* | Active | Limited daily uses |
@@ -44,17 +45,23 @@ The Key bypasses locks, creates three planar corridors per day to previously vis
 
 ## Dawnrunner
 
-The Dawnrunner is a galleon that combines transport, headquarters, symbol of authority, and organizational center. It is the platform through which Epic Leadership becomes a functioning crew, marine force, and officer corps. See [[Dawnrunner]] for the consolidated roster and the workbook's explicitly outdated ship-statistics snapshot.
+The Dawnrunner is a galleon that combines transport, headquarters, symbol of authority, and organizational center. It is the platform through which Epic Leadership becomes a functioning crew, **Thorne Knight** force, and officer corps. Every soldier aboard the ship bears the title Thorne Knight. See [[Dawnrunner]] for the consolidated roster and the workbook's explicitly outdated ship-statistics snapshot.
 
-Current development priorities are a dedicated navigator, formal ship's officer or marine commander, logistics and production coverage, and a chain of command that functions when Demidius is absent.
+Current development priorities are a dedicated navigator, formal ship's officer or Thorne Knight commander, logistics and production coverage, and a chain of command that functions when Demidius is absent.
 
 Confirmed Dawnrunner personnel include Demidius as captain, [[Roy]] as first mate, [[Aristea]] as the navigator before her death, [[Lilly]] as bosun and logistics leader, [[Zujuck]] as lookout, [[Binky]] and [[Matthias]] as siege engineers, [[Rurd]] as engineer, and [[Bix]] as an officer. The workbook also identifies healers, musicians, security, a cook, a counter-piracy specialist, and additional unnamed petty officers and crew. Lilly and Zujuck both worship Hermes, and Lilly tries to keep her impulsive brother in line. Zujuck's alcohol-to-water proximity effect requires special handling for shipboard alcohol stores and any divine or alchemical alcohol carried aboard, although its exact radius and exceptions are not yet known. Zujuck believes Lilly causes the effect.
+
+The Dawnrunner's dimensional speakeasy gives off-duty crew an extradimensional place to spend saved drink rations outside Zujuck's proximity. It is a spatial workaround, not a recorded immunity or suppression effect. Its formal name, entrance, planar mechanics, capacity, staffing, security, and inventory remain unrecorded.
 
 Roy is the group's only pure mortal and an exceptionally talented liar. His first-mate position adds bardic and social capabilities to the Dawnrunner's senior command, though the precise operational use of his deception remains to be documented.
 
 Binky's continually upgraded special cannon is an emerging artillery asset. Because she is paid in cannon parts, her compensation doubles as a direct investment in the Dawnrunner's weapons capability. Its present statistics and mounting remain unrecorded.
 
 Bix is Demidius's longest-serving follower and therefore represents unusual continuity and institutional memory within the crew. He may also be the reincarnation of Demidius's deceased brother, though the possibility is unconfirmed and Demidius does not know it.
+
+## Kiss from a Rose
+
+*[[Kiss from a Rose]]* is a hostel owned by [[Demidius Thorne]] in a suburb of [[Glistria]]. [[Siopi]] donated half of the money required to open it. Simulacra of Demidius and [[Aristea]] run the hostel in humble, simple clothing. Its capacity, prices, clientele, security, finances, specific suburb, and simulacrum mechanics remain unrecorded.
 
 ## Vornix's charitable privateering proposal
 
@@ -125,3 +132,4 @@ The Deck is deliberately excluded from normal procedure. It remains untouched an
 - [[Campaign Setting]]
 - [[Sunlit Chain]]
 - [[Old Nysia]]
+- [[Kiss from a Rose]]

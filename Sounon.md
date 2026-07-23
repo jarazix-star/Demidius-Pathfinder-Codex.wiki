@@ -36,7 +36,7 @@ The map includes a north arrow and a ten-mile scale. These features establish re
 Establishing both crews on Sounon may require:
 
 - Anchorages, docks, repair facilities, and protected stores for two galleons.
-- Housing and services for officers, specialists, marines, and ordinary crew.
+- Housing and services for officers, specialists, Thorne Knights, and ordinary crew.
 - Defenses against pirate, naval, divine, and planar threats.
 - Clear authority between Demidius's and Maarin's independent commands.
 - Investigation of the Temple of Springs, Hidden Cove, Village Ruins, and shipwreck.

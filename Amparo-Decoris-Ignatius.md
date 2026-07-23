@@ -4,7 +4,7 @@
 
 Amparo Decoris Ignatius is a 17th-level player character, life oracle, and first mate of the *Matcha Frappuccino*, sister ship to the Dawnrunner. They are blessed of Hestia. Born into Hestia's bloodline as a one-quarter godling, Amparo later ate an Apple of Discord and became a demigod. That transformation gave Eris a claim over them, and Eris is now pursuing Amparo as a future champion.
 
-Amparo is related to the minor goddess Ena through marriage.
+Amparo and the minor goddess Ena share the same father and are half-sisters.
 
 ## Character identity
 
@@ -29,7 +29,7 @@ Amparo is related to the minor goddess Ena through marriage.
 | Current divine rank | Demigod |
 | Apotheosis event | Ate an Apple of Discord |
 | Competing divine claim | Eris calls Amparo her future champion; Amparo completed a first trial at Tradegulf |
-| Family connection | Related to the minor goddess Ena through marriage |
+| Family connection | Half-sister of the minor goddess Ena; they share the same father |
 
 ## Appearance
 
@@ -70,7 +70,7 @@ Eris acquired a claim over Amparo when Amparo ate the Apple of Discord and now c
 
 ### Ena
 
-Amparo is related to Ena, a minor goddess, through marriage. The identity of the spouse and the exact branch of the relationship have not yet been recorded.
+Amparo and Ena are half-sisters through their shared father. Their father's identity and the maternal branches of their family remain unrecorded.
 
 ## Group role
 

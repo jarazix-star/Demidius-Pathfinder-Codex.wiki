@@ -1,8 +1,8 @@
 # Fizz
 
-![Fizz, gnome avatar of Hermes, in his portal-linked Glistria workshop](images/characters/fizz-avatar-of-hermes-v2-gnome.png)
+![Fizz, gnome avatar of Hermes, in his portal-linked Glistria workshop](images/characters/fizz-avatar-of-hermes-v3-gnome.png)
 
-**Fizz** is an avatar of [[Hermes]] and is in a relationship with [[Pete]], the gnome artificer and petty officer of the *[[Dawnrunner]]*.
+**Fizz** is an avatar of [[Hermes]] and is in a relationship with [[Pete]], the gnome shopkeeper, artificer, and petty officer of the *[[Dawnrunner]]*.
 
 ## Recorded information
 
@@ -12,16 +12,20 @@
 | Divine identity | Avatar of Hermes |
 | Ancestry | Gnome |
 | Relationship | Pete's partner |
-| Confirmed appearance detail | Orange goatee |
+| Confirmed appearance details | Vivid purple hair; full orange beard and mustache; distinctly gnomish, compact proportions and facial features |
 | Gender and pronouns | Not yet recorded |
 | Powers and divine duties | Not yet recorded |
 | Current location | Not yet recorded |
 
 The record does not yet establish whether Fizz is an independent incarnation, a projected aspect, or another kind of divine avatar. It also does not establish whether Fizz has any role in Pete's artificing, mystery-box trade, Glistria shop, or portals to the *Dawnrunner* and *[[Matcha Frappuccino]]*.
 
+## Appearance
+
+Fizz has thick, vivid purple hair and a neatly groomed, medium-length orange beard and mustache. His build is short, compact, and slightly stocky, with a broad expressive face, prominent rounded nose, large lively eyes, and proportionally broad pointed ears. These traits are established and should recur in future artwork.
+
 ## Artwork note
 
-The portrait establishes Fizz as a gnome, a separate person associated with Hermes, and preserves his confirmed orange goatee. The workshop, clothing, equipment, portal views, hair, and other facial details are interpretive until confirmed in play.
+The portrait establishes Fizz as a distinctly gnomish separate person associated with Hermes and preserves his purple hair and orange beard. The workshop, clothing, equipment, portal views, and precise facial proportions remain interpretive unless confirmed separately.
 
 ## Related pages
 
