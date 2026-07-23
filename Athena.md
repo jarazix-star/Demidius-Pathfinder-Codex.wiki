@@ -18,6 +18,8 @@ Athena sprang fully armed from Zeus's head and became patron of wisdom, skilled 
 
 *[[The Mother's Lament|The-Mothers-Lament]]* says Athena cursed Medusa after Poseidon raped her. The book uses Medusa's story as one example of the gods punishing the victims and children associated with the Mothers of Monsters. This is a confirmed claim made by the banned artifact; Athena's response and the account's contested status remain unrecorded.
 
+[[Smokey Roberts|Council-of-Seven#smokey-roberts]] is a demigod of Athena. The [[Hellknight Order of the Godclaw]] targeted his bloodline in an attempt to produce and raise a new god of war loyal to the order. [[Demidius Thorne]] and [[Paradox]] were confirmed results of that operation. Athena's knowledge, approval, opposition, or other response to the Godclaw project remains unrecorded.
+
 > Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
 
 ## Artwork and mythology sources
@@ -31,3 +33,5 @@ Athena sprang fully armed from Zeus's head and became patron of wisdom, skilled 
 - [[Greek Mythology]]
 - [[Gods and Divine Factions]]
 - [[The Mother's Lament|The-Mothers-Lament]]
+- [[Smokey Roberts|Council-of-Seven#smokey-roberts]]
+- [[Hellknight Order of the Godclaw]]

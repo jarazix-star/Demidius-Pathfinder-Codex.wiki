@@ -39,7 +39,9 @@ The rapier remains a thematic backup weapon. Personal weapon damage is not the s
 
 Demidius was born in Lodingen, though his memories of that time are faint and fragmented. He remembers stern figures in ornate armor monitoring his meals, moods, and dreams and subjecting him to endless tests as if he were a rare specimen. His mother, [[Philomela Thorne]], seemed distant and shadowlike until the day she spirited him away. Demidius still remembers the fear on her face as they fled.
 
-Philomela later told him that they had escaped the [[Hellknight Order of the Godclaw]], but she never explained why the order pursued his bloodline.
+Philomela later told him that they had escaped the [[Hellknight Order of the Godclaw]].
+
+The Godclaw was attempting to raise an Athena-descended demigod into a new god of war loyal to the order. It targeted Demidius's father, [[Smokey Roberts|Council-of-Seven#smokey-roberts]], because Smokey is a demigod of [[Athena]], then used attractive women to produce children through him for the project. Demidius and [[Paradox]] were confirmed results. Whether Smokey, Philomela, the other women, or Athena knew the program's true purpose remains unrecorded.
 
 ## Motu Leilani
 
@@ -55,7 +57,7 @@ He has wandered the Isles ever since, relying on charm and wit more often than h
 
 ## Family
 
-[[Philomela Thorne]] is Demidius's mother. [[Smokey Roberts|Council-of-Seven#smokey-roberts]] is his father. [[Siopi]] and [[Paradox]] were also children of Smokey Roberts, former party members, and adventuring companions; Siopi was Demidius's nonbinary half-sibling and Paradox his half-brother. Both are deceased. Paradox left seven reported wives and six reported biological children across the Isles. [[Tulip]] is another half-brother and fellow demigod of Aphrodite.
+[[Philomela Thorne]] is Demidius's mother. [[Smokey Roberts|Council-of-Seven#smokey-roberts]] is his father and a demigod of Athena. [[Siopi]] and [[Paradox]] were also children of Smokey Roberts, former party members, and adventuring companions; Siopi was Demidius's nonbinary half-sibling and Paradox his half-brother. Demidius and Paradox are the two confirmed products of the Godclaw's war-god project; that status is not presently established for Smokey's other children. Both Siopi and Paradox are deceased. Paradox left seven reported wives and six reported biological children across the Isles. [[Tulip]] is another half-brother and fellow demigod of Aphrodite.
 
 [[Aelwyn]], a platinum-skinned female paladin and officer aboard the *Matcha Frappuccino*, is Demidius's paternal half-sister because she is also a child of Smokey Roberts. The history of their sibling relationship has not yet been recorded.
 

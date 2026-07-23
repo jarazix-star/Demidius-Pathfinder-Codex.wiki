@@ -44,9 +44,11 @@ Roberts survived Ardmore's reign by paying the demanded tribute of twenty-five p
 
 In battle, Roberts is surrounded by concealing smoke. Witnesses describe a shadowed figure with glowing orange eyes, followed by the crack of a pistol and ominous laughter. He is a **Gun Chemist/Gunslinger** who fights with two pistols.
 
-Roberts is said never to have lost a battle he personally chose. Other Pirate Kings seek and sometimes pay for his strategic advice. Rumors claim that his plans are inspired by Athena or that he is her demigod, but no divine relationship is confirmed.
+Roberts is said never to have lost a battle he personally chose. Other Pirate Kings seek and sometimes pay for his strategic advice. He is a demigod of [[Athena]].
 
-[[Aelwyn]], a platinum-skinned female paladin serving aboard the *[[Matcha Frappuccino]]*, and [[Demidius Thorne]] are both children of Smokey Roberts and are paternal half-siblings. Roberts is described as distant and mysterious in Demidius's backstory; the fuller history of his relationships with either child remains unrecorded.
+The [[Hellknight Order of the Godclaw]] targeted Roberts's Athena bloodline as the paternal source for an attempted new god of war loyal to the order. The Godclaw used attractive women to lure him into producing children it could exploit; [[Demidius Thorne]] and [[Paradox]] were confirmed results. Whether Roberts, the women, or Athena knew the plan's true purpose remains unrecorded.
+
+[[Aelwyn]], a platinum-skinned female paladin serving aboard the *[[Matcha Frappuccino]]*, and Demidius are both children of Smokey Roberts and are paternal half-siblings. Roberts is described as distant and mysterious in Demidius's backstory; the fuller history of his relationships with either child remains unrecorded. Aelwyn is not presently confirmed as part of the Godclaw project.
 
 ## Bloody Anne
 

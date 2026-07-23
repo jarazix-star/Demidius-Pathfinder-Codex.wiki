@@ -84,11 +84,11 @@ A deceased Pirate King who commanded ocean creatures and could call a kraken. He
 
 Jack “Smokey” Roberts is a veteran Pirate King, dual-pistol Gun Chemist/Gunslinger, and renowned strategist. He has held his seat for more than fifty years, survived the Culling of Eighteen, and is said never to have lost a battle he chose. See [[Council of Seven]].
 
-Smokey Roberts is [[Demidius Thorne]]'s father as well as [[Aelwyn]]'s father, making them paternal half-siblings. Demidius's backstory describes Roberts as distant and mysterious.
+Smokey Roberts is a demigod of [[Athena]]. He is [[Demidius Thorne]]'s father as well as [[Aelwyn]]'s father, making them paternal half-siblings. The [[Hellknight Order of the Godclaw]] targeted Smokey as the paternal source for an attempted new god of war; Demidius and [[Paradox]] were confirmed results of that project. Demidius's backstory describes Roberts as distant and mysterious.
 
 ### Philomela Thorne
 
-Demidius's radiant and enigmatic mother. She fled Lodingen with him, found refuge among the [[Tagata Fetu]] on [[Motu Leilani]], revealed his descent from Aphrodite, and later sent him toward his scattered siblings after Fetu’mana's vision. See [[Philomela Thorne]].
+Demidius's radiant and enigmatic mother. She fled Lodingen with him to escape the Godclaw's war-god project, found refuge among the [[Tagata Fetu]] on [[Motu Leilani]], revealed his descent from Aphrodite, and later sent him toward his scattered siblings after Fetu’mana's vision. Her knowledge of the project's true purpose remains unrecorded. See [[Philomela Thorne]].
 
 ### Fetu’mana
 
@@ -96,7 +96,7 @@ The kobold Tagata Fetu lorekeeper called “Star Spirit.” Fetu’mana's vision
 
 ### Siopi and Paradox
 
-[[Siopi]] was Demidius's nonbinary, femininely presenting half-sibling, and [[Paradox]] was his half-brother. Both were children of [[Smokey Roberts|Council-of-Seven#smokey-roberts]], former party members, and adventuring companions. Both are now deceased, although the circumstances remain unrecorded. Siopi helped decipher the map in [[The Mother's Lament|The-Mothers-Lament]]. Paradox left seven reported wives and six reported biological children spread across seven regions. See their individual pages for the memorial and family records.
+[[Siopi]] was Demidius's nonbinary, femininely presenting half-sibling, and [[Paradox]] was his half-brother. Both were children of [[Smokey Roberts|Council-of-Seven#smokey-roberts]], former party members, and adventuring companions. Paradox and Demidius were confirmed products of the Godclaw's Athena-bloodline war-god project; the same is not presently established for Siopi. Both are now deceased, although the circumstances remain unrecorded. Siopi helped decipher the map in [[The Mother's Lament|The-Mothers-Lament]]. Paradox left seven reported wives and six reported biological children spread across seven regions. See their individual pages for the memorial and family records.
 
 ### Bloody Anne
 

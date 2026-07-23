@@ -4,6 +4,8 @@
 
 **Paradox** was a male former party member, a son of [[Smokey Roberts|Council-of-Seven#smokey-roberts]], and a half-brother of [[Demidius Thorne]]. He was one of the scattered siblings Demidius sought throughout the Isles of Berres. His former party mate [[Siopi]] was also a child of Smokey Roberts. Both are now deceased.
 
+Paradox and Demidius were confirmed results of the [[Hellknight Order of the Godclaw]]'s attempt to produce an Athena-descended demigod who could be raised into a new god of war loyal to the order. Their father Smokey is a demigod of [[Athena]]. The same project status is not presently established for Siopi or Smokey's other children.
+
 ## Character profile
 
 | Field | Recorded information |
@@ -11,6 +13,8 @@
 | Name | Paradox |
 | Gender | Male |
 | Father | Smokey Roberts |
+| Paternal divine ancestry | Athena, through Smokey Roberts |
+| Godclaw connection | Confirmed child produced for the order's attempted new god of war |
 | Siblings and half-siblings | Demidius Thorne, Siopi, and other children of Smokey Roberts |
 | Known adventuring relationship | Former party mate of Siopi |
 | Marriages | Seven reported wives across seven kingdoms or regions |
@@ -60,6 +64,7 @@ It is not yet known which members of his extended family know he is dead, whethe
 - The date, place, cause, and consequences of Paradox's death.
 - The state of Paradox's relationships with Siopi, Demidius, his wives, and his children before his death.
 - The name and powers of his crescent weapon.
+- Whether the Godclaw still considered Paradox a viable candidate before his death and what his death did to the project.
 
 ## Artwork record
 
@@ -73,4 +78,6 @@ It is not yet known which members of his extended family know he is dead, whethe
 - [[Demidius Thorne]]
 - [[Siopi]]
 - [[Smokey Roberts|Council-of-Seven#smokey-roberts]]
+- [[Athena]]
+- [[Hellknight Order of the Godclaw]]
 - [[People and Places]]
