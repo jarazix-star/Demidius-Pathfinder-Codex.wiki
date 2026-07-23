@@ -37,7 +37,7 @@ This translation became especially important after Nyssa betrayed the crew and s
 
 Before Demidius left [[Motu Leilani]], [[Philomela Thorne]] shared some of what she knew about his scattered siblings. Siopi was one of the named siblings Demidius set out to find.
 
-The current record does not establish when Siopi and Demidius met, how much time they spent together, or the exact nature of their relationship. Siopi's earlier partnership with Paradox connected two branches of Smokey Roberts's extensive family before both former party members died.
+The current record does not establish when Siopi and Demidius met, how much time they spent together, or the exact nature of their relationship. Before the campaign began, [[Paradox]] found Siopi and traveled with them aboard a vessel that was later destroyed by a kraken. The siblings eventually awoke with the group on [[Sounon]] after apparently spending ten years in magical stasis. The source of the stasis and the exact chain of events connecting the kraken attack to Sounon remain unknown.
 
 ## Death and legacy
 
@@ -57,7 +57,8 @@ No memorial, burial place, surviving equipment, will, divine afterlife, or possi
 
 - Other parent, ancestry, class, level, alignment, abilities, and divine relationships.
 - Profession or craft represented by the mallet, chisel, and barrels.
-- History with Paradox and the rest of their former party.
+- The fuller history of their voyages with Paradox and the rest of their former party.
+- Who placed the siblings and the others in magical stasis, and how it followed the kraken attack.
 - Circumstances under which they met Demidius.
 - Date, place, and cause of death.
 - Fate of their equipment, remains, soul, and unfinished obligations.

@@ -38,6 +38,7 @@ Demidius's legendary item grants a +4 luck bonus to Intelligence, Wisdom, and Ch
 
 Hermes's gift quickens a spell as a free action three times per day and adds +5 to one spell's save DC once per day. The free-action wording preserves Demidius's swift action. The DC increase belongs on a spell that can decide the encounter after protections are checked or removed.
 
+
 ## Key of Daedalus
 
 ![Key of Daedalus](images/artifacts/key-of-daedalus.png)

@@ -13,10 +13,13 @@ Paradox and Demidius were confirmed results of the [[Hellknight Order of the God
 | Name | Paradox |
 | Gender | Male |
 | Father | Smokey Roberts |
+| Mother | Unnamed daughter of a Godclaw captain |
 | Paternal divine ancestry | Athena, through Smokey Roberts |
 | Godclaw connection | Confirmed child produced for the order's attempted new god of war |
 | Siblings and half-siblings | Demidius Thorne, Siopi, and other children of Smokey Roberts |
 | Known adventuring relationship | Former party mate of Siopi |
+| Training | Shadow magic taught by an unnamed wayang shadow master |
+| Unexplained trait | Extraordinary natural affinity for swimming and the sea |
 | Marriages | Seven reported wives across seven kingdoms or regions |
 | Reported biological children | Perseus, Aella, Echo, Hera, Phrixus, and Daphne |
 | Ancestry and class | Not yet recorded |
@@ -27,6 +30,24 @@ Paradox and Demidius were confirmed results of the [[Hellknight Order of the God
 Paradox has striking, deliberately paired heterochromia. One eye is bright red and the other bright blue; his short central mohawk is divided into matching red and blue halves. The supplied references depict a lean, angular man with shaved sides, a curved temple marking, and colored tattoos on one forearm.
 
 He wears dark layered clothing and asymmetrical armor accented with purple, magenta, orange, and gold. His recorded visual reference includes an ornate multi-bladed crescent weapon. The weapon's name, properties, and fighting style remain unknown.
+
+## Childhood under the Godclaw
+
+Paradox was raised among the [[Hellknight Order of the Godclaw]] and subjected to continual examinations, needles, and invasive tests. The order intended to exploit the divine blood he inherited from [[Smokey Roberts|Council-of-Seven#smokey-roberts]] and [[Athena]] in its effort to raise a new god of war loyal to the Godclaw.
+
+His mother was the daughter of one of the order's captains. That captain commanded a steel vessel and became a terror to pirates operating in the region. For months, Paradox's mother secretly worked with rebels in Lodingen to arrange her son's escape to the Isles of Berres.
+
+## Escape and the sea
+
+Under cover of darkness, Paradox's mother carried him aboard a smuggling ship and fled Lodingen. Fate brought the ship into the path of her father's steel vessel. Not knowing that his daughter and grandson were aboard, the captain blasted the smuggling ship apart.
+
+Young Paradox did not sink or drown. He possessed an unexplained affinity for the sea and swam more naturally than he walked on land. A smuggling crew led by an unnamed wayang shadow master found him in the water. The present record does not confirm whether his mother survived the destruction of the ship.
+
+## The shadow master's ship
+
+The wayang shadow master took Paradox in and taught him the ways of shadow magic. Paradox served aboard the smuggling vessel until adulthood and grew up among its crew rather than within the Godclaw.
+
+During his years traveling through the pirate kingdoms, Paradox became lonely and established a marriage in each of seven regions. He rationalized this by saying that women deserved an honest relationship—or at least deserved to think they were in one. The record does not establish whether any wife knew about the other six.
 
 ## The seven marriages
 
@@ -46,6 +67,12 @@ The following information records the supplied ten-year family report. Reference
 
 The report identifies six biological children of Paradox and two adopted children whom Phoebe presents as his nephews. Several wives and children now occupy politically sensitive positions connected to resistance movements, pirate courts, divine factions, espionage, or ancient artifacts. Their exact locations, loyalties, and knowledge of one another have not been established.
 
+## Siopi, the kraken, and Sounon
+
+As an adult, Paradox found his half-sibling [[Siopi]] and traveled with them aboard another vessel. The gods were not kind to the reunited siblings: a kraken destroyed their ship.
+
+Paradox and Siopi later found themselves on [[Sounon]] with the rest of the group at the beginning of the current campaign. Evidence indicated that they and the others had spent approximately ten years in magical stasis before awakening. This stasis accounts for Paradox's reported ten-year absence from the lives of his wives and children, although the power responsible for it and the exact connection between the kraken attack, the stasis, and Sounon remain unresolved.
+
 ## Death and legacy
 
 Paradox is confirmed deceased. The date, location, cause, witnesses, and consequences of his death remain unrecorded. His death leaves seven reported wives, six reported biological children, and two adopted nephew figures distributed across politically unstable regions and competing pirate territories.
@@ -56,7 +83,10 @@ It is not yet known which members of his extended family know he is dead, whethe
 
 - Paradox's ancestry, class, level, divine status, abilities, and goals before his death.
 - Whether all seven marriages remain legally or personally active and whether the wives know about one another.
-- Why Paradox was absent for the reported ten-year period.
+- The name of Paradox's mother, whether she survived the destroyed smuggling ship, and the name of her Godclaw-captain father.
+- The nature and source of Paradox's extraordinary aquatic affinity.
+- The name of the wayang shadow master and the full extent of Paradox's shadow-magic training.
+- Who placed Paradox, Siopi, and the others in magical stasis, and how the stasis connects the kraken attack to their awakening on Sounon.
 - The correct ages of Echo and Hera, who are called twins but listed as eight and ten.
 - The identities of the Pirate Kings connected to Thalassa, Lyra, Hekateia, Kalliopeia, and Phoebe's recent histories.
 - The identity of Dione's darker patron or faction.

@@ -22,7 +22,7 @@ This roster tracks player characters, cohorts, and close adventuring companions 
 | Character | Known role | Current status | Page completeness |
 |---|---|---|---|
 | [[Kaelen Thorne]] | Elven druid; student of the elder Ylvara; defender of animals and the balance of nature | Deceased | Substantial backstory; mechanics and death unrecorded |
-| [[Paradox]] | Male former party member; child of Smokey Roberts; Demidius's half-brother and former party mate of Siopi | Deceased; circumstances unrecorded | Substantial family history and appearance; mechanics and death unrecorded |
+| [[Paradox]] | Male former party member; Godclaw test subject; child of Smokey Roberts; Demidius's half-brother; sea-affine smuggler trained in shadow magic; former party mate of Siopi | Deceased; circumstances unrecorded | Substantial backstory, family history, and appearance; formal mechanics and death unrecorded |
 | [[Siopi]] | Nonbinary, femininely presenting former party member; child of Smokey Roberts; Demidius's half-sibling; helped decipher the map in *The Mother's Lament* | Deceased; circumstances unrecorded | Substantial identity and campaign contribution; mechanics and death unrecorded |
 
 Kaelen's shared surname does not by itself establish her relationship to Demidius or the wider Thorne family. The circumstances of her death have not yet been recorded.

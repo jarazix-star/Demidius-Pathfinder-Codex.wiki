@@ -76,6 +76,8 @@
 - [[Hellknight Order of the Godclaw]]
 - [[Pillars of Demidius]]
 - [[Build Philosophy]]
+- [[Demidius's Magic Items|Demidius-Magic-Items]]
+- [[Hermes’ Earrings of Arcane Refrain|Hermes-Earrings-of-Arcane-Refrain]]
 - [[Artifacts]]
 - [[Divine Abilities]]
 - [[Seven-Pipped Gem]]
