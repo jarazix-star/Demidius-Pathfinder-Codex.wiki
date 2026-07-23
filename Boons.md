@@ -28,7 +28,7 @@ The cost sequence for Mythic Feats purchased with Boons is **1, 1, 2, 3, 4, 5, a
 
 Only Mythic Feats bought with Boons count toward this escalating purchase history unless the GM rules otherwise.
 
-Every Mythic Feat also adds 1 point to the character's Mythic Power pool under [[Divine Progression Engine#Mythic progression formula|the campaign's mythic progression formula]].
+Every Mythic Feat also adds 1 point to the character's Mythic Power pool under [[the campaign's mythic progression formula|Divine Progression Engine#Mythic progression formula]].
 
 ## Banked favors
 

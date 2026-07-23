@@ -73,7 +73,7 @@ Animals and vermin are drawn to Maarin. The current record establishes attractio
 
 ## The storm and Maarin's vengeance
 
-Maarin's family was killed by a storm created by [[Gods and Divine Factions#poseidon|Poseidon]]. The record does not yet establish when the disaster occurred, why Poseidon created the storm, or whether her family was its intended target.
+Maarin's family was killed by a storm created by [[Poseidon]]. The record does not yet establish when the disaster occurred, why Poseidon created the storm, or whether her family was its intended target.
 
 Revenge against Poseidon is one of Maarin's defining life goals. She intends not merely to defeat or punish him, but to kill him. This makes her conflict with Poseidon a personal objective distinct from the Dawnrunner group's wider allegiance to the New Gods.
 
@@ -113,7 +113,7 @@ Maarin had an active storm during the [[Battle for Tradegulf]]. Immediately afte
 
 ## Proposal after the Battle for Tradegulf
 
-After killing Declan during the battle in which Aristea died, Maarin assessed the resulting leadership crisis in the Sunlit Chain. Declan had been one of the [[Council of Seven|seven Pirate Kings and Queens]] of the Isles of Berres. Six remain after his death: Smokey Roberts, Bloody Anne, Bluebeard the Valiant, Rosalind Galeheart, Wavelord Santiago, and Morrigan “the Burner” Crossfire. Although Maarin believes the party has the best claim through the killing blow, possession of Declan's Wayfinder, and its origin in the Isles of Berres, she does not believe the heroes can hold the territory against the surviving council members. The Storm King, a separate and powerful storm giant, is an additional regional threat.
+After killing Declan during the battle in which Aristea died, Maarin assessed the resulting leadership crisis in the Sunlit Chain. Declan had been one of the [[seven Pirate Kings and Queens|Council of Seven]] of the Isles of Berres. Six remain after his death: Smokey Roberts, Bloody Anne, Bluebeard the Valiant, Rosalind Galeheart, Wavelord Santiago, and Morrigan “the Burner” Crossfire. Although Maarin believes the party has the best claim through the killing blow, possession of Declan's Wayfinder, and its origin in the Isles of Berres, she does not believe the heroes can hold the territory against the surviving council members. The Storm King, a separate and powerful storm giant, is an additional regional threat.
 
 Maarin proposed abdicating the claim in favor of [[Dame Mathilda]], a level-50 paladin of Apollo who refused godhood, possesses the Sword of Helios, and has a unique blood-and-ability connection to the Sunlit Chain. Her plan would make Aelwyn Mathilda's second and use the Chain as a base for a Nyssian invasion supported by the [[Scepter of Keto]] and [[Key of Daedalus]]. The proposal remains pending party approval and Mathilda's consent.
 

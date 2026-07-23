@@ -36,7 +36,7 @@ Campaign-original gods and powers are intentionally excluded. Monsters and perso
 
 ## Other figures
 
-[[Eros Primordial|Eros (Primordial)]] | [[Keto]] | [[Echidna]] | [[Nereus]]
+[[Eros (Primordial)|Eros Primordial]] | [[Keto]] | [[Echidna]] | [[Nereus]]
 
 ## Editorial rule
 

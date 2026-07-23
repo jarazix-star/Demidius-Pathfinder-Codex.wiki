@@ -4,7 +4,7 @@
 
 > This campaign portrait preserves Alexander's established red, white, and gold winged design. The original supplied reference remains archived at [images/alexander-reference.png](images/alexander-reference.png).
 
-Alexander is a lawful neutral **primordial silver dragon**, the **Lord of the Earth**, and one of the four primary gods of the [[Gods and Divine Factions#Lords of Order|Lords of Order]]. His mortal avatar served as Emperor of Lodingen for hundreds of years.
+Alexander is a lawful neutral **primordial silver dragon**, the **Lord of the Earth**, and one of the four primary gods of the [[Lords of Order|Gods and Divine Factions#Lords of Order]]. His mortal avatar served as Emperor of Lodingen for hundreds of years.
 
 ## Divine profile
 
@@ -49,6 +49,6 @@ The supplied reference confirms the visual design of Alexander's mortal avatar. 
 ## Related pages
 
 - [[Gods and Divine Factions]]
-- [[Gods and Divine Factions#Lords of Order|Lords of Order]]
+- [[Lords of Order|Gods and Divine Factions#Lords of Order]]
 - [[Dawnrunner]]
 - [[Aelwyn]]

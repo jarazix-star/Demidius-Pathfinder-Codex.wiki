@@ -2,7 +2,7 @@
 
 ![Map of Sounon](images/locations/sounon-map.png)
 
-**Sounon** is an island in the [[Sunlit Chain]], within the Isles of Berres, where the campaign began in **150 P.A.** Its identity and location were initially unknown to the heroes. It will serve as the shared home of [[Demidius Thorne|Demidius]]'s and [[Maarin]]'s crews, making it the principal home base of the [[Dawnrunner]] and the *[[Matcha Frappuccino]]*.
+**Sounon** is an island in the [[Sunlit Chain]], within the Isles of Berres, where the campaign began in **150 P.A.** Its identity and location were initially unknown to the heroes. It will serve as the shared home of [[Demidius|Demidius Thorne]]'s and [[Maarin]]'s crews, making it the principal home base of the [[Dawnrunner]] and the *[[Matcha Frappuccino]]*.
 
 ## Campaign significance
 
@@ -16,7 +16,7 @@
 | Associated ships | *Dawnrunner* and *Matcha Frappuccino* |
 | Long-term function | Home base for the two captains, their officers, and their crews |
 
-Sounon's role joins two otherwise independent galleons and command structures around a common home. Reliable access is a strategic concern because Poseidon's curse prevents ordinary compass and nighttime celestial navigation throughout the [[Campaign Setting|Shipbreaker Sea]]. The settlement, naval, defensive, and political arrangements needed to support that role have not yet been recorded.
+Sounon's role joins two otherwise independent galleons and command structures around a common home. Reliable access is a strategic concern because Poseidon's curse prevents ordinary compass and nighttime celestial navigation throughout the [[Shipbreaker Sea|Campaign Setting#The Shipbreaker Sea]]. The settlement, naval, defensive, and political arrangements needed to support that role have not yet been recorded.
 
 ## Recorded map features
 

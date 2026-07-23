@@ -58,7 +58,7 @@ The supplied list establishes officer status but does not assign departments or 
 
 The *Matcha Frappuccino* is connected by portal to [[Pete]]'s artificer shop in [[Glistria]]. Pete is the Dawnrunner's male gnome shopkeeper, a petty officer, and a mystery-box merchant. The portal's exact location aboard the ship, operating rules, and security have not yet been recorded.
 
-After the [[Campaign Timeline|Battle for Tradegulf]], Maarin proposed Aelwyn as [[Dame Mathilda]]'s second should Mathilda agree to become Lord of the leaderless Sunlit Chain. Aelwyn's local reputation would lend the proposed succession credibility. This remains a proposal rather than a confirmed reassignment.
+After the [[Battle for Tradegulf]], Maarin proposed Aelwyn as [[Dame Mathilda]]'s second should Mathilda agree to become Lord of the leaderless Sunlit Chain. Aelwyn's local reputation would lend the proposed succession credibility. This remains a proposal rather than a confirmed reassignment.
 
 Aelwyn's reputation is rooted partly in her attack on the slaving operation at Ironclaw Isle, where people were being worked to death in a platinum mine. She killed the Iron Tyrant's heir and daughter; the daughter was a quarter-godling of [[Alexander]] and heir of one of his demigods. Alexander cursed Aelwyn afterward. The Sunken Enclave now has a bounty on Aelwyn and the rest of the party, though its reason for targeting the others remains unknown.
 

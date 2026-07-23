@@ -2,7 +2,7 @@
 
 ![Vara, New Goddess of dreams, memory, and fate](images/deities/vara-arrival-v2.png)
 
-Vara is a good-aligned member of the [[Gods and Divine Factions#New Gods|New Gods]], the divine coalition supported by the heroes of *[[The Arrival]]*. Her broad portfolio joins the inward worlds of dream, thought, memory, and imagination to espionage, industry, and fate.
+Vara is a good-aligned member of the [[New Gods|Gods and Divine Factions#New Gods]], the divine coalition supported by the heroes of *[[The Arrival|Home]]*. Her broad portfolio joins the inward worlds of dream, thought, memory, and imagination to espionage, industry, and fate.
 
 ## Divine profile
 
@@ -25,4 +25,4 @@ The portrait interprets Vara through her recorded domains, presenting memory and
 ## Related pages
 
 - [[Gods and Divine Factions]]
-- [[The Arrival]]
+- [[The Arrival|Home]]

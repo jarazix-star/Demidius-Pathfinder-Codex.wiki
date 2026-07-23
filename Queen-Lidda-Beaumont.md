@@ -14,8 +14,8 @@ Queen Lidda Beaumont is the ruler of Nysia, the Slayer of War, and a minor godde
 | Titles | Queen of Nysia; Slayer of War; Minor Goddess of Dueling |
 | Divine association | Dueling; War subdomain |
 | Ascension | Publicly proclaimed by the heavens after killing Ares |
-| Known weapon | Longsword with red tassels; called “our blade” while addressing [[Notable Figures#Perlot|Perlot]] |
-| Connection to Demidius | Gave him the [[Artifacts#Glasses of Beaumont|Glasses of Beaumont]] |
+| Known weapon | Longsword with red tassels; called “our blade” while addressing [[Perlot|Notable Figures#Perlot]] |
+| Connection to Demidius | Gave him the [[Glasses of Beaumont]] |
 
 ## The death of Ares
 
@@ -51,7 +51,7 @@ She carries a tall heater shield decorated with a radiant gold sword or compass-
 - [[Campaign Timeline]]
 - [[Campaign Guide]]
 - [[Ares]]
-- [[Notable Figures#Perlot|Perlot]]
+- [[Perlot|Notable Figures#Perlot]]
 - [[Demidius Thorne]]
 - [[Artifacts]]
 - [[People and Places]]

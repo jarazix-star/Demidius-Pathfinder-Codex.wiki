@@ -2,7 +2,7 @@
 
 ![Map of the Sunlit Chain](images/locations/sunlit-chain-map.png)
 
-The **Sunlit Chain** is an island domain within the Isles of Berres and the former territory of Sea Serpent Declan, one of the [[Council of Seven|Seven Pirate Kings]]. It includes [[Sounon]], where the campaign began and where Demidius's and Maarin's crews intend to establish their shared home.
+The **Sunlit Chain** is an island domain within the Isles of Berres and the former territory of Sea Serpent Declan, one of the [[Seven Pirate Kings|Council of Seven]]. It includes [[Sounon]], where the campaign began and where Demidius's and Maarin's crews intend to establish their shared home.
 
 Declan's death at the Battle for Tradegulf left the Chain without its Pirate Lord. The heroes possess his Wayfinder and have the strongest known succession claim, but [[Maarin]] proposes transferring that claim to [[Dame Mathilda]].
 
@@ -102,7 +102,7 @@ Some landmasses continue beyond the edges of the supplied map. The listed names 
 
 ## Navigation and strategic value
 
-The Chain contains numerous small islands, rocks, reefs, coves, passes, and visible landmarks. This density may make landmark navigation and line-of-sight island hopping more practical here than in open portions of the [[Campaign Setting|Shipbreaker Sea]]. It also creates opportunities for hidden anchorages, ambushes, fortified passages, outpost lanes, and competing local cultures.
+The Chain contains numerous small islands, rocks, reefs, coves, passes, and visible landmarks. This density may make landmark navigation and line-of-sight island hopping more practical here than in open portions of the [[Shipbreaker Sea|Campaign Setting#The Shipbreaker Sea]]. It also creates opportunities for hidden anchorages, ambushes, fortified passages, outpost lanes, and competing local cultures.
 
 Declan's Wayfinder remains strategically decisive. The map provides landmarks, but Poseidon's curse still disables ordinary compasses and hides the stars and moon each night.
 

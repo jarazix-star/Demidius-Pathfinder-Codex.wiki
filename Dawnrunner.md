@@ -82,7 +82,7 @@ The *Dawnrunner* uses drink rations that crew members may save and spend while o
 
 ### Dimensional speakeasy
 
-Because all alcohol in [[Zujuck|Zujuck's]] proximity becomes water, the *Dawnrunner* provides access to an extradimensional off-duty drinking space—a dimensional “speakeasy”—where crew members can redeem or spend their saved drink rations beyond the reach of his proximity effect.
+Because all alcohol in [[Zujuck's|Zujuck]] proximity becomes water, the *Dawnrunner* provides access to an extradimensional off-duty drinking space—a dimensional “speakeasy”—where crew members can redeem or spend their saved drink rations beyond the reach of his proximity effect.
 
 The speakeasy's formal name, entrance, location relative to the ship, creator, planar nature, capacity, staff, inventory, security, opening hours, and rules for guests remain unrecorded. Its confirmed purpose is to let off-duty crew use their drink rations without Zujuck turning the alcohol into water.
 

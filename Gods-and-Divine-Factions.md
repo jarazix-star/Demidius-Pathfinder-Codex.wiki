@@ -129,7 +129,7 @@ Ares appears on the faction roster because the workbook records the faction's co
 | [[Chronos]] | Not recorded | Not yet recorded |
 | [[Ananke]] | Not recorded | Not yet recorded |
 | [[Erebus]] | Not recorded | Not yet recorded |
-| [[Eros Primordial|Eros (Primordial)]] | Not recorded | Not yet recorded |
+| [[Eros (Primordial)|Eros Primordial]] | Not recorded | Not yet recorded |
 | [[Hydros]] | Not recorded | Not yet recorded |
 | [[Phusis]] | Not recorded | Not yet recorded |
 | [[Pontus]] | Not recorded | Not yet recorded |

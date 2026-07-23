@@ -2,7 +2,7 @@
 
 ![An interpretive portrait of the Silent Sister](images/deities/the-silent-sister-arrival-v2.png)
 
-The Silent Sister is a lawful evil goddess of Protection, Vengeance, and Death aligned with the [[Gods and Divine Factions#Lords of Order|Lords of Order]]. Her history, rites, followers, and role in the divine schism have not yet been recorded.
+The Silent Sister is a lawful evil goddess of Protection, Vengeance, and Death aligned with the [[Lords of Order|Gods and Divine Factions#Lords of Order]]. Her history, rites, followers, and role in the divine schism have not yet been recorded.
 
 ## Divine profile
 
@@ -21,4 +21,4 @@ The veiled, masked portrait is an interpretive expression of the Silent Sister's
 ## Related pages
 
 - [[Gods and Divine Factions]]
-- [[The Arrival]]
+- [[The Arrival|Home]]

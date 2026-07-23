@@ -43,7 +43,7 @@ The current record does not establish when Siopi and Demidius met, how much time
 
 Siopi is confirmed deceased. The date, location, cause, witnesses, and consequences of their death have not yet been recorded. Their deciphering of *The Mother's Lament* remains their clearest documented contribution to the current campaign: it preserved the trail to the Scepter of Keto even after Nyssa stole the book.
 
-Siopi also donated half of the money required to open [[Kiss from a Rose]], [[Demidius Thorne|Demidius's]] hostel in a suburb of [[Glistria]]. The record identifies Demidius as the owner and does not establish that Siopi held an ownership share.
+Siopi also donated half of the money required to open [[Kiss from a Rose]], [[Demidius's|Demidius Thorne]] hostel in a suburb of [[Glistria]]. The record identifies Demidius as the owner and does not establish that Siopi held an ownership share.
 
 No memorial, burial place, surviving equipment, will, divine afterlife, or possibility of resurrection has yet been established.
 

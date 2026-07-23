@@ -2,7 +2,7 @@
 
 ![Pik, the fungus-leshy god, beneath his enormous mushroom cap](images/deities/pik-arrival-v3.png)
 
-Pik is a chaotic evil fungus-leshy deity recorded among the [[Gods and Divine Factions#New Gods|New Gods]]. His head is crowned by a single enormous mushroom cap, giving him an unmistakably fungal silhouette. Pik's domains, history, worship, and precise role within that coalition have not yet been documented.
+Pik is a chaotic evil fungus-leshy deity recorded among the [[New Gods|Gods and Divine Factions#New Gods]]. His head is crowned by a single enormous mushroom cap, giving him an unmistakably fungal silhouette. Pik's domains, history, worship, and precise role within that coalition have not yet been documented.
 
 ## Divine profile
 
@@ -26,4 +26,4 @@ Pik is not a masked humanoid. He is a fungus leshy whose body is formed from pla
 ## Related pages
 
 - [[Gods and Divine Factions]]
-- [[Home|The Arrival]]
+- [[The Arrival|Home]]

@@ -8,7 +8,7 @@ The **Battle for Tradegulf** was the conflict in [[Old Nysia]] in which [[Maarin
 
 ## Principal outcomes
 
-- Maarin killed Declan, one of the [[Council of Seven|Seven Pirate Kings and Queens]].
+- Maarin killed Declan, one of the [[Seven Pirate Kings and Queens|Council of Seven]].
 - The heroes obtained Declan's Wayfinder.
 - Declan's death reduced the active Council of Seven to six and left the Sunlit Chain's seat vacant.
 - Eris killed Aristea and Sly using *death knell*.
@@ -44,7 +44,7 @@ Those two numbers are recorded separately: **40** is the Dungeon Master's stated
 
 ## The Culling begins early
 
-The Culling was capable of beginning early if enough people died in the battle. The final toll of 55 met that condition, and the [[The Culling|Culling]] started immediately afterward. Its first recorded confrontation was [[Queen Lidda Beaumont]]'s slaying of [[Ares]] outside Tradegulf.
+The Culling was capable of beginning early if enough people died in the battle. The final toll of 55 met that condition, and the [[Culling|The Culling]] started immediately afterward. Its first recorded confrontation was [[Queen Lidda Beaumont]]'s slaying of [[Ares]] outside Tradegulf.
 
 Immediately after Declan died, the world began to shake, the ocean split open, [[Maarin]]'s storm faded, and the heavens broke. This was the directly witnessed manifestation that announced the Culling's beginning. The Eris-and-Pat revelation also occurred in the immediate aftermath of Declan's fall; the available accounts do not establish a finer order between those moments.
 
