@@ -1,6 +1,6 @@
 # Demidius Thorne
 
-![Demidius Thorne character reference sheet](images/demidius-reference-sheet.png)
+![Demidius Thorne with his gold tattoos, artifact piercing, and emerging Aphroditean eyes](images/demidius-reference-sheet-divine-growth.png)
 
 Demidius Thorne is a 17th-level Charisma-centered oracle, mythic controller, captain of the Dawnrunner, party face, Suzerain, and demigod of Aphrodite who also serves Hermes. His build is designed around **certainty and leverage**. Where another character may end an encounter through damage, Demidius makes sure that character gets the opportunity to do so.
 
@@ -34,6 +34,16 @@ The rapier remains a thematic backup weapon. Personal weapon damage is not the s
 | Signature ability | Seven-Pipped Gem |
 | Legendary item | Eyebrow Piercing of Confidence |
 | Long-term arc | Growth into divine, campaign-scale authority |
+
+## Appearance
+
+Demidius is a handsome, lean, clean-shaven musetouched aasimar with long dark hair. His default colors are black, silver, crimson, and gold, and his Dawnrunner presentation uses roses, thorns, wings, and the fleur-de-lis. He wears a matched pair of elegant, dangling antique-gold earrings shaped as narrow feathered wings in honor of Hermes. His standard outfit includes an ivory-white ruffled shirt worn unbuttoned and low-open beneath his black-and-gold Dawnrunner coat. The ruffles frame the chest opening; he is not shirtless.
+
+His permanent identifying details are metallic-gold rose-and-vine tattoos along the outer upper chest and pectoral edges, metallic-gold thorn tattoos over the backs of his hands and fingers, and the small glowing-purple [[Eyebrow Piercing of Confidence]]. The center of his chest and sternum remain bare, and he has no tattoos on his face or neck. The piercing is elegant artifact jewelry, not a painted mark or scar.
+
+As Demidius's Aphroditean power grows, his eyes are shifting into a luminous blend of pink and purple. This newer eye color is used for his primary reference art. Older blue-eyed artwork and earlier approved costumes remain valid depictions and do not require retroactive alteration.
+
+![Earlier approved looks and the tattoo-and-piercing detail reference](images/demidius-approved-older-looks-tattoo-reference.png)
 
 ## Early life in Lodingen
 

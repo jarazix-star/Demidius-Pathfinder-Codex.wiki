@@ -65,7 +65,9 @@ Maarin's god-based powers are the strongest in the group. Two expressions are cu
 
 ### Extreme weather control
 
-Maarin has extreme control over the weather. The scale, range, duration, action requirements, and limits of this control are not yet documented. Because Persephone holds the Seasons subdomain, the ability is thematically consistent with her divine adoption, but the wiki does not yet assume that every weather effect comes from that domain.
+Maarin has extreme control over the weather. She cannot change or control the seasons. Her power should therefore be represented through extreme weather rather than seasonal transformation: storms, wind, lightning, rain, hail, rough seas, fog, and similar atmospheric effects are appropriate, while four-season imagery or transitions between spring, summer, autumn, and winter are not.
+
+The scale, range, duration, action requirements, and other limits of this control are not yet documented. Persephone holds the Seasons subdomain, but that fact does not grant Maarin seasonal control and should not be used to infer it.
 
 ### Affinity with animals and vermin
 
