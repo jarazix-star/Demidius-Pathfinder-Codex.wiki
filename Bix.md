@@ -6,6 +6,14 @@ Bix is a chaotic-good male grippli godling of Hermes and an officer aboard the D
 
 Bix may also be the reincarnation of Demidius's deceased brother. This possibility is not confirmed, and Demidius does not know about it.
 
+## Enslavement on Sounon
+
+When the campaign began, Bix was part of an enslaved grippli population on
+[[Sounon]]. The island also held many kuo-toa. Bix was an island resident
+rather than a confirmed member of the shipwrecked group. Who enslaved the
+grippli, how long Bix had been held, and how he and the others were freed remain
+unrecorded.
+
 ## Established facts
 
 | Field | Confirmed information |

@@ -13,7 +13,7 @@ This roster tracks player characters, cohorts, and close adventuring companions 
 | [[Demidius Thorne]] | Level 17 captain, oracle, mythic controller, party face, and Suzerain | Active | Extensive |
 | [[Amparo Decoris Ignatius]] | Level 17 nonbinary undine life oracle; demigod; first mate of the *Matcha Frappuccino* | Not recorded | Partial |
 | [[Roy]] | Level 17 bard; first mate of the Dawnrunner; only pure-mortal PC | Not recorded | Partial |
-| [[Aristea]] | Level 17 neutral-good mythic half-elf; Exploiter Wizard 9 / Crossblooded Wildblooded Sorcerer 1 / Arcane Trickster 7; Dawnrunner navigator and chief engineer; Demidius's cohort; water-and-cold specialist, [[Animal Lord of the Tides]], ray striker, healer, merchant-mage, shapeshifter, and primary crafter | Deceased; soul imprisoned in Tartarus | Substantial backstory and current sheet reconciliation |
+| [[Aristea Enontië|Aristea-Enontie]] | Reincarnated kobold; permanently enlarged to party-scale height; devotee of Nereus; Demidius's cohort; crafter, ray striker, water-and-cold specialist, healer, shapeshifter, and [[Animal Lord of the Tides]] | Living; returned through Persephone's mercy | [[Reunited with Demidius and Philomela in Tradegulf|Aristeas-Reincarnation]]; post-return mechanics need reconciliation |
 | [[Maarin]] | Level 17 undine captain of the *Matcha Frappuccino*; champion of Persephone; divine and damage specialist | Active | Partial |
 | [[Okeanikos]] | Level 15 male mortal god; sorcerer and Dragon Disciple; child of Echidna; Maarin's cohort and worshiper; *Matcha Frappuccino* officer; damage specialist | Active status not recorded | Partial |
 
@@ -22,7 +22,8 @@ This roster tracks player characters, cohorts, and close adventuring companions 
 | Character | Known role | Current status | Page completeness |
 |---|---|---|---|
 | [[Kaelen Thorne]] | Elven druid; student of the elder Ylvara; defender of animals and the balance of nature | Deceased | Substantial backstory; mechanics and death unrecorded |
-| [[Paradox]] | Male former party member; Godclaw test subject; child of Smokey Roberts; Demidius's half-brother; sea-affine smuggler trained in shadow magic; former party mate of Siopi | Deceased; circumstances unrecorded | Substantial backstory, family history, and appearance; formal mechanics and death unrecorded |
+| [[Aristea of the Shifting Tides|Aristea]] | Level 17 neutral-good mythic half-elf; former Dawnrunner navigator and chief engineer; Demidius's cohort; water-and-cold specialist and primary crafter | Elven incarnation deceased; soul reincarnated as [[Aristea Enontië|Aristea-Enontie]] | Extensive backstory, mechanics, and definitive elven artwork preserved |
+| [[Paradox]] | Alear Vorex; male former party member; child of Smokey Roberts; Godclaw test subject; sibling and former party mate of Siopi; Deep One-cursed sailor, thief, and shadow-magic rogue | Deceased; circumstances unrecorded | Substantial backstory, family history, and appearance; formal mechanics and death unrecorded |
 | [[Siopi]] | Nonbinary, femininely presenting former party member; child of Smokey Roberts; Demidius's half-sibling; helped decipher the map in *The Mother's Lament* | Deceased; circumstances unrecorded | Substantial identity and campaign contribution; mechanics and death unrecorded |
 
 Kaelen's shared surname does not by itself establish her relationship to Demidius or the wider Thorne family. The circumstances of her death have not yet been recorded.
@@ -37,7 +38,7 @@ Roy is the only pure mortal currently identified in the group. Every other confi
 |---|---|---|
 | [[Demidius Thorne]] | Captain | Commands the Dawnrunner |
 | [[Roy]] | First mate and bard | Level 17; only pure mortal; Hestia worshiper and trusted morale leader |
-| [[Aristea]] | Navigator | Level 17 wizard, Nereus worshiper, shapeshifter, item creator, and Demidius's cohort; office recorded before her death |
+| [[Aristea Enontië|Aristea-Enontie]] | Post-return office not yet reconfirmed | Reincarnated kobold continuation of the former navigator and chief engineer; permanently enlarged to party-scale height |
 | [[Lilly]] | Bosun and logistics | Zujuck's sister; demigod of Hermes |
 | [[Zujuck]] | Lookout | Level 15; Lilly's brother; air bloodline demigod |
 | [[Binky]] | Siege engineer and cannon specialist | Blessed of Ena; paid in cannon parts |
@@ -67,7 +68,7 @@ Vornix, Qarvel, and Zephyra were confirmed separately from the workbook roster. 
 
 ## Group doctrine
 
-The established optimization record treats Maarin, Aristea, and Okeanikos as stronger raw-damage specialists than Demidius. Demidius's role is to expose targets, control tempo, and make their decisive actions succeed rather than compete with their damage output. Okeanikos is Maarin's cohort: the party rescued him as an egg after Maarin foresaw his birth in a dark prophecy, and he now worships Maarin and considers her his sister. Amparo's confirmed identity as a life oracle adds a second divine caster whose specialization is preservation rather than Demidius's probability and control emphasis. Their position as first mate of the *Matcha Frappuccino* also links the party to the Dawnrunner's sister ship and its command structure.
+The established optimization record treats Maarin, Aristea Enontië, and Okeanikos as stronger raw-damage specialists than Demidius. Demidius's role is to expose targets, control tempo, and make their decisive actions succeed rather than compete with their damage output. Okeanikos is Maarin's cohort: the party rescued him as an egg after Maarin foresaw his birth in a dark prophecy, and he now worships Maarin and considers her his sister. Amparo's confirmed identity as a life oracle adds a second divine caster whose specialization is preservation rather than Demidius's probability and control emphasis. Their position as first mate of the *Matcha Frappuccino* also links the party to the Dawnrunner's sister ship and its command structure.
 
 Maarin has the group's strongest god-based powers, including extreme weather control and an affinity that draws animals and vermin to her. She commands the *Matcha Frappuccino* with Amparo as first mate.
 

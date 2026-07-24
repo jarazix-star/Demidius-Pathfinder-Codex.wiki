@@ -11,7 +11,7 @@ These assets change what the party can attempt at campaign scale. Their value in
 | Asset | Category | Primary function | State | Principal risk |
 |---|---|---|---|---|
 | Inherited Demiplane | Infrastructure | Time control, healing, permanent HP, headquarters | Active | Loyalty Fatal Flaw; keyed access |
-| Key of Daedalus | Artifact | Universal unlocking and planar corridors | Active; first-use cost incurred | Paranoia; week-long open corridors |
+| Key of Daedalus | Former artifact asset | Universal unlocking and planar corridors | Sacrificed to Persephone and accepted in exchange for Aristea's reincarnation | Open corridors, continuing Paranoia, and the artifact's present state |
 | Dawnrunner | Galleon and organization | Mobile headquarters and command platform | Active; organization expanding | Officer coverage and campaign-dependent ship rules |
 | [[Kiss from a Rose]] | Hostel and fixed Glistria foothold | Lodging and permanent local presence | Active; run by simulacra of Demidius and Aristea | Capacity, finances, security, and simulacrum mechanics unrecorded |
 | *Matcha Frappuccino* | Galleon and sister ship | Allied command and fleet capacity | AC 44; HP 1,250; 160 crew; 30 officers; developed magical upgrades and siege battery | Current assignment and some officer duties not recorded |
@@ -39,9 +39,19 @@ Demidius possesses two doses of this unique poison. Its DC 40 opening save is ve
 
 ## Key of Daedalus
 
-The Key bypasses locks, creates three planar corridors per day to previously visited locations, defeats *maze*, and chooses exits within the Labyrinth. Each corridor lasts one week and permits traffic by anyone or anything.
+The Key bypasses locks, creates three planar corridors per day to previously
+visited locations, defeats *maze*, and chooses exits within the Labyrinth.
+Each corridor lasts one week and permits traffic by anyone or anything.
 
-**Standing procedure:** treat every corridor as a temporary border. Record both endpoints and expiration, secure both sides, and avoid opening a route that cannot be guarded for its full duration.
+After Aristea's soul was taken to Tartarus, Demidius
+[[sacrificed the Key to Persephone|Sacrifice-of-the-Key-of-Daedalus]] and asked
+the Queen of the Underworld to return Aristea to the living. He left the Key
+among narcissus flowers and walked away. It must no longer be included among
+Demidius's available strategic options unless Persephone returns it.
+
+Any corridors created before the sacrifice should still be treated as
+temporary borders until their recorded expiration unless the GM establishes
+that the offering closed or altered them.
 
 ## Dawnrunner
 
@@ -109,7 +119,8 @@ The Deck is deliberately excluded from normal procedure. It remains untouched an
 
 ## Operational watchlist
 
-- Keep a corridor ledger for every Key of Daedalus use.
+- Preserve the historical corridor ledger and verify whether any routes remain
+  open after the Key's sacrifice.
 - Record every demiplane sleep recipient and informed consent.
 - Define Dawnrunner officer roles and succession of command.
 - Have Demidius take *wandering weather* as soon as possible. Its mobile *control weather* effect is verified in *Ultimate Wilderness* (PZO1140), PDF p. 238 / printed p. 237; only the numerical ship-speed interaction still requires a campaign ruling.

@@ -4,6 +4,10 @@
 
 Alley is a female goblin rogue, worshiper of Hermes, and spymaster serving [[Maarin]] aboard the *Matcha Frappuccino*. She recently married the love of her life, [[Tulip]].
 
+Alley was among the confirmed characters shipwrecked on [[Sounon]] at the
+campaign's beginning. The entire shipwrecked group had spent ten years in
+magical stasis before awakening.
+
 ## Confirmed information
 
 | Field | Recorded information |

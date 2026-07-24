@@ -54,6 +54,15 @@ The exact death threshold that triggered the Culling is not recorded. The known 
 
 The party bases its claim to the Sunlit Chain on Maarin's killing of Declan, possession of his Wayfinder, and the heroes' origin in the Isles of Berres. Maarin believes the party is not strong enough to hold that claim against the remaining Pirate Lords and proposes transferring it to [[Dame Mathilda]].
 
+## Demidius departs to rescue Philomela
+
+After the battle, [[Demidius Thorne]] teleported to a remote island and used
+the [[Key of Daedalus]] to
+[[retrieve Philomela Thorne|Rescue-of-Philomela-Thorne]]. Philomela probably
+was not in actual danger; the Key's Paranoia curse likely caused Demidius to
+believe that she required rescue. The available account does not establish how
+long after Declan's fall Demidius departed.
+
 ## Related pages
 
 - [[Campaign Timeline]]
@@ -66,3 +75,4 @@ The party bases its claim to the Sunlit Chain on Maarin's killing of Declan, pos
 - [[The Culling]]
 - [[Pat]]
 - [[Amparo Decoris Ignatius]]
+- [[Rescue of Philomela Thorne]]

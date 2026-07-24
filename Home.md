@@ -2,7 +2,7 @@
 
 ![The four player characters and their cohorts at Sounon, with the Dawnrunner and the green-and-cream Matcha Frappuccino flying their distinct flags](images/party-arrival-ensemble-v2-matcha-flag.png)
 
-*The player characters [[Amparo Decoris Ignatius]], [[Demidius Thorne]], [[Maarin]], and [[Roy]], joined by the cohorts [[Aristea]] and [[Okeanikos]].*
+*Historical ensemble before Tradegulf: the player characters [[Amparo Decoris Ignatius]], [[Demidius Thorne]], [[Maarin]], and [[Roy]], joined by the elven incarnation of [[Aristea]] and [[Okeanikos]]. Aristea has since returned as [[Aristea Enontië|Aristea-Enontie]].*
 
 > The campaign encyclopedia and operating manual for Demidius Thorne, the Dawnrunner, mythic play, and the road beyond level 20.
 
@@ -28,9 +28,12 @@ This wiki is the reader-facing guide to **The Arrival**. It separates establishe
 
 Demidius Thorne is a Charisma-centered oracle, mythic controller, captain, party face, and demigod. He serves Hermes, commands the Dawnrunner, and favors certainty and leverage over raw personal damage. His strongest contribution is making decisive rolls reliable, removing hostile magic, preserving allied actions, and shaping the conditions of a conflict before it begins.
 
-**The Arrival** began in **150 P.A. (Post-Arrival)** on the then-unidentified island of [[Sounon]] in the Isles of Berres. The calendar's Arrival may refer to [[Fel]]'s coming from the Outer Realms or [[Kronos]]'s release. The 55 deaths at the [[Battle for Tradegulf]] triggered [[The Culling]] early. When Declan died, the world shook, the ocean split open, Maarin's storm faded, and the heavens broke. Immediately afterward, Queen Lidda Beaumont of Nysia killed Ares outside Tradegulf and ascended as a minor goddess of Dueling. Demidius's own divine progression continues through his relationships with Aphrodite and Hermes, while his strategic reach expands through the Dawnrunner, an inherited demiplane, and the Key of Daedalus.
+**The Arrival** began in **150 P.A. (Post-Arrival)** on the then-unidentified island of [[Sounon]] in the Isles of Berres. The calendar's Arrival may refer to [[Fel]]'s coming from the Outer Realms or [[Kronos]]'s release. The 55 deaths at the [[Battle for Tradegulf]] triggered [[The Culling]] early. When Declan died, the world shook, the ocean split open, Maarin's storm faded, and the heavens broke. Immediately afterward, Queen Lidda Beaumont of Nysia killed Ares outside Tradegulf and ascended as a minor goddess of Dueling. Demidius's own divine progression continues through his relationships with Aphrodite and Hermes, while his strategic reach expands through the Dawnrunner and an inherited demiplane. The [[Key of Daedalus]] is no longer available because he sacrificed it to Persephone.
 
-The current personal crisis is **Aristea's imprisonment**. Aristea has died and her soul is trapped in Tartarus. Ordinary resurrection cannot solve soul imprisonment; her soul must first be found, reached, and released.
+Persephone answered Demidius's plea by returning Aristea to the living as
+[[Aristea Enontië|Aristea-Enontie]], a permanently enlarged kobold who stands
+at roughly the same height as the other player characters. Her deceased elven
+incarnation remains preserved separately as [[Aristea of the Shifting Tides|Aristea]].
 
 ## The five pillars
 

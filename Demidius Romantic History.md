@@ -14,6 +14,15 @@ Aristea later became Demidius's cohort. She also received the inherited demiplan
 
 Their reunion was cut short during the [[Battle for Tradegulf]]. [[Eris]] killed Aristea and drew her soul into [[Tartarus]], leaving Demidius's most important romance unfinished and making the recovery of Aristea's soul an urgent personal objective.
 
+Demidius later found a field of narcissus and
+[[sacrificed the Key of Daedalus to Persephone|Sacrifice-of-the-Key-of-Daedalus]].
+In the address that accompanied the offering, he confessed that he loved
+Aristea, renounced any attempt to force or steal her return, and asked the
+Queen of the Underworld for “one spring of my own.” He left the Key among the
+flowers and walked away without looking back. Persephone accepted the
+sacrifice and returned Aristea to life as the reincarnated kobold
+[[Aristea Enontië|Aristea-Enontie]].
+
 ## Nyssa: rejected courtship and betrayal
 
 [[Nyssa]] became Demidius's cohort, and Demidius developed romantic feelings for her. During a celebration held by the crew, he openly pursued those feelings, but Nyssa rejected his advances. The rejection itself was direct and should be distinguished from what happened later.
@@ -35,7 +44,7 @@ Demidius's romantic history reflects several recurring pressures in his life:
 - **Divine interference:** Aphrodite directly imposed his fixation on Rosalind, while the inherited demiplane complicated his later relationship with Aristea.
 - **Trust and command:** Both Aristea and Nyssa became cohorts, making personal feelings inseparable from party authority and responsibility.
 - **Consent and enchantment:** Magical influence repeatedly complicates relationships around Demidius. Genuine affection, rejected affection, and imposed affection must remain clearly distinguished.
-- **Loss and unfinished obligations:** Aristea's imprisonment in Tartarus leaves Demidius with both grief and a concrete rescue objective.
+- **Loss, sacrifice, and renewal:** Aristea's imprisonment in Tartarus led Demidius to surrender the Key of Daedalus; Persephone's mercy allowed their story to continue through reincarnation.
 
 Demidius's romantic-intentions [[Fatal Flaw|Fatal-Flaws]] may make some intentions harder for him to judge, but it does not by itself explain or excuse the choices of the people around him.
 
@@ -43,9 +52,11 @@ Demidius's romantic-intentions [[Fatal Flaw|Fatal-Flaws]] may make some intentio
 
 - [[Demidius Thorne]]
 - [[Aristea]]
+- [[Aristea Enontië|Aristea-Enontie]]
 - [[Nyssa]]
 - [[Aphrodite]]
 - [[Rosalind Galeheart|Council-of-Seven#rosalind-galeheart]]
 - [[Battle for Tradegulf]]
+- [[One Spring of My Own|Sacrifice-of-the-Key-of-Daedalus]]
 - [[Tartarus]]
 - [[Fatal Flaws]]

@@ -10,7 +10,16 @@ Only confirmed relationships and campaign facts are recorded here. Unknown biogr
 
 Level 17 Charisma-centered oracle, mythic controller, captain, party face, Suzerain, and demigod. Demidius is associated with Aphrodite, serves Hermes, and commands the Dawnrunner. His doctrine emphasizes certainty, magical defense removal, action-economy control, party enablement, influence, and infrastructure rather than personal weapon damage.
 
-Demidius was born in Lodingen to [[Philomela Thorne]] and [[Smokey Roberts|Council-of-Seven#smokey-roberts]]. Smokey is a demigod of [[Athena]] whom the [[Hellknight Order of the Godclaw]] targeted as the paternal source for an attempted new god of war loyal to the order. Demidius and [[Paradox]] were confirmed results of that project. Philomela rescued Demidius from the Godclaw and raised him among the kobold [[Tagata Fetu]] on [[Motu Leilani]], where mother and son were the community's only known non-kobold residents. He left ten years ago after the kobold lorekeeper [[Fetu’mana|Fetumana]] foresaw that he must seek his scattered siblings, including [[Siopi]] and Paradox.
+Demidius was born in Lodingen to [[Philomela Thorne]] and
+[[Smokey Roberts|Council-of-Seven#smokey-roberts]]. Smokey is a demigod of
+[[Athena]] whom the [[Hellknight Order of the Godclaw]] targeted as the
+paternal source for an attempted new god of war loyal to the order. Demidius is
+a confirmed result, as is [[Paradox]]; both are children of Smokey Roberts.
+Philomela rescued Demidius from the Godclaw and raised him among the kobold
+[[Tagata Fetu]] on [[Motu Leilani]], where mother and son were the community's
+only known non-kobold residents. He left ten years ago after the kobold
+lorekeeper [[Fetu’mana|Fetumana]] foresaw that he must seek his scattered
+siblings, including [[Siopi]] and Paradox.
 
 ## Amparo Decoris Ignatius
 
@@ -98,7 +107,22 @@ A female sea elf, siege engineer, and one of Demidius's newer petty officers. Ze
 
 ## Paradox and Siopi
 
-Paradox and Siopi were children of [[Smokey Roberts|Council-of-Seven#smokey-roberts]], half-siblings of Demidius, former party members, and adventuring companions. Paradox and Demidius were confirmed products of the Godclaw's Athena-bloodline war-god project; this is not presently established for Siopi. Raised and invasively tested by the Godclaw, Paradox escaped Lodingen with his mother, survived the destruction of their smuggling ship through an unexplained affinity for the sea, and learned shadow magic from the wayang master of the smugglers who rescued him. Paradox later found Siopi, lost their vessel to a kraken, and awoke with the party on Sounon after an apparent ten-year magical stasis. Both siblings are now deceased. Siopi was nonbinary, used they/them pronouns, presented femininely, and helped decipher the map in [[The Mother's Lament|The-Mothers-Lament]]. Paradox had one red eye and one blue eye with matching red-and-blue hair. His seven reported wives and six biological children are spread across seven regions. See [[Paradox]] and [[Siopi]].
+**Alear “Paradox” Vorex** and [[Siopi]] were siblings, former party members,
+and adventuring companions. They were children of
+[[Smokey Roberts|Council-of-Seven#smokey-roberts]] and half-siblings of
+Demidius. Raised and invasively tested by the Godclaw, Paradox escaped with his
+mother, **Drazila Vorex**, and
+survived when his grandfather **Korin Vorex** unknowingly destroyed their ship
+with the iron dreadnought *Indomitable*. A Deep One curse kept Paradox alive at
+sea. An eccentric Wayang woman and her furry bodyguard raised him and taught
+him shadow magic. Paradox later found Siopi, lost their vessel to a kraken, and
+awoke with the shipwrecked group on Sounon after ten years in magical stasis. Both
+siblings are now deceased. Siopi was nonbinary, used they/them pronouns,
+presented femininely, and helped decipher the map in
+[[The Mother's Lament|The-Mothers-Lament]]. Paradox had one red eye and one
+blue eye with matching red-and-blue hair. His seven reported wives and six
+biological children are spread across seven regions. See [[Paradox]] and
+[[Siopi]].
 
 ## Aelwyn
 

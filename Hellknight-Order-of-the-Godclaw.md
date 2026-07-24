@@ -13,7 +13,9 @@ Philomela eventually escaped with him and found refuge on [[Motu Leilani]]. Thei
 
 The Godclaw was attempting to raise a demigod descended from [[Athena]] into a new god of war loyal to the order. It targeted [[Smokey Roberts|Council-of-Seven#smokey-roberts]] because he is a demigod of Athena and used attractive women to lure him into producing children the order could exploit as candidates or subjects.
 
-[[Demidius Thorne]] and [[Paradox]] were both results of this operation. This status is not presently established for [[Siopi]], [[Aelwyn]], or Smokey's other children.
+[[Demidius Thorne]] and [[Paradox]] are confirmed results of this operation and
+children of Smokey Roberts. Project status is not presently established for
+[[Siopi]], [[Aelwyn]], or Smokey's other children.
 
 The record does not establish whether Smokey, [[Philomela Thorne]], the other women involved, or Athena knew the program's true purpose. The order's selection criteria, apotheosis method, means of controlling the proposed god, leadership, location, resources, relationship to Lodingen, and current pursuit status remain unrecorded.
 

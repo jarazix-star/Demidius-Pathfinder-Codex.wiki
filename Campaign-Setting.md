@@ -30,7 +30,14 @@ The precise chronology and causes of these transformations have not yet been rec
 
 The Isles form a kingdom of scattered and frequently isolated islands. [[Poseidon]] is their patron deity. His “protection” makes unauthorized movement through the region extraordinarily difficult and gives the ruling [[Pirate Kings and Queens|Council-of-Seven]] enormous control over travel.
 
-The campaign began with the heroes stranded on an unidentified island within the Isles. That island is now known as Sounon, lies within the [[Sunlit Chain]], and will become the shared home of Demidius's and Maarin's crews.
+The campaign began with a group shipwrecked on an unidentified island within
+the Isles after spending ten years in magical stasis. Confirmed survivors
+included [[Siopi]], [[Maarin]], [[Paradox]], [[Kaelen Thorne]], [[Alley]], and
+[[Tulip]], plus others not yet recalled. [[Pete]] was present, but his
+connection to the shipwreck is uncertain. The island was home to many kuo-toa
+and an enslaved grippli population that included [[Bix]]. That island is now
+known as [[Sounon]], lies within the [[Sunlit Chain]], and will become the
+shared home of Demidius's and Maarin's crews.
 
 ## The Shipbreaker Sea
 

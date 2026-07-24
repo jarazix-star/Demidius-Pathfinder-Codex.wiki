@@ -84,7 +84,12 @@ A deceased Pirate King who commanded ocean creatures and could call a kraken. He
 
 Jack “Smokey” Roberts is a veteran Pirate King, dual-pistol Gun Chemist/Gunslinger, and renowned strategist. He has held his seat for more than fifty years, survived the Culling of Eighteen, and is said never to have lost a battle he chose. See [[Council of Seven]].
 
-Smokey Roberts is a demigod of [[Athena]]. He is [[Demidius Thorne]]'s father as well as [[Aelwyn]]'s father, making them paternal half-siblings. The [[Hellknight Order of the Godclaw]] targeted Smokey as the paternal source for an attempted new god of war; Demidius and [[Paradox]] were confirmed results of that project. Demidius's backstory describes Roberts as distant and mysterious.
+Smokey Roberts is a demigod of [[Athena]]. He is [[Demidius Thorne]]'s father
+as well as [[Aelwyn]]'s father, making them paternal half-siblings. The
+[[Hellknight Order of the Godclaw]] targeted Smokey as the paternal source for
+an attempted new god of war, and Demidius is a confirmed result. A later
+project account also identifies [[Paradox]] as another result and child of
+Smokey. Demidius's backstory describes Roberts as distant and mysterious.
 
 ### Philomela Thorne
 
@@ -96,7 +101,14 @@ The kobold Tagata Fetu lorekeeper called “Star Spirit.” Fetu’mana's vision
 
 ### Siopi and Paradox
 
-[[Siopi]] was Demidius's nonbinary, femininely presenting half-sibling, and [[Paradox]] was his half-brother. Both were children of [[Smokey Roberts|Council-of-Seven#smokey-roberts]], former party members, and adventuring companions. Paradox and Demidius were confirmed products of the Godclaw's Athena-bloodline war-god project; the same is not presently established for Siopi. Both are now deceased, although the circumstances remain unrecorded. Siopi helped decipher the map in [[The Mother's Lament|The-Mothers-Lament]]. Paradox left seven reported wives and six reported biological children spread across seven regions. See their individual pages for the memorial and family records.
+[[Siopi]] and **Alear “Paradox” Vorex** were siblings, former party members, and
+adventuring companions. Both were children of
+[[Smokey Roberts|Council-of-Seven#smokey-roberts]] and therefore Demidius's
+half-siblings. Both are now deceased, although the circumstances
+remain unrecorded. Siopi helped decipher the map in
+[[The Mother's Lament|The-Mothers-Lament]]. Paradox left seven reported wives
+and six reported biological children spread across seven regions. See their
+individual pages for the memorial and family records.
 
 ### Bloody Anne
 
@@ -178,7 +190,14 @@ The former owner of the inherited demiplane. Bix may be his reincarnation, but t
 
 ### Sounon
 
-The tropical island in the Sunlit Chain where the campaign began in 150 P.A. The heroes did not initially know which island they were on. Sounon is the intended shared home of Demidius's and Maarin's crews. Its map identifies the Temple of Springs, Hidden Cove, Village Ruins, an offshore shipwreck, a mountain range, pools, and connecting waterways or paths. See [[Sounon]].
+The tropical island in the Sunlit Chain where the campaign began in 150 P.A.
+Siopi, Maarin, Paradox, Kaelen, Alley, Tulip, and other characters were
+shipwrecked there after spending ten years in magical stasis. Pete was present,
+but whether he shared their shipwreck is uncertain. The island held many
+kuo-toa and an enslaved grippli population that included Bix. Sounon is now the
+intended shared home of Demidius's and Maarin's crews. Its map identifies the
+Temple of Springs, Hidden Cove, Village Ruins, an offshore shipwreck, a mountain
+range, pools, and connecting waterways or paths. See [[Sounon]].
 
 ### Motu Leilani
 

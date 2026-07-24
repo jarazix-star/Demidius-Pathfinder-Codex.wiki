@@ -1,0 +1,116 @@
+# Aristea Enontië
+
+![Definitive appearance of Aristea Enontië](images/characters/aristea-enontie-definitive-reference.png)
+
+*Aristea returned through Persephone's mercy in a new body. Different scales;
+the same soul.*
+
+> **Reference-panel note:** The appearance is definitive. Any lower-panel text
+> describing Aristea as “currently deceased” is an obsolete interim label and
+> is superseded by the confirmed reincarnation recorded on this page.
+
+**Aristea Enontië** is the reincarnated continuation of
+[[Aristea of the Shifting Tides|Aristea]], whose elven incarnation was killed
+at the [[Battle for Tradegulf]] and whose soul was taken into Tartarus by
+[[Eris]]. After [[Demidius Thorne]] sacrificed the [[Key of Daedalus]] and
+asked [[Persephone]] for “one spring of my own,” Aristea returned to the living
+as a kobold.
+
+The surname **Enontië** means **“reincarnated” in High Elvish**. It distinguishes
+her returned life from the deceased elven incarnation without treating them as
+different souls.
+
+## Current status
+
+| Field | Recorded information |
+|---|---|
+| Life status | Living; returned through Persephone's mercy |
+| Ancestry | Kobold |
+| Apparent stature | Permanently enlarged; comparable in height to the other player characters |
+| Previous incarnation | [[Aristea of the Shifting Tides|Aristea]], mythic half-elf |
+| Class and level | Latest confirmed pre-reincarnation record: level 17, Exploiter Wizard 9 / Crossblooded Wildblooded Sorcerer 1 / Arcane Trickster 7 |
+| Alignment | Neutral good |
+| Deity | [[Nereus]] |
+| Divine mantle | [[Animal Lord of the Tides]] |
+| Sacred form | Narwhal |
+| Relationship to Demidius | Reincarnated love, cohort, and ally |
+| Group role | Crafter, ray combatant, water-and-cold controller, healer, shapeshifter, and merchant-mage |
+| Ship affiliation | Loyal to the Dawnrunner; her exact post-return office has not yet been reconfirmed |
+
+Her class split and combat engine are retained here from the last verified
+character sheet. Any ancestry-dependent mechanics, ability adjustments, size
+effects, or post-return rebuild choices should be reconciled when a new sheet
+is supplied.
+
+## Return from Tartarus
+
+Eris killed Aristea with *death knell*, concealed the death, and pulled her
+soul into Tartarus. Demidius later entered a field of narcissus and
+[[offered the Key of Daedalus to Persephone|Sacrifice-of-the-Key-of-Daedalus]].
+He confessed his love for Aristea, renounced any attempt to force or steal her
+return, and walked away without reclaiming the artifact.
+
+Persephone answered by returning Aristea to life as a kobold. The precise
+ritual, location and moment of her return, her memories of Tartarus, and any
+conditions attached to Persephone's mercy have not yet been recorded. The Key
+remains sacrificed unless the campaign establishes otherwise.
+
+Aristea later [[reunited with Demidius and Philomela in ravaged Tradegulf|Aristeas-Reincarnation]]
+while survivors around them distributed food, treated the wounded, and raised
+temporary shelters.
+
+## Continuing identity
+
+Aristea Enontië retains the defining identity of Aristea of the Shifting Tides:
+
+- devotion to Nereus;
+- mastery of crafting and artifice;
+- water, cold, and controlled transformation magic;
+- specialization in ray combat and damage optimization;
+- the sacred Animal Lord of the Tides mantle and narwhal form;
+- loyalty to the Dawnrunner and its mission;
+- her history, love, and partnership with Demidius.
+
+Her reincarnation changes her body and name, not the continuity of her soul.
+Historical events before her return remain recorded under the elven
+incarnation's page.
+
+## Definitive appearance
+
+Aristea Enontië is a feminine kobold with pearl-white and silver-blue scales,
+ice-blue highlights, large luminous blue eyes, swept metallic horns, fin-like
+blue facial frills, and a long scaled tail. She wears elegant deep-sea navy,
+pearl white, and sand-gold clothing with oceanic filigree, blue gemstone
+jewelry, shell and wave motifs, and the trident heraldry of Nereus.
+
+Her permanent enlargement makes her comparable in height to the other player
+characters. Artwork should therefore avoid presenting her as a tiny mascot or
+knee-high companion. Her proportions remain distinctly kobold and draconic,
+not human with cosmetic scales.
+
+The reference sheet above is her **definitive current appearance**. The
+existing silver-haired half-elven artwork remains canonical for
+[[the deceased elven incarnation|Aristea]].
+
+## Open questions
+
+- Exact mechanical changes caused by reincarnation as a kobold.
+- Exact mechanics and source of the permanent enlargement.
+- Whether her level, mythic tier, ability scores, feats, or equipment changed
+  during reincarnation.
+- Her present Dawnrunner office and whether she immediately resumed engineering
+  or navigation duties.
+- Her memories of death, Tartarus, Persephone, and the return.
+- Whether Persephone imposed any obligation or condition.
+
+## Related pages
+
+- [[Aristea’s Reincarnation|Aristeas-Reincarnation]]
+- [[Aristea of the Shifting Tides|Aristea]]
+- [[Demidius Thorne]]
+- [[One Spring of My Own|Sacrifice-of-the-Key-of-Daedalus]]
+- [[Persephone]]
+- [[Nereus]]
+- [[Animal Lord of the Tides]]
+- [[Party Roster]]
+- [[Dawnrunner]]

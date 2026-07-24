@@ -30,10 +30,18 @@ Kaelen came to understand that harmony between the civilized world and nature di
 
 > She likes animals. She does not like you.
 
+## Shipwreck on Sounon
+
+Kaelen was one of the confirmed characters shipwrecked on [[Sounon]] at the
+beginning of the campaign. Like the other members of that group, she had spent
+ten years in magical stasis before awakening on the island. Her vessel, the
+cause of the wreck, and what happened to her during the missing decade remain
+unrecorded.
+
 ## Unresolved history
 
 - Kaelen's level, druidic tradition or archetype, divine patron, animal companion, and signature magic.
-- How and when she joined the party.
+- How and when she joined the group before the Sounon shipwreck.
 - Her adventures with Demidius and the other heroes.
 - The circumstances and date of her death.
 - Whether her surname establishes a family relationship with [[Demidius Thorne]] or another branch of the Thorne family.

@@ -2,7 +2,12 @@
 
 ![Siopi working carefully with a mallet and chisel beside two barrels](images/characters/siopi-arrival-portrait-v1.png)
 
-**Siopi** was a nonbinary, femininely presenting former party member, a child of [[Smokey Roberts|Council-of-Seven#smokey-roberts]], and a half-sibling of [[Demidius Thorne]]. They adventured alongside [[Paradox]], another child of Smokey Roberts. Both Siopi and Paradox are now deceased.
+**Siopi** was a nonbinary, femininely presenting former party member and the
+sibling and adventuring companion of [[Alear “Paradox” Vorex|Paradox]].
+Earlier campaign records identify both as children of
+[[Smokey Roberts|Council-of-Seven#smokey-roberts]] and half-siblings of
+[[Demidius Thorne]]. Siopi contacted Paradox while searching for their father,
+Smokey. Both Siopi and Paradox are now deceased.
 
 ## Character profile
 
@@ -13,7 +18,7 @@
 | Pronouns | They/them |
 | Presentation | Feminine |
 | Father | Smokey Roberts |
-| Half-siblings | [[Demidius Thorne]], [[Paradox]], and other children of Smokey Roberts |
+| Siblings | [[Alear “Paradox” Vorex|Paradox]], Demidius, and Smokey Roberts's other children |
 | Known adventuring relationship | Former party mate of Paradox |
 | Known accomplishment | Worked with [[Nyssa]] to decipher the map in [[The Mother's Lament|The-Mothers-Lament]] |
 | Ancestry and class | Not yet recorded |
@@ -37,7 +42,15 @@ This translation became especially important after Nyssa betrayed the crew and s
 
 Before Demidius left [[Motu Leilani]], [[Philomela Thorne]] shared some of what she knew about his scattered siblings. Siopi was one of the named siblings Demidius set out to find.
 
-The current record does not establish when Siopi and Demidius met, how much time they spent together, or the exact nature of their relationship. Before the campaign began, [[Paradox]] found Siopi and traveled with them aboard a vessel that was later destroyed by a kraken. The siblings eventually awoke with the group on [[Sounon]] after apparently spending ten years in magical stasis. The source of the stasis and the exact chain of events connecting the kraken attack to Sounon remain unknown.
+The current record does not establish when Siopi and Demidius met, how much
+time they spent together, or the exact nature of their relationship. Before
+the campaign began, [[Paradox]] found Siopi and traveled with them aboard a
+vessel that was later destroyed by a kraken. The siblings eventually awoke
+with the shipwrecked group on [[Sounon]] after spending ten years in magical
+stasis. Confirmed fellow survivors included [[Maarin]], [[Kaelen Thorne]],
+[[Alley]], and [[Tulip]], with others not yet recalled. The source of the
+stasis and the exact chain of events connecting the kraken attack to Sounon
+remain unknown.
 
 ## Death and legacy
 

@@ -16,7 +16,15 @@ Cronus's escape triggered the divine schism, dividing the old pantheon into the 
 
 ### 150 P.A. — The campaign begins on Sounon
 
-Approximately one hundred years after the previous campaign ended, the current campaign began on an unidentified island in the Isles of Berres. The island is now known as [[Sounon]] and will become the shared home of Demidius's and Maarin's crews.
+Approximately one hundred years after the previous campaign ended, the current
+campaign began with a group shipwrecked on an unidentified island in the Isles
+of Berres. Every member of the shipwrecked group had spent ten years in magical
+stasis. Confirmed survivors included [[Siopi]], [[Maarin]], [[Paradox]],
+[[Kaelen Thorne]], [[Alley]], and [[Tulip]], with other survivors not yet
+recalled. [[Pete]] was present, although whether he was part of the shipwreck is
+uncertain. The island, now known as [[Sounon]], was home to many kuo-toa and an
+enslaved grippli population that included [[Bix]]. It will become the shared
+home of Demidius's and Maarin's crews.
 
 By this year, new pantheons had risen, the Lodingen Republic had become the Lodingen Empire, the Fye Empire had fallen, Nysia had risen as a semi-constitutional monarchy, and the Isles of Berres had expanded. See [[Campaign Setting]].
 
@@ -43,7 +51,18 @@ After the fall of the Titans, the Olympian Council banned *[[The Mother's Lament
 
 ### Philomela escapes Lodingen with Demidius
 
-During Demidius's childhood, armored figures monitored and tested him in Lodingen. [[Philomela Thorne]] fled with her son and later identified their pursuers as the [[Hellknight Order of the Godclaw]]. The order was attempting to elevate an Athena-descended demigod into a new god of war loyal to the Godclaw. It targeted [[Smokey Roberts|Council-of-Seven#smokey-roberts]], a demigod of [[Athena]], and used attractive women to produce children it could exploit for the project; [[Demidius Thorne]] and [[Paradox]] were confirmed results. Whether Smokey, the women, or Athena knew the true purpose remains unrecorded. Philomela and Demidius found refuge among the kobold [[Tagata Fetu]] on [[Motu Leilani]] as the community's only known non-kobold residents.
+During Demidius's childhood, armored figures monitored and tested him in
+Lodingen. [[Philomela Thorne]] fled with her son and later identified their
+pursuers as the [[Hellknight Order of the Godclaw]]. The order was attempting
+to elevate an Athena-descended demigod into a new god of war loyal to the
+Godclaw. It targeted [[Smokey Roberts|Council-of-Seven#smokey-roberts]], a
+demigod of [[Athena]], and used attractive women to produce children it could
+exploit. [[Demidius Thorne]] is a confirmed result. A later project record also
+identifies [[Paradox]] as another result and child of Smokey Roberts. Whether
+Smokey, the women, or Athena knew the true purpose remains unrecorded.
+Philomela and Demidius found refuge among the
+kobold [[Tagata Fetu]] on [[Motu Leilani]] as the community's only known
+non-kobold residents.
 
 ### Paradox escapes the Godclaw
 
@@ -51,7 +70,9 @@ Paradox was raised and invasively tested by the Godclaw. His mother, the daughte
 
 ### Paradox and Siopi are lost to the kraken
 
-As an adult, Paradox found his half-sibling [[Siopi]] and sailed with them. A kraken destroyed their vessel. They later awoke with the current party on [[Sounon]] after apparently spending ten years in magical stasis.
+As an adult, Paradox found his half-sibling [[Siopi]] and sailed with them. A
+kraken destroyed their vessel. They later awoke with the shipwrecked group on
+[[Sounon]] after spending ten years in magical stasis.
 
 ### Demidius leaves Motu Leilani
 
@@ -84,6 +105,15 @@ Those 55 deaths were sufficient to trigger [[The Culling]] early. It began immed
 The witnessed onset occurred as soon as Declan died: the world shook, the ocean split open, [[Maarin]]'s storm faded, and the heavens broke. The Eris-and-Pat revelation also belongs to this immediate aftermath, but the available accounts do not establish their exact second-by-second sequence.
 
 Declan was one of the [[seven Pirate Kings and Queens|Council-of-Seven]] of the Isles of Berres. His death reduced their number to six and left the Sunlit Chain without a lord. The heroes took possession of his Wayfinder and, because Maarin killed him and the party comes from the Isles of Berres, gained what Maarin regards as the strongest claim to succeed him.
+
+### Demidius rescues Philomela
+
+After the Battle for Tradegulf, [[Demidius Thorne]] teleported to a remote
+island and used the [[Key of Daedalus]] to
+[[retrieve his mother|Rescue-of-Philomela-Thorne]], [[Philomela Thorne]].
+Philomela probably did not require rescue from a real danger; the Key's
+permanent Paranoia Fatal Flaw likely led Demidius to believe that she did. Her
+location afterward remains unrecorded.
 
 ### Maarin proposes Dame Mathilda for the Sunlit Chain
 
@@ -123,6 +153,31 @@ Both slept in the demiplane. Each received full healing, a permanent increase of
 
 Eris killed Aristea with *death knell* during the Battle for Tradegulf, concealed the death by making her appear alive but unconscious, and pulled her soul into Tartarus. Resurrection alone cannot return her because her soul is imprisoned. Recovery requires locating, reaching, and releasing it before restoration magic can succeed.
 
+### Demidius sacrifices the Key of Daedalus
+
+Demidius found a field of narcissus and
+[[sacrificed the Key of Daedalus to Persephone|Sacrifice-of-the-Key-of-Daedalus]].
+He confessed his love for Aristea, renounced any attempt to steal her soul or
+force Persephone's hand, left the Key in the earth, and asked the Queen of the
+Underworld to return Aristea to the living. He then walked away without looking
+back.
+
+### Aristea returns as Aristea Enontië
+
+Persephone accepted Demidius's sacrifice and returned Aristea to life in a
+kobold body. She took the surname **Enontië**, “reincarnated” in High Elvish,
+and is now known as [[Aristea Enontië|Aristea-Enontie]]. She is permanently
+enlarged and should be treated as comparable in height to the other player
+characters. Her exact post-return mechanics and any conditions attached to
+Persephone's mercy remain unrecorded.
+
+### Aristea reunites with Demidius and Philomela in Tradegulf
+
+Aristea Enontië returned to ravaged Tradegulf and reunited with Demidius and
+Philomela Thorne. Around them, survivors distributed food, treated the wounded,
+and built temporary shelters; Amparo assisted the recovery effort. See
+[[Aristea’s Reincarnation|Aristeas-Reincarnation]].
+
 ### Demidius receives the Glasses of Beaumont
 
 Queen Beaumont gifted Demidius an artifact capable of unerring alignment revelation and *true seeing*.
@@ -140,7 +195,8 @@ Demidius possesses a standard Pathfinder Deck of Many Things. It remains untouch
 - When did Hermes grant each divine gift?
 - When and why did Beaumont present the glasses?
 - When was the Dawnrunner acquired or commissioned?
-- What occurred during the campaign's opening on Sounon, and when did the two crews decide to make it their home?
+- Who the other Sounon shipwreck survivors were, whether Pete shared their shipwreck and stasis, and what caused the wreck and ten-year suspension.
+- When did the two crews decide to make Sounon their home?
 - When and where did Poseidon's storm kill Maarin's family?
 - What date did the Battle for Tradegulf occur, and what forces fought there?
 - Will the party approve Maarin's succession proposal, and can Dame Mathilda be persuaded?

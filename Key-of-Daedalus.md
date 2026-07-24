@@ -2,7 +2,11 @@
 
 ![Key of Daedalus](images/artifacts/key-of-daedalus.png)
 
-The **Key of Daedalus** is one of Demidius's most strategically powerful and dangerous artifacts. It combines universal access, planar mobility, and mastery of mazes with permanent psychological and security costs.
+The **Key of Daedalus** was one of Demidius's most strategically powerful and
+dangerous artifacts. It combined universal access, planar mobility, and
+mastery of mazes with permanent psychological and security costs. Demidius has
+now [[sacrificed it to Persephone|Sacrifice-of-the-Key-of-Daedalus]] and no
+longer possesses it.
 
 ## Locks and mazes
 
@@ -17,9 +21,33 @@ Three times per day, the Key creates an extradimensional corridor to a previousl
 
 The corridor is not selective. Anyone or anything can use it, turning every route into a temporary breach that requires observation, access control, and a closure plan.
 
+## Rescue of Philomela
+
+After the [[Battle for Tradegulf]], Demidius teleported to a remote island and
+used the Key to [[retrieve his mother|Rescue-of-Philomela-Thorne]],
+[[Philomela Thorne]]. Philomela probably did not face an actual threat. The
+Key's permanent Paranoia Fatal Flaw likely convinced Demidius that she required
+immediate rescue, making this incident the clearest recorded example of the
+artifact's power enabling conduct prompted by its own curse. The record does
+not yet establish whether this use created one of the Key's week-long
+corridors or relied on another aspect of the artifact.
+
 ## Permanent cost
 
 The Key's first use permanently gave Demidius the **Paranoia** Fatal Flaw. Its power must therefore be evaluated together with the operational burden and personal cost it creates.
+
+## Sacrifice to Persephone
+
+After [[Eris]] killed [[Aristea]] and imprisoned her soul in Tartarus,
+Demidius found a field of narcissus and offered the Key to [[Persephone]]. He
+asked the Queen of the Underworld to return Aristea to the living, pressed the
+Key into the earth, and walked away without looking back.
+
+This [[willing sacrifice|Sacrifice-of-the-Key-of-Daedalus]] removed the Key
+from Demidius's available equipment and strategic options. Persephone accepted
+the offering and returned Aristea as [[Aristea Enontië|Aristea-Enontie]], a
+reincarnated kobold. The Key's current ownership and condition remain unknown.
+The Paranoia Fatal Flaw already created by the Key is not known to have ended.
 
 ## Related pages
 
@@ -27,3 +55,5 @@ The Key's first use permanently gave Demidius the **Paranoia** Fatal Flaw. Its p
 - [[Strategic Assets]]
 - [[Fatal Flaws]]
 - [[Risk Management Engine]]
+- [[Rescue of Philomela Thorne]]
+- [[One Spring of My Own|Sacrifice-of-the-Key-of-Daedalus]]

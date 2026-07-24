@@ -10,9 +10,9 @@
 
 - **The Culling has begun.** Gods may be challenged, killed, replaced, or reconciled with the New Gods. Queen Beaumont's defeat of Ares proves that the divine order is changing in public and permanent ways.
 - **The old pantheon has fractured.** Kronos's escape from the Underworld triggered a schism. The group fights for the New Gods and has already fought the Lords of Order and the Dogs of War.
-- **Aristea is beyond ordinary resurrection.** Her soul is trapped in Tartarus. The party needs an extraction operation, not merely a resurrection spell.
-- **Demidius's reach is outgrowing one adventuring party.** The Dawnrunner, Epic Leadership, divine alliances, inherited demiplane, and planar corridors all require officers, procedures, and security.
-- **Sounon is becoming the crews' shared home.** The island where the campaign began will support both Demidius's and Maarin's crews, although its government, facilities, defenses, and exact anchorage arrangements remain undeveloped in the record.
+- **Aristea has returned in a new body.** Persephone accepted the Key of Daedalus and returned her as [[Aristea Enontië|Aristea-Enontie]], a permanently enlarged kobold. Her deceased elven incarnation remains recorded under [[Aristea of the Shifting Tides|Aristea]].
+- **Demidius's reach is outgrowing one adventuring party.** The Dawnrunner, Epic Leadership, divine alliances, and inherited demiplane all require officers, procedures, and security. The Key of Daedalus is no longer an available asset.
+- **Sounon is becoming the crews' shared home.** The campaign began there after Siopi, Maarin, Paradox, Kaelen, Alley, Tulip, and other survivors were shipwrecked and held in ten years of magical stasis. The island held many kuo-toa and an enslaved grippli population that included Bix. It will support both Demidius's and Maarin's crews, although its government, facilities, defenses, and exact anchorage arrangements remain undeveloped in the record.
 - **Travel through Berres is controlled.** Poseidon's curse disables ordinary navigation in the Shipbreaker Sea. The Council's fourteen Wayfinders make navigation, succession, and maritime access parts of the same political problem.
 
 ## The Culling
@@ -23,16 +23,19 @@ The heavens proclaimed her **Queen of Nysia, Slayer of War, and Minor Goddess of
 
 See [[Gods and Divine Factions]] for the post-schism faction map.
 
-## The Aristea objective
+## The Aristea objective — achieved
 
-Aristea has died, and her soul is imprisoned in Tartarus. Resurrection magic does not bypass soul imprisonment. Recovery therefore has four distinct problems:
+Aristea's half-elven incarnation died and her soul was imprisoned in Tartarus.
+Resurrection magic could not bypass that imprisonment. Demidius ultimately
+rejected a forced extraction and sacrificed the Key of Daedalus to Persephone.
+Persephone accepted the offering and returned Aristea to life as the kobold
+Aristea Enontië.
 
-1. Locate the soul precisely.
-2. Reach Tartarus and the place of confinement.
-3. Break or circumvent the imprisonment.
-4. Extract the soul before attempting restoration.
-
-The Key of Daedalus becomes more useful after a place has already been visited, so reconnaissance and the first insertion remain the difficult part. Open corridors must be guarded in both directions.
+The current questions are no longer how to extract her soul. They are how her
+reincarnated ancestry affects her mechanics, what memories she retains of
+Tartarus and Persephone, whether Persephone attached conditions, and what
+Dawnrunner office Aristea resumes. The Key remains surrendered, and any older
+open corridors remain security concerns until their expiry or a GM ruling.
 
 ## The Dawnrunner
 

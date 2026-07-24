@@ -11,7 +11,7 @@ This index covers Demidius's signature possessions and other campaign-defining a
 | [[Seven-Pipped Gem]] | Hermes's custom progression | Post-roll luck on any d20 roll | Immediate-action timing and daily uses |
 | [[Eyebrow Piercing of Confidence]] | Legendary item | Raises mental ability scores through luck | Raises Fatal Flaw DCs by 5 |
 | [[Hermes's Boots of Speed]] | Gift from Hermes | Free-action quickening and a daily +5 spell DC | Scarce encounter-defining uses |
-| [[Key of Daedalus]] | Campaign artifact | Universal unlocking and planar corridors | Permanent Paranoia; open corridors |
+| [[Key of Daedalus]] | Campaign artifact; sacrificed to Persephone | Universal unlocking and planar corridors | No longer held by Demidius; Permanent Paranoia remains |
 | [[Glasses of Beaumont]] | Gift from Queen Beaumont | Alignment revelation and *true seeing* | Limited daily uses |
 | [[Deck of Many Things]] | Major artifact | Extreme, reality-altering variance | Untouched for good reason |
 | [The Mother's Lament](The-Mothers-Lament) | Banned campaign artifact | Suppressed history of Keto, Echidna, and Gaia | Custody, powers, and surviving copies unknown |
@@ -47,6 +47,13 @@ The brass key opens any mundane or magical lock as a full-round action; godly ma
 
 The key also defeats *maze* and grants mastery of exits within the Labyrinth. Its first use permanently gave Demidius the Paranoia Fatal Flaw. Every corridor is both a route and a temporary breach requiring observation and access control.
 
+After Aristea's soul was imprisoned in Tartarus, Demidius
+[[sacrificed the Key to Persephone|Sacrifice-of-the-Key-of-Daedalus]] in a
+field of narcissus and asked for Aristea's return. He walked away without
+reclaiming it. Persephone accepted the sacrifice and returned Aristea as
+[[Aristea Enontië|Aristea-Enontie]]. The Key is no longer an available
+Demidius asset; the artifact's present state remains unrecorded.
+
 ## Glasses of Beaumont
 
 ![Glasses of Beaumont](images/artifacts/glasses-of-beaumont.png)
@@ -65,3 +72,4 @@ Demidius possesses an untouched standard Pathfinder Deck of Many Things. No one 
 - [[Strategic Assets]]
 - [[Fatal Flaws]]
 - [[Campaign Rules]]
+- [[One Spring of My Own|Sacrifice-of-the-Key-of-Daedalus]]

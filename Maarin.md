@@ -6,6 +6,10 @@ Maarin is a 17th-level mistsoul undine player character and captain of the *Matc
 
 Maarin began with a different divine bloodline as a one-quarter godling. Through later boons she gained the strength of a demigod and was adopted by Persephone.
 
+Maarin was among the confirmed characters shipwrecked on [[Sounon]] at the
+campaign's beginning. The entire shipwrecked group had spent ten years in
+magical stasis before awakening.
+
 ## Character identity
 
 | Field | Confirmed information |

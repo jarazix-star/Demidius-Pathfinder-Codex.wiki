@@ -59,7 +59,14 @@ Demidius was born in Lodingen, though his memories of that time are faint and fr
 
 Philomela later told him that they had escaped the [[Hellknight Order of the Godclaw]].
 
-The Godclaw was attempting to raise an Athena-descended demigod into a new god of war loyal to the order. It targeted Demidius's father, [[Smokey Roberts|Council-of-Seven#smokey-roberts]], because Smokey is a demigod of [[Athena]], then used attractive women to produce children through him for the project. Demidius and [[Paradox]] were confirmed results. Whether Smokey, Philomela, the other women, or Athena knew the program's true purpose remains unrecorded.
+The Godclaw was attempting to raise an Athena-descended demigod into a new god
+of war loyal to the order. It targeted Demidius's father,
+[[Smokey Roberts|Council-of-Seven#smokey-roberts]], because Smokey is a
+demigod of [[Athena]], then used attractive women to produce children through
+him for the project. Demidius is a confirmed result. A later account also
+identifies [[Paradox]] as another result and child of Smokey Roberts. Whether
+Smokey, Philomela, the other women, or Athena knew the program's true purpose
+remains unrecorded.
 
 ## Motu Leilani
 
@@ -75,7 +82,12 @@ He has wandered the Isles ever since, relying on charm and wit more often than h
 
 ## Family
 
-[[Philomela Thorne]] is Demidius's mother. [[Smokey Roberts|Council-of-Seven#smokey-roberts]] is his father and a demigod of Athena. [[Siopi]] and [[Paradox]] were also children of Smokey Roberts, former party members, and adventuring companions; Siopi was Demidius's nonbinary half-sibling and Paradox his half-brother. Demidius and Paradox are the two confirmed products of the Godclaw's war-god project; that status is not presently established for Smokey's other children. Both Siopi and Paradox are deceased. Paradox left seven reported wives and six reported biological children across the Isles. [[Tulip]] is another half-brother and fellow demigod of Aphrodite.
+[[Philomela Thorne]] is Demidius's mother.
+[[Smokey Roberts|Council-of-Seven#smokey-roberts]] is his father and a demigod
+of Athena. [[Siopi]] and [[Paradox]] are Smokey's children and therefore
+Demidius's half-siblings. Both Siopi and Paradox are deceased.
+Paradox left seven reported wives and six reported biological children across
+the Isles. [[Tulip]] is another half-brother and fellow demigod of Aphrodite.
 
 [[Aelwyn]], a platinum-skinned female paladin and officer aboard the *Matcha Frappuccino*, is Demidius's paternal half-sister because she is also a child of Smokey Roberts. The history of their sibling relationship has not yet been recorded.
 
@@ -85,7 +97,13 @@ Demidius's deceased brother, whose demiplane he inherited and whose possible rei
 
 ## Romantic history
 
-Demidius's romantic life has included a mutual and renewed love with [[Aristea]], rejected courtship of his former cohort [[Nyssa]], and a magically imposed fixation on the Pirate Queen Rosalind Galeheart. The last of these was caused by an Aphroditean curse and ended when the curse was lifted; Demidius and Rosalind have never met. See [[Demidius Romantic History]] for the complete account.
+Demidius's romantic life has included a mutual and renewed love with the elven
+[[Aristea of the Shifting Tides|Aristea]], now continued after Persephone
+returned her as [[Aristea Enontië|Aristea-Enontie]]; rejected courtship of his
+former cohort [[Nyssa]]; and a magically imposed fixation on the Pirate Queen
+Rosalind Galeheart. The last of these was caused by an Aphroditean curse and
+ended when the curse was lifted; Demidius and Rosalind have never met. See
+[[Demidius Romantic History]] for the complete account.
 
 ## Why Charisma matters
 
@@ -109,9 +127,27 @@ Epic Leadership, a reported Leadership score of 49, the Dawnrunner's officers an
 
 His enhanced Suzerain power can distribute powers to **every ally within 250 feet**. The 250 value is a range, not a recipient limit, so a sufficiently dense allied formation may contain more than 250 beneficiaries. Demidius can also distribute while hidden or invisible, and can distribute telepathically within 30 feet.
 
-### Planar logistics
+### Planar logistics and sacrifice
 
-The Key of Daedalus and inherited demiplane give Demidius exceptional reach and preparation capacity. They also create persistent risks: corridors remain open for a week and can be used by anyone, while the demiplane's sleep blessing imposes permanent Loyalty toward its owner.
+The inherited demiplane gives Demidius exceptional reach and preparation
+capacity. Its sleep blessing imposes permanent Loyalty toward its owner.
+
+The [[Key of Daedalus]] formerly extended that reach through week-long planar
+corridors. After the [[Battle for Tradegulf]], Demidius teleported to a remote
+island and used it to
+[[retrieve Philomela Thorne|Rescue-of-Philomela-Thorne]]. Philomela probably
+was not in real danger; the Key's Paranoia curse likely convinced Demidius
+that she required rescue.
+
+After Aristea's soul was imprisoned in Tartarus, Demidius
+[[sacrificed the Key to Persephone|Sacrifice-of-the-Key-of-Daedalus]]. He left
+it among narcissus flowers and asked Persephone to return Aristea to the
+living. The Key is no longer part of his available equipment. Persephone
+accepted the sacrifice and returned Aristea as the kobold
+[[Aristea Enontië|Aristea-Enontie]].
+
+Demidius later reunited Aristea with Philomela amid the reconstruction of
+Tradegulf. See [[Aristea’s Reincarnation|Aristeas-Reincarnation]].
 
 ### Blood of the Lernaean Hydra
 
@@ -139,6 +175,8 @@ These are operational constraints requiring prearranged extraction authority, in
 - [[Demidius Romantic History]]
 - [[Hermes’ Earrings of Arcane Refrain|Hermes-Earrings-of-Arcane-Refrain]]
 - [[Strategic Assets]]
+- [[One Spring of My Own|Sacrifice-of-the-Key-of-Daedalus]]
+- [[Aristea Enontië|Aristea-Enontie]]
 - [[Tulip]]
 - [[Aphrodite]]
 - [[Aelwyn]]

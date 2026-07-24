@@ -8,6 +8,10 @@ Pete also operates a shop in [[Glistria]]. The shop contains portals connecting 
 
 Pete is in a relationship with [[Fizz]], an avatar of [[Hermes]].
 
+Pete was present on [[Sounon]] when the campaign began. It has not been
+confirmed whether he was one of the shipwreck survivors, shared their ten-year
+magical stasis, or reached the island by another route.
+
 ## Crew profile
 
 | Field | Recorded information |

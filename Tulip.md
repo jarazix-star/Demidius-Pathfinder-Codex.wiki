@@ -4,6 +4,10 @@
 
 Tulip is a male gnome sorcerer of the unicorn bloodline, an exceptional cook, and a healer. He serves as head chef aboard the *Matcha Frappuccino*, is a demigod of [[Aphrodite]], and is the half-brother of [[Demidius Thorne]]. Tulip recently married [[Alley]].
 
+Tulip was among the confirmed characters shipwrecked on [[Sounon]] at the
+campaign's beginning. The entire shipwrecked group had spent ten years in
+magical stasis before awakening.
+
 ## Confirmed information
 
 | Field | Recorded information |

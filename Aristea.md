@@ -1,16 +1,28 @@
-# Aristea
+# Aristea of the Shifting Tides
+
+## Deceased elven incarnation
 
 ![Aristea character reference sheet](images/aristea-reference-sheet.png)
 
-Aristea of the Shifting Tides was a mythic half-elven island wizard, sea-devotee, merchant-mage, item creator, shapeshifter, Demidius's cohort, and the Dawnrunner's navigator and chief engineer. Her verified level-17 build is **Exploiter Wizard 9 / Crossblooded Wildblooded Sorcerer 1 / Arcane Trickster 7**. She was neutral good and devoted to [[Nereus]], specializing in water, cold, controlled transformation, crafting, healing, and a campaign-specific sneak-attack ray engine. [[Eris]] killed her with *death knell* during the [[Battle for Tradegulf]], concealed the death by making Aristea appear alive but unconscious, and pulled her soul into Tartarus.
+Aristea of the Shifting Tides was the elven incarnation of
+[[Aristea Enontië|Aristea-Enontie]], a mythic half-elven island wizard,
+sea-devotee, merchant-mage, item creator, shapeshifter, Demidius's cohort, and
+the Dawnrunner's navigator and chief engineer. Her verified level-17 build was
+**Exploiter Wizard 9 / Crossblooded Wildblooded Sorcerer 1 / Arcane Trickster
+7**. She was neutral good and devoted to [[Nereus]], specializing in water,
+cold, controlled transformation, crafting, healing, and a campaign-specific
+sneak-attack ray engine. [[Eris]] killed this incarnation with *death knell*
+during the [[Battle for Tradegulf]], concealed the death by making Aristea
+appear alive but unconscious, and pulled her soul into Tartarus. Persephone
+later returned that soul to life in a kobold body.
 
 ## Current status
 
 | Field | Recorded information |
 |---|---|
 | Life status | Deceased |
-| Soul status | Imprisoned in Tartarus |
-| Resurrection status | Blocked until the soul is released |
+| Soul status | Released and reincarnated as [[Aristea Enontië|Aristea-Enontie]] |
+| Resurrection status | Resolved through Persephone's mercy; this elven body remains deceased |
 | Relationship to Demidius | Cohort and ally; affected by Loyalty toward Demidius |
 | Class and level | Level 17: Exploiter Wizard 9 / Crossblooded Wildblooded Sorcerer 1 / Arcane Trickster 7 |
 | Ancestry | Mythic half-elf |
@@ -88,9 +100,10 @@ The backstory frames a possible reunion as two people reshaped by gods and fate 
 
 A simulacrum of Aristea now helps a simulacrum of Demidius run [[Kiss from a Rose]], Demidius's hostel in a suburb of [[Glistria]]. Both duplicates dress humbly. The record does not yet establish how Aristea's death and soul imprisonment affect her simulacrum.
 
-## The Tartarus objective
+## The Tartarus objective — resolved
 
-Ordinary resurrection cannot overcome soul imprisonment. Recovering Aristea requires the group to:
+Ordinary resurrection could not overcome soul imprisonment. Recovering
+Aristea required the group to:
 
 1. Locate her soul precisely.
 2. Reach Tartarus and the site of imprisonment.
@@ -98,7 +111,13 @@ Ordinary resurrection cannot overcome soul imprisonment. Recovering Aristea requ
 4. Extract it safely.
 5. Perform resurrection or mythic restoration only after the soul is free.
 
-The Key of Daedalus can create return corridors to locations that have already been visited, but it does not solve the first insertion or the imprisonment itself. Any open corridor also remains usable by anyone or anything for one week.
+The Key of Daedalus could create return corridors to locations already
+visited, but it could not solve the first insertion or Aristea's imprisonment.
+Demidius
+[[sacrificed the Key to Persephone|Sacrifice-of-the-Key-of-Daedalus]], asking
+the Queen of the Underworld to return Aristea to the living. Persephone granted
+the return, and Aristea now lives in a reincarnated kobold body as
+[[Aristea Enontië|Aristea-Enontie]]. The Key remains surrendered.
 
 ## Mechanical identity — incomplete
 
@@ -121,16 +140,22 @@ The remaining mechanical unknowns are her current mythic tier under the campaign
 
 Aristea's confirmed visual reference depicts a poised elven woman with a luminous pale complexion, bright blue eyes, long pointed ears, and exceptionally long silver-white hair arranged in an elaborate crown braid that flows into heavy braids and curls. She wears an elegant open-backed winter ensemble of deep navy sleeves and mantle panels, a floor-length white skirt, gold filigree fittings, and delicate silver frost-vine embroidery.
 
-The character sheet above preserves this appearance in front, side, and back views and provides winter-court, workshop, and expedition variants.
+The character sheet above preserves this appearance in front, side, and back
+views and provides winter-court, workshop, and expedition variants. It remains
+the **definitive appearance of elven Aristea** and must not be discarded or
+retroactively replaced by her kobold incarnation.
 
 ## Related pages
 
+- [[Aristea’s Reincarnation|Aristeas-Reincarnation]]
 - [[Party Roster]]
+- [[Aristea Enontië|Aristea-Enontie]]
 - [[Campaign Guide]]
 - [[Campaign Timeline]]
 - [[Inherited Demiplane]]
 - [[Fatal Flaws]]
 - [[Nereus]]
+- [[One Spring of My Own|Sacrifice-of-the-Key-of-Daedalus]]
 - [[Animal Lord of the Tides]]
 - [[Kiss from a Rose]]
 - [[Battle for Tradegulf]]

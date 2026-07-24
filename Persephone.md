@@ -18,6 +18,23 @@ Persephone, daughter of Demeter, became queen of the Underworld after Hades carr
 
 > Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
 
+## The offering in the narcissus
+
+After [[Eris]] killed [[Aristea]] and imprisoned her soul in Tartarus,
+[[Demidius Thorne]] came to a field of narcissus and offered Persephone the
+[[Key of Daedalus]]. He acknowledged that the artifact could open locks,
+kingdoms, and worlds but could not open the road back to Aristea. He confessed
+his love, renounced force and theft, left the Key in the earth, and asked for
+“one spring of my own.”
+
+Demidius then walked away without reclaiming the artifact, entrusting both the
+Key and Aristea's fate to Persephone. Persephone accepted the sacrifice and
+returned Aristea to the living as a kobold. She now bears the High Elvish
+surname **Enontië**, meaning “reincarnated,” and is known as
+[[Aristea Enontië|Aristea-Enontie]]. Any conditions attached to Persephone's
+mercy have not yet been recorded. See
+[[One Spring of My Own|Sacrifice-of-the-Key-of-Daedalus]].
+
 ## Artwork and mythology sources
 
 - Campaign portrait: original generated artwork created for *The Arrival* wiki.
@@ -28,3 +45,7 @@ Persephone, daughter of Demeter, became queen of the Underworld after Hades carr
 
 - [[Greek Mythology]]
 - [[Gods and Divine Factions]]
+- [[Aristea]]
+- [[Aristea Enontië|Aristea-Enontie]]
+- [[Demidius Thorne]]
+- [[One Spring of My Own|Sacrifice-of-the-Key-of-Daedalus]]

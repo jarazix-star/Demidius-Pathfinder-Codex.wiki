@@ -10,13 +10,35 @@
 |---|---|
 | Campaign origin | The campaign began on Sounon |
 | Starting year | 150 P.A. |
-| Starting situation | The heroes did not initially know which island they were on |
+| Starting situation | A group of shipwreck survivors awoke after ten years in magical stasis without initially knowing which island they were on |
+| Confirmed shipwrecked survivors | [[Siopi]], [[Maarin]], [[Paradox]], [[Kaelen Thorne]], [[Alley]], and [[Tulip]], plus others not yet recalled |
+| Other person present | [[Pete]] was on Sounon, but whether he was shipwrecked is unconfirmed |
+| Starting inhabitants | Numerous kuo-toa and an enslaved grippli population that included [[Bix]] |
 | Region | The Sunlit Chain, formerly ruled by Sea Serpent Declan |
 | Current importance | Intended shared home of Demidius's and Maarin's crews |
 | Associated ships | *Dawnrunner* and *Matcha Frappuccino* |
 | Long-term function | Home base for the two captains, their officers, and their crews |
 
 Sounon's role joins two otherwise independent galleons and command structures around a common home. Reliable access is a strategic concern because Poseidon's curse prevents ordinary compass and nighttime celestial navigation throughout the [[Shipbreaker Sea|Campaign Setting#The Shipbreaker Sea]]. The settlement, naval, defensive, and political arrangements needed to support that role have not yet been recorded.
+
+## The opening shipwreck and ten-year stasis
+
+The campaign opened with a group of characters shipwrecked on Sounon. Every
+member of that shipwrecked group had spent **ten years in magical stasis**
+before awakening on the island. Confirmed members included [[Siopi]],
+[[Maarin]], [[Paradox]], [[Kaelen Thorne]], [[Alley]], and [[Tulip]]. Other
+shipwreck survivors were present, but their names have not yet been recovered
+from the campaign record.
+
+[[Pete]] was also on Sounon during the opening events. It is not yet known
+whether he arrived in the same shipwreck, was caught in the same stasis, or was
+already present by another route.
+
+The island was not uninhabited. It held many **kuo-toa** and a population of
+enslaved **grippli**. [[Bix]] was among the enslaved grippli. The current record
+does not yet establish who enslaved them, how the kuo-toa were organized, how
+the shipwreck occurred, who imposed the stasis, or how the survivors freed Bix
+and the other grippli.
 
 ## Recorded map features
 
@@ -47,8 +69,11 @@ These are planning implications rather than established improvements. No constru
 ## Open details
 
 - Sounon's precise routes within the Sunlit Chain and its position relative to Nysia and Tradegulf.
-- Who controlled or inhabited Sounon when the campaign began.
-- What happened during the campaign's opening events.
+- Who controlled the kuo-toa and the enslaved grippli population.
+- The names of the other shipwreck survivors.
+- Whether Pete was shipwrecked, affected by the stasis, or present by another route.
+- What caused the shipwreck and the ten-year magical stasis.
+- How Bix and the other enslaved grippli were freed.
 - The history and current state of the Temple of Springs.
 - The former inhabitants and fate of the Village Ruins.
 - What is concealed in the Hidden Cove.
