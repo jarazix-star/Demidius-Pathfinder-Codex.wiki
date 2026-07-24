@@ -14,7 +14,7 @@ This index covers Demidius's signature possessions and other campaign-defining a
 | [[Key of Daedalus]] | Campaign artifact | Universal unlocking and planar corridors | Permanent Paranoia; open corridors |
 | [[Glasses of Beaumont]] | Gift from Queen Beaumont | Alignment revelation and *true seeing* | Limited daily uses |
 | [[Deck of Many Things]] | Major artifact | Extreme, reality-altering variance | Untouched for good reason |
-| [[The Mother's Lament|The-Mothers-Lament]] | Banned campaign artifact | Suppressed history of Keto, Echidna, and Gaia | Custody, powers, and surviving copies unknown |
+| [The Mother's Lament](The-Mothers-Lament) | Banned campaign artifact | Suppressed history of Keto, Echidna, and Gaia | Custody, powers, and surviving copies unknown |
 
 ## Dangerous consumables
 
