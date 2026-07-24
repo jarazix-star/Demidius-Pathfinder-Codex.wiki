@@ -22,6 +22,7 @@
 - [[Vornix Drazgul]]
 - [[Qarvel Drah'kar]]
 - [[Zephyra Coralshade]]
+- [[Rickard]]
 - [[Aristea Enontië|Aristea-Enontie]]
 - [[Aristea of the Shifting Tides|Aristea]]
 - [[Aristea’s Reincarnation|Aristeas-Reincarnation]]

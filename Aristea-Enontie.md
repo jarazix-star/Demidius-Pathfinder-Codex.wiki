@@ -27,7 +27,7 @@ different souls.
 | Life status | Living; returned through Persephone's mercy |
 | Ancestry | Kobold |
 | Apparent stature | Permanently enlarged; comparable in height to the other player characters |
-| Previous incarnation | [[Aristea of the Shifting Tides|Aristea]], mythic half-elf |
+| Previous incarnation | [Aristea of the Shifting Tides](Aristea), mythic half-elf |
 | Class and level | Latest confirmed pre-reincarnation record: level 17, Exploiter Wizard 9 / Crossblooded Wildblooded Sorcerer 1 / Arcane Trickster 7 |
 | Alignment | Neutral good |
 | Deity | [[Nereus]] |

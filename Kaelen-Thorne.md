@@ -1,6 +1,6 @@
 # Kaelen Thorne
 
-![Kaelen Thorne listening to the forest beside a beaver](images/characters/kaelen-thorne.png)
+![Kaelen Thorne character reference panel](images/characters/kaelen-thorne-character-reference-panel-canonical.png)
 
 **Kaelen Thorne** was an elven druid and a now-deceased former member of the adventuring party. Quiet by nature, she preferred animals and the stillness of the wild to most people.
 
@@ -14,6 +14,7 @@
 | Party status | Deceased former player character |
 | Parents | An elven herbalist and an elven ranger; names not yet recorded |
 | Teacher | Ylvara, an elven elder |
+| Deity | [[Hermes]] |
 | Central outlook | The balance between civilization and nature sometimes must be enforced |
 
 ## Childhood and training
@@ -30,6 +31,10 @@ Kaelen came to understand that harmony between the civilized world and nature di
 
 > She likes animals. She does not like you.
 
+Kaelen worshiped [[Hermes]]. How she understood the messenger god through her
+druidic calling—and whether she emphasized travel, boundaries, animal
+husbandry, or another aspect of his divine portfolio—has not yet been recorded.
+
 ## Shipwreck on Sounon
 
 Kaelen was one of the confirmed characters shipwrecked on [[Sounon]] at the
@@ -40,12 +45,21 @@ unrecorded.
 
 ## Unresolved history
 
-- Kaelen's level, druidic tradition or archetype, divine patron, animal companion, and signature magic.
+- Kaelen's level, druidic tradition or archetype, animal companion, and signature magic.
 - How and when she joined the group before the Sounon shipwreck.
 - Her adventures with Demidius and the other heroes.
 - The circumstances and date of her death.
 - Whether her surname establishes a family relationship with [[Demidius Thorne]] or another branch of the Thorne family.
 - Her appearance and any surviving possessions, memorials, or unfinished obligations.
+
+## Artwork record
+
+- [User-selected definitive character reference panel](images/characters/kaelen-thorne-character-reference-panel-canonical.png)
+- [Forest portrait with a beaver](images/characters/kaelen-thorne.png)
+- The reference panel is Kaelen's user-selected canonical visual design.
+- Embedded labels concerning Riverclaw, specific wild-shape forms, named equipment,
+  and other mechanics are not treated as confirmed campaign facts unless they
+  are separately established in the written record.
 
 ## Related pages
 

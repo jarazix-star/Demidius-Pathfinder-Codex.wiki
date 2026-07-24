@@ -13,7 +13,7 @@ This roster tracks player characters, cohorts, and close adventuring companions 
 | [[Demidius Thorne]] | Level 17 captain, oracle, mythic controller, party face, and Suzerain | Active | Extensive |
 | [[Amparo Decoris Ignatius]] | Level 17 nonbinary undine life oracle; demigod; first mate of the *Matcha Frappuccino* | Not recorded | Partial |
 | [[Roy]] | Level 17 bard; first mate of the Dawnrunner; only pure-mortal PC | Not recorded | Partial |
-| [[Aristea Enontië|Aristea-Enontie]] | Reincarnated kobold; permanently enlarged to party-scale height; devotee of Nereus; Demidius's cohort; crafter, ray striker, water-and-cold specialist, healer, shapeshifter, and [[Animal Lord of the Tides]] | Living; returned through Persephone's mercy | [[Reunited with Demidius and Philomela in Tradegulf|Aristeas-Reincarnation]]; post-return mechanics need reconciliation |
+| [Aristea Enontië](Aristea-Enontie) | Reincarnated kobold; permanently enlarged to party-scale height; devotee of Nereus; Demidius's cohort; crafter, ray striker, water-and-cold specialist, healer, shapeshifter, and [[Animal Lord of the Tides]] | Living; returned through Persephone's mercy | [Reunited with Demidius and Philomela in Tradegulf](Aristeas-Reincarnation); post-return mechanics need reconciliation |
 | [[Maarin]] | Level 17 undine captain of the *Matcha Frappuccino*; champion of Persephone; divine and damage specialist | Active | Partial |
 | [[Okeanikos]] | Level 15 male mortal god; sorcerer and Dragon Disciple; child of Echidna; Maarin's cohort and worshiper; *Matcha Frappuccino* officer; damage specialist | Active status not recorded | Partial |
 
@@ -22,7 +22,7 @@ This roster tracks player characters, cohorts, and close adventuring companions 
 | Character | Known role | Current status | Page completeness |
 |---|---|---|---|
 | [[Kaelen Thorne]] | Elven druid; student of the elder Ylvara; defender of animals and the balance of nature | Deceased | Substantial backstory; mechanics and death unrecorded |
-| [[Aristea of the Shifting Tides|Aristea]] | Level 17 neutral-good mythic half-elf; former Dawnrunner navigator and chief engineer; Demidius's cohort; water-and-cold specialist and primary crafter | Elven incarnation deceased; soul reincarnated as [[Aristea Enontië|Aristea-Enontie]] | Extensive backstory, mechanics, and definitive elven artwork preserved |
+| [Aristea of the Shifting Tides](Aristea) | Level 17 neutral-good mythic half-elf; former Dawnrunner navigator and chief engineer; Demidius's cohort; water-and-cold specialist and primary crafter | Elven incarnation deceased; soul reincarnated as [Aristea Enontië](Aristea-Enontie) | Extensive backstory, mechanics, and definitive elven artwork preserved |
 | [[Paradox]] | Alear Vorex; male former party member; child of Smokey Roberts; Godclaw test subject; sibling and former party mate of Siopi; Deep One-cursed sailor, thief, and shadow-magic rogue | Deceased; circumstances unrecorded | Substantial backstory, family history, and appearance; formal mechanics and death unrecorded |
 | [[Siopi]] | Nonbinary, femininely presenting former party member; child of Smokey Roberts; Demidius's half-sibling; helped decipher the map in *The Mother's Lament* | Deceased; circumstances unrecorded | Substantial identity and campaign contribution; mechanics and death unrecorded |
 
@@ -38,7 +38,7 @@ Roy is the only pure mortal currently identified in the group. Every other confi
 |---|---|---|
 | [[Demidius Thorne]] | Captain | Commands the Dawnrunner |
 | [[Roy]] | First mate and bard | Level 17; only pure mortal; Hestia worshiper and trusted morale leader |
-| [[Aristea Enontië|Aristea-Enontie]] | Post-return office not yet reconfirmed | Reincarnated kobold continuation of the former navigator and chief engineer; permanently enlarged to party-scale height |
+| [Aristea Enontië](Aristea-Enontie) | Post-return office not yet reconfirmed | Reincarnated kobold continuation of the former navigator and chief engineer; permanently enlarged to party-scale height |
 | [[Lilly]] | Bosun and logistics | Zujuck's sister; demigod of Hermes |
 | [[Zujuck]] | Lookout | Level 15; Lilly's brother; air bloodline demigod |
 | [[Binky]] | Siege engineer and cannon specialist | Blessed of Ena; paid in cannon parts |
@@ -52,11 +52,12 @@ Roy is the only pure mortal currently identified in the group. Every other confi
 | [[Rurd]] | Engineer | Level 7 gnome wizard of Hephaestus |
 | [[Jenqa the Green Revenger]] | Counter-piracy | Level 10 goblin zealot of Athena |
 | [[Pete]] | Shopkeeper; petty officer; skilled gnome artificer and mystery-box merchant | Owns a Glistria shop with portals to both sister ships; partner of Fizz, Hermes's avatar |
-| [[Crystal]] | Petty officer; Elite | Worships Artemis |
-| [[Gideon]] | Petty officer; Elite; archer-bard | Male; probably blond; worships Apollo; plays his bowstring like a harp |
+| [Crystal, the Vengeful Bride](Crystal) | Petty officer; Elite | Worships Artemis; origin of her epithet is unrecorded |
+| [[Gideon]] | Level 20 bard; petty officer; Elite; archer | Male; probably blond; worships Apollo; plays his bowstring like a harp |
 | [[Vornix Drazgul]] | Quartermaster; petty officer | Male kobold hired by Demidius; proposes charitable anti-corruption operations with the Maker's Knot |
 | [[Qarvel Drah'kar]] | Petty officer; siege engineer | Male sea elf; proposes sea-game commerce and pirate hunting with a 10% acquisition fee |
 | [[Zephyra Coralshade]] | Petty officer; siege engineer | Female sea elf; proposes paired-fare luxury passage with one free passenger per paying passenger |
+| [[Rickard]] | Dawnrunner crew member; paladin | Neutral good; worships Hermes; rank and duties not yet recorded |
 
 Zujuck is a member of the Dawnrunner's crew, but he is **not a player character**.
 

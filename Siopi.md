@@ -1,6 +1,6 @@
 # Siopi
 
-![Siopi working carefully with a mallet and chisel beside two barrels](images/characters/siopi-arrival-portrait-v1.png)
+![Siopi character reference panel](images/characters/siopi-character-reference-panel-v1.png)
 
 **Siopi** was a nonbinary, femininely presenting former party member and the
 sibling and adventuring companion of [[Alear “Paradox” Vorex|Paradox]].
@@ -62,6 +62,8 @@ No memorial, burial place, surviving equipment, will, divine afterlife, or possi
 
 ## Artwork record
 
+- [Definitive character reference panel](images/characters/siopi-character-reference-panel-v1.png)
+- [Harbor-side working portrait](images/characters/siopi-arrival-portrait-v1.png)
 - [Original miniature reference](images/characters/siopi-mini-reference.png)
 - The miniature establishes Siopi's lavender skin, pointed ears, feminine presentation, white bun, gold spectacles, work gear, mallet, chisel, and barrels.
 - The finished wiki portrait preserves those features while placing them in a harbor-side working environment.

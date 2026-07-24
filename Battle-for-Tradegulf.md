@@ -1,6 +1,6 @@
 # Battle for Tradegulf
 
-![The aftermath of the Battle for Tradegulf: Maarin stands over the defeated Declan as Eris reveals herself and Aristea and Sly lie dead](images/events/battle-for-tradegulf-arrival.png)
+![The aftermath of the Battle for Tradegulf: Maarin stands over the defeated Declan as Eris reveals herself and Aristea and Sly lie dead](images/events/battle-for-tradegulf-arrival-v2.png)
 
 *Campaign illustration of Maarin's victory over Declan, Eris's intervention, and the deaths that triggered the Culling.*
 

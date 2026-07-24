@@ -1,6 +1,6 @@
 # Paradox
 
-![Paradox, with divided red-and-blue hair and matching heterochromia](images/characters/paradox-arrival-portrait-v2.png)
+![Alear “Paradox” Vorex character reference panel](images/characters/paradox-character-reference-panel-v4.png)
 
 **Alear “Paradox” Vorex** was a male former party member, sailor, thief, and
 silver-tongued pirate. His mother was **Drazila Vorex**, his maternal
@@ -38,6 +38,8 @@ Roberts; Thalin is not part of the current canon.
 ## Appearance
 
 Paradox has striking, deliberately paired heterochromia. One eye is bright red and the other bright blue; his short central mohawk is divided into matching red and blue halves. The supplied references depict a lean, angular man with shaved sides, a curved temple marking, and colored tattoos on one forearm.
+
+His signature outer garment is an asymmetric, one-shoulder travel cloak fastened over his left shoulder. Its woven plaid combines pink, purple, and orange over a dark ground. It hangs down his left side and drapes across the left portion of his back while leaving his right shoulder free.
 
 He wears dark layered clothing and asymmetrical armor accented with purple, magenta, orange, and gold. His recorded visual reference includes an ornate multi-bladed crescent weapon. The weapon's name, properties, and fighting style remain unknown.
 
@@ -149,6 +151,8 @@ It is not yet known which members of his extended family know he is dead, whethe
 
 ## Artwork record
 
+- [Definitive character reference panel](images/characters/paradox-character-reference-panel-v4.png)
+- [Arrival-era portrait](images/characters/paradox-arrival-portrait-v2.png)
 - [Digital character reference](images/characters/paradox-digital-reference.png)
 - [Painted miniature reference](images/characters/paradox-mini-reference.png)
 - The supplied miniature photograph and digital portrait are the authoritative visual references.

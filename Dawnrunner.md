@@ -60,19 +60,22 @@ The workbook lists the following quarter-share petty officers:
 | [[Rurd]] | Engineer | 7 | Gnome wizard | LG | Hephaestus |
 | [[Jenqa the Green Revenger]] | Counter-piracy | 10 | Goblin | LG/LN | Athena |
 | [[Binky]] | Siege engineer and cannon specialist | — | Goblin alchemist | — | Ena |
-| [[Crystal]] | Elite | — | — | — | Artemis |
-| [[Gideon]] | Elite; archer-bard | — | Male; probably blond | Plays his bowstring like a harp | Apollo |
+| [Crystal, the Vengeful Bride](Crystal) | Elite | — | Known as the Vengeful Bride | — | Artemis |
+| [[Gideon]] | Elite; archer-bard | 20 | Male bard; probably blond | Plays his bowstring like a harp | Apollo |
 | [[Vornix Drazgul]] | Quartermaster; petty officer; advocate for charitable anti-corruption operations | Not recorded | Male kobold; bronze-brown scales, amber eyes, brass-capped horn, three brass tail rings | Not recorded | Not recorded |
 | [[Qarvel Drah'kar]] | Petty officer; siege engineer; proposes sea-game commerce and community-focused counter-piracy | Not recorded | Male sea elf | Not recorded | Not recorded |
 | [[Zephyra Coralshade]] | Petty officer; siege engineer; proposes paired-fare luxury passage | Not recorded | Female sea elf | Not recorded | Not recorded |
 
 Pete is the Dawnrunner's shopkeeper, a male gnome, and a skilled artificer who sells mystery boxes in every port; Demidius is his best customer. Pete owns a shop in [[Glistria]] with portals to both the *Dawnrunner* and the *[[Matcha Frappuccino]]*. He is in a relationship with [[Fizz]], an avatar of [[Hermes]]. The portals' mechanics and security remain unrecorded.
 
-Crystal and Gideon are confirmed named petty officers who work as Elites aboard the Dawnrunner. Gideon is a male archer-bard, probably blond, who plays his bowstring like a harp; his exact class split and specific Elite responsibilities remain unrecorded. Crystal's specific Elite responsibilities and other character details remain unknown. Vornix Drazgul, Qarvel Drah'kar, and Zephyra Coralshade were confirmed separately by the user as petty officers hired by Demidius. Vornix is the ship's quartermaster, while Qarvel and Zephyra serve as siege engineers. Their shares, levels, classes, and possible correspondence to unnamed workbook entries remain unrecorded. The workbook also contains an incomplete entry for an unnamed paladin of Hermes, which remains unassigned rather than being treated as a separate confirmed person.
+Crystal and Gideon are confirmed named petty officers who work as Elites aboard the Dawnrunner. Crystal is known as **the Vengeful Bride**, although the origin and meaning of that epithet remain unrecorded. Gideon is a level 20 male bard and archer, probably blond, who plays his bowstring like a harp; his specific Elite responsibilities remain unrecorded. Crystal's specific Elite responsibilities and other character details remain unknown. Vornix Drazgul, Qarvel Drah'kar, and Zephyra Coralshade were confirmed separately by the user as petty officers hired by Demidius. Vornix is the ship's quartermaster, while Qarvel and Zephyra serve as siege engineers. Their shares, levels, classes, and possible correspondence to unnamed workbook entries remain unrecorded. [[Rickard]] has now joined the crew and is confirmed as a neutral-good paladin of Hermes. The workbook also contains an incomplete entry for an unnamed paladin of Hermes; Rickard matches that class and deity, but the record does not explicitly establish that he is the same person.
 
 ## Additional crew
 
 The crew sheet records fourteen additional one-eighth-share petty officers and fifteen general crew members of approximately 3rd level. Their names and duties are not recorded in this workbook.
+
+[[Rickard]], a neutral-good paladin of Hermes, is an additional confirmed crew
+member. His rank, duties, level, and crew share have not yet been recorded.
 
 ## Shipboard conduct rules
 

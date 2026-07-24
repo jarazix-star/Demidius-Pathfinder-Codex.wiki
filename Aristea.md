@@ -21,7 +21,7 @@ later returned that soul to life in a kobold body.
 | Field | Recorded information |
 |---|---|
 | Life status | Deceased |
-| Soul status | Released and reincarnated as [[Aristea Enontië|Aristea-Enontie]] |
+| Soul status | Released and reincarnated as [Aristea Enontië](Aristea-Enontie) |
 | Resurrection status | Resolved through Persephone's mercy; this elven body remains deceased |
 | Relationship to Demidius | Cohort and ally; affected by Loyalty toward Demidius |
 | Class and level | Level 17: Exploiter Wizard 9 / Crossblooded Wildblooded Sorcerer 1 / Arcane Trickster 7 |
