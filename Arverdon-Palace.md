@@ -10,7 +10,7 @@ Arverdon Palace is the seat from which Queen Lidda Beaumont rules Nysia. The sup
 
 This confirms the palace's current governmental importance. It does not yet establish that Arverdon Palace is Nysia's formal capital; the capital and the monarch's seat may be the same place, but the campaign record has not said so explicitly.
 
-## Grand artifact auction
+## [[Grand Artifact Auction]]
 
 Arverdon Palace is the venue for a recurring auction held only once every
 several years and offering some of the most valuable artifacts in the world.
@@ -42,6 +42,7 @@ On the Old Nysia map, Arverdon Palace stands south of Tradegulf and southwest of
 - [[Queen Lidda Beaumont]]
 - [[Old Nysia]]
 - [[Old Nysian Power Vacuum|Old-Nysian-Power-Vacuum]]
+- [[Grand Artifact Auction]]
 - [[Odysseus]]
 - [[Campaign Setting]]
 - [[People and Places]]

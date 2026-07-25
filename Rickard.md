@@ -1,5 +1,10 @@
 # Rickard
 
+![Rickard joining a Dawnrunner boarding patrol](images/characters/rickard-dawnrunner-paladin.png)
+
+*Interpretive crew scene: Rickard is shown in a closed helmet because his
+ancestry and appearance have not yet been recorded.*
+
 **Rickard** is a neutral-good paladin of [[Hermes]] who joined the crew of the
 *[[Dawnrunner]]*.
 

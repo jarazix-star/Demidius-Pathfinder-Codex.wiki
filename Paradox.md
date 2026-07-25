@@ -1,6 +1,6 @@
 # Paradox
 
-![Alear “Paradox” Vorex character reference panel](images/characters/paradox-character-reference-panel-v4.png)
+![Alear “Paradox” Vorex character reference panel](images/characters/paradox-character-reference-panel-v5.png)
 
 **Alear “Paradox” Vorex** was a male former party member, sailor, thief, and
 silver-tongued pirate. His mother was **Drazila Vorex**, his maternal
@@ -151,7 +151,7 @@ It is not yet known which members of his extended family know he is dead, whethe
 
 ## Artwork record
 
-- [Definitive character reference panel](images/characters/paradox-character-reference-panel-v4.png)
+- [Definitive character reference panel](images/characters/paradox-character-reference-panel-v5.png)
 - [Arrival-era portrait](images/characters/paradox-arrival-portrait-v2.png)
 - [Digital character reference](images/characters/paradox-digital-reference.png)
 - [Painted miniature reference](images/characters/paradox-mini-reference.png)

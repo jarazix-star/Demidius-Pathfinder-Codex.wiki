@@ -12,8 +12,8 @@ much of the cities' infrastructure, administration, and legal system. Their
 removal therefore dismantled essential services without immediately replacing
 them.
 
-This collapse was caused primarily by the actions of [[Roy]], [[Demidius
-Thorne]], and [[Siopi]], rather than by [[The Culling]]. The Culling later
+This collapse was caused primarily by the actions of [[Roy]],
+[[Demidius Thorne]], and [[Siopi]], rather than by [[The Culling]]. The Culling later
 intensified the crisis through panic, looting, and competition for supplies.
 
 ## Municipal collapse
@@ -35,7 +35,7 @@ guard consists largely of the same corrupt institutions the heroes helped
 destroy, but no replacement government currently possesses the guilds'
 administrative reach.
 
-## The Champions
+## [[The Champions|Champions]]
 
 The **Champions** seized the garrison in [[Tradegulf]] and are expanding through
 the surrounding neighborhoods, including the roads and ferry route between
@@ -53,7 +53,7 @@ consider the arrangement reasonable because the gang patrols the streets,
 suppresses crime, cleans damaged neighborhoods, and provides security for
 refugees displaced by the destruction of Tradegulf's docks.
 
-## The Crafter's Bow
+## [[The Crafter's Bow|Crafter's-Bow]]
 
 The **Crafter's Bow** appears to have existed before the Battle for Tradegulf.
 It presents itself as an anti-corruption movement and includes several famous
@@ -64,7 +64,7 @@ the looting and sacking of selected businesses in Tradegulf and Glistria.
 Public rumor identifies Demidius as one of its founders, but that claim is not
 confirmed campaign fact.
 
-## The Cobras
+## [[The Cobras|Cobras]]
 
 The **Cobras** began as street thugs before the battle and subsequently absorbed
 many smaller gangs. They hold some territory but primarily operate as a loose
@@ -81,9 +81,9 @@ after the next session.
 
 ## Imminent grand artifact auction
 
-A recurring auction offering some of the most valuable artifacts in the world
-is about to take place at [[Arverdon Palace]]. The event occurs only once every
-several years.
+The [[Grand Artifact Auction]], offering some of the most valuable artifacts in
+the world, is about to take place at [[Arverdon Palace]]. The event occurs only
+once every several years.
 
 The auction artifacts were among the principal targets of Declan's raid.
 [[Odysseus]] outmaneuvered the raiders by substituting false artifacts for the
@@ -113,6 +113,10 @@ remain unrecorded.
 - [[Glistria]]
 - [[Battle for Tradegulf]]
 - [[Arverdon Palace]]
+- [[Grand Artifact Auction]]
+- [[Champions]]
+- [[The Crafter's Bow|Crafter's-Bow]]
+- [[Cobras]]
 - [[Odysseus]]
 - [[The Culling]]
 - [[People and Places]]

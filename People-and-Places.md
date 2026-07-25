@@ -229,9 +229,9 @@ A divine grouping or order mentioned in Queen Beaumont's final offer to Ares. Th
 
 The world of the campaign. The 150 P.A. world map identifies major lands including Lodingen, Drozag, Yusia, Teecen, Yalta, Polemosland, Hoterra, Prathia, Nysia, Trazac, Salleria, Fritia, and the Isles of Berres. See [[Zatera]].
 
-### Tradegulf
+### [[Tradegulf]]
 
-A city in [[Old Nysia]] and the site of two immediately connected conflicts. In the [[Battle for Tradegulf]], Maarin killed Declan and Eris killed Sly and Aristea. Its death toll of 55 triggered [[The Culling]] early; immediately afterward, Queen Beaumont killed Ares outside the port at the Culling's opening. The historical map places Tradegulf east of Greyridge, north of Weirworth Falls, and west of the Acis River corridor leading toward Glistria. Its present government, condition after the battle, and strategic relationship to the Sunlit Chain remain unrecorded.
+A city in [[Old Nysia]] and the site of two immediately connected conflicts. In the [[Battle for Tradegulf]], Maarin killed Declan and Eris killed Sly and Aristea. Its death toll of 55 triggered [[The Culling]] early; immediately afterward, Queen Beaumont killed Ares outside the port at the Culling's opening. The historical map places Tradegulf east of Greyridge, north of Weirworth Falls, and west of the Acis River corridor leading toward Glistria. The damaged city is now a center of relief work, reconstruction, and factional competition during the [[Old Nysian Power Vacuum]].
 
 ### The Sunlit Chain
 
@@ -251,11 +251,11 @@ A rising semi-constitutional monarchy ruled by Queen Lidda Beaumont from [[Arver
 
 ### Arverdon Palace
 
-The seat from which [[Queen Lidda Beaumont]] rules Nysia. The [[Old Nysia]] map depicts it as a major fortified palace southwest of Glistria. Its court, defenses, household, governmental offices, and status as or distinction from the formal capital remain unrecorded. See [[Arverdon Palace]].
+The seat from which [[Queen Lidda Beaumont]] rules Nysia. The [[Old Nysia]] map depicts it as a major fortified palace southwest of Glistria. It is also the announced venue for the [[Grand Artifact Auction]], whose treasures were a principal target of Declan's raid. Its court, defenses, household, governmental offices, and status as or distinction from the formal capital remain unrecorded. See [[Arverdon Palace]].
 
 ### Old Nysia
 
-The historical Nysian region shown on the supplied map. Major labeled sites include Tradegulf, Glistria, Arverdon Palace, Greyridge, Griton, Weirworth, Basilia, Greenport, Kettleton, Hapborough, Certair, Fetil, and Heabury. Its relationship to Nysia's current territory in 150 P.A. remains unrecorded. See [[Old Nysia]].
+The historical Nysian region shown on the supplied map. Major labeled sites include [[Tradegulf]], [[Glistria]], [[Arverdon Palace]], Greyridge, Griton, Weirworth, Basilia, Greenport, Kettleton, Hapborough, Certair, Fetil, and Heabury. The destruction of the guild and legal infrastructure has created the [[Old Nysian Power Vacuum]], in which the [[Champions]], [[Crafter's Bow]], and [[Cobras]] are competing to shape the region's recovery. Its relationship to Nysia's current territory in 150 P.A. remains unrecorded. See [[Old Nysia]].
 
 ### Glistria
 

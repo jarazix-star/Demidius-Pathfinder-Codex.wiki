@@ -1,10 +1,12 @@
 # Glistria
 
-![Map of Glistria](images/locations/glistria-map.jpg)
+![Canonical map of Glistria](images/locations/glistria-map-canonical.png)
+
+*[Open the full-resolution 6144 × 4608 map](images/locations/glistria-map-canonical.png). This lossless source is the canonical visual record for Glistria's mapped geography, districts, and landmarks.*
 
 **Glistria** is a large fortified coastal city in [[Old Nysia]]. The regional map places it east of [[Tradegulf|People and Places#Tradegulf]], beside Alpamyo Mountain and the lower Acis River corridor. The detailed city map shows a dense urban center organized into named districts, markets, religious sites, guild facilities, defensive works, parks, taverns, workshops, and ruins.
 
-The supplied image is cropped along portions of the southern and western edges. It establishes mapped names and relative positions but does not prove that every depicted site survives or retains the same function in 150 P.A.
+The supplied map is cropped along portions of the southern and western edges. It establishes mapped names and relative positions but does not prove that every depicted site survives or retains the same function in 150 P.A. The map has been preserved without generative alteration so that its labels and spatial relationships remain authoritative.
 
 ## Geographic setting
 

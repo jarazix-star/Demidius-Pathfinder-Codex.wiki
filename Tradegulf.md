@@ -1,0 +1,82 @@
+# Tradegulf
+
+![Members of both crews helping Tradegulf recover](images/locations/tradegulf-recovery-crossroads.png)
+
+*Interpretive recovery scene: Amparo, Filius, Tulip, and a helmeted Rickard
+support refugees and shelter construction. Rickard's appearance remains
+unrecorded.*
+
+> **Region:** [[Old Nysia]]  
+> **Status:** War-damaged city in a political and humanitarian crisis  
+> **Major events:** [[Battle for Tradegulf]], opening of [[The Culling]]
+
+**Tradegulf** is a city in Old Nysia and the site of the battle in which
+[[Maarin]] killed Declan. The historical map places it east of Greyridge, north
+of Weirworth Falls, and west of the Acis River corridor leading toward
+[[Glistria]].
+
+## Battle and immediate aftermath
+
+The [[Battle for Tradegulf]] killed Declan, [[Aristea]], and [[Sly]]. Its final
+death toll of 55 triggered the Culling early. The city then witnessed the
+opening conflict of the Culling, in which [[Queen Lidda Beaumont]] killed
+[[Ares]] outside the port.
+
+The battle damaged the docks and displaced refugees into neighboring districts.
+The present record does not establish the full casualty count, the amount of
+structural damage, or which districts remain habitable.
+
+## Collapse of civic authority
+
+The destruction of Old Nysia's corrupt guilds removed institutions that had
+also operated much of the legal system and municipal infrastructure. Guards
+have gone unpaid, waste collection has stopped, looting has spread, and
+residents have begun organizing security and services neighborhood by
+neighborhood.
+
+The [[Champions]] seized Tradegulf's garrison and expanded into surrounding
+neighborhoods, roads, and the ferry connection to Glistria. The
+[[Crafter's Bow]] and [[Cobras]] also operate in the Tradegulf-Glistria
+corridor.
+
+## Relief and reconstruction
+
+Refugees from the destroyed docks have moved into areas controlled by the
+Champions. Those districts receive patrols, crime suppression, and cleanup in
+exchange for protection payments that many residents presently regard as
+reasonable.
+
+The supplied campaign art also depicts members of the two allied crews helping
+the hungry and constructing shelters after Aristea's return. This establishes
+the relief effort as part of the campaign's visual record, but the organizers,
+funding, scale, and duration of that work have not yet been recorded.
+
+## Strategic importance
+
+Tradegulf lies near Glistria and [[Arverdon Palace]], making its roads, ferry,
+port, garrison, and surviving warehouses important to any restoration of Old
+Nysian authority. Control of the city could influence:
+
+- movement between Tradegulf and Glistria;
+- royal access to the damaged region;
+- refugee food and shelter distribution;
+- the security of the imminent [[Grand Artifact Auction]];
+- the balance among the Crown, Senate, gangs, and surviving guild interests.
+
+## Information still needed
+
+- The city's current population, government, and recognized civic leaders.
+- Which docks, roads, ferries, markets, and neighborhoods remain functional.
+- The identity of the second Culling survivor leading the Champions with Oros.
+- The scale and leadership of the relief effort.
+- Whether the Crown recognizes, tolerates, or intends to remove the Champions.
+- The party's objectives in Tradegulf after the vigilante confrontation.
+
+## Related pages
+
+- [[Old Nysian Power Vacuum|Old-Nysian-Power-Vacuum]]
+- [[Glistria]]
+- [[Arverdon Palace]]
+- [[Grand Artifact Auction]]
+- [[The Culling]]
+
