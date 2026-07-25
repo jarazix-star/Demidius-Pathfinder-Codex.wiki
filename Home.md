@@ -15,6 +15,7 @@ This wiki is the reader-facing guide to **The Arrival**. It separates establishe
 | Demidius as a character | [[Demidius Thorne]] |
 | The adventuring group | [[Party Roster]] |
 | The campaign's present situation | [[Campaign Guide]] |
+| Events and the story in chronological order | [[Campaign Timeline]] |
 | The world, calendar, and Isles of Berres | [[Campaign Setting]] |
 | The world map of Zatera | [[Zatera]] |
 | The gods and post-schism factions | [[Gods and Divine Factions]] |
