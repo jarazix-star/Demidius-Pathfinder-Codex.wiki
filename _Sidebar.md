@@ -50,6 +50,7 @@
 - [[Dame Mathilda]]
 - [[Council of Seven]]
 - [[Battle for Tradegulf]]
+- [[Old Nysian Power Vacuum|Old-Nysian-Power-Vacuum]]
 - [[Rescue of Philomela Thorne]]
 - [[Sly]]
 - [[Pat]]

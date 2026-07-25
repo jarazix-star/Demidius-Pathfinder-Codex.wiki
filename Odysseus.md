@@ -26,6 +26,18 @@ During the auction associated with the [[Battle for Tradegulf]], Odysseus lied t
 
 The number Odysseus originally gave the party and his reason for concealing the actual limit remain unrecorded.
 
+## Arverdon Palace decoy operation
+
+The imminent, once-every-several-years auction of some of the world's most
+valuable artifacts is held at [[Arverdon Palace]]. The auction collection was
+among the principal targets of Declan's raid.
+
+Odysseus anticipated the theft and substituted false artifacts for the genuine
+collection. Declan's raiders therefore escaped with fakes rather than the real
+auction pieces. The exact timing and method of the substitution, the present
+custody of the authentic artifacts, and whether the surviving raiders have
+discovered the deception remain unrecorded.
+
 ## Related pages
 
 - [[Stormspire]]
@@ -34,3 +46,5 @@ The number Odysseus originally gave the party and his reason for concealing the 
 - [[Maarin]]
 - [[Gods and Divine Factions]]
 - [[Battle for Tradegulf]]
+- [[Arverdon Palace]]
+- [[Old Nysian Power Vacuum|Old-Nysian-Power-Vacuum]]
