@@ -35,9 +35,14 @@ Alley worships [[Hermes]], the New God of Trickery, Travel, Community, Liberatio
 
 Her specific religious practices, divine gifts, obligations, and relationships with other followers of Hermes have not yet been recorded.
 
-## Marriage to Tulip
+## Wedding and marriage to Tulip
 
-Alley recently married [[Tulip]], the love of her life, a male gnome unicorn-bloodline sorcerer, and the *Matcha Frappuccino*'s head chef and healer. The details of their courtship, wedding, and shared quarters have not yet been documented.
+Alley married [[Tulip]], the love of her life, a male gnome
+unicorn-bloodline sorcerer and the *Matcha Frappuccino*'s head chef and
+healer, immediately before the party departed to rescue [[Odysseus]]. See
+[[Wedding of Tulip and Alley]] for the illustrated event. The details of their
+courtship, vows, officiant, complete guest list, and shared quarters have not
+yet been documented.
 
 Their marriage places one of Maarin's principal intelligence officers in a close personal partnership with another member of the ship's officer corps.
 
@@ -73,3 +78,5 @@ She wears layered black and dark-brown leather, cloth, straps, buckles, and piec
 - [[Amparo Decoris Ignatius]]
 - [[Okeanikos]]
 - [[Filius]]
+- [[Wedding of Tulip and Alley]]
+- [[Tulip's Top 10 Recipes|Tulips-Top-10-Recipes]]

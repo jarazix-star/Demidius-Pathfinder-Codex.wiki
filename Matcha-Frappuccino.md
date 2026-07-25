@@ -4,6 +4,20 @@ The *Matcha Frappuccino* is a galleon and the Dawnrunner's sister ship. [[Maarin
 
 *Matcha Frappuccino* is the ship's current canonical name. Compatibility pages preserve links created under earlier mistaken names.
 
+One of the two new galleons' first major operations was
+[[Queen Lidda Beaumont]]'s mission to recover [[Odysseus]] at [[Misthold]].
+The *Matcha Frappuccino* and *Dawnrunner* were teleported to Rosalind
+Galeheart's lands and waited outside Misthold's docks during the infiltration.
+After the [[Key of Daedalus]] carried the rescuers and freed captives back to
+the ships, Maarin stopped pursuit with a tsunami that destroyed more than
+seventy ships of the line and killed countless thousands.
+
+During the retreat from Stormspire, Smokey Roberts supercharged Odysseus's
+curse of losing his way. Almost every other accompanying ship was lost at sea.
+Maarin navigated the *Matcha Frappuccino* to safety by using the completed
+[[Scepter of Keto]], while Demidius's extreme sailing skill preserved the
+*Dawnrunner*.
+
 ## Flag, heraldry, and colors
 
 ![Canonical flag of the Matcha Frappuccino](images/matcha-frappuccino/flag-canonical.png)
@@ -46,9 +60,9 @@ Across all three proposals, individual ancestry, body shape, personal accessorie
 |---|---|
 | [[Maarin]] | Captain; level 17 undine champion of Persephone |
 | [[Okeanikos]] | Level 15 mortal god; Maarin's cohort and worshiper |
-| [[Alley]] | Spymaster; female goblin rogue; worshiper of Hermes; newly married to Tulip |
+| [[Alley]] | Spymaster; female goblin rogue; worshiper of Hermes; married Tulip immediately before the Odysseus rescue mission |
 | [[Amparo Decoris Ignatius]] | First mate; level 17 undine life oracle and demigod |
-| [[Tulip]] | Head chef and healer; male gnome unicorn-bloodline sorcerer; demigod of Aphrodite; Demidius's half-brother; newly married to Alley |
+| [[Tulip]] | Head chef and healer; male gnome unicorn-bloodline sorcerer; demigod of Aphrodite; Demidius's half-brother; married Alley immediately before the Odysseus rescue mission; keeps [[Tulip's Top 10 Recipes|Tulips-Top-10-Recipes]] |
 | Valax | Officer; exact office not recorded |
 | [[Aelwyn]] | Platinum-skinned female paladin; child of Smokey Roberts and Demidius's paternal half-sister; regional folk hero hunted by the Sunken Enclave and cursed by Alexander |
 | Razin | Officer; exact office not recorded |
@@ -58,7 +72,7 @@ The supplied list establishes officer status but does not assign departments or 
 
 The *Matcha Frappuccino* is connected by portal to [[Pete]]'s artificer shop in [[Glistria]]. Pete is the Dawnrunner's male gnome shopkeeper, a petty officer, and a mystery-box merchant. The portal's exact location aboard the ship, operating rules, and security have not yet been recorded.
 
-After the [[Battle for Tradegulf]], Maarin proposed Aelwyn as [[Dame Mathilda]]'s second should Mathilda agree to become Lord of the leaderless Sunlit Chain. Aelwyn's local reputation would lend the proposed succession credibility. This remains a proposal rather than a confirmed reassignment.
+After the [[Battle for Tradegulf]], Maarin proposed Aelwyn as [[Dame Mathilda]]'s second. Mathilda agreed to become Lord of the leaderless Sunlit Chain, and Aelwyn's local reputation would lend the succession credibility. Aelwyn's formal appointment remains pending or unrecorded.
 
 Aelwyn's reputation is rooted partly in her attack on the slaving operation at Ironclaw Isle, where people were being worked to death in a platinum mine. She killed the Iron Tyrant's heir and daughter; the daughter was a quarter-godling of [[Alexander]] and heir of one of his demigods. Alexander cursed Aelwyn afterward. The Sunken Enclave now has a bounty on Aelwyn and the rest of the party, though its reason for targeting the others remains unknown.
 
@@ -130,6 +144,8 @@ The weapon and ammunition ledger consumes **47 cargo spaces**.
 
 - [[Maarin]]
 - [[Okeanikos]]
+- [[Wedding of Tulip and Alley]]
+- [[Tulip's Top 10 Recipes|Tulips-Top-10-Recipes]]
 - [[Amparo Decoris Ignatius]]
 - [[Dawnrunner]]
 - [[Strategic Assets]]

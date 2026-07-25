@@ -51,6 +51,55 @@ The map suggests an island region where beacons, isolated fortifications, distin
 
 These are cartographic observations rather than confirmed current military capabilities. The map does not establish safe routes, political borders, fleets, ports, travel times, or which locations are inhabited in 150 P.A.
 
+## Galeheart's great games and the recovery of Odysseus
+
+Before the later bloodline tournament, [[Queen Lidda Beaumont]] sent the party
+to find her missing operative, [[Odysseus]]. The newly completed galleons
+*[[Dawnrunner]]* and *[[Matcha Frappuccino|Matcha-Frappuccino]]* were
+teleported to the lands of [[Rosalind Galeheart|Council-of-Seven#rosalind-galeheart]]
+for a great event held at Misthold. The gathering functioned as a temporary
+truce among Pirate Lords; [[Smokey Roberts|Council-of-Seven#smokey-roberts]]
+was among those in attendance.
+
+The party discovered Odysseus and several divine heroes imprisoned for the
+games. [[Achilles]], the unmatched great champion of the Dogs of War, was also
+present at the event. Odysseus supplied guard uniforms, [[Demidius Thorne]]
+used diplomacy, and [[Roy]] bluffed the group through the defenses. Demidius
+then used the [[Key of Daedalus]] to open the cells and free:
+
+- [[Gideon]], Champion of [[Apollo]].
+- [[Crystal]], Champion of [[Artemis]].
+- [[Binky]], Blessed of [[Ena|Gods-and-Divine-Factions#minor-gods]].
+- [[Rickard]], a neutral-good paladin of [[Hermes]].
+- An unnamed Blessed of [[Hades]].
+- Other prisoners whose identities remain unrecorded.
+
+The Key carried the rescuers and freed captives back to the two ships waiting
+outside Misthold's docks. To stop pursuit, [[Maarin]] created a catastrophic
+tsunami that destroyed more than seventy ships of the line and killed
+countless thousands. The party escaped Misthold and proceeded to
+[[Stormspire]] with Odysseus.
+
+See [[Quest to Rescue Odysseus]] for the mission, [[Rescue of the Champions
+and Blessed|Rescue-of-the-Champions-and-Blessed]] for the prison break, and
+[[Escape from Misthold]] for the illustrated account of the retreat.
+
+This operation was a separate, earlier event from the bloodline tournament
+held after Siopi's death.
+
+## Bloodline tournament
+
+After [[Siopi]], eldest of
+[[Smokey Roberts|Council-of-Seven#smokey-roberts]]'s many children, died, a
+[[Misthold Bloodline Tournament]] was held here in a huge colosseum. The prize
+consisted of magical peaches that allowed a recipient to abstain from
+[[The Culling]].
+
+During the tournament, one unnamed child of Smokey Roberts killed more than
+fifty siblings. Because of the ritual connection created by [[Tenor]], he
+absorbed portions of their power, became a mortal god, and swore to kill
+[[Demidius Thorne]].
+
 ## Open details
 
 - Whether Misthold names the entire region, its principal settlement, or both.
@@ -62,10 +111,21 @@ These are cartographic observations rather than confirmed current military capab
 - The cause and effects of Suncurse Mountain, Plague Lake, Purple Dragon Sands, Skyfalls, and the Glass Orchard.
 - The purpose of the Heavengazer and the nature of Arcanerift Cove.
 - Whether the persistent clouds interfere with navigation.
+- The colosseum's name, its exact location within Misthold, and who organized
+  the bloodline tournament.
+- The current identity and location of the mortal-god sibling.
+- The formal name, rules, and organizer of Galeheart's earlier great games.
+- How the two new galleons were teleported to Galeheart's lands.
+- The identity of the other prisoners and the precise location of their jail.
+- The exact death toll and damage caused by Maarin's tsunami.
 
 ## Related pages
 
 - [[Campaign Setting]]
 - [[Zatera]]
 - [[People and Places]]
-
+- [[Misthold Bloodline Tournament]]
+- [[Quest to Rescue Odysseus]]
+- [[Rescue of the Champions and Blessed|Rescue-of-the-Champions-and-Blessed]]
+- [[Escape from Misthold]]
+- [[Tenor]]

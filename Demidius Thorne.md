@@ -2,6 +2,10 @@
 
 ![Demidius Thorne with his gold tattoos, artifact piercing, and emerging Aphroditean eyes](images/demidius-reference-sheet-divine-growth.png)
 
+See the dedicated [[Demidius — Canonical Art|Demidius-Art]] page for the
+current identity reference, including close views of Hermes' earrings and the
+glowing purple eyebrow piercing.
+
 Demidius Thorne is a 17th-level Charisma-centered oracle, mythic controller, captain of the Dawnrunner, party face, Suzerain, and demigod of Aphrodite who also serves Hermes. His build is designed around **certainty and leverage**. Where another character may end an encounter through damage, Demidius makes sure that character gets the opportunity to do so.
 
 ## Role in the party
@@ -38,7 +42,9 @@ The rapier remains a thematic backup weapon. Personal weapon damage is not the s
 
 ## Appearance
 
-Demidius is a handsome, lean, clean-shaven musetouched aasimar with long dark hair. His default colors are black, silver, crimson, and gold, and his Dawnrunner presentation uses roses, thorns, wings, and the fleur-de-lis. He wears [[Hermes’ Earrings of Arcane Refrain|Hermes-Earrings-of-Arcane-Refrain]], a matched pair with sculpted gold wing fittings and elongated faceted sapphire-blue crystal drops in slender pointed gold frames. The drops hang beside the neck without crossing his cheek or jaw. His standard outfit includes an ivory-white ruffled shirt worn unbuttoned and low-open beneath his black-and-gold Dawnrunner coat. The ruffles frame the chest opening; he is not shirtless.
+Demidius is a handsome, lean, clean-shaven musetouched aasimar. His canonical identity has strong dark eyebrows, blue-violet almond-shaped eyes, refined high cheekbones, a straight elegant nose, a handsome defined but non-square jaw, warm olive-tan skin, and a subtle but visible cleft chin. His long, dense, dark hair is naturally wavy-to-curly, with a stable hairline, loose face-framing curls, and generous natural volume. These facial and hair traits do not change between costumes or scenes.
+
+The primary likeness reference depicts Demidius before his later divine growth: his eyes are naturally blue-violet and the gold tattoos are not yet present. Current depictions preserve that exact face and hair while adding a slight luminous pink-purple shift to his eyes and the later metallic-gold tattoos. His default colors are black, silver, crimson, and gold, and his Dawnrunner presentation uses roses, thorns, wings, and the fleur-de-lis. He wears [[Hermes’ Earrings of Arcane Refrain|Hermes-Earrings-of-Arcane-Refrain]], a matched pair with sculpted gold wing fittings and elongated faceted sapphire-blue crystal drops in slender pointed gold frames. The drops hang beside the neck without crossing his cheek or jaw. His standard outfit includes an ivory-white ruffled shirt worn unbuttoned and low-open beneath his black-and-gold Dawnrunner coat. The ruffles frame the chest opening; he is not shirtless.
 
 His permanent identifying details are metallic-gold rose-and-vine tattoos along the outer upper chest and pectoral edges, metallic-gold thorn tattoos over the backs of his hands and fingers, and the small glowing-purple [[Eyebrow Piercing of Confidence]]. The center of his chest and sternum remain bare, and he has no tattoos on his face or neck. The piercing is elegant artifact jewelry, not a painted mark or scar.
 
@@ -85,7 +91,8 @@ He has wandered the Isles ever since, relying on charm and wit more often than h
 [[Philomela Thorne]] is Demidius's mother.
 [[Smokey Roberts|Council-of-Seven#smokey-roberts]] is his father and a demigod
 of Athena. [[Siopi]] and [[Paradox]] are Smokey's children and therefore
-Demidius's half-siblings. Both Siopi and Paradox are deceased.
+Demidius's half-siblings. Both Siopi and Paradox are deceased. Siopi was
+Smokey's eldest child.
 Paradox left seven reported wives and six reported biological children across
 the Isles. [[Tulip]] is another half-brother and fellow demigod of Aphrodite.
 
@@ -94,6 +101,11 @@ the Isles. [[Tulip]] is another half-brother and fellow demigod of Aphrodite.
 Siopi donated half of the money required to open [[Kiss from a Rose]], Demidius's hostel in a suburb of [[Glistria]]. Simulacra of Demidius and [[Aristea]] now operate it in humble clothing.
 
 Demidius's deceased brother, whose demiplane he inherited and whose possible reincarnation as [[Bix]] remains uncertain, is a separate sibling. Other siblings remain unidentified and are the object of Demidius's continuing search.
+
+That search is now shadowed by [[Tenor]]'s bloodline rite. At the
+[[Misthold Bloodline Tournament]], one unnamed male child of Smokey Roberts
+killed more than fifty siblings, absorbed portions of their power, became a
+mortal god, and swore to kill Demidius.
 
 ## Romantic history
 
@@ -159,6 +171,18 @@ Demidius should acquire *wandering weather* as soon as possible for mobile weath
 
 See [[Demidius Optimization Update]] for the full decision boundaries, interaction questions, and citations.
 
+## Misthold and Stormspire
+
+During [[Queen Lidda Beaumont]]'s mission to recover [[Odysseus]], Demidius
+used diplomacy to help the party infiltrate Rosalind Galeheart's great games
+at [[Misthold]]. He then used the [[Key of Daedalus]] to open the prisoners'
+cells and carry the rescuers and captives to the *[[Dawnrunner]]* and
+*[[Matcha Frappuccino|Matcha-Frappuccino]]* outside the docks.
+
+At [[Stormspire]], Demidius erected a huge pavilion for the storm giants and
+performed music with [[Roy]] as part of the diversion that allowed Odysseus to
+steal the final component of the [[Scepter of Keto]].
+
 ## Divine costs
 
 Demidius's progress is not free. Known Fatal Flaws require daily gambling, make disengaging from battle difficult, impair some judgments of intent, and impose paranoia after use of the Key of Daedalus. The inherited demiplane adds a Loyalty Fatal Flaw to those who receive its sleep blessing.
@@ -167,12 +191,15 @@ These are operational constraints requiring prearranged extraction authority, in
 
 ## Related pages
 
+- [[Demidius — Canonical Art|Demidius-Art]]
 - [[Build Philosophy]]
 - [[Demidius Optimization Update]]
 - [[Probability Engine]]
 - [[Charisma Engine]]
 - [[Fatal Flaws]]
 - [[Demidius Romantic History]]
+- [[Tenor]]
+- [[Misthold Bloodline Tournament]]
 - [[Hermes’ Earrings of Arcane Refrain|Hermes-Earrings-of-Arcane-Refrain]]
 - [[Strategic Assets]]
 - [[One Spring of My Own|Sacrifice-of-the-Key-of-Daedalus]]

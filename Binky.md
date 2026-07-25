@@ -51,12 +51,21 @@ Because Binky is paid in cannon parts, compensation directly advances both her p
 
 Binky is blessed by Ena, a minor goddess who is the half-sister of [[Amparo Decoris Ignatius]] through their shared father. The source, terms, benefits, obligations, and visible signs of Binky's blessing remain to be documented.
 
+## Rescue at Misthold
+
+Binky was among the divine heroes imprisoned at [[Misthold]] to fight in
+Rosalind Galeheart's games. During [[Queen Lidda Beaumont]]'s mission to
+recover [[Odysseus]], the party infiltrated the event and
+[[Demidius Thorne]] used the [[Key of Daedalus]] to free Binky and the other
+captives. She escaped with the party to the *[[Dawnrunner]]* and
+*[[Matcha Frappuccino|Matcha-Frappuccino]]* outside Misthold's docks.
+
 ## Open character details
 
 - Whether Binky is a player character, cohort, follower, or NPC.
 - Level, discoveries, feats, mythic status, and ability scores.
 - Personality, ideals, bonds, and flaws.
-- How she joined the Dawnrunner.
+- How her rescue at Misthold led to her formal place aboard the Dawnrunner.
 - Her relationship with Demidius, Lilly, Zujuck, and the gun crew.
 - How she became blessed by Ena.
 - The cannon's name and current capabilities.
@@ -64,6 +73,7 @@ Binky is blessed by Ena, a minor goddess who is the half-sister of [[Amparo Deco
 
 ## Related pages
 
+- [[Rescue of the Champions and Blessed|Rescue-of-the-Champions-and-Blessed]]
 - [[Party Roster]]
 - [[Strategic Assets]]
 - [[Amparo Decoris Ignatius]]

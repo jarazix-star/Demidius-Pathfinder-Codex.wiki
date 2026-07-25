@@ -2,7 +2,7 @@
 
 ![Aelwyn character reference sheet](images/aelwyn-reference-sheet.png)
 
-Aelwyn is a member and officer of [[Maarin]]'s crew aboard the *[[Matcha Frappuccino]]*. She is also a well-known folk hero in the Sunlit Chain region, making her Maarin's proposed choice to serve as [[Dame Mathilda]]'s second if Mathilda accepts lordship of the Chain.
+Aelwyn is a member and officer of [[Maarin]]'s crew aboard the *[[Matcha Frappuccino]]*. She is also a well-known folk hero in the Sunlit Chain region, making her Maarin's proposed choice to serve as [[Dame Mathilda]]'s second. Mathilda has accepted the succession proposal, but Aelwyn's appointment remains pending or unrecorded.
 
 ## Identity and family
 
@@ -20,7 +20,7 @@ The Sunken Enclave has placed a bounty on Aelwyn's head because of the killings 
 
 ## Current role and political significance
 
-Aelwyn remains a member of Maarin's crew. Following Declan's death, Maarin proposed Aelwyn as Dame Mathilda's second because Aelwyn's regional reputation could lend local credibility to Mathilda's possible succession as Lord of the Sunlit Chain. The proposal has not yet been accepted or enacted.
+Aelwyn remains a member of Maarin's crew. Following Declan's death, Maarin proposed Aelwyn as Dame Mathilda's second because Aelwyn's regional reputation could lend local credibility to Mathilda's succession as Lord of the Sunlit Chain. Mathilda accepted the larger succession proposal, but Aelwyn's appointment has not yet been confirmed or enacted.
 
 ## Unresolved matters
 

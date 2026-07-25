@@ -32,7 +32,7 @@ Declan, called the **Sea Serpent**, was a cunning Pirate King reputed to possess
 
 Declan won his seat from the previous Pirate King, **Calico Bill**. He challenged Bill's fleet of seventy-five ships with only his own ship and no crew. When the fleets met, the kraken lifted Calico Bill's flagship and several other vessels from the water and crushed them. Declan offered the survivors a choice between fighting the kraken and swearing fealty; they accepted him as their new Pirate King.
 
-Maarin killed Declan during the [[Battle for Tradegulf]]. The heroes now hold his Wayfinder and claim the right to succeed him as lord of the [[Sunlit Chain]], although [[Maarin]] proposes transferring that claim to [[Dame Mathilda]]. Declan's second-in-command, [[Sly]], was killed by [[Eris]] during the same conflict.
+Maarin killed Declan during the [[Battle for Tradegulf]]. The heroes now hold his Wayfinder and claim the right to succeed him as lord of the [[Sunlit Chain]]. [[Maarin]] and the party proposed transferring that claim to [[Dame Mathilda]], and Mathilda agreed, although the formal transfer and installation remain pending or unrecorded. Declan's second-in-command, [[Sly]], was killed by [[Eris]] during the same conflict.
 
 ## Smokey Roberts
 
@@ -50,6 +50,15 @@ The [[Hellknight Order of the Godclaw]] targeted Roberts's Athena bloodline as t
 
 [[Aelwyn]], a platinum-skinned female paladin serving aboard the *[[Matcha Frappuccino]]*, and Demidius are both children of Smokey Roberts and are paternal half-siblings. Roberts is described as distant and mysterious in Demidius's backstory; the fuller history of his relationships with either child remains unrecorded. Aelwyn is not presently confirmed as part of the Godclaw project.
 
+Smokey's now-deceased fixer, the gunslinger [[Tenor]], created a ritual
+connection among Smokey's many children. Whenever one linked sibling killed
+another, the killer absorbed a portion of the slain sibling's power. After
+[[Siopi]], Smokey's eldest child, died, a [[Misthold Bloodline Tournament]] was
+held. One unnamed male child killed more than fifty siblings during the event,
+became a mortal god through the accumulated power, and swore to kill Demidius.
+Smokey's knowledge of or responsibility for Tenor's rite and the tournament
+remain unknown.
+
 ## Bloody Anne
 
 **Anne Read**, called **Bloody Anne**, became a Pirate Queen after the Lodingen Empire killed her former husband. She escaped custody and execution by faking a pregnancy. Her father paid for her release and provided a ship to return her to his estate, but Anne and her new first mate, **Salty Bonny**, seized the vessel and sailed for the Isles of Berres. Anne had secretly recovered her late husband's compass, preserving her claim to his seat.
@@ -64,9 +73,25 @@ When the crew surrendered after the duel, Anne ruled that the duel itself had vi
 
 Bluebeard is believed to have stolen more than four hundred operational ships during his career and once possessed the council's largest fleet. He later lost one hundred vessels on the **Day the Seas Burned**.
 
+During the party's retreat from [[Misthold]], they crossed Bluebeard's
+territory. He pursued with wild abandon as his flagship and two ships of the
+line gained on the heroes. [[Gideon]], Champion of Apollo, used all his godly
+power to fire [[one arrow carrying the power of the sun|Gideons-Sunshot]].
+The attack killed everyone aboard Bluebeard's flagship except Bluebeard
+himself. The flagship's resulting condition, the fate of the two escorting
+ships, and Bluebeard's response remain unrecorded.
+
 ## Rosalind Galeheart
 
 **Rosalind Galeheart**, the **Rose of the Sea**, is a charismatic captain who commands the wind and inspires extraordinary daring in her crews. Stories equate her beauty with Aphrodite, sometimes claiming that she is the goddess reborn, but Rosalind dismisses that comparison. Her true past remains obscure.
+
+Rosalind's lands hosted a great event and games at [[Misthold]] that operated
+as a temporary truce among Pirate Lords. [[Smokey Roberts]] attended. The party
+infiltrated the gathering while searching for [[Odysseus]], freed divine
+heroes held for the games, and escaped aboard the newly completed
+*[[Dawnrunner]]* and *[[Matcha Frappuccino|Matcha-Frappuccino]]*. [[Maarin]]
+stopped pursuit with a tsunami that destroyed more than seventy ships of the
+line and killed countless thousands.
 
 Rosalind became a captain by convincing the entire crew—and the existing captain—that she should command. The former captain willingly became her first mate.
 
@@ -110,7 +135,7 @@ The council member whom Wavelord Santiago challenged for a seat. Santiago killed
 
 Declan's seat is vacant, but his Wayfinder is in the heroes' possession. Maarin believes her killing blow, the Wayfinder, and the party's origin in the Isles give them the strongest succession claim. She also believes the party cannot survive a direct contest with the six remaining Pirate Kings and Queens.
 
-Her proposed solution is to abdicate in favor of Dame Mathilda, whose Apollo-linked power and Sword of Helios could deter the surviving council members. Wavelord Santiago and Smokey Roberts are the two Pirate Kings Maarin specifically identified as immediate dangers. The Storm King is an additional regional threat but is not a council member.
+Her solution is to abdicate in favor of Dame Mathilda, whose Apollo-linked power and Sword of Helios could deter the surviving council members. Mathilda agreed to the proposal. Wavelord Santiago and Smokey Roberts are the two Pirate Kings Maarin specifically identified as immediate dangers. The Storm King is an additional regional threat but is not a council member.
 
 ## Open details
 
@@ -131,3 +156,5 @@ Her proposed solution is to abdicate in favor of Dame Mathilda, whose Apollo-lin
 - [[Strategic Assets]]
 - [[Campaign Setting]]
 - [[Sunlit Chain]]
+- [[Tenor]]
+- [[Misthold Bloodline Tournament]]

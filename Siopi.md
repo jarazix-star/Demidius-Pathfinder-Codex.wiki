@@ -3,7 +3,7 @@
 ![Siopi character reference panel](images/characters/siopi-character-reference-panel-v1.png)
 
 **Siopi** was a nonbinary, femininely presenting former party member and the
-sibling and adventuring companion of [[Alear “Paradox” Vorex|Paradox]].
+sibling and adventuring companion of [[Paradox]].
 Earlier campaign records identify both as children of
 [[Smokey Roberts|Council-of-Seven#smokey-roberts]] and half-siblings of
 [[Demidius Thorne]]. Siopi contacted Paradox while searching for their father,
@@ -18,10 +18,11 @@ Smokey. Both Siopi and Paradox are now deceased.
 | Pronouns | They/them |
 | Presentation | Feminine |
 | Father | Smokey Roberts |
-| Siblings | [[Alear “Paradox” Vorex|Paradox]], Demidius, and Smokey Roberts's other children |
+| Siblings | [[Paradox]], Demidius, and Smokey Roberts's other children |
 | Known adventuring relationship | Former party mate of Paradox |
 | Known accomplishment | Worked with [[Nyssa]] to decipher the map in [[The Mother's Lament|The-Mothers-Lament]] |
 | Ancestry and class | Not yet recorded |
+| Birth order | Eldest known child of Smokey Roberts |
 | Current status | Deceased |
 
 ## Appearance
@@ -54,7 +55,17 @@ remain unknown.
 
 ## Death and legacy
 
-Siopi is confirmed deceased. The date, location, cause, witnesses, and consequences of their death have not yet been recorded. Their deciphering of *The Mother's Lament* remains their clearest documented contribution to the current campaign: it preserved the trail to the Scepter of Keto even after Nyssa stole the book.
+Siopi is confirmed deceased and was the eldest of Smokey Roberts's many
+children. Their death was followed by the [[Misthold Bloodline Tournament]],
+whose magical-peach prize could exempt a recipient from [[The Culling]].
+
+The date, location, cause, killer, and witnesses of Siopi's death remain
+unrecorded. The current account does not establish that a sibling killed them
+or that their power transferred through [[Tenor]]'s bloodline rite.
+
+Their deciphering of *The Mother's Lament* remains their clearest documented
+contribution to the current campaign: it preserved the trail to the Scepter of
+Keto even after Nyssa stole the book.
 
 Siopi also donated half of the money required to open [[Kiss from a Rose]], [[Demidius's|Demidius Thorne]] hostel in a suburb of [[Glistria]]. The record identifies Demidius as the owner and does not establish that Siopi held an ownership share.
 
@@ -88,3 +99,5 @@ No memorial, burial place, surviving equipment, will, divine afterlife, or possi
 - [[Philomela Thorne]]
 - [[Smokey Roberts|Council-of-Seven#smokey-roberts]]
 - [[Kiss from a Rose]]
+- [[Tenor]]
+- [[Misthold Bloodline Tournament]]

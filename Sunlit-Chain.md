@@ -4,7 +4,7 @@
 
 The **Sunlit Chain** is an island domain within the Isles of Berres and the former territory of Sea Serpent Declan, one of the [[Seven Pirate Kings|Council of Seven]]. It includes [[Sounon]], where the campaign began and where Demidius's and Maarin's crews intend to establish their shared home.
 
-Declan's death at the Battle for Tradegulf left the Chain without its Pirate Lord. The heroes possess his Wayfinder and have the strongest known succession claim, but [[Maarin]] proposes transferring that claim to [[Dame Mathilda]].
+Declan's death at the Battle for Tradegulf left the Chain without its Pirate Lord. The heroes possess his Wayfinder and have the strongest known succession claim. [[Maarin]] and the party proposed transferring that claim to [[Dame Mathilda]], and Mathilda agreed.
 
 ## Political status
 
@@ -15,11 +15,11 @@ Declan's death at the Battle for Tradegulf left the Chain without its Pirate Lor
 | Council status | Declan's seat is vacant; six Pirate Kings and Queens remain |
 | Succession token | Declan's Wayfinder, held by the heroes |
 | Party claim | Based on Maarin killing Declan, possession of his Wayfinder, and the party's Berresian origin |
-| Proposed successor | Dame Mathilda |
+| Accepted successor | Dame Mathilda; formal installation remains pending or unrecorded |
 | Proposed second | Aelwyn |
 | Strategic purpose | Shared home region and possible base for a future invasion of Nysia |
 
-The transfer to Mathilda, appointment of Aelwyn, and invasion plan are proposals only. No new lordship has yet been accepted or established.
+Mathilda has accepted the succession proposal. The formal transfer of the claim and Wayfinder, Mathilda's installation, appointment of Aelwyn, and invasion plan remain pending or unrecorded; no new lordship has yet been formally established.
 
 ## Major mapped islands and settlements
 

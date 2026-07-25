@@ -21,6 +21,30 @@ only known non-kobold residents. He left ten years ago after the kobold
 lorekeeper [[Fetu’mana|Fetumana]] foresaw that he must seek his scattered
 siblings, including [[Siopi]] and Paradox.
 
+## Tenor
+
+The now-deceased gunslinger [[Tenor]] served as Smokey Roberts's fixer. He
+created the ritual linking Smokey's many children so that sibling-killers
+absorbed portions of their victims' power. His rite enabled an unnamed child of
+Smokey to become a mortal god during the [[Misthold Bloodline Tournament]].
+Tenor later joined Smokey's agent [[Nyssa]] and her husband in the last attack
+during which the crew saw Nyssa.
+
+## Nyssa
+
+[[Nyssa]] was Demidius's former cohort and an agent of Smokey Roberts. She
+later attacked the party beside Tenor and her husband, an unnamed child of
+Smokey who looked almost exactly like [[Demidius Thorne]]. Her husband was
+killed and fell into the sea. Nyssa has not been seen by the crew since.
+
+## The unnamed mortal-god sibling
+
+One unidentified male child of Smokey Roberts killed more than fifty siblings
+at the Misthold tournament, absorbed their power through Tenor's ritual, became
+a mortal god, and swore to kill [[Demidius Thorne]]. His name, appearance,
+original abilities, current location, and motive beyond the threat remain
+unrecorded.
+
 ## Amparo Decoris Ignatius
 
 A level 17 nonbinary undine player-character life oracle and first mate of the *Matcha Frappuccino*, the Dawnrunner's sister ship. Amparo has vitiligo and a feminine physical appearance. They are blessed of Hestia and were born into Hestia's bloodline as a one-quarter godling. They became a demigod after eating an Apple of Discord. At the [[Battle for Tradegulf]], Eris called Amparo her future champion and confirmed that Amparo had completed a first trial by helping sow discord into the world. Amparo and the minor goddess Ena share the same father and are half-sisters. See [[Amparo Decoris Ignatius]].

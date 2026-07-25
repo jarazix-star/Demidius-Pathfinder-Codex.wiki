@@ -21,6 +21,19 @@ Three times per day, the Key creates an extradimensional corridor to a previousl
 
 The corridor is not selective. Anyone or anything can use it, turning every route into a temporary breach that requires observation, access control, and a closure plan.
 
+## Misthold prison break
+
+During [[Queen Lidda Beaumont]]'s mission to recover [[Odysseus]], Demidius
+used the Key to break into the prison at [[Misthold]] and open the cells
+holding Odysseus and divine heroes intended for the games. Those freed included
+[[Gideon]], [[Crystal]], [[Binky]], [[Rickard]], an unnamed Blessed of
+[[Hades]], and other captives not yet identified.
+
+The party used the Key again to travel from the prison to the *[[Dawnrunner]]*
+and *[[Matcha Frappuccino|Matcha-Frappuccino]]*, which waited outside
+Misthold's docks. Whether either use relied on the Key's planar corridors or
+another property remains unrecorded.
+
 ## Rescue of Philomela
 
 After the [[Battle for Tradegulf]], Demidius teleported to a remote island and

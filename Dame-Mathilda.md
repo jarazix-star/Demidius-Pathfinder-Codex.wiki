@@ -2,7 +2,7 @@
 
 ![Dame Mathilda, paladin of Apollo](images/characters/dame-mathilda.png)
 
-**Dame Mathilda** is a level-50 paladin of [[Apollo]] whose divine strength and connection to the Sunlit Chain make her Maarin's preferred candidate to succeed Declan as its lord. Mathilda was offered godhood and refused it.
+**Dame Mathilda** is a level-50 paladin of [[Apollo]] whose divine strength and connection to the Sunlit Chain make her Maarin's preferred candidate to succeed Declan as its lord. Mathilda was offered godhood and refused it. She has now agreed to Maarin and the party's succession proposal.
 
 ## Confirmed identity
 
@@ -15,8 +15,8 @@
 | Godhood | Offered and refused |
 | Known weapon | Sword of Helios |
 | Connection to the Sunlit Chain | Her blood and abilities uniquely tie her to it |
-| Proposed office | Lord of the Sunlit Chain |
-| Current status of proposal | Not accepted; Mathilda must be convinced |
+| Intended office | Lord of the Sunlit Chain |
+| Current status of proposal | Accepted by Mathilda; formal transfer and installation remain pending or unrecorded |
 | Proposed second | Aelwyn |
 
 ## Refusal of godhood
@@ -37,17 +37,17 @@ Declan was one of the seven **Pirate Lords of the Isles of Berres**. His death r
 
 ## Maarin's succession proposal
 
-Maarin recommends that the party **abdicate its claim** rather than attempt to hold the Sunlit Chain directly. Her assessment is that the heroes are not yet strong enough to defend the lordship against the other Pirate Lords—particularly Wavelord Santiago and Smokey Roberts—or against the Storm King, a separate and extremely powerful storm giant.
+Maarin recommended that the party **abdicate its claim** rather than attempt to hold the Sunlit Chain directly. Her assessment was that the heroes are not yet strong enough to defend the lordship against the other Pirate Lords—particularly Wavelord Santiago and Smokey Roberts—or against the Storm King, a separate and extremely powerful storm giant.
 
 The proposed plan is:
 
 1. Formally surrender the party's claim to the Sunlit Chain.
 2. Give Declan's Wayfinder to Dame Mathilda.
-3. Persuade Mathilda to accept the office of Lord of the Sunlit Chain.
+3. Install Mathilda as Lord of the Sunlit Chain, following her acceptance.
 4. Install Aelwyn as her second, using Aelwyn's reputation as a local folk hero to strengthen Mathilda's credibility.
 5. Use the resulting alliance as a launching point for an invasion of Nysia, supported by the Scepter and the [[Key of Daedalus]].
 
-This remains a proposal awaiting agreement from the party and consent from Mathilda. No action to persuade her, transfer the compass, abdicate the claim, appoint Aelwyn, or begin the invasion has yet been recorded.
+Mathilda agreed to Maarin and the party's proposal. The record does not yet confirm the formal abdication, transfer of Declan's Wayfinder, Mathilda's installation, Aelwyn's appointment, or the beginning of the invasion.
 
 ## Strategic reasoning
 
@@ -73,8 +73,8 @@ Their domains, forces, alliances, motives, and relationships to Declan are not y
 - The domains, alliances, and forces of the six surviving Pirate Kings and Queens.
 - The nature of the Sunlit Chain and the authority conveyed by Declan's Wayfinder.
 - The identity, powers, and origin of the Scepter.
-- What would persuade Mathilda to accept the lordship.
-- Whether the party approves Maarin's proposal.
+- When and how the party will formally transfer its claim and Declan's Wayfinder.
+- When Mathilda will be installed and whether Aelwyn will formally become her second.
 
 ## Related pages
 

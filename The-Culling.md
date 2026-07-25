@@ -33,6 +33,21 @@ The 55 deaths were sufficient to trigger the Culling early. The exact metaphysic
 
 The first recorded confrontation of the Culling was Beaumont's slaying of Ares on June 28, 2026, immediately following the Battle for Tradegulf. Her ascension demonstrated that the divine order could change through the defeat and replacement of gods.
 
+## Exemption peaches
+
+The prize at the [[Misthold Bloodline Tournament]] included magical peaches
+that allowed a recipient to abstain from the Culling. Their creator, number,
+eligibility requirements, duration, and present custody remain unknown. This is
+the first recorded mechanism for receiving an exemption from the Culling.
+
+## Missing Dawnrunner Elites
+
+[[Gideon]] and [[Crystal]], petty officers and Elites aboard the
+[[Dawnrunner]], were kidnapped during the Culling. Both are missing and
+believed dead, but neither death has been confirmed. Their kidnappers, the
+date and location of the abduction, its motive, and their ultimate fates remain
+unrecorded.
+
 ## Related pages
 
 - [[Battle for Tradegulf]]
@@ -40,3 +55,7 @@ The first recorded confrontation of the Culling was Beaumont's slaying of Ares o
 - [[Queen Lidda Beaumont]]
 - [[Ares]]
 - [[Eris]]
+- [[Misthold Bloodline Tournament]]
+- [[Tenor]]
+- [[Gideon]]
+- [[Crystal]]

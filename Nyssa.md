@@ -16,8 +16,10 @@ Nyssa was once [[Demidius's|Demidius Thorne]] cohort and a trusted associate of 
 | Romantic history | Demidius pursued her; Nyssa rejected his advances during a crew celebration |
 | Distinctive item | An unidentified artifact glove carrying or channeling power from [[Zeus]] |
 | Known victim | [[Tulip]] |
-| Confirmed acts | Controlled Tulip; helped [[Siopi]] decipher the map in *The Mother's Lament*; later stole the book and vanished with two crew members |
-| Current status | Unknown |
+| Allegiance | Agent of [[Smokey Roberts|Council-of-Seven#smokey-roberts]] |
+| Confirmed acts | Controlled Tulip; helped [[Siopi]] decipher the map in *The Mother's Lament*; stole the book and vanished with two crew members; later attacked the party beside [[Tenor]] and her husband |
+| Husband | An unnamed child of Smokey Roberts who looked almost exactly like [[Demidius Thorne]]; killed during the last encounter and fell into the sea |
+| Current status | Unknown; last seen during the attack with Tenor and her husband |
 
 ## The rejected courtship
 
@@ -45,6 +47,14 @@ At the same time, an ominous smoke cloud that had followed the ship overtook it.
 
 It remains unknown whether Nyssa created, arranged, exploited, or was merely coincidentally connected to the smoke and ash.
 
+## Agent of Smokey Roberts
+
+The party later learned that Nyssa was an agent of [[Smokey Roberts|Council-of-Seven#smokey-roberts]]. In the last encounter in which the crew saw her, Nyssa attacked the party alongside [[Tenor]] and her husband.
+
+Nyssa's husband was an unnamed child of Smokey Roberts who looked almost exactly like [[Demidius Thorne]]. He was killed during the exchange, and his body fell into the sea. The record does not establish whether his body was recovered.
+
+This battle was the crew's last confirmed sighting of Nyssa. Her present location and status remain unknown.
+
 ## Information still needed
 
 - Ancestry, class, level, alignment, personality, and original loyalties.
@@ -54,7 +64,9 @@ It remains unknown whether Nyssa created, arranged, exploited, or was merely coi
 - Nyssa's motive for stealing *The Mother's Lament* and her intended use for it.
 - The identities and fates of the two crew members who disappeared with her.
 - Her connection, if any, to the glowing city, ash cloud, Ironclaw Isle, or the Lords of Order.
-- Current location, status, allies, and relationship with the party.
+- Her husband's name, abilities, history, and whether his body was recovered.
+- The date, location, cause, and outcome of the final encounter beyond his confirmed death.
+- Nyssa's current location, status, and relationship with Smokey Roberts.
 
 ## Related pages
 
@@ -62,6 +74,8 @@ It remains unknown whether Nyssa created, arranged, exploited, or was merely coi
 - [[Tulip]]
 - [[Siopi]]
 - [[Zeus]]
+- [[Tenor]]
+- [[Council of Seven]]
 - [[The Mother's Lament|The-Mothers-Lament]]
 - [[Scepter of Keto]]
 - [[The Arrival and the Isles of Berres|Campaign-Setting]]

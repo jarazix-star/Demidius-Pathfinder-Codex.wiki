@@ -58,7 +58,7 @@ A level 17 neutral-good mythic half-elf with the verified class split Exploiter 
 
 ### Dame Mathilda
 
-A level-50 paladin of Apollo who refused godhood and possesses the Sword of Helios. Her blood and abilities uniquely connect her to the Sunlit Chain. Maarin proposes giving her Declan's Wayfinder and persuading her to become the Chain's new lord. See [[Dame Mathilda]].
+A level-50 paladin of Apollo who refused godhood and possesses the Sword of Helios. Her blood and abilities uniquely connect her to the Sunlit Chain. Maarin and the party proposed giving her Declan's Wayfinder and installing her as the Chain's new lord, and Mathilda agreed. The formal transfer and installation remain pending or unrecorded. See [[Dame Mathilda]].
 
 ### Declan
 
@@ -235,7 +235,7 @@ A city in [[Old Nysia]] and the site of two immediately connected conflicts. In 
 
 ### The Sunlit Chain
 
-An island domain within the Isles of Berres formerly ruled by Declan. It contains Sounon, Caldoran, Ironclaw Isle, Volcara Isle, Rylkora, and numerous smaller islands and settlements. Declan's Wayfinder is connected to its lordship or succession. His death left it leaderless, creating both a succession crisis and a possible launching point for an invasion of Nysia. See [[Sunlit Chain]].
+An island domain within the Isles of Berres formerly ruled by Declan. It contains Sounon, Caldoran, Ironclaw Isle, Volcara Isle, Rylkora, and numerous smaller islands and settlements. Declan's Wayfinder is connected to its lordship or succession. His death left it without a formally installed lord. Dame Mathilda has accepted the party's proposal to succeed him, although the formal transfer and installation remain pending or unrecorded. See [[Sunlit Chain]].
 
 ### The Isles of Berres
 

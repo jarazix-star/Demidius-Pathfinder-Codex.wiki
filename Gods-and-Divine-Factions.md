@@ -116,6 +116,14 @@ Kronos's escape caused the schism, but the exact relationship between the Golden
 
 Ares appears on the faction roster because the workbook records the faction's composition. The campaign timeline supersedes his living status: Queen Lidda Beaumont killed him at the opening of the Culling.
 
+### Achilles
+
+**Achilles** is the Dogs of War's great champion and an unmatched warrior. He
+attended Rosalind Galeheart's great gathering and games at [[Misthold]] while
+the party infiltrated the event to recover [[Odysseus]] and free its divine
+prisoners. His divine office, mechanical level, and actions during the rescue
+remain unrecorded.
+
 ## Primordials and undecided powers
 
 | Power | Alignment | Domains or status |

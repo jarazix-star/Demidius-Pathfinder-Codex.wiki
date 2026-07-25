@@ -52,8 +52,8 @@ Roy is the only pure mortal currently identified in the group. Every other confi
 | [[Rurd]] | Engineer | Level 7 gnome wizard of Hephaestus |
 | [[Jenqa the Green Revenger]] | Counter-piracy | Level 10 goblin zealot of Athena |
 | [[Pete]] | Shopkeeper; petty officer; skilled gnome artificer and mystery-box merchant | Owns a Glistria shop with portals to both sister ships; partner of Fizz, Hermes's avatar |
-| [Crystal, the Vengeful Bride](Crystal) | Petty officer; Elite | Worships Artemis; origin of her epithet is unrecorded |
-| [[Gideon]] | Level 20 bard; petty officer; Elite; archer | Male; probably blond; worships Apollo; plays his bowstring like a harp |
+| [Crystal, the Vengeful Bride](Crystal) | Petty officer; Elite; missing and believed dead | Kidnapped during the Culling; death unconfirmed; worships Artemis |
+| [[Gideon]] | Level 20 bard; petty officer; Elite; archer; missing and believed dead | Kidnapped during the Culling; death unconfirmed; male; probably blond; worships Apollo; plays his bowstring like a harp |
 | [[Vornix Drazgul]] | Quartermaster; petty officer | Male kobold hired by Demidius; proposes charitable anti-corruption operations with the Maker's Knot |
 | [[Qarvel Drah'kar]] | Petty officer; siege engineer | Male sea elf; proposes sea-game commerce and pirate hunting with a 10% acquisition fee |
 | [[Zephyra Coralshade]] | Petty officer; siege engineer | Female sea elf; proposes paired-fare luxury passage with one free passenger per paying passenger |

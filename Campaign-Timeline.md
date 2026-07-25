@@ -82,15 +82,89 @@ Ten years before the present account, the kobold lorekeeper [[Fetu’mana|Fetuma
 
 After years of wandering, Demidius recently recovered a vessel that had vanished at sea a decade earlier. The backstory does not explicitly name the vessel, so its identification with the Dawnrunner remains unconfirmed.
 
+### Date unrecorded — Siopi dies and the Misthold tournament follows
+
+[[Siopi]], eldest of [[Smokey Roberts|Council-of-Seven#smokey-roberts]]'s many
+children, died under circumstances that remain unknown. A
+[[Misthold Bloodline Tournament]] followed in a huge colosseum at Misthold.
+Its reward included magical peaches that allowed a recipient to abstain from
+[[The Culling]].
+
+Smokey's deceased gunslinger fixer, [[Tenor]], had ritually linked Smokey's
+children so that a sibling who killed another absorbed a portion of the slain
+sibling's power. During the tournament, one unnamed male child killed more
+than fifty siblings, became a mortal god, and swore to kill
+[[Demidius Thorne]].
+
+### Nyssa's last confirmed appearance
+
+The party learned that [[Nyssa]] was an agent of Smokey Roberts. In the last
+encounter in which the crew saw her, Nyssa attacked alongside [[Tenor]] and her
+husband, an unnamed child of Smokey Roberts who looked almost exactly like
+[[Demidius Thorne]]. Nyssa's husband was killed during the exchange and his
+body fell into the sea. Nyssa's present location and status remain unknown.
+
+### Tulip and Alley marry
+
+Immediately before the party departed to recover Odysseus, [[Tulip]] and
+[[Alley]] married. The *Matcha Frappuccino*'s head chef and healer and its
+spymaster entered the Misthold operation as newlyweds. See
+[[Wedding of Tulip and Alley]] for the illustrated event.
+
+### Beaumont's mission and the Misthold prison break
+
+See [[Quest to Rescue Odysseus]] and
+[[Rescue of the Champions and Blessed|Rescue-of-the-Champions-and-Blessed]]
+for the two illustrated stages preceding the escape.
+
+[[Queen Lidda Beaumont]] sent the party to recover her operative [[Odysseus]],
+who had been missing for twenty years. The newly completed
+*[[Dawnrunner]]* and *[[Matcha Frappuccino|Matcha-Frappuccino]]* were
+teleported to Rosalind Galeheart's lands for a great event at [[Misthold]] that
+served as a temporary truce among Pirate Lords. [[Smokey Roberts|Council-of-Seven#smokey-roberts]]
+attended, as did Achilles, the unmatched great champion of the Dogs of War.
+
+The party found Odysseus and several divine heroes imprisoned to fight in the
+games. With guard uniforms supplied by Odysseus, [[Demidius Thorne]]'s
+diplomacy, and [[Roy]]'s deception, the heroes entered the prison. Demidius
+used the [[Key of Daedalus]] to free Odysseus, [[Gideon]], [[Crystal]],
+[[Binky]], [[Rickard]], an unnamed Blessed of [[Hades]], and other captives.
+The Key then carried them to the two ships outside Misthold's docks.
+
+[[Maarin]] stopped pursuit with a catastrophic tsunami that destroyed more
+than seventy ships of the line and killed countless thousands. The party
+escaped with Odysseus and continued to Stormspire.
+
+See [[Escape from Misthold]] for the illustrated event record.
+
+### Gideon's Sunshot
+
+The escape route carried the two crews through [[Bluebeard the Valiant|Council-of-Seven#bluebeard-the-valiant]]'s territory. Bluebeard pursued with his flagship and two ships of the line and steadily gained on the fugitives. When escape appeared impossible, [[Gideon]] used the whole of his godly power for the first time and fired a single arrow carrying the power of the sun. The shot killed everyone aboard Bluebeard's flagship except Bluebeard himself.
+
+Channeling that power burned Gideon terribly and left him in immense pain. The crews nursed him back to health. See [[Gideon's Sunshot|Gideons-Sunshot]] for the illustrated event record.
+
+During the retreat, the party learned that [[Odysseus]] is cursed to lose his way. [[Demidius Thorne]] hosted him because Demidius's Profession (sailor) modifier was the stronger of the available options, but Odysseus imposed a −40 penalty on those checks. Against Demidius's recorded +113 modifier, that produces +73 before other situational modifiers.
+
 ### The Stormspire operation
 
-The heroes traveled to [[Stormspire]], the floating city ruled by [[The Storm King]]. While the crews distracted its ruler, [[Odysseus]] stole the final component required to complete the [[Scepter of Keto]], which can bypass Poseidon's navigation spell over the Isles of Berres.
+At [[Stormspire]], the party staged a large diversion for the storm giants.
+The elven incarnation of [[Aristea]] sold huge quantities of goods,
+[[Demidius Thorne]] and [[Roy]] performed music, and
+[[Amparo Decoris Ignatius]], [[Tulip]], and others held a cookoff in a vast
+pavilion erected by Demidius.
 
-Odysseus deliberately sabotaged the city's flight to eliminate an enemy of Nysia and the New Gods, accepting the destruction of the settlement below without its people's consent. [[Maarin]] used her weather power to stop Stormspire's fall and saved the settlement.
+While the crowds and [[The Storm King]] were occupied, Odysseus stole the
+final component required to complete the [[Scepter of Keto]], which can bypass
+Poseidon's navigation spell over the Isles of Berres. The theft and
+Odysseus's deliberate sabotage prompted the floating city to fall. He intended
+to eliminate an enemy of Nysia and the New Gods regardless of the lives below;
+Maarin used her weather power to stop Stormspire's fall and saved the
+settlement.
 
-### The party recovers Odysseus
+See [[Stormspire Festival Diversion|Stormspire-Festival-Diversion]] for the
+illustrated event record.
 
-The party recovered Odysseus after he had been missing for twenty years. He is a level-30 rogue of an unspecified specialization and a tactical genius whose pursuit of the greater good permits sacrificing others without their consent.
+After the party reached Stormspire, [[Smokey Roberts|Council-of-Seven#smokey-roberts]] supercharged Odysseus's curse. Almost every other ship traveling with the heroes was lost at sea during the ensuing retreat. Maarin found her way by means of the now-complete [[Scepter of Keto]], while Demidius brought the *[[Dawnrunner]]* through by exceptional sailing skill despite hosting Odysseus. Which other vessels were lost and the exact mechanics of Smokey's intervention remain unrecorded.
 
 ### The Battle for Tradegulf: Declan falls and Eris intervenes
 
@@ -106,6 +180,10 @@ The witnessed onset occurred as soon as Declan died: the world shook, the ocean 
 
 Declan was one of the [[seven Pirate Kings and Queens|Council-of-Seven]] of the Isles of Berres. His death reduced their number to six and left the Sunlit Chain without a lord. The heroes took possession of his Wayfinder and, because Maarin killed him and the party comes from the Isles of Berres, gained what Maarin regards as the strongest claim to succeed him.
 
+### Gideon and Crystal are kidnapped during the Culling
+
+[[Gideon]] and [[Crystal]], petty officers and Elites aboard the [[Dawnrunner]], were kidnapped during [[The Culling]]. Both remain missing and are believed dead, but neither death has been confirmed. The kidnappers, date and place of the abduction, motive, evidence supporting the belief that they died, and their ultimate fates remain unrecorded.
+
 ### Demidius rescues Philomela
 
 After the Battle for Tradegulf, [[Demidius Thorne]] teleported to a remote
@@ -115,11 +193,11 @@ Philomela probably did not require rescue from a real danger; the Key's
 permanent Paranoia Fatal Flaw likely led Demidius to believe that she did. Her
 location afterward remains unrecorded.
 
-### Maarin proposes Dame Mathilda for the Sunlit Chain
+### Dame Mathilda accepts the Sunlit Chain proposal
 
-Maarin advised the party not to claim the Sunlit Chain directly because the surviving Pirate Lords—among them Wavelord Santiago and Smokey Roberts—are currently too powerful for the heroes to resist. The Storm King, a separate storm-giant power, presents an additional threat. She proposed abdicating the claim, giving Declan's Wayfinder to [[Dame Mathilda]], and persuading the level-50 paladin of Apollo to become the Chain's new lord. Aelwyn would serve as Mathilda's second and provide local credibility as a regional folk hero.
+Maarin advised the party not to claim the Sunlit Chain directly because the surviving Pirate Lords—among them Wavelord Santiago and Smokey Roberts—are currently too powerful for the heroes to resist. The Storm King, a separate storm-giant power, presents an additional threat. She proposed abdicating the claim, giving Declan's Wayfinder to [[Dame Mathilda]], and installing the level-50 paladin of Apollo as the Chain's new lord. The party supported the proposal, and Mathilda agreed. Aelwyn is intended to serve as Mathilda's second and provide local credibility as a regional folk hero.
 
-The proposed succession would create a stronger base for a future Nyssian invasion using the Scepter and the [[Key of Daedalus]]. The party's approval, Mathilda's acceptance, the Wayfinder transfer, and the invasion remain pending.
+The accepted succession plan would create a stronger base for a future Nyssian invasion using the Scepter and the [[Key of Daedalus]]. The formal abdication, Wayfinder transfer, Mathilda's installation, Aelwyn's appointment, and the invasion remain pending or unrecorded.
 
 ### Demidius inherits his brother's demiplane
 
@@ -199,4 +277,4 @@ Demidius possesses a standard Pathfinder Deck of Many Things. It remains untouch
 - When did the two crews decide to make Sounon their home?
 - When and where did Poseidon's storm kill Maarin's family?
 - What date did the Battle for Tradegulf occur, and what forces fought there?
-- Will the party approve Maarin's succession proposal, and can Dame Mathilda be persuaded?
+- When will the party formally transfer its claim and Declan's Wayfinder to Dame Mathilda, and when will she be installed?

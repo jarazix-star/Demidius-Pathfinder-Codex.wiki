@@ -30,7 +30,11 @@ magical stasis before awakening.
 
 Tulip is an exceptional cook and serves as head chef aboard the *Matcha Frappuccino*. He is also a healer, giving the ship another source of medical and magical support alongside [[Filius]].
 
-The extent of Tulip's galley staff, his signature dishes, his healing methods, and the division of responsibilities between him and Filius have not yet been recorded. His unicorn bloodline may contribute to his healing capabilities, but its exact campaign mechanics remain unspecified.
+The extent of Tulip's galley staff, his healing methods, and the division of
+responsibilities between him and Filius have not yet been recorded. Ten
+signature dishes are preserved in [[Tulip's Top 10 Recipes|Tulips-Top-10-Recipes]].
+His unicorn bloodline may contribute to his healing capabilities, but its
+exact campaign mechanics remain unspecified.
 
 ## Unicorn bloodline
 
@@ -44,11 +48,16 @@ Tulip and [[Demidius Thorne]] are half-brothers and both are demigods of [[Aphro
 
 The identity of Tulip's other parent, the details of his childhood, when the brothers learned of one another, and the present state of their relationship remain unrecorded.
 
-## Marriage to Alley
+## Wedding and marriage to Alley
 
-Tulip recently married [[Alley]], the love of Alley's life and Maarin's spymaster aboard the *Matcha Frappuccino*. They serve together in the ship's officer corps, with Tulip responsible for the galley and healing while Alley directs espionage and intelligence.
+Tulip married [[Alley]], the love of Alley's life and Maarin's spymaster
+aboard the *Matcha Frappuccino*, immediately before the party departed to
+rescue [[Odysseus]]. See [[Wedding of Tulip and Alley]] for the illustrated
+event. They serve together in the ship's officer corps, with Tulip responsible
+for the galley and healing while Alley directs espionage and intelligence.
 
-The record does not yet describe their courtship, wedding, shared history, or how they balance marriage with sensitive shipboard duties.
+The record does not yet describe their courtship, vows, officiant, complete
+guest list, or how they balance marriage with sensitive shipboard duties.
 
 ## Nyssa's betrayal and domination
 
@@ -66,13 +75,21 @@ Numerous pouches, bottles, spoons, tools, and small containers hang from his bel
 
 - Sorcerer level, alignment, spells known, and unicorn-bloodline abilities.
 - Source and history of his unicorn bloodline.
-- Signature dishes, galley staff, and culinary specialties.
+- Galley staff and any additional culinary specialties beyond his recorded
+  [[top ten recipes|Tulips-Top-10-Recipes]].
 - Healing methods and division of medical duties with Filius.
 - Details of his shared Aphrodite lineage and relationship with Demidius.
 - Story of his courtship and wedding with Alley.
 - Circumstances, effects, and resolution of Nyssa's domination.
 - Scope and triggers of his fear of enchanters.
 - Names and properties of his carried bottles, utensils, and tools.
+
+## Stormspire cookoff
+
+During the mission to [[Stormspire]], Tulip, [[Amparo Decoris Ignatius]], and
+others held a large cookoff inside a pavilion erected by
+[[Demidius Thorne]]. The festivities helped distract the storm giants while
+[[Odysseus]] stole the final component of the [[Scepter of Keto]].
 
 ## Related pages
 
@@ -84,3 +101,5 @@ Numerous pouches, bottles, spoons, tools, and small containers hang from his bel
 - [[Maarin]]
 - [[Filius]]
 - [[Amparo Decoris Ignatius]]
+- [[Tulip's Top 10 Recipes|Tulips-Top-10-Recipes]]
+- [[Wedding of Tulip and Alley]]

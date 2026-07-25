@@ -52,7 +52,7 @@ The exact death threshold that triggered the Culling is not recorded. The known 
 
 ## Political consequences
 
-The party bases its claim to the Sunlit Chain on Maarin's killing of Declan, possession of his Wayfinder, and the heroes' origin in the Isles of Berres. Maarin believes the party is not strong enough to hold that claim against the remaining Pirate Lords and proposes transferring it to [[Dame Mathilda]].
+The party bases its claim to the Sunlit Chain on Maarin's killing of Declan, possession of his Wayfinder, and the heroes' origin in the Isles of Berres. Maarin believes the party is not strong enough to hold that claim against the remaining Pirate Lords. The party proposed transferring it to [[Dame Mathilda]], and Mathilda agreed, although the formal transfer and installation remain pending or unrecorded.
 
 ## Demidius departs to rescue Philomela
 

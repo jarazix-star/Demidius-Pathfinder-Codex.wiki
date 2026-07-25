@@ -8,9 +8,52 @@
 
 Odysseus was missing for twenty years before the party recovered him. He is an exceptionally capable tactician, but his judgment is ruthlessly utilitarian. He focuses on what he considers the greater good and is willing to sacrifice people without their knowledge or consent to accomplish his objectives.
 
+## Recovery at Misthold
+
+[[Queen Lidda Beaumont]] sent the party to find her lost operative. The search
+led to a great gathering in [[Rosalind Galeheart|Council-of-Seven#rosalind-galeheart]]'s
+lands at [[Misthold]], where a temporary truce had drawn multiple Pirate Lords,
+including [[Smokey Roberts|Council-of-Seven#smokey-roberts]].
+
+The party found Odysseus imprisoned alongside divine heroes intended to fight
+in the games. He supplied the party with guard uniforms. [[Demidius Thorne]]
+used diplomacy and [[Roy]] used deception to pass the defenses before
+Demidius opened the prison with the [[Key of Daedalus]]. The Key then carried
+the rescuers and freed captives back to the *[[Dawnrunner]]* and
+*[[Matcha Frappuccino|Matcha-Frappuccino]]* outside Misthold's docks.
+
+[[Maarin]] stopped pursuit with a tsunami that destroyed more than seventy
+ships of the line and killed countless thousands. The party then carried
+Odysseus to [[Stormspire]] for the operation against the final component of
+the [[Scepter of Keto]].
+
+## Curse of losing his way
+
+During the retreat, the party learned that Odysseus is cursed with losing his
+way. Because [[Demidius Thorne]] had the superior Profession (sailor)
+modifier, he was chosen to host Odysseus aboard his vessel and attempt to
+navigate despite the curse. Odysseus imposed a −40 penalty on the affected
+rolls. Against Demidius's recorded Profession (sailor) +113, that yields +73
+before any other applicable situational modifiers.
+
+After the party reached [[Stormspire]], [[Smokey Roberts|Council-of-Seven#smokey-roberts]]
+supercharged the curse. During the subsequent retreat, nearly every
+accompanying ship other than the party's own vessels was lost at sea.
+[[Maarin]] found her way using the [[Scepter of Keto]], while Demidius survived
+the cursed navigation through his extraordinary sailing skill.
+
+The curse's origin, formal mechanics, area, bearer or host rules, saving throw,
+duration, removal conditions, and the method Smokey used to strengthen it
+remain unrecorded.
+
 ## The Stormspire operation
 
-During the mission to [[Stormspire]], the crews distracted [[The Storm King]] while Odysseus stole the final component needed to complete the [[Scepter of Keto]].
+During the mission to [[Stormspire]], the party staged a large diversion:
+elven [[Aristea]] sold goods, Demidius and Roy performed music, and
+[[Amparo Decoris Ignatius]], [[Tulip]], and others held a cookoff inside a
+great pavilion erected by Demidius. While the crowds and [[The Storm King]]
+were occupied, Odysseus stole the final component needed to complete the
+[[Scepter of Keto]].
 
 Odysseus deliberately sabotaged the floating city's flight in an attempt to destroy an enemy of Nysia and the New Gods. His plan would have crashed Stormspire into the settlement below. [[Maarin]] intervened with her weather powers and stopped the city from falling, saving the people Odysseus had chosen to sacrifice.
 
@@ -40,6 +83,8 @@ discovered the deception remain unrecorded.
 
 ## Related pages
 
+- [[Quest to Rescue Odysseus]]
+- [[Rescue of the Champions and Blessed|Rescue-of-the-Champions-and-Blessed]]
 - [[Stormspire]]
 - [[The Storm King]]
 - [[Scepter of Keto]]
@@ -48,3 +93,5 @@ discovered the deception remain unrecorded.
 - [[Battle for Tradegulf]]
 - [[Arverdon Palace]]
 - [[Old Nysian Power Vacuum|Old-Nysian-Power-Vacuum]]
+- [[Escape from Misthold]]
+- [[Gideon's Sunshot|Gideons-Sunshot]]

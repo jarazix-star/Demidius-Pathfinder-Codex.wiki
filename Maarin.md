@@ -111,7 +111,17 @@ Her exact class, combat routine, damage method, and action economy remain unknow
 
 ## Saving Stormspire
 
-During the mission to [[Stormspire]], [[Odysseus]] sabotaged the floating city's flight so it would crash into the settlement below and eliminate an enemy of Nysia and the New Gods. Maarin used her extreme weather control to arrest the city's fall and save the people Odysseus had chosen to sacrifice. The same operation secured the final component needed to complete the [[Scepter of Keto]].
+Before the mission to [[Stormspire]], Maarin commanded one of the two newly
+completed galleons during [[Queen Lidda Beaumont]]'s operation at [[Misthold]].
+After the party freed [[Odysseus]] and the divine prisoners, Maarin stopped
+pursuit by creating a catastrophic tsunami. It destroyed more than seventy
+ships of the line and killed countless thousands.
+
+At Stormspire, Odysseus sabotaged the floating city's flight so it would crash
+into the settlement below and eliminate an enemy of Nysia and the New Gods.
+Maarin used her extreme weather control to arrest the city's fall and save the
+people Odysseus had chosen to sacrifice. The same operation secured the final
+component needed to complete the [[Scepter of Keto]].
 
 ## The storm at Tradegulf
 
@@ -121,7 +131,7 @@ Maarin had an active storm during the [[Battle for Tradegulf]]. Immediately afte
 
 After killing Declan during the battle in which Aristea died, Maarin assessed the resulting leadership crisis in the Sunlit Chain. Declan had been one of the [[seven Pirate Kings and Queens|Council of Seven]] of the Isles of Berres. Six remain after his death: Smokey Roberts, Bloody Anne, Bluebeard the Valiant, Rosalind Galeheart, Wavelord Santiago, and Morrigan “the Burner” Crossfire. Although Maarin believes the party has the best claim through the killing blow, possession of Declan's Wayfinder, and its origin in the Isles of Berres, she does not believe the heroes can hold the territory against the surviving council members. The Storm King, a separate and powerful storm giant, is an additional regional threat.
 
-Maarin proposed abdicating the claim in favor of [[Dame Mathilda]], a level-50 paladin of Apollo who refused godhood, possesses the Sword of Helios, and has a unique blood-and-ability connection to the Sunlit Chain. Her plan would make Aelwyn Mathilda's second and use the Chain as a base for a Nyssian invasion supported by the [[Scepter of Keto]] and [[Key of Daedalus]]. The proposal remains pending party approval and Mathilda's consent.
+Maarin proposed abdicating the claim in favor of [[Dame Mathilda]], a level-50 paladin of Apollo who refused godhood, possesses the Sword of Helios, and has a unique blood-and-ability connection to the Sunlit Chain. Her plan would make Aelwyn Mathilda's second and use the Chain as a base for a Nyssian invasion supported by the [[Scepter of Keto]] and [[Key of Daedalus]]. The party supported the proposal, and Mathilda agreed. The formal transfer, installation, Aelwyn's appointment, and invasion remain pending or unrecorded.
 
 ## Open character details
 

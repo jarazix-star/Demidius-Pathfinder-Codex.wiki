@@ -2,8 +2,11 @@
 
 ![Interpretive Dawnrunner crew reference for Crystal](images/crystal-reference-sheet.png)
 
-**Crystal**, known as **the Vengeful Bride**, is a named petty officer who
-works as an **Elite** aboard the *[[Dawnrunner]]* and worships [[Artemis]].
+**Crystal**, known as **the Vengeful Bride**, is a named petty officer,
+**Champion of [[Artemis]]**, and former **Elite** aboard the
+*[[Dawnrunner]]*.
+She was kidnapped during [[The Culling]] and is now missing and believed dead,
+although her death has not been confirmed.
 The origin and meaning of her epithet remain unrecorded. Crystal's specific
 responsibilities as an Elite, ancestry, gender, pronouns, class, level,
 appearance, and history also remain unknown.
@@ -17,7 +20,25 @@ appearance, and history also remain unknown.
 | Position | Dawnrunner petty officer; Elite |
 | Crew share | One quarter |
 | Deity | Artemis |
-| Other details | Specific Elite responsibilities not yet recorded |
+| Divine office | Champion of Artemis |
+| Current status | Kidnapped during the Culling; missing and believed dead, but not confirmed dead |
+| Other details | Specific Elite responsibilities, kidnappers, abduction circumstances and location, and ultimate fate not recorded |
+
+## Rescue at Misthold
+
+Crystal was among the divine heroes imprisoned at [[Misthold]] to fight in
+Rosalind Galeheart's games. During [[Queen Lidda Beaumont]]'s mission to
+recover [[Odysseus]], the party infiltrated the event and
+[[Demidius Thorne]] used the [[Key of Daedalus]] to open the prisoners'
+cells. Crystal escaped with the party to the newly completed
+*[[Dawnrunner]]* and *[[Matcha Frappuccino|Matcha-Frappuccino]]*.
+
+## Disappearance during the Culling
+
+Crystal and fellow Dawnrunner Elite [[Gideon]] were kidnapped during the
+Culling. Both are believed dead, but the record contains no confirmation of
+either death. Their kidnappers, the date and location of the abduction, its
+motive, and the evidence behind the belief that they died remain unknown.
 
 ## Artwork note
 
@@ -25,6 +46,9 @@ The crew reference is interpretive. Its body, face, ancestry, gender presentatio
 
 ## Related pages
 
+- [[Rescue of the Champions and Blessed|Rescue-of-the-Champions-and-Blessed]]
 - [[Dawnrunner]]
 - [[Party Roster]]
 - [[Artemis]]
+- [[Gideon]]
+- [[The Culling]]

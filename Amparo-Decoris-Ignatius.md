@@ -105,6 +105,13 @@ These are documentation categories, not yet confirmed abilities.
 - History with Demidius and the rest of the party.
 - Signature spells, equipment, and major campaign achievements.
 
+## Stormspire cookoff
+
+During the mission to [[Stormspire]], Amparo, [[Tulip]], and others held a
+large cookoff inside a pavilion erected by [[Demidius Thorne]]. The
+festivities helped distract the storm giants while [[Odysseus]] stole the final
+component of the [[Scepter of Keto]].
+
 ## Related pages
 
 - [[Party Roster]]

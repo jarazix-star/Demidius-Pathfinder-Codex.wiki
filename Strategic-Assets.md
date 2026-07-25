@@ -21,7 +21,7 @@ These assets change what the party can attempt at campaign scale. Their value in
 | Eyebrow Piercing of Confidence | Legendary item | Mental ability scores and Charisma scaling | Active | Raises all Fatal Flaw DCs |
 | Seven-Pipped Gem | Divine ability | Post-roll certainty on pivotal d20 checks | Active | Immediate-action conflict and daily limit |
 | Declan's Wayfinder | Magical compass and succession symbol | Functions in the cursed Shipbreaker Sea; supports a claim to the Sunlit Chain | Held by the heroes after Tradegulf | One of only fourteen; rival claimants |
-| [[Scepter of Keto]] | Navigation artifact | Bypasses Poseidon's navigation spell over the Isles of Berres | Final required component stolen from Stormspire; assembly and custody unrecorded | Exact activation, limits, custody, and consequences remain unknown |
+| [[Scepter of Keto]] | Navigation artifact | Bypasses Poseidon's navigation spell and overcame the supercharged losing-the-way curse for Maarin | Operational after Stormspire; later custody unrecorded | Exact activation, fleet capacity, limits, custody, and consequences remain unknown |
 | [[Blood of the Lernaean Hydra]] | Unique campaign poison | Opening save versus death followed by extreme Constitution damage | Demidius holds 2 doses; account identifies 10 vials | Catastrophic contamination and unresolved adjudication details |
 | [[The Mother's Lament|The-Mothers-Lament]] | Banned campaign artifact | Religious history capable of shifting worship and divine legitimacy | Existence confirmed; custody and powers unknown | Olympian suppression, legal exposure, divine retaliation, textual manipulation |
 
@@ -95,7 +95,7 @@ See [[Sunlit Chain]] for the regional map and cartographic index.
 
 The heroes killed Declan during the Battle for Tradegulf and now possess his Wayfinder. Declan was one of the [[seven Pirate Kings and Queens|Council of Seven]] of the Isles of Berres, leaving six after his death. Maarin believes her decisive blow, the Wayfinder, and the party's origin in the Isles of Berres give the heroes the strongest claim to become lord of the Sunlit Chain.
 
-Maarin nevertheless recommends abdicating the claim because the six surviving Pirate Lords—including Wavelord Santiago and Smokey Roberts—are too powerful for the party to resist directly. The [[Storm King|The Storm King]] is a separate storm-giant power and an additional threat. Her preferred strategy is to give the Wayfinder to [[Dame Mathilda]], persuade the level-50 paladin of Apollo to accept the lordship, and install Aelwyn as her locally credible second. The resulting alliance could serve as a launching point for a Nyssian invasion using the [[Scepter of Keto]] and the [[Key of Daedalus]]. No transfer, appointment, or invasion has yet been approved or completed.
+Maarin nevertheless recommends abdicating the claim because the six surviving Pirate Lords—including Wavelord Santiago and Smokey Roberts—are too powerful for the party to resist directly. The [[Storm King|The Storm King]] is a separate storm-giant power and an additional threat. Her strategy is to give the Wayfinder to [[Dame Mathilda]], install the level-50 paladin of Apollo as lord, and appoint Aelwyn as her locally credible second. Mathilda agreed to the proposal. The resulting alliance could serve as a launching point for a Nyssian invasion using the [[Scepter of Keto]] and the [[Key of Daedalus]]. No formal transfer, installation, appointment, or invasion has yet been recorded.
 
 The [[Old Nysia]] map provides a historical geographic framework for that plan, including Tradegulf, the Acis River corridor, Glistria, Arverdon Palace, coastal settlements, and the Dancing Sea. Current reconnaissance is still required before treating those routes or sites as operational.
 
@@ -127,7 +127,7 @@ The Deck is deliberately excluded from normal procedure. It remains untouched an
 - Seek GM approval for *billow the sail* from Frog God Games. It gives one sailing ship continual favorable wind and an explicit 25% speed increase for 1 hour per caster level, making it the clearest direct Dawnrunner propulsion option found in the d20PFSRD pass.
 - Reserve daily artifact uses according to mission priority.
 - Keep the Deck untouched unless the situation justifies irreducible risk.
-- Decide whether to approve Maarin's Sunlit Chain proposal before attempting to influence Dame Mathilda.
+- Formalize the accepted transfer of the Sunlit Chain claim and Declan's Wayfinder to Dame Mathilda; determine when Mathilda will be installed and whether Aelwyn will be appointed as her second.
 - Secure Declan's Wayfinder and record any powers beyond curse-proof navigation.
 - Determine who now controls the Wayfinder associated with [[Sly]], Declan's deceased second-in-command.
 - Confirm the Scepter of Keto's assembly, custody, activation, range, and ship or fleet capacity.

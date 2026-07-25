@@ -29,6 +29,11 @@ The exact nature of Beaumont's relationship with Perlot, the shared wording surr
 
 Beaumont later gave Demidius the Glasses of Beaumont. Three times per day, the glasses reveal a creature's alignment unerringly, and three times per day they provide *true seeing*. The circumstances and purpose of the gift have not yet been recorded, but it establishes a continuing alliance, obligation, or relationship between Demidius and the newly ascended queen.
 
+Before the [[Stormspire]] operation, Beaumont also sent Demidius and the party
+to find her operative [[Odysseus]], who had been missing for twenty years.
+They found him imprisoned at [[Misthold]] during a great gathering hosted in
+Rosalind Galeheart's lands and rescued him with the [[Key of Daedalus]].
+
 ## Appearance
 
 Beaumont's visual reference depicts a short, youthful-looking queen with warm brown skin, curly metallic golden-and-silver hair, pointed ears, golden eyes, and large bare feet. She wears an ornate gold crown set with purple gemstones and brilliant white-and-gold plate armor over dark mail, accompanied by a white cloak lined in pale lavender.
@@ -43,11 +48,15 @@ She carries a tall heater shield decorated with a radiant gold sword or compass-
 - The nature of her relationship with Perlot and their red-tasseled blade.
 - Whether her slaying of Ares transferred any of his power or authority.
 - When and why she gave the Glasses of Beaumont to Demidius.
+- Why Odysseus disappeared, what he was investigating for Beaumont, and how
+  she learned he was at Misthold.
 - Her current relationship with the New Gods and other divine factions.
 - Names and properties of her shield, armor, crown, and depicted sword.
 
 ## Related pages
 
+- [[Quest to Rescue Odysseus]]
+- [[Rescue of the Champions and Blessed|Rescue-of-the-Champions-and-Blessed]]
 - [[Campaign Timeline]]
 - [[Campaign Guide]]
 - [[Ares]]

@@ -29,7 +29,9 @@ sacrifice and returned Aristea to life as the reincarnated kobold
 
 Nyssa subsequently betrayed the crew. She disappeared with two crew members and stole [[The Mother's Lament|The-Mothers-Lament]], an important banned book containing information about the [[Scepter of Keto]]. She had also used an artifact glove empowered by Zeus to dominate [[Tulip]], leaving Tulip with a lasting fear of enchanters—including Demidius.
 
-Nyssa's betrayal transformed an unrequited courtship into a much broader wound involving trust, command, and the safety of Demidius's family and crew. Her motives, current allegiance, and whereabouts remain uncertain.
+The party later learned that Nyssa was an agent of Smokey Roberts. In the last encounter in which the crew saw her, Nyssa attacked alongside [[Tenor]] and her husband, an unnamed child of Smokey Roberts who looked almost exactly like Demidius. Her husband was killed during the exchange and his body fell into the sea.
+
+Nyssa's betrayal transformed an unrequited courtship into a much broader wound involving trust, command, and the safety of Demidius's family and crew. Her present location and status remain uncertain.
 
 ## Rosalind Galeheart: Aphrodite's curse
 

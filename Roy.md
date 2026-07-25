@@ -48,6 +48,14 @@ The bloodline system grants pure mortals a different progression from divine blo
 
 The current workbook progression gives pure mortals bonus feats at levels 5, 20, and 35 while divine bloodlines accumulate powers, Fatal Flaws, immortality, godhood, and domains. Roy is currently level 17; his use of the level-5 bonus feat remains to be documented.
 
+## Misthold and Stormspire
+
+During [[Queen Lidda Beaumont]]'s mission to recover [[Odysseus]], Roy's
+exceptional deception helped the party pass as guards and infiltrate the prison
+at [[Misthold]]. At [[Stormspire]], Roy performed music with
+[[Demidius Thorne]] as part of the public diversion that concealed Odysseus's
+theft of the final [[Scepter of Keto]] component.
+
 ## Open character details
 
 - Ancestry and the nature of the pointed ears shown in the portrait.

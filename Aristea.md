@@ -136,6 +136,13 @@ The remaining mechanical unknowns are her current mythic tier under the campaign
 - The exact rules that allowed Eris to participate on both sides of the battle.
 - What she knows about Tartarus or her captor.
 
+## Stormspire trade diversion
+
+During the mission to [[Stormspire]], elven Aristea sold huge quantities of
+goods to the storm giants. Her commercial operation formed one part of the
+larger diversion that allowed [[Odysseus]] to steal the final component of the
+[[Scepter of Keto]]. This occurred before her death and reincarnation.
+
 ## Appearance
 
 Aristea's confirmed visual reference depicts a poised elven woman with a luminous pale complexion, bright blue eyes, long pointed ears, and exceptionally long silver-white hair arranged in an elaborate crown braid that flows into heavy braids and curls. She wears an elegant open-backed winter ensemble of deep navy sleeves and mantle panels, a floor-length white skirt, gold filigree fittings, and delicate silver frost-vine embroidery.
