@@ -46,6 +46,12 @@ The heavens proclaimed Lidda Beaumont **Queen of Nysia, Slayer of War, and Minor
 - A change in the divine order became a witnessed campaign fact rather than a distant prophecy.
 - Beaumont later gave Demidius the Glasses of Beaumont.
 
+### Current Culling losses — dates not yet recorded
+
+The Culling has since claimed major figures across the setting. [[Alexander]] was killed and cannot be resurrected for fifty years. [[Apollo]] and [[Artemis]] are temporarily dead. Bloody Anne, Morgan the Runner, Darkness, several vice admirals, and the New Iron Tyrant are also recorded dead. [[Smokey Roberts]] was killed but successfully resurrected. Apollo's death inflicted a plague that killed approximately ninety percent of the population in Smokey Roberts's territory on the Berres mainland.
+
+The New Gods also raided Lodingen, killing two of the ten Lords of Order champions stationed there. Alexander is one confirmed casualty; the second remains unidentified. See the [[current casualty ledger|The-Culling#current-major-casualty-ledger]].
+
 ## Verified milestones — date not yet recorded
 
 ### The Olympian Council bans The Mother's Lament
@@ -296,6 +302,17 @@ Queen Beaumont gifted Demidius an artifact capable of unerring alignment revelat
 ### Demidius takes custody of the Deck of Many Things
 
 Demidius possesses a standard Pathfinder Deck of Many Things. It remains untouched.
+
+## Demidius and Amparo become Champions
+
+Demidius and Amparo defeated the leader of the Champions. The victory completed
+Demidius's third trial for Hermes and Amparo's third trial for Hestia. With
+both Champion offices vacant, Demidius became Champion of Hermes and Amparo
+became Champion of Hestia.
+
+The current faction record identifies Oros of the Blossom as the leader of the
+Champions, but the full story of the encounter, its exact date, and Oros's fate
+remain pending.
 
 ## Open chronology questions
 

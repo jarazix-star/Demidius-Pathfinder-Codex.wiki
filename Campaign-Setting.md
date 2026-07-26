@@ -66,7 +66,7 @@ Poseidon created exactly **fourteen Wayfinders**, magical compasses that functio
 
 The distribution of these irreplaceable instruments allows the Council to control reliable long-distance navigation. Compasses are also connected to political succession: Bloody Anne preserved her late husband's claim by hiding his compass, while the heroes' possession of Declan's Wayfinder supports their claim to the Sunlit Chain.
 
-Declan's death leaves six active council members, but it does not reduce the number of Wayfinders. The heroes hold Declan's instrument. [[Sly]] was Declan's second-in-command and died during the [[Battle for Tradegulf]]; custody of the Wayfinder associated with Sly's office remains unknown.
+Declan's death initially left six active council members, but Bloody Anne was subsequently killed during [[The Culling]]. Five named living rulers remain, while the succession of both vacated seats is unrecorded. These deaths do not reduce the number of Wayfinders. The heroes hold Declan's instrument. [[Sly]] was Declan's second-in-command and died during the [[Battle for Tradegulf]]; three attempts to resurrect Sly have failed despite Sly not being Culling-eligible, and custody of the Wayfinder associated with Sly's office remains unknown.
 
 ## Cost of leaving the Isles
 

@@ -2,7 +2,10 @@
 
 ![Amparo Decoris Ignatius character reference sheet](images/amparo-reference-sheet.png)
 
-Amparo Decoris Ignatius is a 17th-level player character, life oracle, and first mate of the *Matcha Frappuccino*, sister ship to the Dawnrunner. They are blessed of Hestia. Born into Hestia's bloodline as a one-quarter godling, Amparo later ate an Apple of Discord and became a demigod. That transformation gave Eris a claim over them, and Eris is now pursuing Amparo as a future champion.
+Amparo Decoris Ignatius is a 17th-level player character, life oracle, first
+mate of the *Matcha Frappuccino*, and Champion of Hestia. Born into Hestia's
+bloodline as a one-quarter godling, Amparo later ate an Apple of Discord and
+became a demigod. That transformation gave Eris a separate claim over them.
 
 Amparo and the minor goddess Ena share the same father and are half-sisters.
 
@@ -23,7 +26,7 @@ Amparo and the minor goddess Ena share the same father and are half-sisters.
 | Oracle role | Life oracle |
 | Shipboard position | First mate of the *Matcha Frappuccino* |
 | Fleet relationship | The *Matcha Frappuccino* is the Dawnrunner's sister ship |
-| Divine patronage | Blessed of Hestia |
+| Divine patronage | Champion of Hestia after three completed Hestian trials |
 | Divine ancestry | Hestia's bloodline |
 | Birthright | Born a one-quarter godling |
 | Current divine rank | Demigod |
@@ -44,9 +47,15 @@ The reference sheet above translates the miniature into front, side, and back vi
 Amparo's relationship with Hestia has two distinct foundations:
 
 - **Bloodline:** Amparo was born with divine ancestry tied to Hestia and was already a one-quarter godling.
-- **Blessing:** Amparo is separately described as a blessed of Hestia, indicating an active divine relationship beyond ancestry alone.
+- **Champion office:** Amparo first became Blessed of Hestia and then completed
+  a third Hestian trial by helping Demidius defeat the leader of the Champions.
+  With Hestia's Champion office vacant, Amparo became Hestia's unique Champion.
 
-As a life oracle, Amparo's divine identity aligns them with healing, preservation, and the endurance of the group. The exact mechanical benefits of Hestia's bloodline and blessing are not yet recorded.
+As a life oracle, Amparo's divine identity aligns them with healing,
+preservation, and the endurance of the group. They retain the Advanced simple
+template from the Blessed stage and gain two Hestia-domain godly powers. Those
+powers have not yet been identified; under the campaign formula they add two
+Mythic Tiers and four Mythic Power relative to Amparo's pre-Champion state.
 
 ## The Apple of Discord
 
@@ -62,11 +71,18 @@ The record does not establish that Amparo understood or accepted the trial befor
 
 ### Hestia
 
-Hestia is the source of Amparo's divine bloodline and blessing. The current record does not yet describe the terms of the blessing, Hestia's expectations, or whether Amparo holds a formal religious office.
+Hestia is the source of Amparo's divine bloodline and Champion office. Amparo
+completed their third Hestian trial when they and Demidius defeated the leader
+of the Champions. The full story and Hestia's expectations remain unrecorded.
 
 ### Eris
 
-Eris acquired a claim over Amparo when Amparo ate the Apple of Discord and now calls Amparo her future champion. Amparo completed a first trial at Tradegulf by helping sow discord into the world. Whether Hestia and Eris view their respective connections as compatible, competing, or openly hostile remains to be established.
+Eris acquired a claim over Amparo when Amparo ate the Apple of Discord and
+calls Amparo her future champion. Amparo completed a first Eris trial at
+Tradegulf by helping sow discord into the world. Becoming Champion of Hestia
+does not by itself erase that separate trial or claim; whether Hestia and Eris
+view the connections as compatible, competing, or openly hostile remains to be
+established.
 
 ### Ena
 
@@ -98,7 +114,7 @@ These are documentation categories, not yet confirmed abilities.
 - The circumstances under which Amparo found and ate the Apple.
 - The Apple's complete mechanical effects.
 - The remaining terms and consequences of Eris's claim, including later trials and whether the champion path can be refused.
-- The nature of Hestia's blessing and bloodline benefits.
+- The identities of Amparo's two Hestia-domain Champion powers.
 - Spouse's identity and the precise relationship to Ena.
 - The scope of Amparo's first-mate duties and authority.
 - Their working relationship with Maarin and the *Matcha Frappuccino*'s crew.

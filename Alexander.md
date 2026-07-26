@@ -11,7 +11,7 @@ Alexander is a lawful neutral **primordial silver dragon**, the **Lord of the Ea
 | Field | Recorded information |
 |---|---|
 | Name | Alexander |
-| Status | God; primordial silver dragon |
+| Status | Killed during the Culling; cannot be resurrected for 50 years |
 | Rank and title | Primary god of the Lords of Order; Lord of the Earth |
 | Alignment | Lawful neutral |
 | Domains | Earth, Protection, War, Tyranny |
@@ -23,6 +23,10 @@ Alexander is a lawful neutral **primordial silver dragon**, the **Lord of the Ea
 Alexander acted in the mortal world through an avatar who stood as **Emperor of Lodingen for hundreds of years**. This avatar retained Alexander's mortal appearance from life: a **half-celestial aasimar**, rather than the visible form of a silver dragon. The winged humanoid appearance in the supplied reference and campaign portrait represents this mortal avatar.
 
 ## Curse upon Aelwyn
+
+## Death during the Culling
+
+Alexander was killed during [[The Culling]] and cannot be resurrected for **fifty years**. He was one of two Lords of Order champions killed when the New Gods raided Lodingen; the other casualty has not yet been identified. The record does not yet establish who struck the killing blow, why resurrection is barred for fifty years, or what happens to his divine offices and Lodingen legacy during his absence.
 
 [[Aelwyn]], an officer aboard the *[[Matcha Frappuccino]]*, killed the daughter of the Iron Tyrant while attacking a lethal slave-labor operation on Ironclaw Isle. The daughter was a quarter-godling of Alexander and the heir of one of his demigods. Alexander cursed Aelwyn in retaliation. The curse's precise powers, symptoms, duration, and removal conditions have not yet been recorded.
 

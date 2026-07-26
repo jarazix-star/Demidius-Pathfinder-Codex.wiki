@@ -8,7 +8,12 @@ Only confirmed relationships and campaign facts are recorded here. Unknown biogr
 
 ## Demidius Thorne
 
-Level 17 Charisma-centered oracle, mythic controller, captain, party face, Suzerain, and demigod. Demidius is associated with Aphrodite, serves Hermes, and commands the Dawnrunner. His doctrine emphasizes certainty, magical defense removal, action-economy control, party enablement, influence, and infrastructure rather than personal weapon damage.
+Level 17 Charisma-centered oracle, mythic controller, captain, party face,
+Suzerain, demigod of Aphrodite, and Champion of Hermes. Demidius completed his
+third Hermes trial by helping defeat the leader of the Champions and commands
+the Dawnrunner. His doctrine emphasizes certainty, magical defense removal,
+action-economy control, party enablement, influence, and infrastructure rather
+than personal weapon damage.
 
 Demidius was born in Lodingen to [[Philomela Thorne]] and
 [[Smokey Roberts|Council-of-Seven#smokey-roberts]]. Smokey is a demigod of
@@ -47,7 +52,14 @@ unrecorded.
 
 ## Amparo Decoris Ignatius
 
-A level 17 nonbinary undine player-character life oracle and first mate of the *Matcha Frappuccino*, the Dawnrunner's sister ship. Amparo has vitiligo and a feminine physical appearance. They are blessed of Hestia and were born into Hestia's bloodline as a one-quarter godling. They became a demigod after eating an Apple of Discord. At the [[Battle for Tradegulf]], Eris called Amparo her future champion and confirmed that Amparo had completed a first trial by helping sow discord into the world. Amparo and the minor goddess Ena share the same father and are half-sisters. See [[Amparo Decoris Ignatius]].
+A level 17 nonbinary undine player-character life oracle, first mate of the
+*Matcha Frappuccino*, and Champion of Hestia. Amparo completed their third
+Hestian trial by helping defeat the leader of the Champions. They have vitiligo
+and a feminine physical appearance, were born into Hestia's bloodline as a
+one-quarter godling, and became a demigod after eating an Apple of Discord.
+Eris's separate claim and Amparo's first Eris trial remain unresolved. Amparo
+and the minor goddess Ena share the same father and are half-sisters. See
+[[Amparo Decoris Ignatius]].
 
 ## [[Queen Lidda Beaumont|Queen-Lidda-Beaumont]]
 

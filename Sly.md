@@ -4,6 +4,8 @@
 
 Sly was [[Sea Serpent Declan|Council of Seven#Sea Serpent Declan]]'s second-in-command. Eris killed Sly during the [[Battle for Tradegulf]] using *death knell*.
 
+Three attempts to resurrect Sly have failed. Sly was explicitly **not Culling-eligible**, so those failures should not be interpreted as a consequence of ordinary Culling eligibility without additional evidence.
+
 ## Battle for Tradegulf
 
 The Dungeon Master's account states that the Apple of Discord having been eaten and the sword having been given to Sly allowed [[Eris]] to participate on both sides of the battle without breaking any rules. Eris used that opening to kill both Sly and [[Aristea]] with *death knell*.

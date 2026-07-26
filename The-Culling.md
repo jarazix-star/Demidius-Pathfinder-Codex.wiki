@@ -33,6 +33,33 @@ The 55 deaths were sufficient to trigger the Culling early. The exact metaphysic
 
 The first recorded confrontation of the Culling was Beaumont's slaying of Ares on June 28, 2026, immediately following the Battle for Tradegulf. Her ascension demonstrated that the divine order could change through the defeat and replacement of gods.
 
+## Current major casualty ledger
+
+This ledger records the major Culling losses currently confirmed by the campaign account. “Failed to resurrect” records the number of unsuccessful resurrection attempts reported so far; it does not necessarily establish permanent death.
+
+| Person or region | Current recorded status |
+|---|---|
+| [[Alexander]] | Killed; cannot be resurrected for **50 years** |
+| [[Smokey Roberts]] | Killed, then successfully resurrected |
+| Bloody Anne | Killed; currently dead |
+| Morgan the Runner | Killed; currently dead |
+| Darkness | Killed |
+| [[Apollo]] | Dead temporarily |
+| [[Artemis]] | Dead temporarily |
+| Smokey Roberts's territory / Berres mainland | Approximately **90% of the population killed** by a plague inflicted by Apollo upon Apollo's death |
+| Black Beard's vice admiral | Dead; **2** failed resurrection attempts |
+| War Lord Santiago's vice admiral | Dead; **3** failed resurrection attempts |
+| Bluebeard's vice admiral | Dead; **4** failed resurrection attempts |
+| The Hammer's vice admiral | Dead; **4** failed resurrection attempts |
+| The New Iron Tyrant | Dead; **4** failed resurrection attempts |
+| [[Sly]] | Dead; **3** failed resurrection attempts; explicitly **not Culling-eligible** |
+
+The titles **Black Beard** and **War Lord Santiago** are retained exactly as reported. They are not automatically identified with [[Bluebeard the Valiant|Council-of-Seven#bluebeard-the-valiant]] or [[Wavelord Santiago|Council-of-Seven#wavelord-santiago]] without further confirmation.
+
+## Raid on Lodingen
+
+The New Gods raided Lodingen during the Culling. **Two of the ten Lords of Order champions in Lodingen were killed.** [[Alexander]] is one confirmed casualty; the identity of the second champion has not yet been recorded.
+
 ## Exemption peaches
 
 The prize at the [[Misthold Bloodline Tournament]] included magical peaches

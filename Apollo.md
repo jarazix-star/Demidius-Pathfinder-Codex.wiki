@@ -15,8 +15,13 @@ Apollo, a son of Zeus and Leto and twin of Artemis, became the god of prophecy, 
 | Post-schism faction or grouping | New Gods |
 | Alignment | LG |
 | Domains or status | Sun, Healing, Strength, Good |
+| Current status | Temporarily dead during the Culling |
 
 > Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
+
+## Death-plague
+
+Apollo is temporarily dead during [[The Culling]]. Upon his death, he inflicted a plague on Smokey Roberts's territory on the Berres mainland. Approximately **90% of the population there died**. The cause of Apollo's death, the intended target and purpose of the plague, its duration, and the conditions of Apollo's expected return remain unrecorded.
 
 ## Artwork and mythology sources
 

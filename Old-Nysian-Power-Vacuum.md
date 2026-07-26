@@ -53,6 +53,11 @@ consider the arrangement reasonable because the gang patrols the streets,
 suppresses crime, cleans damaged neighborhoods, and provides security for
 refugees displaced by the destruction of Tradegulf's docks.
 
+[[Demidius Thorne]] and [[Amparo Decoris Ignatius]] later defeated the leader
+of the Champions, completing their third trials for [[Hermes]] and [[Hestia]]
+respectively. The current record identifies Oros as that leader, but his fate,
+the full encounter, and the faction's successor leadership remain pending.
+
 ## [[The Crafter's Bow|Crafter's-Bow]]
 
 The **Crafter's Bow** appears to have existed before the Battle for Tradegulf.

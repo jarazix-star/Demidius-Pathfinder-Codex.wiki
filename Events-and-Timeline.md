@@ -40,11 +40,13 @@ supported relative order.
 |---|---|
 | [[Battle for Tradegulf]] | Maarin kills Declan; Eris kills Aristea and Sly; the final death toll reaches fifty-five. |
 | [[The Culling]] | The ocean splits and the heavens break immediately after Declan falls. |
+| [[Culling casualty ledger|The-Culling#current-major-casualty-ledger]] | Alexander, Bloody Anne, Morgan the Runner, Darkness, Apollo, Artemis, several vice admirals, and the New Iron Tyrant are among the major recorded losses; Smokey Roberts was killed and successfully resurrected. |
 | Queen Beaumont's duel with Ares | The queen kills Ares outside Tradegulf and becomes a minor goddess of Dueling. |
 | [[Old Nysian Power Vacuum|Old-Nysian-Power-Vacuum]] | Destroyed guilds and unpaid institutions leave Tradegulf and Glistria vulnerable to gangs. |
 | [[Grand Artifact Auction]] | The authentic lots are sold at Arverdon Palace after Odysseus's earlier substitution caused Declan's raiders to seize fakes. |
 | [[Demidius's Speech to the Crafter's Bow|Demidius-Speech-to-the-Crafters-Bow]] | With Maarin beside him, Demidius redirects the faction toward civic protection, temple relief, housing, and food aid while exposing its Maker's Knot leadership to the principals. |
 | [[Succession of the Sunlit Chain]] | Dame Mathilda accepts the party's proposal to take Declan's former place. |
+| Demidius and Amparo become Champions | After defeating the leader of the [[Champions]], Demidius completes his third Hermes trial and becomes Champion of [[Hermes]], while Amparo completes their third Hestia trial and becomes Champion of [[Hestia]]. The full story remains pending. |
 
 ## Death, sacrifice, and return
 
@@ -72,6 +74,8 @@ supported relative order.
   [[Aelwyn]].
 - The fate of the kidnapped [[Gideon]] and [[Crystal]], who are believed dead.
 - The unnamed mortal-god child of [[Smokey Roberts]] who threatened Demidius.
+- The full circumstances and consequences of the defeat of the Champions'
+  leader.
 
 ## Related indexes
 

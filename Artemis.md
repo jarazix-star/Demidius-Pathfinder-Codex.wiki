@@ -15,8 +15,13 @@ Artemis, daughter of Zeus and Leto and twin of Apollo, was the virgin goddess of
 | Post-schism faction or grouping | New Gods |
 | Alignment | CG |
 | Domains or status | Liberation, Animal, Purity, Hunting, Moon |
+| Current status | Temporarily dead during the Culling |
 
 > Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
+
+## Death during the Culling
+
+Artemis is temporarily dead during [[The Culling]]. The manner of her death, the expected duration of her absence, the conditions of her return, and the effect on her followers and divine offices remain unrecorded.
 
 ## Artwork and mythology sources
 

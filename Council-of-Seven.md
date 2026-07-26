@@ -4,7 +4,7 @@
 
 The **Council of Seven**, also called the **Seven Pirate Kings of the Isles of Berres**, is the ruling council of the [[Isles of Berres|People and Places#The Isles of Berres]]. Its members are also described more generally as the Pirate Lords. The council included Pirate Kings and Pirate Queens; the title did not depend on gender.
 
-Declan's death at the [[Battle for Tradegulf]] left his seat and his island domain, the [[Sunlit Chain]], vacant. Six Pirate Kings and Queens remain.
+Declan's death at the [[Battle for Tradegulf]] left his seat and his island domain, the [[Sunlit Chain]], vacant. Bloody Anne was subsequently killed during [[The Culling]]. Five named Pirate Kings and Queens are currently living, although the formal status and succession of both vacant seats remain unrecorded.
 
 ## Wayfinders and control of the sea
 
@@ -12,15 +12,15 @@ Poseidon cursed the Shipbreaker Sea so that ordinary navigational instruments fa
 
 This arrangement gives the Council practical control over reliable travel through the Isles. It also makes the instruments symbols of succession. Bloody Anne's history records that hiding her late husband's compass preserved his claim, and the heroes now use their possession of Declan's Wayfinder as part of their claim to his vacant lordship.
 
-Declan's death did not destroy a Wayfinder: the heroes possess his. [[Sly]] was Declan's second-in-command, but Sly died during the [[Battle for Tradegulf]]. The current location and custody of the Wayfinder associated with Sly's office remain unrecorded. See [[Campaign Setting]].
+Declan's death did not destroy a Wayfinder: the heroes possess his. [[Sly]] was Declan's second-in-command, but Sly died during the [[Battle for Tradegulf]]. Three attempts to resurrect Sly have failed, although Sly was explicitly not Culling-eligible. The current location and custody of the Wayfinder associated with Sly's office remain unrecorded. See [[Campaign Setting]].
 
 ## Current roster
 
 | Seat | Pirate King or Queen | Current status | Defining reputation |
 |---:|---|---|---|
 | 1 | Sea Serpent Declan | Deceased; seat vacant | Commanded ocean creatures and could call a kraken |
-| 2 | Smokey Roberts (Jack Roberts) | Active | Veteran gunfighter, strategist, and extraordinarily successful pirate |
-| 3 | Bloody Anne (Anne Read) | Active | Ruthless Pirate Queen remembered for the Bloody Dawn |
+| 2 | Smokey Roberts (Jack Roberts) | Active; killed and successfully resurrected during the Culling | Veteran gunfighter, strategist, and extraordinarily successful pirate |
+| 3 | Bloody Anne (Anne Read) | Deceased during the Culling; succession unrecorded | Ruthless Pirate Queen remembered for the Bloody Dawn |
 | 4 | Bluebeard the Valiant | Active | Fleet fighter and prolific thief of warships |
 | 5 | Rosalind Galeheart, the Rose of the Sea | Active | Wind-commanding captain and assassin of Blacksails Ardmore |
 | 6 | Wavelord Santiago | Active | Claimed descent from Ardmore and killed Steelhook McCoy for his seat |
@@ -46,6 +46,8 @@ In battle, Roberts is surrounded by concealing smoke. Witnesses describe a shado
 
 Roberts is said never to have lost a battle he personally chose. Other Pirate Kings seek and sometimes pay for his strategic advice. He is a demigod of [[Athena]].
 
+During [[The Culling]], Smokey was killed and then successfully resurrected. Apollo's death also inflicted a plague on Smokey's territory on the Berres mainland, killing approximately ninety percent of its population.
+
 The [[Hellknight Order of the Godclaw]] targeted Roberts's Athena bloodline as the paternal source for an attempted new god of war loyal to the order. The Godclaw used attractive women to lure him into producing children it could exploit; [[Demidius Thorne]] and [[Paradox]] were confirmed results. Whether Roberts, the women, or Athena knew the plan's true purpose remains unrecorded.
 
 [[Aelwyn]], a platinum-skinned female paladin serving aboard the *[[Matcha Frappuccino]]*, and Demidius are both children of Smokey Roberts and are paternal half-siblings. Roberts is described as distant and mysterious in Demidius's backstory; the fuller history of his relationships with either child remains unrecorded. Aelwyn is not presently confirmed as part of the Godclaw project.
@@ -62,6 +64,8 @@ remain unknown.
 ## Bloody Anne
 
 **Anne Read**, called **Bloody Anne**, became a Pirate Queen after the Lodingen Empire killed her former husband. She escaped custody and execution by faking a pregnancy. Her father paid for her release and provided a ship to return her to his estate, but Anne and her new first mate, **Salty Bonny**, seized the vessel and sailed for the Isles of Berres. Anne had secretly recovered her late husband's compass, preserving her claim to his seat.
+
+Bloody Anne was killed during [[The Culling]] and is currently dead. Her killer, the circumstances of her death, the status of her Wayfinder, and the succession to her council seat remain unrecorded.
 
 Her most notorious deed was the **Bloody Dawn**. Anne's small fleet destroyed the escorts of the *King's Lance*, flagship of the King of Aevum, and demanded its unconditional surrender. The defenders instead proposed an honor duel. Anne personally fought and killed their champion, who proved to be the King of Aevum.
 
@@ -133,15 +137,16 @@ The council member whom Wavelord Santiago challenged for a seat. Santiago killed
 
 ## Political situation after Tradegulf
 
-Declan's seat is vacant, but his Wayfinder is in the heroes' possession. Maarin believes her killing blow, the Wayfinder, and the party's origin in the Isles give them the strongest succession claim. She also believes the party cannot survive a direct contest with the six remaining Pirate Kings and Queens.
+Declan's seat is vacant, but his Wayfinder is in the heroes' possession. Maarin believes her killing blow, the Wayfinder, and the party's origin in the Isles give them the strongest succession claim. Her original assessment concerned the six rulers who remained immediately after Declan's death. Bloody Anne has since died, leaving five named living rulers.
 
-Her solution is to abdicate in favor of Dame Mathilda, whose Apollo-linked power and Sword of Helios could deter the surviving council members. Mathilda agreed to the proposal. Wavelord Santiago and Smokey Roberts are the two Pirate Kings Maarin specifically identified as immediate dangers. The Storm King is an additional regional threat but is not a council member.
+Her solution is to abdicate in favor of Dame Mathilda, whose Apollo-linked power and Sword of Helios could deter the surviving council members. Mathilda agreed to the proposal. Wavelord Santiago and Smokey Roberts are the two Pirate Kings Maarin specifically identified as immediate dangers. The Storm King is an additional regional threat but is not a council member. The formal political disposition of Declan's and Bloody Anne's seats remains unresolved.
 
 ## Open details
 
 - The formal laws governing compasses, challenges, inheritance, and vacant seats.
 - The identities of the other seconds-in-command and the custody of their Wayfinders, including the compass associated with Sly's former office.
-- The individual territories, fleets, alliances, and present objectives of the six surviving rulers.
+- The individual territories, fleets, alliances, and present objectives of the five named living rulers.
+- The succession status of Declan's and Bloody Anne's seats and the custody of Bloody Anne's Wayfinder.
 - Whether Bloody Anne's late husband held the same council seat she now occupies.
 - The identity and fate of Calico Bill beyond Declan's challenge.
 - Santiago's exact relationship to Blacksails Ardmore and his current relationship with Rosalind.

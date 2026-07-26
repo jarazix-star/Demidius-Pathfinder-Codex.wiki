@@ -9,6 +9,10 @@ established in the campaign record.*
 an extraordinary number of children. His known children include
 [[Demidius Thorne]], [[Siopi]], and [[Alear “Paradox” Vorex|Paradox]].
 
+## Culling status
+
+Smokey Roberts was killed during [[The Culling]] but was **successfully resurrected**. He is therefore active again unless a later event changes his status. Apollo's death also unleashed a plague across Smokey's territory on the Berres mainland, killing approximately **90% of its population**.
+
 ## Influence
 
 - [[Tenor]] served as his fixer and created the rite connecting Smokey's children.
@@ -33,4 +37,3 @@ with Athena, and knowledge of Tenor's rite remain unconfirmed.
 - [[Tenor's Bloodline Rite|Tenors-Bloodline-Rite]]
 - [[Misthold Bloodline Tournament]]
 - [[Nyssa's Betrayal|Nyssas-Betrayal]]
-

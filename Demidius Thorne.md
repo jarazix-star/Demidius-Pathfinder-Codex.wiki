@@ -6,7 +6,7 @@ See the dedicated [[Demidius — Canonical Art|Demidius-Art]] page for the
 current identity reference, including close views of Hermes' earrings and the
 glowing purple eyebrow piercing.
 
-Demidius Thorne is a 17th-level Charisma-centered oracle, mythic controller, captain of the Dawnrunner, party face, Suzerain, and demigod of Aphrodite who also serves Hermes. His build is designed around **certainty and leverage**. Where another character may end an encounter through damage, Demidius makes sure that character gets the opportunity to do so.
+Demidius Thorne is a 17th-level Charisma-centered oracle, mythic controller, captain of the Dawnrunner, party face, Suzerain, demigod of Aphrodite, and Champion of Hermes. His build is designed around **certainty and leverage**. Where another character may end an encounter through damage, Demidius makes sure that character gets the opportunity to do so.
 
 ## Role in the party
 
@@ -28,7 +28,7 @@ The rapier remains a thematic backup weapon. Personal weapon damage is not the s
 | Current level | 17 |
 | Class identity | Oracle (Spirit Guide) and divine spellcaster |
 | Campaign role | Captain, face, controller, Suzerain, and party enabler |
-| Divine relationships | Demigod of Aphrodite; servant and beneficiary of Hermes |
+| Divine relationships | Demigod of Aphrodite; Champion of Hermes after three completed Hermes trials |
 | Parents | [[Philomela Thorne]], mother; [[Smokey Roberts|Council-of-Seven#smokey-roberts]], father |
 | Siblings | Deceased siblings [[Siopi]] and [[Paradox]]; [[Tulip]], [[Aelwyn]], another deceased brother, and others not yet identified |
 | Birthplace | Lodingen |
@@ -73,6 +73,21 @@ index.
 As Demidius's Aphroditean power grows, his eyes are shifting into a luminous blend of pink and purple. This newer eye color is used for his primary reference art. Older blue-eyed artwork and earlier approved costumes remain valid depictions and do not require retroactive alteration.
 
 ![Earlier approved looks and the tattoo-and-piercing detail reference](images/demidius-approved-older-looks-tattoo-reference.png)
+
+## Champion of Hermes
+
+Demidius first became Blessed of Hermes after completing two trials. He later
+completed his third Hermes trial when he and [[Amparo Decoris Ignatius]]
+defeated the leader of the [[Champions]]. With Hermes's Champion office vacant,
+Demidius became the god's unique Champion and a leader among Hermes's
+followers.
+
+He retains the Advanced simple template from the Blessed stage and gains two
+additional godly powers drawn from Hermes's domains. Those powers have not yet
+been identified. Under the campaign's mythic formula, the two powers add two
+Mythic Tiers and four Mythic Power relative to his pre-Champion state.
+
+The full story of the victory and the defeated leader's fate remain pending.
 
 ## Early life in Lodingen
 

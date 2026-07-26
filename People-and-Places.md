@@ -10,11 +10,19 @@ This page collects names in the verified campaign record. When the record does n
 
 ### Demidius Thorne
 
-Level 17 oracle, mythic controller, captain of the Dawnrunner, party face, Suzerain, and demigod. Demidius is associated with Aphrodite and serves Hermes. See [[Demidius Thorne]].
+Level 17 oracle, mythic controller, captain of the Dawnrunner, party face,
+Suzerain, demigod of Aphrodite, and Champion of Hermes after three completed
+Hermes trials. See [[Demidius Thorne]].
 
 ### Amparo Decoris Ignatius
 
-A level 17 nonbinary undine player-character life oracle and first mate of the *Matcha Frappuccino*. Amparo has vitiligo and a feminine physical appearance. They are blessed of Hestia and were born into Hestia's bloodline as a one-quarter godling. Eating an Apple of Discord elevated them to demigodhood. Eris now calls Amparo her future champion, and the Battle for Tradegulf completed Amparo's first trial toward that path. Amparo and the minor goddess Ena share the same father and are half-sisters. See [[Amparo Decoris Ignatius]].
+A level 17 nonbinary undine player-character life oracle, first mate of the
+*Matcha Frappuccino*, and Champion of Hestia after three completed Hestian
+trials. Amparo has vitiligo and a feminine physical appearance. They were born
+into Hestia's bloodline as a one-quarter godling, and eating an Apple of
+Discord elevated them to demigodhood. Eris's separate claim and Amparo's first
+Eris trial remain unresolved. Amparo and the minor goddess Ena share the same
+father and are half-sisters. See [[Amparo Decoris Ignatius]].
 
 ### [[Queen Lidda Beaumont of Nysia|Queen Lidda Beaumont]]
 
@@ -74,7 +82,7 @@ An officer aboard the *Matcha Frappuccino* and a well-known folk hero in the reg
 
 ### Pirate Lords of the Isles of Berres
 
-The Isles of Berres were ruled by the [[Council of Seven]], also called the Seven Pirate Kings. Declan's death reduced their number to six. The surviving rulers are Smokey Roberts, Bloody Anne, Bluebeard the Valiant, Rosalind Galeheart, Wavelord Santiago, and Morrigan “the Burner” Crossfire. Maarin believes these lords are powerful enough to defeat the current heroes if the party attempts to hold the Sunlit Chain directly.
+The Isles of Berres were ruled by the [[Council of Seven]], also called the Seven Pirate Kings. Declan and Bloody Anne are now dead. The five named living rulers are Smokey Roberts, Bluebeard the Valiant, Rosalind Galeheart, Wavelord Santiago, and Morrigan “the Burner” Crossfire; the formal status and succession of the two vacated seats remain unrecorded. Maarin believes these lords are powerful enough to defeat the current heroes if the party attempts to hold the Sunlit Chain directly.
 
 ### Sea Serpent Declan
 
@@ -82,7 +90,7 @@ A deceased Pirate King who commanded ocean creatures and could call a kraken. He
 
 ### Smokey Roberts
 
-Jack “Smokey” Roberts is a veteran Pirate King, dual-pistol Gun Chemist/Gunslinger, and renowned strategist. He has held his seat for more than fifty years, survived the Culling of Eighteen, and is said never to have lost a battle he chose. See [[Council of Seven]].
+Jack “Smokey” Roberts is a veteran Pirate King, dual-pistol Gun Chemist/Gunslinger, and renowned strategist. He has held his seat for more than fifty years, survived the Culling of Eighteen, and is said never to have lost a battle he chose. During the present Culling he was killed and successfully resurrected. See [[Council of Seven]].
 
 Smokey Roberts is a demigod of [[Athena]]. He is [[Demidius Thorne]]'s father
 as well as [[Aelwyn]]'s father, making them paternal half-siblings. The
@@ -112,7 +120,7 @@ individual pages for the memorial and family records.
 
 ### Bloody Anne
 
-Anne Read is a notoriously ruthless Pirate Queen who preserved her late husband's claim by stealing his compass. She earned her title during the Bloody Dawn, when she killed the King of Aevum in a duel and massacred almost everyone aboard the *King's Lance*. See [[Council of Seven]].
+Anne Read was a notoriously ruthless Pirate Queen who preserved her late husband's claim by stealing his compass. She earned her title during the Bloody Dawn, when she killed the King of Aevum in a duel and massacred almost everyone aboard the *King's Lance*. Bloody Anne was killed during the present Culling; the succession to her seat and custody of her Wayfinder remain unrecorded. See [[Council of Seven]].
 
 ### Bluebeard the Valiant
 
@@ -239,7 +247,7 @@ An island domain within the Isles of Berres formerly ruled by Declan. It contain
 
 ### The Isles of Berres
 
-An expanding island kingdom ruled by the [[Council of Seven]] and protected by its patron deity, Poseidon. The god cursed the Shipbreaker Sea so ordinary compasses fail and nightly clouds conceal the stars and moon. Fourteen Wayfinders overcome the curse; at the campaign's start, the seven Pirate Kings and Queens and their seven seconds each held one. There were seven council members before Declan's death and six afterward. Maarin considers the party's origin in the islands, her killing of Declan, and possession of his Wayfinder the basis of its claim to the Sunlit Chain. See [[Campaign Setting]].
+An expanding island kingdom ruled by the [[Council of Seven]] and protected by its patron deity, Poseidon. The god cursed the Shipbreaker Sea so ordinary compasses fail and nightly clouds conceal the stars and moon. Fourteen Wayfinders overcome the curse; at the campaign's start, the seven Pirate Kings and Queens and their seven seconds each held one. Declan and Bloody Anne are now dead, leaving five named living rulers while the succession of their seats remains unresolved. Maarin considers the party's origin in the islands, her killing of Declan, and possession of his Wayfinder the basis of its claim to the Sunlit Chain. See [[Campaign Setting]].
 
 ### Shipbreaker Sea
 
@@ -295,7 +303,8 @@ A private sanctuary formerly owned by Demidius's brother. It has adjustable time
 - The deceased brother's name and the history of the demiplane.
 - The exact nature of Aristea's prison in Tartarus.
 - The structure of the Sunlit Chain and the authority conveyed by Declan's Wayfinder.
-- The domains, fleets, alliances, and current objectives of the six surviving Pirate Kings and Queens.
+- The domains, fleets, alliances, and current objectives of the five named living Pirate Kings and Queens.
+- The succession status of Declan's and Bloody Anne's council seats.
 - The identity and capabilities of the Scepter proposed for the Nyssian invasion.
 - The name and location of the Berresian capital and the known outpost lanes through the Shipbreaker Sea.
 - The present borders, capital, and surviving settlements of Nysia compared with the Old Nysia map.

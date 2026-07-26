@@ -8,6 +8,10 @@ In early cosmogony Eros was not merely Aphrodite's youthful companion but a prim
 
 **Traditional classification:** Primordial god.
 
+## Distinction from the later Eros
+
+This page records **primordial Eros**, the cosmic force through which separate things are drawn together and creation becomes generative. It is distinct from the later [[Eros]], the youthful god of desire listed among the [[Dogs of War|Gods-and-Divine-Factions#dogs-of-war]] in the campaign's post-schism order. The current record does not establish whether the two are separate beings, successive manifestations, or competing theological interpretations; they remain separate wiki entries until campaign canon resolves that question.
+
 ## Campaign record
 
 The current post-schism faction table does not provide a full profile for this figure. See [[Gods and Divine Factions]] for related campaign notes.

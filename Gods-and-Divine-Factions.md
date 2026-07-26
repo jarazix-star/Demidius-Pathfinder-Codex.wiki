@@ -137,7 +137,7 @@ remain unrecorded.
 | [[Chronos]] | Not recorded | Not yet recorded |
 | [[Ananke]] | Not recorded | Not yet recorded |
 | [[Erebus]] | Not recorded | Not yet recorded |
-| [[Eros (Primordial)|Eros Primordial]] | Not recorded | Not yet recorded |
+| [Eros (Primordial)](Eros-Primordial) | Not recorded | Not yet recorded |
 | [[Hydros]] | Not recorded | Not yet recorded |
 | [[Phusis]] | Not recorded | Not yet recorded |
 | [[Pontus]] | Not recorded | Not yet recorded |
@@ -170,7 +170,8 @@ The updated workbook lists these minor gods separately without assigning them to
 
 Hermes is a major New God with the domains of Trickery, Travel, Community, Liberation, and Luck. His favored weapon is the rapier and his favored statistics are Dexterity and Charisma.
 
-- Demidius serves Hermes and receives divine gifts through a custom progression.
+- Demidius is Champion of Hermes after completing three Hermes trials and
+  receives divine gifts through a custom progression.
 - Lilly is a demigod of Hermes and worships him.
 - Zujuck worships Hermes.
 
@@ -179,7 +180,7 @@ Hermes is a major New God with the domains of Trickery, Travel, Community, Liber
 Hestia is a major New God with the domains of Magic, Community, Fire, Healing, Protection, and Good. Her favored weapon is the axe and her favored statistics are Wisdom and Charisma.
 
 - Amparo is born of Hestia's bloodline.
-- Amparo is separately blessed by Hestia.
+- Amparo is Champion of Hestia after completing three Hestian trials.
 
 ### Ena
 
