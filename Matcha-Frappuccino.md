@@ -4,6 +4,8 @@ The *Matcha Frappuccino* is a galleon and the Dawnrunner's sister ship. [[Maarin
 
 *Matcha Frappuccino* is the ship's current canonical name. Compatibility pages preserve links created under earlier mistaken names.
 
+> **Ship design:** The Matcha now has a dedicated [[canonical exterior, figurehead, sail, flag, and rear-cabin reference|Matcha-Frappuccino-Ship-Design]]. Crew, officers, statistics, and service history remain on this page.
+
 One of the two new galleons' first major operations was
 [[Queen Lidda Beaumont]]'s mission to recover [[Odysseus]] at [[Misthold]].
 The *Matcha Frappuccino* and *Dawnrunner* were teleported to Rosalind
@@ -142,6 +144,7 @@ The weapon and ammunition ledger consumes **47 cargo spaces**.
 
 ## Related pages
 
+- [[Matcha Frappuccino — Ship Design|Matcha-Frappuccino-Ship-Design]]
 - [[Maarin]]
 - [[Okeanikos]]
 - [[Wedding of Tulip and Alley]]

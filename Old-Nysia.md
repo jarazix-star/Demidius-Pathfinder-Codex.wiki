@@ -2,7 +2,11 @@
 
 ![Map of Old Nysia](images/locations/old-nysia-map.jpg)
 
-**Old Nysia** is the historical Nysian region shown on the supplied map. It contains [[Tradegulf|People and Places#Tradegulf]], the city connected to Queen Lidda Beaumont's defeat of Ares and the later battle in which Maarin killed Declan and Aristea died.
+**Old Nysia** is the historical region shown on the supplied map within the
+larger continent of [[Nyssia]]. It contains
+[[Tradegulf|People and Places#Tradegulf]], the city connected to Queen Lidda
+Beaumont's defeat of Ares and the later battle in which Maarin killed Declan
+and Aristea died.
 
 The map establishes names and relative geography. Queen Lidda Beaumont rules from [[Arverdon Palace]], confirming that site as her seat of government in 150 P.A. The map does not establish which other settlements survive, the current borders of Nysia, whether Arverdon Palace is also the formal capital, or which other sites remain under Beaumont's authority.
 
@@ -85,6 +89,8 @@ Any future Nyssian campaign needs more than the historical map. The party still 
 
 ## Related pages
 
+- [[Nyssia]]
+- [[Zatera]]
 - [[Campaign Setting]]
 - [[Campaign Timeline]]
 - [[People and Places]]

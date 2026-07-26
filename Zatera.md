@@ -18,7 +18,7 @@ The event called the **Arrival** is not settled in the current record. It may re
 | **Polemosland** | Central-southern land beside the Bay of Monsters |
 | **Hoterra** | Large eastern continent |
 | **Prathia** | Large southwestern continent north and east of Nysia |
-| **Nysia** | Southwestern realm on or beside Prathia |
+| **[[Nyssia]]** | Southwestern continent; the world map prints the name as **Nysia** |
 | **Trazac** | Southern island or narrow continent |
 | **Salleria** | Southeastern continent near Mount Orthrys |
 | **Fritia** | Southern polar or edge-of-map landmass |
@@ -60,11 +60,20 @@ The world map provides broad orientation rather than reliable sailing routes. Th
 
 The Citadel of Order's name suggests a relationship to the Lords of Order, but its ownership and function are not yet confirmed in the campaign record.
 
-## Nysia and the campaign region
+## Nyssia and the campaign region
 
-The map places Nysia in the far southwest, adjoining or closely associated with Prathia and facing the Dancing Sea. The Isles of Berres lie to the northwest across the Shipbreaker Sea. This provides global context for the heroes' Berresian origin and their interest in a future Nyssian invasion, but does not define exact routes or distances between Sounon, Tradegulf, and modern Nysia.
+The map places [[Nyssia]] in the far southwest, adjoining or closely
+associated with Prathia and facing the Dancing Sea. The printed map label is
+**Nysia**, while the wiki's continental index uses **Nyssia**. The Isles of
+Berres lie to the northwest across the Shipbreaker Sea. This provides global
+context for the heroes' Berresian origin and their Nyssian operations, but
+does not define exact routes or distances between Sounon, Tradegulf, and
+modern Nyssia.
 
-See [[Isles of Berres]] for the campaign archipelago and its mapped regions, [[Old Nysia]] for the separate historical Nysian regional map, and [[Glistria]] for the detailed city map within Old Nysia.
+Open [[Nyssia]] for the continental index. From there, continue to
+[[Old Nysia]] for the historical regional map and [[Glistria]] for the
+detailed city map. See [[Isles of Berres]] for the campaign archipelago and
+its own mapped regions.
 
 ## Scale and limitations
 
@@ -85,6 +94,7 @@ The printed scale runs from 0 to 2,500 miles. The map is suitable for continenta
 - [[Campaign Setting]]
 - [[Campaign Timeline]]
 - [[Isles of Berres]]
+- [[Nyssia]]
 - [[Sounon]]
 - [[Sunlit Chain]]
 - [[Old Nysia]]

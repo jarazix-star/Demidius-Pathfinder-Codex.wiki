@@ -17,6 +17,10 @@ This roster tracks player characters, cohorts, and close adventuring companions 
 | [[Maarin]] | Level 17 undine captain of the *Matcha Frappuccino*; champion of Persephone; divine and damage specialist | Active | Partial |
 | [[Okeanikos]] | Level 15 male mortal god; sorcerer and Dragon Disciple; child of Echidna; Maarin's cohort and worshiper; *Matcha Frappuccino* officer; damage specialist | Active status not recorded | Partial |
 
+![Roy, Demidius, Maarin, Amparo, Aristea Enontië, and Okeanikos planning around a tavern map during a storm](images/scenes/party-storm-map-table.png)
+
+*The current party and cohorts compare routes around a tavern map while a Shipbreaker Sea storm breaks outside. Amparo's brown hair, purple eyes, and natural vitiligo are preserved in the current visual canon.*
+
 ## Deceased former party members
 
 | Character | Known role | Current status | Page completeness |

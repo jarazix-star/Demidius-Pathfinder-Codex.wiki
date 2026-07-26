@@ -42,6 +42,11 @@ Their confirmed miniature depicts them as an armored divine champion with should
 
 The reference sheet above translates the miniature into front, side, and back views while making Amparo's undine heritage, natural vitiligo, and confirmed purple eyes visible. Its specific aquatic styling and unarmored variants remain interpretive unless separately confirmed in play.
 
+**Immutable visual rule:** Amparo's hair is brown, their eyes are purple, and
+their natural vitiligo remains visibly present across their face, neck, and
+both hands in every costume, armor set, and ensemble scene. The vitiligo is
+depigmentation, not scars, paint, tattoos, grime, or magical glow.
+
 ## Hestian inheritance
 
 Amparo's relationship with Hestia has two distinct foundations:

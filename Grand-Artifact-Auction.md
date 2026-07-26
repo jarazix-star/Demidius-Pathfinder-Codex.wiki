@@ -19,10 +19,10 @@ the world and is imminent in the current campaign.
 | **[[Rivenheart Crown]]** | 150,000 gp | Price attributed to a bundle; crown splits into two pieces when worn |
 | **[[Shard of the Shield of Ajax]]** | 200,000 gp | Further properties unknown |
 | **[[Tiara of Decay]]** | 1,000,000 gp | Properties unknown |
-| **[[Fate's Sword|Fates-Sword]] — known half** | 450,000 gp | One half of the former Scissors of the Fates |
-| **[[Echo Blade]]** | 200,000 gp | Properties unknown |
-| **[[Halfhead's Halfblade|Halfheads-Halfblade]]** | 250,000 gp | Exact name is slightly uncertain because of the handwriting |
-| **[[Fate's Sword|Fates-Sword]] — presumed-lost half** | 1,500,000 gp | Its unexpected appearance drove the price dramatically higher |
+| **[Fate's Sword — known half](Fates-Sword)** | 450,000 gp | One half of the former Scissors of the Fates |
+| **[[Echo Blade]]** | 200,000 gp | +5 sword; ignores Power Attack-style attack penalties; 30+ arguing soul-memory echoes impose −10 Perception |
+| **[Halfhead's Halfblade](Halfheads-Halfblade)** | 250,000 gp | Exact name is slightly uncertain because of the handwriting |
+| **[Fate's Sword — presumed-lost half](Fates-Sword)** | 1,500,000 gp | Its unexpected appearance drove the price dramatically higher |
 | **[[Horn of Resnik]]** | 450,000 gp | Properties unknown |
 | **[[Grimoire of Honesty]]** | 700,000 gp | Properties unknown |
 | **[[Aethereal Crown]]** | 650,000 gp | Properties unknown |

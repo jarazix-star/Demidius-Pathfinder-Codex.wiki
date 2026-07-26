@@ -18,7 +18,7 @@ confirmed descriptions are preserved from the auction record.
 | [[Shard of the Shield of Ajax]] | 200,000 gp | Properties unknown |
 | [[Tiara of Decay]] | 1,000,000 gp | Properties unknown |
 | [[Fate's Sword|Fates-Sword]] | 450,000 gp and 1,500,000 gp | Two halves of the former Scissors of the Fates |
-| [[Echo Blade]] | 200,000 gp | Properties unknown |
+| [[Echo Blade]] | 200,000 gp | +5 sword; ignores Power Attack-style attack penalties; 30+ arguing soul-memory echoes impose −10 Perception |
 | [[Halfhead's Halfblade|Halfheads-Halfblade]] | 250,000 gp | Name transcription-sensitive |
 | [[Horn of Resnik]] | 450,000 gp | Properties unknown |
 | [[Grimoire of Honesty]] | 700,000 gp | Properties unknown |
