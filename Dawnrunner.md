@@ -2,6 +2,10 @@
 
 The **Dawnrunner** is Demidius Thorne's galleon, mobile headquarters, and the center of an expanding command organization. The ship carries a mixed company of player characters, cohorts, godlings, demigods, specialists, officers, and ordinary crew. Its crew will call [[Sounon]], where the campaign began, home alongside Maarin's crew of the *[[Matcha Frappuccino]]*.
 
+The ship's canonical hull, four-view turnaround, Aphrodite figurehead, sail
+plan, flag, stern galleries, and rear captain's quarters are collected on
+[[Dawnrunner Ship Design|Dawnrunner-Ship-Design]].
+
 ## Flag and ensign
 
 ![Canonical flag of Demidius and the Dawnrunner](images/dawnrunner/dawnrunner-flag-canonical.png)
@@ -174,6 +178,7 @@ The workbook spells Lilly as “Lily” and Zujuck as “Zujuc.” This wiki ret
 
 ## Related pages
 
+- [[Dawnrunner Ship Design|Dawnrunner-Ship-Design]]
 - [[Party Roster]]
 - [[Strategic Assets]]
 - [[Campaign Guide]]

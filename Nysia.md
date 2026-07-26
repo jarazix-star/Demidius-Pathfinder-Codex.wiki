@@ -1,30 +1,29 @@
-# Nyssia
+# Nysia
 
-![Zatera world map showing Nyssia in the far southwest](images/locations/zatera-150-pa-world-map.jpg)
+![Zatera world map showing Nysia in the far southwest](images/locations/zatera-150-pa-world-map.jpg)
 
-**Nyssia** is the southwestern continent of [[Zatera]]. The supplied world map
-prints the name as **Nysia**; this page uses **Nyssia** for the continent while
-preserving the cartographic spelling whenever the map itself is discussed.
+**Nysia** is the southwestern continent of [[Zatera]]. This spelling follows
+the supplied world map and is canonical throughout the project.
 
-Nyssia is associated with the **Dancing Sea** and lies southwest of
+Nysia is associated with the **Dancing Sea** and lies southwest of
 Prathia. The [[Isles of Berres]] stand far to the northwest across the
 Shipbreaker Sea. The world map provides continental orientation, not reliable
 local routes or current political borders.
 
 ## Regional index
 
-| Region or city | Place within Nyssia | Open page |
+| Region or city | Place within Nysia | Open page |
 |---|---|---|
 | **Old Nysia** | Historical region containing Tradegulf, Glistria, Arverdon Palace, and numerous mapped settlements | **[[Old Nysia]]** |
 | **Glistria** | Large fortified coastal city within Old Nysia, with a detailed district and landmark map | **[[Glistria]]** |
 
 These pages form a geographic hierarchy:
 
-**[[Zatera]] → Nyssia → [[Old Nysia]] → [[Glistria]]**
+**[[Zatera]] → Nysia → [[Old Nysia]] → [[Glistria]]**
 
 Glistria is linked here both directly and through Old Nysia because it has its
 own detailed city map and is one of the campaign's most thoroughly documented
-Nyssian locations.
+Nysian locations.
 
 ## Old Nysia
 
@@ -42,7 +41,7 @@ undertaken by the heroes.
 
 ## Government and current era
 
-Nyssia rose as a semi-constitutional monarchy. [[Queen Lidda Beaumont]] rules
+Nysia rose as a semi-constitutional monarchy. [[Queen Lidda Beaumont]] rules
 from [[Arverdon Palace]], while the Senate and other institutions can constrain
 or delay the Crown. The exact modern continental borders, capital status,
 provincial divisions, and relationship between **Old Nysia**, **New Nysia**,
@@ -56,15 +55,15 @@ and the continent as a whole remain incompletely recorded.
 - Arverdon Palace hosted the [[Grand Artifact Auction]].
 - The heroes' actions against corrupt guilds helped create the conditions that
   developed into the Old Nysian power vacuum.
-- The party's ships and portals connect Nyssian locations to the wider
+- The party's ships and portals connect Nysian locations to the wider
   maritime campaign.
 
 ## Open details
 
-- Nyssia's complete coastline, current borders, provinces, and capital.
+- Nysia's complete coastline, current borders, provinces, and capital.
 - The precise relationship between the map labels **Nysia**, **Old Nysia**,
   and references to **New Nysia**.
-- Current roads and sea routes between Nyssia and the Isles of Berres.
+- Current roads and sea routes between Nysia and the Isles of Berres.
 - Which historical settlements remain inhabited in 150 P.A.
 - The present political authority governing Glistria and Tradegulf beneath or
   alongside the Crown.

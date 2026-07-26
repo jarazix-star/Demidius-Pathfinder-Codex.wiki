@@ -5,7 +5,7 @@
 *[Open the full-resolution 6144 × 4608 map](images/locations/glistria-map-canonical.png). This lossless source is the canonical visual record for Glistria's mapped geography, districts, and landmarks.*
 
 **Glistria** is a large fortified coastal city in [[Old Nysia]], a historical
-region of the continent of [[Nyssia]]. The regional map places it east of
+region of the continent of [[Nysia]]. The regional map places it east of
 [[Tradegulf|People and Places#Tradegulf]], beside Alpamyo Mountain and the
 lower Acis River corridor. The detailed city map shows a dense urban center
 organized into named districts, markets, religious sites, guild facilities,
@@ -67,7 +67,7 @@ The map also marks **Lover's Park** and **the Rose Pavilion** as public or lands
 
 ## Campaign relevance
 
-Glistria lies on the road and river corridor east of Tradegulf and near [[Arverdon Palace]], making it potentially important to any future Nyssian operation. Its Keep, gates, markets, guilds, shrines, and coastal position could make it a major political, logistical, or military center. Those roles remain possibilities until current campaign information confirms them.
+Glistria lies on the road and river corridor east of Tradegulf and near [[Arverdon Palace]], making it potentially important to any future Nysian operation. Its Keep, gates, markets, guilds, shrines, and coastal position could make it a major political, logistical, or military center. Those roles remain possibilities until current campaign information confirms them.
 
 ## Open details
 
@@ -82,7 +82,7 @@ Glistria lies on the road and river corridor east of Tradegulf and near [[Arverd
 
 ## Related pages
 
-- [[Nyssia]]
+- [[Nysia]]
 - [[Zatera]]
 - [[Old Nysia]]
 - [[Arverdon Palace]]

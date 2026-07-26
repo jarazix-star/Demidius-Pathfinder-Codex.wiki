@@ -27,10 +27,8 @@ magic beyond ordinary ninth-level progression.
 
 - [[Boons]]
 - [[Divine Abilities]]
-- [[Mythic Spell Research]]
 - [[Fatal Flaw Catalog]]
 - [[Demidius Optimization]]
 - [[Gods and Divine Factions]]
 
 Artwork is interpretive and does not create new rules.
-

@@ -6,6 +6,100 @@
 
 This page collects names in the verified campaign record. When the record does not provide a biography, appearance, geography, or motive, the wiki leaves that space open rather than turning inference into fact.
 
+## Directory
+
+The directory is organized by role and alphabetized within each section. The
+longer verified notes remain below.
+
+### Party, cohorts, and former party members
+
+- [[Amparo Decoris Ignatius]]
+- [[Aristea Enontië|Aristea-Enontie]] — reincarnated kobold incarnation
+- [[Aristea]] — deceased elven incarnation
+- [[Demidius Thorne]]
+- [[Maarin]]
+- [[Okeanikos]]
+- [[Roy]]
+- [[Siopi]] and [[Alear “Paradox” Vorex|Paradox]]
+
+### Dawnrunner crew
+
+- [[Binky]]
+- [[Bix]]
+- [[Lilly]]
+- [[Qarvel Drah'kar]]
+- [[Vornix Drazgul]]
+- [[Zephyra Coralshade]]
+- [[Zujuck]]
+
+### Matcha Frappuccino crew and major allies
+
+- [[Aelwyn]]
+- [[Alley]]
+- [[Dame Mathilda]]
+- [[Filius]]
+- [[Nyssa]]
+- [[Odysseus]]
+- [[Philomela Thorne]]
+- [[Sly]]
+- [[Tulip]]
+
+### Gods, avatars, and divine figures
+
+- [[Aphrodite]]
+- [[Ares]]
+- [Ena](#ena)
+- [[Eris]]
+- [[Fizz]]
+- [[Hermes]]
+- [[Hestia]]
+- [[Pat]]
+- [Perlot](#perlot)
+- [[Queen Lidda Beaumont of Nysia|Queen Lidda Beaumont]]
+
+### Pirate Lords and regional powers
+
+- [[Bloody Anne|Council-of-Seven#bloody-anne]]
+- [[Bluebeard the Valiant|Council-of-Seven#bluebeard-the-valiant]]
+- [[Council of Seven]]
+- [[Morrigan “the Burner” Crossfire|Council-of-Seven#morrigan-the-burner-crossfire]]
+- [[Rosalind Galeheart|Council-of-Seven#rosalind-galeheart]]
+- [[Sea Serpent Declan|Council-of-Seven#sea-serpent-declan]]
+- [[Smokey Roberts|Council-of-Seven#smokey-roberts]]
+- [[The Storm King]]
+- [[Wavelord Santiago|Council-of-Seven#wavelord-santiago]]
+
+### Organizations, peoples, and vessels
+
+- [[Champions]]
+- [[Crafter's Bow]]
+- [[Dawnrunner]]
+- [[Matcha Frappuccino]]
+- [[New Gods|Gods-and-Divine-Factions#new-gods]]
+- [[Tagata Fetu]]
+
+### Places and planes
+
+- [[Arverdon Palace]]
+- [[Glistria]]
+- [[Inherited Demiplane]]
+- [[Isles of Berres]]
+- [[Kiss from a Rose]]
+- [The Labyrinth](#the-labyrinth)
+- [[Misthold]]
+- [[Motu Leilani]]
+- [[Nysia]]
+- [[Old Nysia]]
+- [The Outer Realms](#the-outer-realms)
+- [[Shipbreaker Sea|Campaign-Setting#the-shipbreaker-sea]]
+- [[Sounon]]
+- [[Sunlit Chain]]
+- [[Tartarus]]
+- [[Tradegulf]]
+- [[Zatera]]
+
+---
+
 ## People and powers
 
 ### Demidius Thorne
@@ -305,7 +399,7 @@ A private sanctuary formerly owned by Demidius's brother. It has adjustable time
 - The structure of the Sunlit Chain and the authority conveyed by Declan's Wayfinder.
 - The domains, fleets, alliances, and current objectives of the five named living Pirate Kings and Queens.
 - The succession status of Declan's and Bloody Anne's council seats.
-- The identity and capabilities of the Scepter proposed for the Nyssian invasion.
+- The identity and capabilities of the Scepter proposed for the Nysian invasion.
 - The name and location of the Berresian capital and the known outpost lanes through the Shipbreaker Sea.
 - The present borders, capital, and surviving settlements of Nysia compared with the Old Nysia map.
 - Whether the Post-Arrival calendar begins with Fel's coming or Cronus's release.

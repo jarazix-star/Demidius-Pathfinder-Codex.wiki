@@ -103,6 +103,13 @@ existing silver-haired half-elven artwork remains canonical for
 - Her memories of death, Tartarus, Persephone, and the return.
 - Whether Persephone imposed any obligation or condition.
 
+## Battle beneath the Champions' garrison
+
+During the [[Battle Beneath the Champions' Garrison|Battle-Beneath-the-Champions-Garrison]],
+the false Oros attempted and failed to dominate Aristea. Demidius then exposed
+him as a kobold mortal god of Fel, and Aristea answered immediately with ice
+rays. She helped complete the trial and received **2 Boons**.
+
 ## Related pages
 
 - [[Aristea's Artifacts and Signature Items|Aristea-Artifacts]]

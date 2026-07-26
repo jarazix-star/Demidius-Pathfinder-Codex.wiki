@@ -236,7 +236,7 @@ location afterward remains unrecorded.
 
 Maarin advised the party not to claim the Sunlit Chain directly because the surviving Pirate Lords—among them Wavelord Santiago and Smokey Roberts—are currently too powerful for the heroes to resist. The Storm King, a separate storm-giant power, presents an additional threat. She proposed abdicating the claim, giving Declan's Wayfinder to [[Dame Mathilda]], and installing the level-50 paladin of Apollo as the Chain's new lord. The party supported the proposal, and Mathilda agreed. Aelwyn is intended to serve as Mathilda's second and provide local credibility as a regional folk hero.
 
-The accepted succession plan would create a stronger base for a future Nyssian invasion using the Scepter and the [[Key of Daedalus]]. The formal abdication, Wayfinder transfer, Mathilda's installation, Aelwyn's appointment, and the invasion remain pending or unrecorded.
+The accepted succession plan would create a stronger base for a future Nysian invasion using the Scepter and the [[Key of Daedalus]]. The formal abdication, Wayfinder transfer, Mathilda's installation, Aelwyn's appointment, and the invasion remain pending or unrecorded.
 
 ### Demidius inherits his brother's demiplane
 
@@ -303,16 +303,24 @@ Queen Beaumont gifted Demidius an artifact capable of unerring alignment revelat
 
 Demidius possesses a standard Pathfinder Deck of Many Things. It remains untouched.
 
-## Demidius and Amparo become Champions
+## A few days after the Crafter's Bow address — the false Oros falls
 
-Demidius and Amparo defeated the leader of the Champions. The victory completed
-Demidius's third trial for Hermes and Amparo's third trial for Hestia. With
-both Champion offices vacant, Demidius became Champion of Hermes and Amparo
-became Champion of Hestia.
+Maarin brought the party to meet Oros of the Blossom. Demidius's concealed
+alignment-revealing artifact exposed the apparent Oros as Lawful Evil, and
+Demidius briefly perceived a kobold beneath the disguise. When confronted,
+the false Oros attempted and failed to dominate Aristea Enontië.
 
-The current faction record identifies Oros of the Blossom as the leader of the
-Champions, but the full story of the encounter, its exact date, and Oros's fate
-remain pending.
+The [[Battle Beneath the Champions' Garrison|Battle-Beneath-the-Champions-Garrison]]
+revealed the infiltrator as an unnamed kobold mortal god of Fel. The party
+defeated him, a Fel clone or abomination, a shield guardian, and the remaining
+defenses. Amparo restored the party when only three heroes remained standing,
+and Roy turned the shield guardian against the Fel clone.
+
+The victory completed Demidius's third trial for Hermes and Amparo's third
+trial for Hestia. With both Champion offices vacant, Demidius became Champion
+of Hermes and Amparo became Champion of Hestia. Roy and Maarin each received
+three Boons; Aristea Enontië and Okeanikos each received two. The real Oros's
+fate remains unknown.
 
 ## Open chronology questions
 

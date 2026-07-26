@@ -4,6 +4,10 @@
 
 ![Demidius and Aristea researching mythic magic within the accelerated demiplane](images/scenes/aristea-demidius-mythic-research.png)
 
+This is a Demidius-specific advancement resource within the
+[[Demidius Optimization]] codex. It records spell-selection strategy rather
+than general campaign rules.
+
 ## Selection rule
 
 Demidius should select spells based on **problem solved per action**, not damage per slot.

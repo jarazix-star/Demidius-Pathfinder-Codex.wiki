@@ -24,11 +24,12 @@ the organization remain unrecorded.
 
 ## Defeat of the leader
 
-[[Demidius Thorne]] and [[Amparo Decoris Ignatius]] later defeated the leader
-of the Champions. The current faction record identifies that leader as Oros of
-the Blossom, but the full account of the encounter has not yet been supplied.
-The leader's survival and the faction's present command structure therefore
-remain unrecorded.
+During the [[Battle Beneath the Champions' Garrison|Battle-Beneath-the-Champions-Garrison]],
+the party discovered that the figure presenting himself as Oros was Lawful
+Evil and magically disguised. Demidius stripped away the disguise, revealing
+an unnamed kobold mortal god of Fel. The infiltrator and the garrison's hidden
+defenses were defeated. The real Oros's fate and the length of the infiltration
+remain unknown.
 
 The victory completed Demidius's third trial for [[Hermes]] and Amparo's third
 trial for [[Hestia]]. Because both gods' Champion offices were vacant,
@@ -64,7 +65,8 @@ instruction has been recorded.
 ## Open questions
 
 - Who is Oros's fellow Culling survivor?
-- Did Oros survive his defeat, and who now leads the Champions?
+- What happened to the real Oros, and who now leads the Champions?
+- What was the name of the kobold mortal god of Fel?
 - What laws do the Champions enforce, and who receives judgment authority?
 - How are protection payments assessed and spent?
 - Do the Champions intend to surrender the garrison to lawful authority?

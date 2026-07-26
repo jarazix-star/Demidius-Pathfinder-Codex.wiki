@@ -66,6 +66,13 @@ The optimization record identifies him as a major raw-damage specialist. Demidiu
 - Signature spells, natural attacks, equipment, and combat routine.
 - Whether his mortal-god status grants domains, worshiper benefits, immortality, or other divine abilities.
 
+## Battle beneath the Champions' garrison
+
+Okeanikos fought beside Maarin during the
+[[Battle Beneath the Champions' Garrison|Battle-Beneath-the-Champions-Garrison]]
+and helped her make short work of the false Oros's remaining henchmen after
+the kobold fled. He received **2 Boons** when the party completed the trial.
+
 ## Related pages
 
 - [[Okeanikos's Artifacts and Signature Items|Okeanikos-Artifacts]]

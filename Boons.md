@@ -52,7 +52,6 @@ Boons can change a divine bloodline or increase divine status. Adoption by a dei
 
 - [[Campaign Rules]]
 - [[Godling Bloodlines]]
-- [[Mythic Spell Research]]
 - [[Maarin]]
 - [[Gods and Divine Factions]]
 - [[Divine Progression Engine]]

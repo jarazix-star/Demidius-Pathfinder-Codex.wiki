@@ -1060,5 +1060,4 @@ Controls 1d4 master undead. No controlled undead can be more than 4 Hit Dice abo
 
 - [[Campaign Rules]]
 - [[Divine Progression Engine]]
-- [[Mythic Spell Research]]
 - [[Option Index]]

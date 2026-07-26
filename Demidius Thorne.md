@@ -77,8 +77,10 @@ As Demidius's Aphroditean power grows, his eyes are shifting into a luminous ble
 ## Champion of Hermes
 
 Demidius first became Blessed of Hermes after completing two trials. He later
-completed his third Hermes trial when he and [[Amparo Decoris Ignatius]]
-defeated the leader of the [[Champions]]. With Hermes's Champion office vacant,
+completed his third Hermes trial during the
+[[Battle Beneath the Champions' Garrison|Battle-Beneath-the-Champions-Garrison]],
+where he exposed the false Oros, stripped the kobold mortal god of Fel's
+protections, and helped save the party. With Hermes's Champion office vacant,
 Demidius became the god's unique Champion and a leader among Hermes's
 followers.
 
@@ -87,7 +89,7 @@ additional godly powers drawn from Hermes's domains. Those powers have not yet
 been identified. Under the campaign's mythic formula, the two powers add two
 Mythic Tiers and four Mythic Power relative to his pre-Champion state.
 
-The full story of the victory and the defeated leader's fate remain pending.
+The false Oros's personal name and the real Oros's fate remain unknown.
 
 ## Early life in Lodingen
 

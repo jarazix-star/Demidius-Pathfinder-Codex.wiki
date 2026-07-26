@@ -67,6 +67,14 @@ theft of the final [[Scepter of Keto]] component.
 - Exact first-mate duties and delegated authority.
 - Combat role, signature equipment, accomplishments, and current goals.
 
+## Battle beneath the Champions' garrison
+
+During the [[Battle Beneath the Champions' Garrison|Battle-Beneath-the-Champions-Garrison]],
+Roy seized control of the enemy shield guardian and turned it against the
+clone or abomination of Fel. The guardian killed the clone, creating the
+decisive opening in a battle that had reduced the party to only three standing
+members. Roy received **3 Boons** for the completed trial.
+
 ## Related pages
 
 - [[Roy's Artifacts and Signature Items|Roy-Artifacts]]

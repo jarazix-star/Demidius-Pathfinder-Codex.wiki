@@ -46,7 +46,7 @@ supported relative order.
 | [[Grand Artifact Auction]] | The authentic lots are sold at Arverdon Palace after Odysseus's earlier substitution caused Declan's raiders to seize fakes. |
 | [[Demidius's Speech to the Crafter's Bow|Demidius-Speech-to-the-Crafters-Bow]] | With Maarin beside him, Demidius redirects the faction toward civic protection, temple relief, housing, and food aid while exposing its Maker's Knot leadership to the principals. |
 | [[Succession of the Sunlit Chain]] | Dame Mathilda accepts the party's proposal to take Declan's former place. |
-| Demidius and Amparo become Champions | After defeating the leader of the [[Champions]], Demidius completes his third Hermes trial and becomes Champion of [[Hermes]], while Amparo completes their third Hestia trial and becomes Champion of [[Hestia]]. The full story remains pending. |
+| [[Battle Beneath the Champions' Garrison|Battle-Beneath-the-Champions-Garrison]] | A few days after the Crafter's Bow address, the party exposes the false Oros as a kobold mortal god of Fel, defeats the garrison's hidden defenses, and completes a divine trial. Demidius becomes Champion of Hermes and Amparo becomes Champion of Hestia. |
 
 ## Death, sacrifice, and return
 
@@ -74,8 +74,8 @@ supported relative order.
   [[Aelwyn]].
 - The fate of the kidnapped [[Gideon]] and [[Crystal]], who are believed dead.
 - The unnamed mortal-god child of [[Smokey Roberts]] who threatened Demidius.
-- The full circumstances and consequences of the defeat of the Champions'
-  leader.
+- The fate of the real Oros, the identity of the kobold mortal god of Fel, and
+  the future of the exposed [[Champions]] faction.
 
 ## Related indexes
 

@@ -53,7 +53,8 @@ Amparo's relationship with Hestia has two distinct foundations:
 
 - **Bloodline:** Amparo was born with divine ancestry tied to Hestia and was already a one-quarter godling.
 - **Champion office:** Amparo first became Blessed of Hestia and then completed
-  a third Hestian trial by helping Demidius defeat the leader of the Champions.
+  a third Hestian trial during the
+  [[Battle Beneath the Champions' Garrison|Battle-Beneath-the-Champions-Garrison]].
   With Hestia's Champion office vacant, Amparo became Hestia's unique Champion.
 
 As a life oracle, Amparo's divine identity aligns them with healing,
@@ -77,8 +78,9 @@ The record does not establish that Amparo understood or accepted the trial befor
 ### Hestia
 
 Hestia is the source of Amparo's divine bloodline and Champion office. Amparo
-completed their third Hestian trial when they and Demidius defeated the leader
-of the Champions. The full story and Hestia's expectations remain unrecorded.
+completed their third Hestian trial when heroic healing restored the party
+during the [[Battle Beneath the Champions' Garrison|Battle-Beneath-the-Champions-Garrison]].
+Hestia's expectations and Amparo's two new godly powers remain unrecorded.
 
 ### Eris
 

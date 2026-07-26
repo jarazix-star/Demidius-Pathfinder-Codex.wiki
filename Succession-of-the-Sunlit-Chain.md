@@ -1,6 +1,6 @@
 # Succession of the Sunlit Chain
 
-![Maarin offers Declan's compass to Dame Mathilda](images/events/sunlit-chain-succession.png)
+![Maarin formally relinquishes Declan's compass to Dame Mathilda as Aelwyn witnesses the succession](images/events/sunlit-chain-succession-v2.png)
 
 Declan's death in the [[Battle for Tradegulf]] left one of the seven lordships
 of the Isles of Berres vacant and reduced the active [[Council of Seven]] to

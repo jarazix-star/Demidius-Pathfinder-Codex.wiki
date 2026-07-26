@@ -3,7 +3,7 @@
 ![Map of Old Nysia](images/locations/old-nysia-map.jpg)
 
 **Old Nysia** is the historical region shown on the supplied map within the
-larger continent of [[Nyssia]]. It contains
+larger continent of [[Nysia]]. It contains
 [[Tradegulf|People and Places#Tradegulf]], the city connected to Queen Lidda
 Beaumont's defeat of Ares and the later battle in which Maarin killed Declan
 and Aristea died.
@@ -67,7 +67,7 @@ The detailed [[Glistria]] map identifies the Keep, ten named districts or quarte
 
 ## Strategic questions
 
-Any future Nyssian campaign needs more than the historical map. The party still needs to establish:
+Any future Nysian campaign needs more than the historical map. The party still needs to establish:
 
 - Modern borders and governing authorities.
 - Which roads, bridges, ports, towers, and settlements remain usable.
@@ -89,7 +89,7 @@ Any future Nyssian campaign needs more than the historical map. The party still 
 
 ## Related pages
 
-- [[Nyssia]]
+- [[Nysia]]
 - [[Zatera]]
 - [[Campaign Setting]]
 - [[Campaign Timeline]]

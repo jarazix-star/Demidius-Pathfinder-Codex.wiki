@@ -50,7 +50,6 @@ incarnation remains preserved separately as [[Aristea of the Shifting Tides|Aris
 - [[Strategic Assets]]
 - [[Inherited Demiplane]]
 - [[Gods and Divine Factions]]
-- [[Mythic Spell Research]]
 - [[Demidius Optimization]]
 
 ## Reading the evidence
