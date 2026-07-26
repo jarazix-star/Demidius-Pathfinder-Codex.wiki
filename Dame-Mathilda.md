@@ -88,3 +88,5 @@ Their domains, forces, alliances, motives, and relationships to Declan are not y
 - [[Council of Seven]]
 - [[Sunlit Chain]]
 - [[Old Nysia]]
+- [[Succession of the Sunlit Chain]]
+- [[Events and Timeline]]

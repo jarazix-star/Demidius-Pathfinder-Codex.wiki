@@ -105,6 +105,7 @@ existing silver-haired half-elven artwork remains canonical for
 
 ## Related pages
 
+- [[Aristea's Artifacts and Signature Items|Aristea-Artifacts]]
 - [[Aristea’s Reincarnation|Aristeas-Reincarnation]]
 - [[Aristea of the Shifting Tides|Aristea]]
 - [[Demidius Thorne]]

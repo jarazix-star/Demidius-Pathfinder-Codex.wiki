@@ -2,7 +2,26 @@
 
 ![A reliquary of campaign-defining artifacts](images/artifacts/artifacts-reliquary-overview.png)
 
-This index covers Demidius's signature possessions and other campaign-defining artifacts. They are relationships, strategic capabilities, political forces, and permanent risks expressed as objects, texts, or divine abilities. Inclusion does not imply that Demidius owns every listed artifact.
+This is the shared index for campaign-defining artifacts, divine gifts, and named
+signature magic items. They are relationships, strategic capabilities,
+political forces, and permanent risks expressed as objects, texts, or divine
+abilities. Inclusion does not imply that Demidius—or any other one
+character—owns every listed object.
+
+## Character collections
+
+Every active player character and cohort has a separate collection page. These
+pages distinguish confirmed artifacts from former assets, consumed relics, and
+visually iconic equipment whose magical properties have not yet been recorded.
+
+| Character | Role | Collection |
+|---|---|---|
+| [[Demidius Thorne]] | Player character; captain of the Dawnrunner | [[Demidius's Artifacts and Magic Items|Demidius-Magic-Items]] |
+| [[Maarin]] | Player character; captain of the Matcha Frappuccino | [[Maarin's Artifacts and Signature Items|Maarin-Artifacts]] |
+| [[Amparo Decoris Ignatius]] | Player character; first mate of the Matcha Frappuccino | [[Amparo's Artifacts and Signature Items|Amparo-Artifacts]] |
+| [[Roy]] | Player character; first mate of the Dawnrunner | [[Roy's Artifacts and Signature Items|Roy-Artifacts]] |
+| [[Aristea Enontië|Aristea-Enontie]] | Reincarnated cohort and ally | [[Aristea's Artifacts and Signature Items|Aristea-Artifacts]] |
+| [[Okeanikos]] | Maarin's cohort | [[Okeanikos's Artifacts and Signature Items|Okeanikos-Artifacts]] |
 
 ## At a glance
 
@@ -11,10 +30,14 @@ This index covers Demidius's signature possessions and other campaign-defining a
 | [[Seven-Pipped Gem]] | Hermes's custom progression | Post-roll luck on any d20 roll | Immediate-action timing and daily uses |
 | [[Eyebrow Piercing of Confidence]] | Legendary item | Raises mental ability scores through luck | Raises Fatal Flaw DCs by 5 |
 | [[Hermes's Boots of Speed]] | Gift from Hermes | Free-action quickening and a daily +5 spell DC | Scarce encounter-defining uses |
+| [[Hermes’ Earrings of Arcane Refrain|Hermes-Earrings-of-Arcane-Refrain]] | Gift associated with Hermes | Grants Quicken Spell, Reach Spell, and Selective Spell | Active worn item |
+| [[Captain's Hat of the Dawnrunner|Captains-Hat-of-the-Dawnrunner]] | Core Demidius artifact | Fleet communication and Profession (sailor) luck bonuses | Requires Demidius to wear it; own-ship and fleet bonuses differ |
 | [[Key of Daedalus]] | Campaign artifact; sacrificed to Persephone | Universal unlocking and planar corridors | No longer held by Demidius; Permanent Paranoia remains |
 | [[Glasses of Beaumont]] | Gift from Queen Beaumont | Alignment revelation and *true seeing* | Limited daily uses |
 | [[Deck of Many Things]] | Major artifact | Extreme, reality-altering variance | Untouched for good reason |
-| [The Mother's Lament](The-Mothers-Lament) | Banned campaign artifact | Suppressed history of Keto, Echidna, and Gaia | Custody, powers, and surviving copies unknown |
+| [[Scepter of Keto]] | Campaign navigation artifact | Bypasses Poseidon's navigation curse in the Isles of Berres | Current custody and complete mechanics remain incompletely recorded |
+| [[Queen Beaumont's Red-Tasseled Longsword|Queen-Beaumonts-Red-Tasseled-Longsword]] | Queen Lidda Beaumont and Perlot | The blade Beaumont used to kill Ares | Proper name and magical properties remain unrevealed |
+| [[The Mother's Lament|The-Mothers-Lament]] | Banned campaign artifact | Suppressed history of Keto, Echidna, and Gaia | Custody, powers, and surviving copies unknown |
 
 ## Dangerous consumables
 
@@ -37,6 +60,16 @@ Demidius's legendary item grants a +4 luck bonus to Intelligence, Wisdom, and Ch
 ![Hermes's Boots of Speed](images/artifacts/hermes-boots-of-speed.png)
 
 Hermes's gift quickens a spell as a free action three times per day and adds +5 to one spell's save DC once per day. The free-action wording preserves Demidius's swift action. The DC increase belongs on a spell that can decide the encounter after protections are checked or removed.
+
+## Captain's Hat of the Dawnrunner
+
+![Captain's Hat of the Dawnrunner](images/artifacts/captains-hat-of-the-dawnrunner.png)
+
+The [[Captain's Hat of the Dawnrunner|Captains-Hat-of-the-Dawnrunner]] is core
+artifact headgear worn by Demidius. It permits five free-action *sending*
+messages per day, gives the Dawnrunner a continuous +10 luck bonus on
+Profession (sailor) checks while Demidius is aboard and commanding her, and
+gives every other ship in his fleet a +5 luck bonus while he wears the hat.
 
 
 ## Key of Daedalus
@@ -66,9 +99,58 @@ Demidius asset; the artifact's present state remains unrecorded.
 
 Demidius possesses an untouched standard Pathfinder Deck of Many Things. No one has drawn from it. It is the inverse of his normal doctrine: it introduces enormous variance instead of controlling it. It remains a last-resort campaign decision, not routine equipment.
 
+## Queen Beaumont's red-tasseled longsword
+
+![Queen Beaumont's red-tasseled longsword](images/artifacts/queen-beaumont-red-tasseled-longsword.png)
+
+[[Queen Lidda Beaumont]] used this unmistakable red-tasseled longsword to
+decapitate Ares at the opening of the Culling. She called it “our blade” while
+addressing [[Perlot|Notable Figures#Perlot]], suggesting a shared history or
+bond that has not yet been explained. Its proper name and magical powers are
+still unknown; the sword is listed because its confirmed deed makes it one of
+the campaign's defining divine weapons.
+
+## Arverdon Palace auction registry
+
+The [[Grand Artifact Auction]] recorded the following sale prices. These lots
+are indexed here without assigning ownership or inventing unrevealed powers.
+Every named lot has a dedicated illustrated page in the
+[[Auction Artifact Catalog]].
+
+| Artifact | Recorded price |
+|---|---:|
+| [[Heartthorn Ward]] | 300,000 gp |
+| [[The Shard of First Light]] | 750,000 gp |
+| [[Rivenheart Crown]] | 150,000 gp from a bundle |
+| [[Shard of the Shield of Ajax]] | 200,000 gp |
+| [[Tiara of Decay]] | 1,000,000 gp |
+| [[Fate's Sword|Fates-Sword]] — known half | 450,000 gp |
+| [[Echo Blade]] | 200,000 gp |
+| [[Halfhead's Halfblade|Halfheads-Halfblade]] | 250,000 gp |
+| [[Fate's Sword|Fates-Sword]] — presumed-lost half | 1,500,000 gp |
+| [[Horn of Resnik]] | 450,000 gp |
+| [[Grimoire of Honesty]] | 700,000 gp |
+| [[Aethereal Crown]] | 650,000 gp |
+| [[Ichor of Virility]] | 2,300,000 gp |
+| [[Rod of Mending]] | 300,000 gp |
+| [[Arch of Persecution]] | 250,000 gp |
+| [[Bawery Slab]] | 200,000 gp |
+| [[Grimoire of Doom]] | 275,000 gp |
+| [[Gauntlet of Sentience]] | 200,000 gp |
+| [[Ichor of Chaos]] | 6,500,000 gp |
+| [[Obsidian Bracelet]] | Price not listed |
+| [[Lifeblood Tome]] | Price not listed |
+
+The exact names **Halfhead's Halfblade** and **Bawery Slab** remain
+transcription-sensitive. Fate's Sword appears twice because its two halves were
+auctioned separately: the later lot was the presumed-lost half of the former
+Scissors of the Fates.
+
 ## Related pages
 
 - [[Divine Abilities]]
+- [[Grand Artifact Auction]]
+- [[Auction Artifact Catalog]]
 - [[Strategic Assets]]
 - [[Fatal Flaws]]
 - [[Campaign Rules]]

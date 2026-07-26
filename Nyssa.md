@@ -79,3 +79,5 @@ This battle was the crew's last confirmed sighting of Nyssa. Her present locatio
 - [[The Mother's Lament|The-Mothers-Lament]]
 - [[Scepter of Keto]]
 - [[The Arrival and the Isles of Berres|Campaign-Setting]]
+- [[Nyssa's Betrayal|Nyssas-Betrayal]]
+- [[Events and Timeline]]

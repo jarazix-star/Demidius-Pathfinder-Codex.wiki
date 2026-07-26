@@ -24,9 +24,11 @@ The precise chronology and causes of these transformations have not yet been rec
 
 [[Misthold]] is the supplied name for a cloud-covered archipelago or region and for a prominent fortified settlement on its map. Named sites include the Diamond Palace, Mistguard, Pythopolis, Duskmarsh Haven, Snowfort, Juniper Light, the Heavengazer, Suncurse Mountain, Plague Lake, and Arcanerift Cove. Its position within Zatera and its political relationship to the other campaign regions remain unrecorded.
 
-## The Isles of Berres
+## [[Isles of Berres]]
 
 [[Motu Leilani]], the Heavenly Island, is a secluded island deep within the Isles and the childhood home of [[Demidius Thorne]]. Its people, the kobold [[Tagata Fetu]], sheltered Demidius and [[Philomela Thorne]] after their escape from Lodingen; mother and son were the community's only known non-kobold residents. Its precise location and navigation route remain unrecorded.
+
+See [[Isles of Berres]] for the regional map index linking the [[Sunlit Chain]], [[Sounon]], [[Misthold]], and [[Stormspire]].
 
 The Isles form a kingdom of scattered and frequently isolated islands. [[Poseidon]] is their patron deity. His “protection” makes unauthorized movement through the region extraordinarily difficult and gives the ruling [[Pirate Kings and Queens|Council-of-Seven]] enormous control over travel.
 

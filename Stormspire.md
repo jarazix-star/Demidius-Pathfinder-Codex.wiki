@@ -3,7 +3,7 @@
 ![Stormspire suspended above the sea during its near fall](images/locations/stormspire.png)
 
 > **Type:** Floating city  
-> **Region:** [[Sunlit Chain]], Isles of Berres  
+> **Region:** [[Sunlit Chain]], [[Isles of Berres]]
 > **Ruler:** [[The Storm King]]
 
 Stormspire is the floating city ruled by the Storm King. It appears on the Sunlit Chain map north of Rylkora and west of Sounon.

@@ -1,0 +1,34 @@
+# Maarin's Artifacts and Signature Items
+
+![Maarin character reference](images/maarin-reference-sheet.png)
+
+This is [[Maarin]]'s dedicated artifact and signature-equipment collection.
+
+## Campaign artifact association
+
+### Scepter of Keto
+
+Maarin is strongly associated with the [[Scepter of Keto]]. The party recovered
+its components so it could bypass Poseidon's navigation curse across the Isles
+of Berres. During the cursed retreat from Stormspire, Maarin found her way
+through the Isles because of the Scepter.
+
+The current record does not establish that Maarin personally owns or carries
+the completed artifact. Until custody is confirmed, it is listed here as an
+operational association rather than personal property.
+
+## Signature equipment
+
+Maarin wears practical medium armor covered in living vines, moss, leaves, and
+flowers. The armor is definitive to her appearance, but no magical properties
+or artifact status have been confirmed.
+
+No other individually named artifact has yet been assigned to Maarin.
+
+## Related pages
+
+- [[Artifacts]]
+- [[Maarin]]
+- [[Scepter of Keto]]
+- [[Matcha Frappuccino]]
+- [[Persephone]]

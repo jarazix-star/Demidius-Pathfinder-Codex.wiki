@@ -153,6 +153,7 @@ Maarin proposed abdicating the claim in favor of [[Dame Mathilda]], a level-50 p
 
 ## Related pages
 
+- [[Maarin's Artifacts and Signature Items|Maarin-Artifacts]]
 - [[Party Roster]]
 - [[Matcha Frappuccino]]
 - [[Amparo Decoris Ignatius]]

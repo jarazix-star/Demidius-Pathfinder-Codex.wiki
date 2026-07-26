@@ -22,13 +22,13 @@ The event called the **Arrival** is not settled in the current record. It may re
 | **Trazac** | Southern island or narrow continent |
 | **Salleria** | Southeastern continent near Mount Orthrys |
 | **Fritia** | Southern polar or edge-of-map landmass |
-| **Isles of Berres** | Dense western archipelago within the Shipbreaker Sea |
+| **[[Isles of Berres]]** | Dense western archipelago within the Shipbreaker Sea; open its regional index for the Sunlit Chain, Sounon, Misthold, and Stormspire maps |
 
 The map shows Lodingen in two separately labeled areas. Whether these are disconnected imperial territories, historical labels, or distinct political divisions has not yet been explained.
 
 ## Named islands and archipelagos
 
-- **The Isles of Berres** — the campaign's starting kingdom and location of the Sunlit Chain and Sounon.
+- **[[Isles of Berres]]** — the campaign's starting kingdom and regional map index, including the [[Sunlit Chain]], [[Sounon]], [[Misthold]], and [[Stormspire]].
 - **Ena's Revenge** — an archipelago between the two mapped Lodingen territories.
 - **The Chamenes** — a name applied to several scattered island groups across the world map.
 - **Kular** — a small island south of the central Chamenes.
@@ -64,7 +64,7 @@ The Citadel of Order's name suggests a relationship to the Lords of Order, but i
 
 The map places Nysia in the far southwest, adjoining or closely associated with Prathia and facing the Dancing Sea. The Isles of Berres lie to the northwest across the Shipbreaker Sea. This provides global context for the heroes' Berresian origin and their interest in a future Nyssian invasion, but does not define exact routes or distances between Sounon, Tradegulf, and modern Nysia.
 
-See [[Old Nysia]] for the detailed historical regional map and [[Sunlit Chain]] for Declan's former Berresian domain.
+See [[Isles of Berres]] for the campaign archipelago and its mapped regions, [[Old Nysia]] for the separate historical Nysian regional map, and [[Glistria]] for the detailed city map within Old Nysia.
 
 ## Scale and limitations
 
@@ -84,6 +84,7 @@ The printed scale runs from 0 to 2,500 miles. The map is suitable for continenta
 
 - [[Campaign Setting]]
 - [[Campaign Timeline]]
+- [[Isles of Berres]]
 - [[Sounon]]
 - [[Sunlit Chain]]
 - [[Old Nysia]]

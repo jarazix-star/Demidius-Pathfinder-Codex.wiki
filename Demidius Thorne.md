@@ -48,11 +48,26 @@ The primary likeness reference depicts Demidius before his later divine growth: 
 
 His permanent identifying details are metallic-gold rose-and-vine tattoos along the outer upper chest and pectoral edges, metallic-gold thorn tattoos over the backs of his hands and fingers, and the small glowing-purple [[Eyebrow Piercing of Confidence]]. The center of his chest and sternum remain bare, and he has no tattoos on his face or neck. The piercing is elegant artifact jewelry, not a painted mark or scar.
 
+## Personal heraldry
+
+![Canonical personal heraldry of Demidius Thorne](images/heraldry/demidius-thorne-personal-heraldry.png)
+
+This is **Demidius Thorne's canonical personal heraldic symbol**. It places an
+engraved silver fleur-de-lis before a pair of silver-and-black feathered wings,
+with two deep-crimson roses above crossed silver thorn branches on a black
+field. The design unites the rose, thorn, wing, and fleur-de-lis motifs already
+associated with Demidius while remaining a distinct, fixed personal mark.
+
+When Demidius's personal heraldry appears on a seal, banner, garment, armor, or
+piece of equipment, this exact arrangement and color treatment should be used.
+It should not be replaced by a simplified generated crest, the Dawnrunner's
+complete ship heraldry, or the Matcha Frappuccino's flag.
+
 ## Magic items
 
 - **[[Hermes’ Earrings of Arcane Refrain|Hermes-Earrings-of-Arcane-Refrain]]:** grants **Quicken Spell**, **Reach Spell**, and **Selective Spell** while worn.
 
-See [[Demidius's Magic Items|Demidius-Magic-Items]] for the separate magic-item
+See [[Demidius's Artifacts and Magic Items|Demidius-Magic-Items]] for the separate artifact and magic-item
 index.
 
 As Demidius's Aphroditean power grows, his eyes are shifting into a luminous blend of pink and purple. This newer eye color is used for his primary reference art. Older blue-eyed artwork and earlier approved costumes remain valid depictions and do not require retroactive alteration.
@@ -169,7 +184,9 @@ Demidius possesses two doses of [[Blood of the Lernaean Hydra]], an extraordinar
 
 Demidius should acquire *wandering weather* as soon as possible for mobile weather control aboard the [[Dawnrunner]]. The third-party spell *billow the sail* is the strongest direct propulsion candidate if the GM approves it, because it explicitly increases sailing speed by 25%. *Calculated luck* is an A-rated conditional setup for encounters involving several caster-level checks, but Seven-Pipped Gem remains better for one pivotal check.
 
-See [[Demidius Optimization Update]] for the full decision boundaries, interaction questions, and citations.
+See [[Demidius Optimization]] for the complete optimization hub and
+[[Demidius Optimization Update]] for the latest decision boundaries,
+interaction questions, and citations.
 
 ## Misthold and Stormspire
 
@@ -194,6 +211,7 @@ These are operational constraints requiring prearranged extraction authority, in
 - [[Demidius — Canonical Art|Demidius-Art]]
 - [[Build Philosophy]]
 - [[Demidius Optimization Update]]
+- [[Demidius Optimization]]
 - [[Probability Engine]]
 - [[Charisma Engine]]
 - [[Fatal Flaws]]

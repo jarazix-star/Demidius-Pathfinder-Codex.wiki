@@ -41,4 +41,5 @@ for the extraction of Odysseus and his fellow prisoners.
 - [[Misthold]]
 - [[Rescue of the Champions and Blessed|Rescue-of-the-Champions-and-Blessed]]
 - [[Escape from Misthold]]
+- [[Events and Timeline]]
 - [[Campaign Timeline]]

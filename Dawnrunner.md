@@ -2,6 +2,22 @@
 
 The **Dawnrunner** is Demidius Thorne's galleon, mobile headquarters, and the center of an expanding command organization. The ship carries a mixed company of player characters, cohorts, godlings, demigods, specialists, officers, and ordinary crew. Its crew will call [[Sounon]], where the campaign began, home alongside Maarin's crew of the *[[Matcha Frappuccino]]*.
 
+## Flag and ensign
+
+![Canonical flag of Demidius and the Dawnrunner](images/dawnrunner/dawnrunner-flag-canonical.png)
+
+This is the canonical flag of **Demidius and the *Dawnrunner***. Its black
+field bears a large engraved silver fleur-de-lis backed by symmetrical silver
+wings. Deep-crimson roses and silver thorned rose vines surround the central
+device, with restrained gold ornament at a few junctions and on the
+spear-shaped finial.
+
+The flag is the definitive visual authority for the vessel's ensign, command
+colors, and any future depiction of its sail or hull heraldry. It must remain
+visually distinct from both Demidius's simpler personal heraldry and the
+black-green, matcha, cream, crossed-oar, and botanical identity of the
+*[[Matcha Frappuccino]]*.
+
 One of the two new galleons' first major operations was
 [[Queen Lidda Beaumont]]'s mission to recover [[Odysseus]] at [[Misthold]].
 The *Dawnrunner* and *Matcha Frappuccino* were teleported to Rosalind

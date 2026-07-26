@@ -68,6 +68,7 @@ The optimization record identifies him as a major raw-damage specialist. Demidiu
 
 ## Related pages
 
+- [[Okeanikos's Artifacts and Signature Items|Okeanikos-Artifacts]]
 - [[Maarin]]
 - [[Party Roster]]
 - [[Demidius Thorne]]

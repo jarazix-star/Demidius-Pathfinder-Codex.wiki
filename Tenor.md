@@ -58,3 +58,5 @@ for performing the rite remain unknown.
 - [[The Culling]]
 - [[Council of Seven]]
 - [[Nyssa]]
+- [[Tenor's Bloodline Rite|Tenors-Bloodline-Rite]]
+- [[Events and Timeline]]

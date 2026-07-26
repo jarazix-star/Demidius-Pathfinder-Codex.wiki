@@ -114,6 +114,7 @@ component of the [[Scepter of Keto]].
 
 ## Related pages
 
+- [[Amparo's Artifacts and Signature Items|Amparo-Artifacts]]
 - [[Party Roster]]
 - [[Demidius Thorne]]
 - [[Notable Figures]]

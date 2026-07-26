@@ -2,7 +2,7 @@
 
 ![Map of the Sunlit Chain](images/locations/sunlit-chain-map.png)
 
-The **Sunlit Chain** is an island domain within the Isles of Berres and the former territory of Sea Serpent Declan, one of the [[Seven Pirate Kings|Council of Seven]]. It includes [[Sounon]], where the campaign began and where Demidius's and Maarin's crews intend to establish their shared home.
+The **Sunlit Chain** is an island domain within the [[Isles of Berres]] and the former territory of Sea Serpent Declan, one of the [[Seven Pirate Kings|Council of Seven]]. It includes [[Sounon]], where the campaign began and where Demidius's and Maarin's crews intend to establish their shared home.
 
 Declan's death at the Battle for Tradegulf left the Chain without its Pirate Lord. The heroes possess his Wayfinder and have the strongest known succession claim. [[Maarin]] and the party proposed transferring that claim to [[Dame Mathilda]], and Mathilda agreed.
 
@@ -132,3 +132,5 @@ Sounon lies near the center of the mapped region, northwest of Caldoran and west
 - [[Campaign Timeline]]
 - [[Strategic Assets]]
 - [[People and Places]]
+- [[Succession of the Sunlit Chain]]
+- [[Events and Timeline]]

@@ -15,15 +15,15 @@ This wiki is the reader-facing guide to **The Arrival**. It separates establishe
 | Demidius as a character | [[Demidius Thorne]] |
 | The adventuring group | [[Party Roster]] |
 | The campaign's present situation | [[Campaign Guide]] |
-| Events and the story in chronological order | [[Campaign Timeline]] |
-| The world, calendar, and Isles of Berres | [[Campaign Setting]] |
+| Events and the story in chronological order | [[Events and Timeline]] |
+| The world and calendar | [[Campaign Setting]] and [[Zatera]] |
+| The Isles of Berres and its mapped regions | [[Isles of Berres]] |
 | The world map of Zatera | [[Zatera]] |
 | The gods and post-schism factions | [[Gods and Divine Factions]] |
-| Custom godling progression | [[Godling Bloodlines]] |
-| The strategic philosophy behind the build | [[Pillars of Demidius]] |
+| Campaign rules, godling bloodlines, Fatal Flaws, and epic spells | [[Rules]] |
+| Demidius's build, engines, pillars, and current priorities | [[Demidius Optimization]] |
 | Divine gifts and dangerous relics | [[Artifacts]] and [[Divine Abilities]] |
 | The cast and known locations | [[People and Places]] |
-| Exact table rulings | [[Campaign Rules]] |
 
 ## The Arrival in brief
 
@@ -36,27 +36,17 @@ Persephone answered Demidius's plea by returning Aristea to the living as
 at roughly the same height as the other player characters. Her deceased elven
 incarnation remains preserved separately as [[Aristea of the Shifting Tides|Aristea]].
 
-## The five pillars
-
-1. **Probability — Control the die.** Reserve luck for results that change the encounter or campaign.
-2. **Magical Supremacy — Decide whose magic works.** Remove protections, stop recovery, and exploit the opening.
-3. **Influence — Build trust, organizations, and authority.** Turn Charisma into campaign-scale reach.
-4. **Infrastructure — Control the conditions.** Use ships, gates, time, logistics, and sanctuaries to prepare the field.
-5. **Divinity — Approach apotheosis without losing the moral center.** Treat divine gifts and Fatal Flaws as parts of the same progression.
-
 ## Campaign reference
 
-- [[Campaign Timeline]]
+- [[Events and Timeline]]
+- [[Campaign Timeline]] — retained detailed chronology
 - [[Party Roster]]
 - [[Notable Figures]]
 - [[Strategic Assets]]
 - [[Inherited Demiplane]]
-- [[Fatal Flaws]]
 - [[Gods and Divine Factions]]
-- [[Godling Bloodlines]]
 - [[Mythic Spell Research]]
-- [[Demidius Optimization Update]]
-- [[Epic Spells]]
+- [[Demidius Optimization]]
 
 ## Reading the evidence
 

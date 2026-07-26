@@ -1,0 +1,42 @@
+# Succession of the Sunlit Chain
+
+![Maarin offers Declan's compass to Dame Mathilda](images/events/sunlit-chain-succession.png)
+
+Declan's death in the [[Battle for Tradegulf]] left one of the seven lordships
+of the Isles of Berres vacant and reduced the active [[Council of Seven]] to
+six.
+
+## The party's claim
+
+The party had a strong claim because [[Maarin]] killed Declan, the group
+possessed his compass, and its members came from the Isles of Berres. Holding
+the territory personally, however, would expose them to opponents such as
+[[Wavelord Santiago|Council of Seven#2) Wavelord Santiago — Lord of the Blackwake Fleet]],
+[[Smokey Roberts]], and [[The Storm King]].
+
+## The proposal
+
+Maarin proposed surrendering the claim to [[Dame Mathilda]], a level-50
+paladin of Apollo who refused godhood and bears the Sword of Helios. Her power
+and divine connection to sunlight made her uniquely suited to hold the Sunlit
+Chain against rival lords.
+
+[[Aelwyn]] was proposed as Mathilda's second because she is a well-known local
+folk hero. **Dame Mathilda has accepted the party's proposal.**
+
+The formal transfer, the disposition of Declan's compass, Aelwyn's final
+office, and the reaction of the other pirate lords remain to be recorded.
+
+## Strategic note
+
+An earlier invasion concept combined the [[Scepter of Keto]] with the
+[[Key of Daedalus]]. The Key is no longer available after Demidius sacrificed
+it to Persephone, so any current plan requires a replacement for its role.
+
+## Related pages
+
+- [[Events and Timeline]]
+- [[Sunlit Chain]]
+- [[Dame Mathilda]]
+- [[Aelwyn]]
+- [[Council of Seven]]

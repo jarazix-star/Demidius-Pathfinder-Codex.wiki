@@ -2,7 +2,7 @@
 
 ![Map of Sounon](images/locations/sounon-map.png)
 
-**Sounon** is an island in the [[Sunlit Chain]], within the Isles of Berres, where the campaign began in **150 P.A.** Its identity and location were initially unknown to the heroes. It will serve as the shared home of [[Demidius|Demidius Thorne]]'s and [[Maarin]]'s crews, making it the principal home base of the [[Dawnrunner]] and the *[[Matcha Frappuccino]]*.
+**Sounon** is an island in the [[Sunlit Chain]], within the [[Isles of Berres]], where the campaign began in **150 P.A.** Its identity and location were initially unknown to the heroes. It will serve as the shared home of [[Demidius|Demidius Thorne]]'s and [[Maarin]]'s crews, making it the principal home base of the [[Dawnrunner]] and the *[[Matcha Frappuccino]]*.
 
 ## Campaign significance
 
@@ -92,3 +92,5 @@ These are planning implications rather than established improvements. No constru
 - [[People and Places]]
 - [[Campaign Setting]]
 - [[Sunlit Chain]]
+- [[Awakening on Sounon]]
+- [[Events and Timeline]]

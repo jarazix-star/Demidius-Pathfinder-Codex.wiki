@@ -69,6 +69,7 @@ theft of the final [[Scepter of Keto]] component.
 
 ## Related pages
 
+- [[Roy's Artifacts and Signature Items|Roy-Artifacts]]
 - [[Party Roster]]
 - [[Demidius Thorne]]
 - [[Godling Bloodlines]]

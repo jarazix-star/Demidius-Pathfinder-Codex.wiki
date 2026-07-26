@@ -42,13 +42,43 @@ proceeds to charity and displaced workers, and funding the [[Dawnrunner]]
 separately through ordinary adventures. No evidence currently establishes that
 the Crafter's Bow adopted that proposal.
 
+## Demidius's post-auction address
+
+Just after the [[Grand Artifact Auction]], Demidius addressed the Crafter's Bow
+directly, with [[Maarin]] standing beside him and giving him a notably
+disapproving look. He called on its members to stop looting, return what could
+be returned, protect Tradegulf's markets and workshops, escort caravans, keep
+the docks safe, and oppose thieves, extortionists, slavers, and corrupt
+merchants alike.
+
+Demidius also confessed that he had once trusted people who spoke of justice
+and resistance, only to discover that he had aided evil men and slavers. He
+warned the Crafter's Bow that righteous language could likewise conceal
+chains. He offered to stand beside the faction against proven exploitation,
+but demanded that indiscriminate looting end.
+
+During the encounter, it became clear to Demidius and Maarin that the faction's
+leaders were members or agents of the [[Maker's Knot|Makers-Knot]], although
+the rank and file did not know this.
+
+The full address is preserved at
+[[Demidius's Speech to the Crafter's Bow|Demidius-Speech-to-the-Crafters-Bow]].
+The speech worked well, at times too well: members began guarding people who
+did not need protection. Demidius recruited volunteers for temple relief,
+worked with [[Amparo Decoris Ignatius]] to build homes and feed people, and
+gave daily speeches to keep the movement from sliding back into an unruly mob.
+This work also served as restitution for his own past association with the
+Maker's Knot. The speech does not confirm the rumor that Demidius founded the
+organization.
+
 ## Open questions
 
 - Who founded and commands the organization?
 - Which famous adventurers are members?
 - Is Demidius a founder, ally, target, or merely a useful name in its legend?
 - How does it distinguish redistribution from self-serving plunder?
-- Does it cooperate with the [[Maker's Knot|Makers-Knot]]?
+- Can its rank and file free themselves from the Maker's Knot members or agents
+  who control its leadership?
 - Were the vigilantes fought by the party members of the Crafter's Bow?
 
 ## Related pages
@@ -56,5 +86,6 @@ the Crafter's Bow adopted that proposal.
 - [[Champions]]
 - [[Cobras]]
 - [[Makers Knot|Makers-Knot]]
+- [[Demidius's Speech to the Crafter's Bow|Demidius-Speech-to-the-Crafters-Bow]]
+- [[Grand Artifact Auction]]
 - [[Battle for Tradegulf]]
-

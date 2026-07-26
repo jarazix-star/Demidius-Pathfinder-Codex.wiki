@@ -2,9 +2,9 @@
 
 ![Map of Misthold](images/locations/misthold-map.png)
 
-**Misthold** is the name supplied for this cloud-covered archipelago or region and for a prominent fortified settlement shown near the map's upper-right edge. The map depicts scattered islands, larger landmasses, mountains, settlements, palaces, towers, unusual terrain, and isolated magical or navigational landmarks.
+**Misthold** is the name supplied for this cloud-covered archipelago or region and for a prominent fortified settlement shown near the map's upper-right edge. It lies in [[Rosalind Galeheart|Council of Seven]]'s territory within the wider [[Isles of Berres]], though its exact position among the Isles remains unrecorded. The map depicts scattered islands, larger landmasses, mountains, settlements, palaces, towers, unusual terrain, and isolated magical or navigational landmarks.
 
-Its position within [[Zatera]], its government, and its relationship to Nysia, the Isles of Berres, and the other mapped nations have not yet been recorded. The map provides no visible scale or compass, so directions below are map-relative.
+Its precise position within [[Zatera]], government below Galeheart's pirate lordship, and relationship to the other mapped Berresian regions have not yet been recorded. The map provides no visible scale or compass, so directions below are map-relative.
 
 ## Major strongholds and settlements
 

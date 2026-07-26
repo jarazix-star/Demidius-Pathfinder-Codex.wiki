@@ -1,5 +1,8 @@
 # The Arrival — Campaign Timeline
 
+> This detailed chronology is now cataloged and cross-linked from
+> [[Events and Timeline]].
+
 ![Demidius, Maarin, Amparo, and Roy planning the rescue of Aristea's soul from Tartarus](images/scenes/party-planar-rescue-map.png)
 
 *Interpretive present-day scene: Aristea is represented by her portrait within the supernatural map rather than appearing alive at the table.*
@@ -179,6 +182,36 @@ Those 55 deaths were sufficient to trigger [[The Culling]] early. It began immed
 The witnessed onset occurred as soon as Declan died: the world shook, the ocean split open, [[Maarin]]'s storm faded, and the heavens broke. The Eris-and-Pat revelation also belongs to this immediate aftermath, but the available accounts do not establish their exact second-by-second sequence.
 
 Declan was one of the [[seven Pirate Kings and Queens|Council-of-Seven]] of the Isles of Berres. His death reduced their number to six and left the Sunlit Chain without a lord. The heroes took possession of his Wayfinder and, because Maarin killed him and the party comes from the Isles of Berres, gained what Maarin regards as the strongest claim to succeed him.
+
+### The Grand Artifact Auction and Demidius's address
+
+After the battle and amid the worsening [[Old Nysian Power Vacuum|Old-Nysian-Power-Vacuum]],
+the authentic lots of the [[Grand Artifact Auction]] were sold at
+[[Arverdon Palace]]. Odysseus's earlier substitution had caused Declan's
+raiders to steal false artifacts rather than the genuine collection.
+
+Just after the auction, [[Demidius Thorne]] addressed
+[[The Crafter's Bow|Crafter's-Bow]] with [[Maarin]] beside him, giving him a
+notably disapproving look. The encounter made clear to them that the faction's
+leaders were members or agents of the [[Maker's Knot|Makers-Knot]], although
+its rank and file did not know this.
+
+Demidius confessed that he had once trusted righteous rhetoric and thereby
+aided evil men and slavers through his own association with the Maker's Knot.
+He called on the faction to stop looting, return what could be returned,
+protect Tradegulf's markets, workshops, caravans, roads, and docks, and pursue
+exploiters through evidence rather than indiscriminate seizure. He grounded
+this proposed new purpose in [[Hermes]] as lord of roads, trade, travelers, and
+clever hands.
+
+The complete speech is preserved at
+[[Demidius's Speech to the Crafter's Bow|Demidius-Speech-to-the-Crafters-Bow]].
+It worked well, sometimes too well: members guarded people who did not need
+protection. Demidius recruited volunteers for the temples, worked with
+[[Amparo Decoris Ignatius]] to build homes and feed people, and gave daily
+speeches to prevent the movement from reverting to an unruly mob. The effort
+also served as restitution for his former Maker's Knot association. Whether
+the reform becomes permanent remains unknown.
 
 ### Gideon and Crystal are kidnapped during the Culling
 
