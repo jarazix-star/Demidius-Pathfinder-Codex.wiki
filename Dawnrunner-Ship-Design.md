@@ -73,7 +73,9 @@ silver thorn vines.
 
 The captain's quarters occupy the curved rear galleries beneath the
 multi-tiered stern windows. They form a luxurious but functional command suite
-rather than a ceremonial palace.
+rather than a ceremonial palace. The four approved individual views and a
+full description of the suite are collected on
+[[Dawnrunner — Captain's Quarters|Dawnrunner-Captains-Quarters]].
 
 Its fixed elements are:
 
@@ -88,9 +90,63 @@ Its fixed elements are:
 - rose-and-thorn ornament with the winged fleur-de-lis used as the command
   mark on doors, chairs, carpets, and wall panels.
 
+## Arcane workshop
+
+![Canonical arcane workshop aboard the Dawnrunner](images/dawnrunner/arcane-workshop/dawnrunner-arcane-workshop.png)
+
+The ship's laboratory is realized as a two-level arcane workshop with a
+central research table, library galleries, alchemical vessels, crystals,
+charts, and precision magical apparatus. Its cool blue-violet magical light
+is balanced by candles and protected lanterns, while the black-walnut,
+crimson, silver, and antique-gold architecture preserves the *Dawnrunner*'s
+established identity.
+
+See [[Dawnrunner — Arcane Workshop|Dawnrunner-Arcane-Workshop]] for the full
+visual description and reference-pack rules.
+
+## Cargo hold
+
+![Wide canonical view of the Dawnrunner cargo hold](images/dawnrunner/cargo-hold/dawnrunner-cargo-hold-wide.png)
+
+The principal cargo hold is a broad, low-ceiling working deck with a long
+clear central aisle. Barrels, wooden crates, rope coils, and locked chests are
+organized in storage bays between heavy dark-walnut posts and curved
+structural ribs. Warm protected lanterns illuminate restrained winged
+fleur-de-lis, rose, and thorn ornament without turning the room into a
+ceremonial space.
+
+See [[Dawnrunner Cargo Hold|Dawnrunner-Cargo-Hold]] for both canonical views,
+the complete visual rules, and the cargo reference pack.
+
+## Crew quarters
+
+![Canonical crew quarters aboard the Dawnrunner](images/dawnrunner/crew-quarters/dawnrunner-crew-quarters-canonical.jpg)
+
+The general crew sleep in orderly two-tier built-in bunks lining a long central
+passage. Individual sea chests fit beneath the lower berths, while warm
+protected lanterns and round hull ports illuminate dark walnut framing,
+deep-crimson bedding, restrained antique-gold carving, and silver winged
+fleur-de-lis emblems.
+
+See [[Dawnrunner Crew Quarters|Dawnrunner-Crew-Quarters]] for the full visual
+description and canonical interior rules.
+
+## Officer and guest quarters
+
+![Canonical officer and guest cabin aboard the Dawnrunner](images/dawnrunner/officer-guest-quarters/dawnrunner-officer-guest-quarters-canonical.jpg)
+
+Officers and important passengers receive compact private cabins containing a
+single berth, writing desk, secure sea chest, modest shelving, enclosed
+lanterns, and a round hull port. The rooms use the ship's dark walnut,
+raven-black, crimson, silver, and restrained antique-gold palette without the
+scale or ceremony of the captain's command suite.
+
+See [[Dawnrunner Officer and Guest Quarters|Dawnrunner-Officer-and-Guest-Quarters]]
+for the complete visual description.
+
 ## Canonical reference packs
 
-The design is separated into seven ComfyUI reference packs so one subsystem
+The design is separated into nine principal ComfyUI reference packs so one subsystem
 can be locked without forcing unrelated details into a scene:
 
 - `Ship_Dawnrunner` — complete ship and four-view exterior geometry;
@@ -98,13 +154,22 @@ can be locked without forcing unrelated details into a scene:
 - `Ship_Dawnrunner_Stern` — rear elevation and gallery geometry;
 - `Ship_Dawnrunner_Figurehead` — Aphrodite figurehead and bow mounting;
 - `Ship_Dawnrunner_Sails` — complete sail plan and emblem hierarchy;
-- `Heraldry_Dawnrunner_Flag` — exact flag and heraldic palette; and
+- `Heraldry_Dawnrunner_Flag` — exact flag and heraldic palette;
 - `Ship_Interior_Dawnrunner_Captains_Quarters` — rear cabin architecture and
-  furnishings.
+  furnishings; and
+- `Ship_Interior_Dawnrunner_Magical_Workshop` — the two-level arcane
+  laboratory, library galleries, worktable, and magical apparatus; and
+- `Ship_Interior_Dawnrunner_Cargo_Hold` — the broad lower-deck hold, central
+  aisle, structural posts and ribs, storage bays, lanterns, and working cargo.
 
 ## Related pages
 
 - [[Dawnrunner]]
+- [[Dawnrunner — Captain's Quarters|Dawnrunner-Captains-Quarters]]
+- [[Dawnrunner — Arcane Workshop|Dawnrunner-Arcane-Workshop]]
+- [[Dawnrunner Cargo Hold|Dawnrunner-Cargo-Hold]]
+- [[Dawnrunner Crew Quarters|Dawnrunner-Crew-Quarters]]
+- [[Dawnrunner Officer and Guest Quarters|Dawnrunner-Officer-and-Guest-Quarters]]
 - [[Demidius Thorne]]
 - [[Matcha Frappuccino Ship Design|Matcha-Frappuccino-Ship-Design]]
 - [[Strategic Assets]]

@@ -1,6 +1,6 @@
 # Nyssa's Betrayal
 
-![The crew discovers the Mother's Lament missing beneath the ash cloud](images/events/nyssas-betrayal.png)
+![Nyssa escapes the Dawnrunner beneath the ash cloud with the stolen Mother's Lament](images/events/nyssas-betrayal-v2.png)
 
 Nyssa's betrayal was not a single revelation but a chain of connected acts
 that turned a former cohort and romantic interest of [[Demidius Thorne]] into

@@ -4,7 +4,67 @@ The **Dawnrunner** is Demidius Thorne's galleon, mobile headquarters, and the ce
 
 The ship's canonical hull, four-view turnaround, Aphrodite figurehead, sail
 plan, flag, stern galleries, and rear captain's quarters are collected on
-[[Dawnrunner Ship Design|Dawnrunner-Ship-Design]].
+[[Dawnrunner Ship Design|Dawnrunner-Ship-Design]]. The command suite also has
+a dedicated visual tour at
+[[Dawnrunner — Captain's Quarters|Dawnrunner-Captains-Quarters]].
+The ship's laboratory and magical research space are detailed at
+[[Dawnrunner — Arcane Workshop|Dawnrunner-Arcane-Workshop]].
+The ship's principal storage deck is detailed at
+[[Dawnrunner Cargo Hold|Dawnrunner-Cargo-Hold]].
+The general sleeping deck is detailed at
+[[Dawnrunner Crew Quarters|Dawnrunner-Crew-Quarters]].
+The ship's standard private cabins are detailed at
+[[Dawnrunner Officer and Guest Quarters|Dawnrunner-Officer-and-Guest-Quarters]].
+
+## Captain's quarters
+
+![Four canonical views of the Dawnrunner captain's quarters](images/dawnrunner/captains-quarters/dawnrunner-captains-quarters-four-pane.png)
+
+The *Dawnrunner*'s stern contains a large captain's command suite with a grand
+chart room, dedicated navigation workspace, built-in private berth, secure
+storage, and access to the rear galleries. Its dark walnut, raven-black,
+crimson, silver, and antique-gold interior carries the ship's winged
+fleur-de-lis, roses, and thornwork throughout.
+
+See [[Dawnrunner — Captain's Quarters|Dawnrunner-Captains-Quarters]] for the
+individual views and a detailed tour of the suite.
+
+## Cargo hold
+
+![Wide canonical view of the Dawnrunner cargo hold](images/dawnrunner/cargo-hold/dawnrunner-cargo-hold-wide.png)
+
+The *Dawnrunner*'s principal cargo hold preserves a broad central aisle
+through organized bays of barrels, crates, rope coils, and secured chests.
+Heavy dark-walnut beams and warm protected lanterns keep it practical, while
+restrained winged fleur-de-lis, rose, and thorn ornament identifies it as part
+of Demidius's command ship.
+
+See [[Dawnrunner Cargo Hold|Dawnrunner-Cargo-Hold]] for both canonical views
+and the room's complete visual rules.
+
+## Crew quarters
+
+![Canonical crew quarters aboard the Dawnrunner](images/dawnrunner/crew-quarters/dawnrunner-crew-quarters-canonical.jpg)
+
+The ship's general crew sleep in two-tier built-in bunks arranged along a broad
+central passage. Each berth has nearby personal storage, while enclosed
+lanterns, round hull ports, crimson bedding, and restrained ship heraldry keep
+the compartment warm, orderly, and unmistakably part of the *Dawnrunner*.
+
+See [[Dawnrunner Crew Quarters|Dawnrunner-Crew-Quarters]] for the complete
+visual description.
+
+## Officer and guest quarters
+
+![Canonical officer and guest cabin aboard the Dawnrunner](images/dawnrunner/officer-guest-quarters/dawnrunner-officer-guest-quarters-canonical.jpg)
+
+Officers and important guests are assigned compact private cabins with a
+single berth, writing desk, secure sea chest, shelves, enclosed lanterns, and a
+round hull port. The rooms provide privacy and a place to work while remaining
+efficient enough for a heavily crewed galleon.
+
+See [[Dawnrunner Officer and Guest Quarters|Dawnrunner-Officer-and-Guest-Quarters]]
+for the cabin's complete visual rules.
 
 ## Flag and ensign
 
@@ -154,7 +214,7 @@ The values below preserve the workbook snapshot for reference. Hull, upgrades, a
 | Maximum speed | 60 feet; 6 miles per hour |
 | Siege-weapon limit | 60 below deck plus 6 on deck |
 
-Recorded upgrades include a laboratory, two Lightweight upgrades, and Magic Swiftness. The armament ledger lists a Gatling Lightning Ballista, sixteen light ballistae, two standard catapults, and five heavy ballistae. The workbook's own rules derive Armor Class and saves from Profession (sailor) and apply further penalties when the ship is below minimum crew. Current totals therefore require Demidius's current modifier and present staffing level.
+Recorded upgrades include a [[laboratory|Dawnrunner-Arcane-Workshop]], two Lightweight upgrades, and Magic Swiftness. The armament ledger lists a Gatling Lightning Ballista, sixteen light ballistae, two standard catapults, and five heavy ballistae. The workbook's own rules derive Armor Class and saves from Profession (sailor) and apply further penalties when the ship is below minimum crew. Current totals therefore require Demidius's current modifier and present staffing level.
 
 ## Priority magical support
 
@@ -179,6 +239,11 @@ The workbook spells Lilly as “Lily” and Zujuck as “Zujuc.” This wiki ret
 ## Related pages
 
 - [[Dawnrunner Ship Design|Dawnrunner-Ship-Design]]
+- [[Dawnrunner — Captain's Quarters|Dawnrunner-Captains-Quarters]]
+- [[Dawnrunner — Arcane Workshop|Dawnrunner-Arcane-Workshop]]
+- [[Dawnrunner Cargo Hold|Dawnrunner-Cargo-Hold]]
+- [[Dawnrunner Crew Quarters|Dawnrunner-Crew-Quarters]]
+- [[Dawnrunner Officer and Guest Quarters|Dawnrunner-Officer-and-Guest-Quarters]]
 - [[Party Roster]]
 - [[Strategic Assets]]
 - [[Campaign Guide]]

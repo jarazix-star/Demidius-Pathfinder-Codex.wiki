@@ -1,10 +1,10 @@
 # Awakening on Sounon
 
-![The shipwrecked awaken on Sounon beside ancient ruins and imprisoned grippli](images/events/awakening-on-sounon.png)
+![The shipwrecked survivors awaken from magical stasis amid Sounon's wreckage, ancient ruins, enslaved grippli, and watching kuo-toa](images/events/awakening-on-sounon-v2.png)
 
 *Interpretive scene: the island, shipwreck, ruins, magical awakening, enslaved
-grippli, and hostile amphibious inhabitants are canonical; the unidentified
-figures are not individual portraits.*
+grippli, and hostile kuo-toa are canonical. The survivors are represented through
+recognizable period details rather than definitive portraits.*
 
 The campaign began when a collection of shipwrecked travelers awakened on
 [[Sounon]]. They had been held in **magical stasis for ten years**, making the
