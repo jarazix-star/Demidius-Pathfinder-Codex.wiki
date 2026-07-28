@@ -5,9 +5,19 @@
 The **Shard of the Shield of Ajax** sold for **200,000 gp** at the
 [[Grand Artifact Auction]].
 
-The surviving auction record confirms the name and price but provides no
-properties, provenance beyond its claimed association with Ajax, buyer, or
-current owner.
+Campaign tradition identifies Ajax's shield as **Rhos Aias**, the Shield of
+Ajax the Great. The shield was reportedly broken into **eight separate
+pieces**. Those pieces became part of [[Echidna]]'s lost hoard and were
+entrusted to Echidna and her many children to guard.
+
+The party recalled this tradition while investigating the former temple of
+[[Nereus]] on [[Volcaris|Sunlit-Chain]], where [[Okeanikos]]'s egg was found.
+The temple later belonged to Echidna, but no surviving account confirms that
+one of the eight shards remained there.
+
+The auction record confirms that an object presented as a shard sold for
+200,000 gp. It does not identify which of the eight pieces it was, prove its
+authenticity, describe its powers, or name its buyer or current owner.
 
 The portrait is an interpretive catalog visualization and does not establish
 the shard's material, decoration, size, or powers.
@@ -17,3 +27,6 @@ the shard's material, decoration, size, or powers.
 - [[Auction Artifact Catalog]]
 - [[Grand Artifact Auction]]
 - [[Artifacts]]
+- [[Nereus]]
+- [[Okeanikos]]
+- [[Echidna]]

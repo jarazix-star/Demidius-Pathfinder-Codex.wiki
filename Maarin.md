@@ -103,6 +103,16 @@ Maarin later received a prophecy foretelling the birth of [[Okeanikos]], a child
 
 Maarin took Okeanikos as her cohort. He later became a worshiper of Maarin and came to think of her as his sister. Maarin is therefore simultaneously his rescuer, cohort leader, object of worship, and chosen sister. The wording of the prophecy, the rival seekers, and the exact mechanism by which possession of the egg shaped Okeanikos remain unrecorded.
 
+### Petition to Nereus
+
+After Okeanikos hatched on [[Volcaris|Sunlit-Chain]], Maarin sacrificed fifty pounds of
+meat to [[Nereus]]. She apologized for giving the sea god's shield to
+[[Tenor]] while protecting refugees from the Palmara Reef eruption, apologized
+for the explosion of Nereus's temple, and thanked him for caring for
+Okeanikos. She then invited the unaffiliated god to consider joining the New
+Gods. Nereus's answer remains unrecorded. See
+[[Maarin's Petition to Nereus|Maarins-Petition-to-Nereus]].
+
 ## Group role
 
 The earlier optimization record identifies Maarin as a major raw-damage specialist whom Demidius should enable rather than imitate. Her newly confirmed divine profile adds campaign-scale weather control and a powerful relationship with animals and vermin.
@@ -171,3 +181,4 @@ The party won, and Maarin received **3 Boons**. See
 - [[Boons]]
 - [[Gods and Divine Factions]]
 - [[Demidius Thorne]]
+- [[Maarin's Petition to Nereus|Maarins-Petition-to-Nereus]]

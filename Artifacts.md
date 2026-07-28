@@ -16,12 +16,12 @@ visually iconic equipment whose magical properties have not yet been recorded.
 
 | Character | Role | Collection |
 |---|---|---|
-| [[Demidius Thorne]] | Player character; captain of the Dawnrunner | [[Demidius's Artifacts and Magic Items|Demidius-Magic-Items]] |
-| [[Maarin]] | Player character; captain of the Matcha Frappuccino | [[Maarin's Artifacts and Signature Items|Maarin-Artifacts]] |
-| [[Amparo Decoris Ignatius]] | Player character; first mate of the Matcha Frappuccino | [[Amparo's Artifacts and Signature Items|Amparo-Artifacts]] |
-| [[Roy]] | Player character; first mate of the Dawnrunner | [[Roy's Artifacts and Signature Items|Roy-Artifacts]] |
-| [[Aristea Enontië|Aristea-Enontie]] | Reincarnated cohort and ally | [[Aristea's Artifacts and Signature Items|Aristea-Artifacts]] |
-| [[Okeanikos]] | Maarin's cohort | [[Okeanikos's Artifacts and Signature Items|Okeanikos-Artifacts]] |
+| [[Demidius Thorne]] | Player character; captain of the Dawnrunner | [Demidius's Artifacts and Magic Items](Demidius-Magic-Items) |
+| [[Maarin]] | Player character; captain of the Matcha Frappuccino | [Maarin's Artifacts and Signature Items](Maarin-Artifacts) |
+| [[Amparo Decoris Ignatius]] | Player character; first mate of the Matcha Frappuccino | [Amparo's Artifacts and Signature Items](Amparo-Artifacts) |
+| [[Roy]] | Player character; first mate of the Dawnrunner | [Roy's Artifacts and Signature Items](Roy-Artifacts) |
+| [Aristea Enontië](Aristea-Enontie) | Reincarnated cohort and ally | [Aristea's Artifacts and Signature Items](Aristea-Artifacts) |
+| [[Okeanikos]] | Maarin's cohort | [Okeanikos's Artifacts and Signature Items](Okeanikos-Artifacts) |
 
 ## At a glance
 
@@ -29,19 +29,32 @@ visually iconic equipment whose magical properties have not yet been recorded.
 |---|---|---|---|
 | [[Seven-Pipped Gem]] | Hermes's custom progression | Post-roll luck on any d20 roll | Immediate-action timing and daily uses |
 | [[Eyebrow Piercing of Confidence]] | Legendary item | Raises mental ability scores through luck | Raises Fatal Flaw DCs by 5 |
+| [[Gloves of Sense Vitals]] | Aristea's minor artifact | Grants +5d6 sneak attack damage | Hero Lab equipment changes are restricted while polymorphed |
+| [[Ring of the Suzerain]] | Demidius's consolidated ring artifact | Evasion, freedom of movement, divine authority, and expanded Leadership | Some authority and follower benefits require table adjudication |
 | [[Hermes's Boots of Speed]] | Gift from Hermes | Free-action quickening and a daily +5 spell DC | Scarce encounter-defining uses |
-| [[Hermes’ Earrings of Arcane Refrain|Hermes-Earrings-of-Arcane-Refrain]] | Gift associated with Hermes | Grants Quicken Spell, Reach Spell, and Selective Spell | Active worn item |
-| [[Captain's Hat of the Dawnrunner|Captains-Hat-of-the-Dawnrunner]] | Core Demidius artifact | Fleet communication and Profession (sailor) luck bonuses | Requires Demidius to wear it; own-ship and fleet bonuses differ |
+| [Hermes' Earrings of Arcane Refrain](Hermes-Earrings-of-Arcane-Refrain) | Gift associated with Hermes | Grants three metamagic feats and four utility feats | Active worn item |
+| [Captain's Hat of the Dawnrunner](Captains-Hat-of-the-Dawnrunner) | Core Demidius artifact | Fleet communication and Profession (sailor) luck bonuses | Requires Demidius to wear it; own-ship and fleet bonuses differ |
 | [[Key of Daedalus]] | Campaign artifact; sacrificed to Persephone | Universal unlocking and planar corridors | No longer held by Demidius; Permanent Paranoia remains |
 | [[Glasses of Beaumont]] | Gift from Queen Beaumont | Alignment revelation and *true seeing* | Limited daily uses |
 | [[Deck of Many Things]] | Major artifact | Extreme, reality-altering variance | Untouched for good reason |
 | [[Scepter of Keto]] | Campaign navigation artifact | Bypasses Poseidon's navigation curse in the Isles of Berres | Current custody and complete mechanics remain incompletely recorded |
-| [[Queen Beaumont's Red-Tasseled Longsword|Queen-Beaumonts-Red-Tasseled-Longsword]] | Queen Lidda Beaumont and Perlot | The blade Beaumont used to kill Ares | Proper name and magical properties remain unrevealed |
-| [[The Mother's Lament|The-Mothers-Lament]] | Banned campaign artifact | Suppressed history of Keto, Echidna, and Gaia | Custody, powers, and surviving copies unknown |
+| [Queen Beaumont's Red-Tasseled Longsword](Queen-Beaumonts-Red-Tasseled-Longsword) | Queen Lidda Beaumont and Perlot | The blade Beaumont used to kill Ares | Proper name and magical properties remain unrevealed |
+| [The Mother's Lament](The-Mothers-Lament) | Banned campaign artifact | Suppressed history of Keto, Echidna, and Gaia | Custody, powers, and surviving copies unknown |
+| [The Ember Blade](Ember-Blade) | Stolen by Ulaa at Hermes's direction | Named green-obsidian sword rumored to come from Volcaris | Powers, current bearer, and original owner unknown |
 
 ## Dangerous consumables
 
 [[Blood of the Lernaean Hydra]] is recorded separately as a unique campaign poison rather than automatically classified as an artifact. Demidius holds two doses. Its lethal mechanics, ten-vial account, and unresolved handling questions are recorded on its dedicated page.
+
+## The Ember Blade
+
+![The Ember Blade](images/artifacts/ember-blade.png)
+
+[[Ulaa]] gave the party the [[Ember Blade]] when he and most of the freed
+grippli departed to establish themselves elsewhere. The sword is made from
+green obsidian rumored to come from Volcaris. Ulaa had stolen it years earlier
+at Hermes's direction. Its powers, former owner, current bearer, and exact
+classification remain unrecorded.
 
 ## Seven-Pipped Gem
 
@@ -54,6 +67,22 @@ Despite its visual form, Seven-Pipped Gem is a **divine ability**, not an artifa
 ![Eyebrow Piercing of Confidence](images/artifacts/eyebrow-piercing-of-confidence.png)
 
 Demidius's legendary item grants a +4 luck bonus to Intelligence, Wisdom, and Charisma, increased to +6 by the campaign's luck rulings. It strengthens spellcasting, social authority, Leadership, Will saves, and divine-resource capacity. It also raises the DC of every Fatal Flaw by 5.
+
+## Gloves of Sense Vitals
+
+![Gloves of Sense Vitals](images/artifacts/gloves-of-sense-vitals.png)
+
+The [[Gloves of Sense Vitals]] are Aristea's CL 15 minor artifact. While
+equipped in the hands slot, they grant **+5d6 sneak attack damage**.
+
+## Ring of the Suzerain
+
+![Ring of the Suzerain](images/artifacts/ring-of-the-suzerain.png)
+
+The [[Ring of the Suzerain]] combines Demidius's former Ring of Evasion, Ring
+of Freedom of Movement, and Ring of the Ecclesiarch. It protects his movement,
+reinforces his diplomatic and religious authority, doubles his normal
+Leadership followers, and strengthens those followers against enchantment.
 
 ## Hermes's Boots of Speed
 
@@ -124,10 +153,10 @@ Every named lot has a dedicated illustrated page in the
 | [[Rivenheart Crown]] | 150,000 gp from a bundle |
 | [[Shard of the Shield of Ajax]] | 200,000 gp |
 | [[Tiara of Decay]] | 1,000,000 gp |
-| [[Fate's Sword|Fates-Sword]] — known half | 450,000 gp |
+| [Fate's Sword](Fates-Sword) — known half | 450,000 gp |
 | [[Echo Blade]] | 200,000 gp |
-| [[Halfhead's Halfblade|Halfheads-Halfblade]] | 250,000 gp |
-| [[Fate's Sword|Fates-Sword]] — presumed-lost half | 1,500,000 gp |
+| [Halfhead's Halfblade](Halfheads-Halfblade) | 250,000 gp |
+| [Fate's Sword](Fates-Sword) — presumed-lost half | 1,500,000 gp |
 | [[Horn of Resnik]] | 450,000 gp |
 | [[Grimoire of Honesty]] | 700,000 gp |
 | [[Aethereal Crown]] | 650,000 gp |
@@ -140,6 +169,19 @@ Every named lot has a dedicated illustrated page in the
 | [[Ichor of Chaos]] | 6,500,000 gp |
 | [[Obsidian Bracelet]] | Price not listed |
 | [[Lifeblood Tome]] | Price not listed |
+
+### Lost shield traditions
+
+- **Seabreaker** was reportedly granted by [[Nereus]] to
+  [[Calico Bill|Council-of-Seven#calico-bill]]. It was never recovered after
+  Bill fell to [[Sea Serpent Declan|Council-of-Seven#sea-serpent-declan]],
+  and tradition places it at the former temple of Nereus on
+  [[Volcaris|Sunlit-Chain]].
+- **Rhos Aias**, the Shield of Ajax the Great, was reportedly broken into
+  eight pieces entrusted to [[Echidna]] and her children. A purported
+  [[Shard of the Shield of Ajax]] sold at the [[Grand Artifact Auction]].
+
+The record does not establish that Seabreaker and Rhos Aias are related.
 
 The exact names **Halfhead's Halfblade** and **Bawery Slab** remain
 transcription-sensitive. Fate's Sword appears twice because its two halves were

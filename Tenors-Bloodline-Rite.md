@@ -1,10 +1,22 @@
 # Tenor's Bloodline Rite
 
-![Tenor's rite linking the children of Smokey Roberts in the Misthold colosseum](images/events/tenors-bloodline-rite-event.png)
+![Tenor standing within the ritual web that linked the children of Smokey Roberts](images/events/tenors-bloodline-rite.png)
 
-Before his death, [[Tenor]]—gunslinger and fixer for [[Smokey Roberts]]—created
-a ritual connection among Smokey's many children. Whenever one linked sibling
-killed another, the killer absorbed a portion of the victim's power.
+*Interpretive scene: the rite's exact location and Tenor's canonical appearance
+remain unknown, so he is shown from behind while the bloodline web takes visual
+priority.*
+
+Before his death, [[Tenor]]—level 15 gunslinger, Left Hand, and fixer for
+[[Smokey Roberts]]—created a ritual connection among Smokey's many children.
+Whenever one linked sibling killed another, the killer absorbed a portion of
+the victim's power.
+
+Tenor's talent for identifying candidates was supernatural. He had sacrificed
+ten levels and one eye in a separate ritual that allowed him to perceive and
+understand all magic, including unrealized divine potential. This let him
+recruit many of Smokey's demigod and quarter-godling children before their
+power became visible, then cultivate them as soldiers loyal to himself and
+Smokey.
 
 ## Known consequences
 

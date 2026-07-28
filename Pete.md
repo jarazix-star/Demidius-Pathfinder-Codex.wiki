@@ -12,6 +12,10 @@ Pete was present on [[Sounon]] when the campaign began. It has not been
 confirmed whether he was one of the shipwreck survivors, shared their ten-year
 magical stasis, or reached the island by another route.
 
+When [[Ulaa]] and most of the freed grippli later purchased passage to another
+settlement, Pete remained aboard the party's ship. Pete is a gnome and was
+separate from the six grippli who also stayed and became Demidius's followers.
+
 ## Crew profile
 
 | Field | Recorded information |
@@ -54,3 +58,4 @@ The reference sheet preserves Pete's confirmed identity as a male gnome, artific
 - [[Demidius Thorne]]
 - [[Party Roster]]
 - [[Zephyra Coralshade]]
+- [[Ulaa]]

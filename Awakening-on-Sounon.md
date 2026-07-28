@@ -29,7 +29,12 @@ shipwreck.
 
 Sounon held a substantial population of kuo-toa and a community of enslaved
 grippli. The grippli included [[Bix]], who would become Demidius's
-longest-serving follower and later an officer aboard the [[Dawnrunner]].
+longest-serving follower and later an officer aboard the [[Dawnrunner]], and
+[[Ulaa]], their spiritual leader and a cleric of Hermes.
+
+Ulaa later led most of the freed grippli away to relocate without party
+involvement. Six grippli stayed as Demidius's followers, while the gnome
+[[Pete]] also remained aboard. Ulaa's parting gift was the [[Ember Blade]].
 
 ## Why it matters
 
@@ -45,3 +50,5 @@ longest-serving follower and later an officer aboard the [[Dawnrunner]].
 - [[Sounon]]
 - [[Party Roster]]
 - [[The Arrival|Home]]
+- [[Ulaa]]
+- [[The Ember Blade|Ember-Blade]]

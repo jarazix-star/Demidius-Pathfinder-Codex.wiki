@@ -57,6 +57,13 @@ longer verified notes remain below.
 - [Perlot](#perlot)
 - [[Queen Lidda Beaumont of Nysia|Queen Lidda Beaumont]]
 
+### Prophets, agents, and other notable people
+
+- [[The Ash Prophet|Ash-Prophet]]
+- [[Pete]]
+- [[Tenor]]
+- [[Ulaa]]
+
 ### Pirate Lords and regional powers
 
 - [[Bloody Anne|Council-of-Seven#bloody-anne]]
@@ -145,6 +152,24 @@ The identity or form through which Eris appeared at the end of the [[Battle for 
 ### Ena
 
 A chaotic-good minor goddess of Healing, Phoenix, Industry, Home, Cooperation, and Liberation. Ena and Amparo share the same father and are half-sisters. Ena has blessed Binky. Their father's identity and the maternal branches of Ena and Amparo's family remain unrecorded.
+
+### [[The Ash Prophet|Ash-Prophet]]
+
+A former Lodingen citizen and fire-focused wizard who worshiped the Lodingen
+version of Ena as Echidna, the chaotic-evil Ravager and Mother of Monsters.
+After that Ena died a little under forty years ago, he lost his faith until
+visions convinced him that her child, the Destroyer, would be born and replace
+her. His preferred spell is *scorching ray*. The visions are his sincere
+belief, not yet confirmed prophecy.
+
+### Ulaa
+
+Ulaa is a grippli cleric of Hermes and the spiritual leader of the grippli
+freed on Sounon. He led most of his people away from the party to relocate
+without involving the heroes in their destination, while six grippli remained
+as Demidius's followers. His whereabouts are unknown. Before departing, he
+gave the party the green-obsidian [[Ember Blade]], which Hermes had instructed
+him to steal years earlier. See [[Ulaa]].
 
 ### Aphrodite
 

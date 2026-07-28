@@ -13,7 +13,7 @@
 | Starting situation | A group of shipwreck survivors awoke after ten years in magical stasis without initially knowing which island they were on |
 | Confirmed shipwrecked survivors | [[Siopi]], [[Maarin]], [[Paradox]], [[Kaelen Thorne]], [[Alley]], and [[Tulip]], plus others not yet recalled |
 | Other person present | [[Pete]] was on Sounon, but whether he was shipwrecked is unconfirmed |
-| Starting inhabitants | Numerous kuo-toa and an enslaved grippli population that included [[Bix]] |
+| Starting inhabitants | Numerous kuo-toa and an enslaved grippli population that included [[Bix]] and spiritual leader [[Ulaa]] |
 | Region | The Sunlit Chain, formerly ruled by Sea Serpent Declan |
 | Current importance | Intended shared home of Demidius's and Maarin's crews |
 | Associated ships | *Dawnrunner* and *Matcha Frappuccino* |
@@ -36,9 +36,22 @@ already present by another route.
 
 The island was not uninhabited. It held many **kuo-toa** and a population of
 enslaved **grippli**. [[Bix]] was among the enslaved grippli. The current record
-does not yet establish who enslaved them, how the kuo-toa were organized, how
-the shipwreck occurred, who imposed the stasis, or how the survivors freed Bix
-and the other grippli.
+also identifies [[Ulaa]], a cleric of Hermes, as their spiritual leader. The
+current record does not yet establish who enslaved them, how the kuo-toa were
+organized, how the shipwreck occurred, who imposed the stasis, or how the
+survivors freed Bix, Ulaa, and the other grippli.
+
+## The grippli departure
+
+Ulaa later decided that the party's involvement in his people's relocation
+would expose them to further danger. He and most of the grippli purchased
+passage on another ship to an unidentified village or island. [[Pete]], who is
+a gnome, stayed with the party; six grippli also remained and became
+Demidius's followers. Ulaa thanked the party and gave them the [[Ember Blade]],
+a green-obsidian sword he had stolen years earlier at Hermes's direction.
+
+The party last saw Ulaa when he left them on an island that was destroyed soon
+afterward. His survival and current location are unknown.
 
 ## Recorded map features
 
@@ -74,6 +87,7 @@ These are planning implications rather than established improvements. No constru
 - Whether Pete was shipwrecked, affected by the stasis, or present by another route.
 - What caused the shipwreck and the ten-year magical stasis.
 - How Bix and the other enslaved grippli were freed.
+- Where Ulaa and the relocated grippli went, and whether they survived.
 - The history and current state of the Temple of Springs.
 - The former inhabitants and fate of the Village Ruins.
 - What is concealed in the Hidden Cove.
@@ -93,4 +107,6 @@ These are planning implications rather than established improvements. No constru
 - [[Campaign Setting]]
 - [[Sunlit Chain]]
 - [[Awakening on Sounon]]
+- [[Ulaa]]
+- [[The Ember Blade|Ember-Blade]]
 - [[Events and Timeline]]

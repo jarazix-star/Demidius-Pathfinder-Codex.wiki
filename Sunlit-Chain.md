@@ -84,12 +84,109 @@ These names give geographic support to Maarin's belief that Mathilda's Apollo-li
 
 ### Eastern waters
 
-- Palmara Reef
+- [[Palmara Reef|Sunlit-Chain#palmara-reef-and-the-lava-haze]]
 - Lavawyn Point
 - Volcaris
 - Shadowtide Isle
 - Auric Isles
 - Mystvale
+
+### Palmara Reef and the Lava Haze
+
+During [[Okeanikos]]'s birth at Lavawyn Point, a **lava comet** launched from
+Volcaris. Its interaction with the sea created a dangerous **Lava Haze** that
+remains active around Palmara Reef.
+
+The party's successful Profession (sailor) check carried its ships out of the
+worst concentration. The waters surrounding the island nevertheless remain
+covered by a sitting cloud composed of steam, hydrochloric acid, and tiny
+shards of volcanic glass. The glass can cut exposed eyes and damage the lungs
+of anyone who breathes it, while the acid makes the haze chemically hazardous
+in addition to its heat and abrasive debris.
+
+The haze is a current regional danger rather than merely a historical feature
+of the eruption. Its duration, exact boundaries, and game statistics have not
+yet been recorded.
+
+### Lavawyn Point and the hidden temple
+
+**Lavawyn Point** lies on Volcaris. It has historically been considered
+uninhabitable because fumaroles—volcanic gas vents—are scattered across the
+island. Further reliable geographical detail requires a successful Knowledge
+(geography) inquiry rather than speculation.
+
+Despite that reputation, pilgrims crossed Lavawyn Point to pray at a hidden
+temple of [[Echidna]]. According to one historical tradition, the sanctuary
+began as a temple of Echidna in Lodingen. Demigods cleared it centuries ago,
+rededicated it to the Olympians, and the gods began using it to test their
+champions. The [[Sundering of Ena's Revenge|Zatera]] later separated the land
+holding the temple from Lodingen and left it as an island in the
+[[Isles of Berres]].
+
+After the [[Dogs of War|Gods-and-Divine-Factions#dogs-of-war]] raised
+[[Polemosland|Polemos]] from the sea and occupied the original Isle of
+Monsters, Echidna reportedly reclaimed the Lavawyn sanctuary as her resting
+place. It remained dedicated to her for roughly a century. Pilgrims believed
+that Echidna sometimes manifested on the Material Plane to bless those who
+completed the journey.
+
+This history does not fully agree with an exceptionally successful inquiry
+that recalled the site as originally dedicated to [[Nereus]]. The record
+therefore preserves **competing temple traditions**: the Echidna-Lodingen
+foundation and a Nereus dedication. The latter may describe an unrecorded phase
+of the temple's Olympian use, but that explanation has not been confirmed.
+
+The temple's existence became known to the wider world **thirty-eight years
+ago**, when [[Sea Serpent Declan|Council-of-Seven#sea-serpent-declan]] sailed
+there. Pilgrims said Echidna appeared before his crew could enter. She was
+already sweating and physically weak, yet repeatedly exposed herself to attack
+while stopping intruders from reaching the sanctuary. Declan exploited those
+openings and slew her.
+
+In her final moments, Echidna reportedly sealed the temple. Declan then cut her
+heart from her body. After he departed, the pilgrims could not reenter; they
+believed the sanctuary had reverted to one of its older purposes and would
+require the intervention of a **divine patron** to open. Volcanic activity at
+Lavawyn Point increased significantly after Echidna's death.
+
+The sealed gate bears this inscription:
+
+> **No name binds the unborn. Only those who know what must not be chained may
+> enter.**
+
+A series of stone guardians shaped like lamias stands before the gate. Rumor
+holds that when someone approaches, one guardian animates and asks:
+
+> **For what purpose do you approach the mother's lair?**
+
+The correct response, whether the inscription is a warning, test, or
+instruction, and the consequences of answering incorrectly remain unrecorded.
+
+The party later recovered [[Okeanikos]]'s egg from inside the sealed temple.
+What divine intervention permitted their entrance, whether their patronage
+satisfied the seal, and how the temple's later explosion relates to those
+older divine tests remain unresolved.
+
+Echidna historically gives birth to either one child or three at a time.
+Maarin's vision indicates that the Lavawyn birth was probably intended to
+produce **three children**. Echidna's death likely delayed and weakened the
+birth; two eggs may have died prematurely, although their fate remains
+unconfirmed. Okeanikos is the only known survivor.
+
+The site's reputation as a “mother's lair” should not be read as proof that
+Echidna raised an army of naturally violent monsters. The less-known account
+says that only the Chimera independently chose aggression; several other
+children acted in self-defense or were raised and weaponized by other gods.
+Echidna generally gave birth and left her children to choose their own lives.
+See [[Echidna#births-independence-and-the-monster-myth]].
+
+Rumors place **Seabreaker**, the lost shield Nereus granted to
+[[Calico Bill|Council-of-Seven#calico-bill]], at the temple after Bill fell to
+[[Sea Serpent Declan|Council-of-Seven#sea-serpent-declan]]. A separate
+tradition connects the temple's later
+Echidna cult to **Rhos Aias**, the Shield of Ajax, whose eight pieces were
+entrusted to Echidna and her children. The relation between the two shields,
+if any, remains unknown. See [[Shard of the Shield of Ajax]].
 
 ### Southern waters
 
@@ -108,7 +205,12 @@ Declan's Wayfinder remains strategically decisive. The map provides landmarks, b
 
 ## Sounon within the Chain
 
-Sounon lies near the center of the mapped region, northwest of Caldoran and west of Palmara Reef and Volcaris. Coralblane Pass runs southeast from the waters below Sounon toward Caldoran. The island's central position makes it a plausible shared base for operations throughout the Chain, but its harbor capacity, defenses, supply network, and reliable routes remain undeveloped in the record.
+Sounon lies near the center of the mapped region, northwest of Caldoran and
+west of [[Palmara Reef|Sunlit-Chain#palmara-reef-and-the-lava-haze]] and
+Volcaris. Coralblane Pass runs southeast from the waters below Sounon toward
+Caldoran. The island's central position makes it a plausible shared base for
+operations throughout the Chain, but its harbor capacity, defenses, supply
+network, and reliable routes remain undeveloped in the record.
 
 ## Open details
 

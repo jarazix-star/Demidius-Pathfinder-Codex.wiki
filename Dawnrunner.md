@@ -15,6 +15,9 @@ The general sleeping deck is detailed at
 [[Dawnrunner Crew Quarters|Dawnrunner-Crew-Quarters]].
 The ship's standard private cabins are detailed at
 [[Dawnrunner Officer and Guest Quarters|Dawnrunner-Officer-and-Guest-Quarters]].
+The crew's best-known song is preserved as
+[[The Ballad of the Dawnrunner]], a shanty celebrating the ship's officers,
+specialists, private jokes, and promise to carry its people home.
 
 ## Captain's quarters
 
@@ -238,6 +241,7 @@ The workbook spells Lilly as “Lily” and Zujuck as “Zujuc.” This wiki ret
 
 ## Related pages
 
+- [[The Ballad of the Dawnrunner]]
 - [[Dawnrunner Ship Design|Dawnrunner-Ship-Design]]
 - [[Dawnrunner — Captain's Quarters|Dawnrunner-Captains-Quarters]]
 - [[Dawnrunner — Arcane Workshop|Dawnrunner-Arcane-Workshop]]

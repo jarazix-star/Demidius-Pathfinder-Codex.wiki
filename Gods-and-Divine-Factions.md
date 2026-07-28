@@ -142,6 +142,7 @@ remain unrecorded.
 | [[Phusis]] | Not recorded | Not yet recorded |
 | [[Pontus]] | Not recorded | Not yet recorded |
 | [[Tethys]] | Not recorded | Not yet recorded |
+| [[Nereus]] | Not recorded | Sea, Knowledge, Prophecy; unaffiliated when Maarin petitioned him |
 | [[Thanatos]] | LE | Death, Repose, Law, Darkness |
 | [[Morpheus]] | NG | Air, Protection, Good, Imagination, Night, Dream |
 | [[The Fates]] | N | Legend, Fate, Truth, Revelation |
@@ -163,6 +164,21 @@ The updated workbook lists these minor gods separately without assigning them to
 | [[Galatea]] | N | Water, Captivation, Love |
 | [[Peitho]] | N | Charm |
 | Aetherion | Not recorded | Not yet recorded |
+
+### Two records of Ena
+
+The post-schism minor goddess **Ena** recorded above is chaotic good and holds
+Healing, Phoenix, Industry, Home, Cooperation, and Liberation.
+
+[[The Ash Prophet|Ash-Prophet]] preserves a different Lodingen tradition. He
+worshiped Ena as **Echidna, the Ravager and Mother of Monsters**, a
+chaotic-evil goddess of Freedom, Destruction, Fire, and Chaos who was killed a
+little under forty years ago. He believes visions now foretell the birth of
+her successor, the **Destroyer**.
+
+The campaign has not established whether these two records describe separate
+beings, successive incarnations, or conflicting religious traditions. The
+Ash Prophet's visions are not treated as confirmed prophecy.
 
 ## Gods tied directly to the party
 

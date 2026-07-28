@@ -11,6 +11,7 @@ systems together.
 | Rules collection | What it governs |
 |---|---|
 | [[Campaign Rules]] | Stable table rulings, mythic calculations, boons, class advancement, ships, Leadership, and other campaign-specific adjudications. |
+| [[Boons]] | Divine rewards used to purchase Mythic Feats, templates, bloodline adoption and advancement, or banked favors from the gods. |
 | [[Godling Bloodlines]] | Divine fractions, godly powers, ancestry, templates, adoption, demigod and mortal-god advancement, and bloodline Fatal Flaws. |
 | [[Fatal Flaws]] | The supernatural costs, compulsions, weaknesses, and permanent consequences attached to divine power and artifacts. |
 | [[Epic Spells]] | The campaign's custom 10th- and 11th-level arcane and divine spell compendium. |

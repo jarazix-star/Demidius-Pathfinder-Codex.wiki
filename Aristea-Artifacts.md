@@ -9,10 +9,16 @@ sheet confirms what returned with her.
 
 ## Confirmed artifact
 
-Aristea possesses an **unnamed artifact that adds +5d6 sneak attack damage**.
-Her Hero Lab sheet cannot represent that bonus, so her recorded +6d6 becomes
-an actual current total of **+11d6** before other situational changes. The
-artifact's name, slot, appearance, origin, and other powers remain unrecorded.
+### Gloves of Sense Vitals
+
+![Gloves of Sense Vitals](images/artifacts/gloves-of-sense-vitals.png)
+
+Aristea possesses the [[Gloves of Sense Vitals]], a **minor artifact** worn in
+the hands slot. The CL 15 divination item grants **+5d6 sneak attack damage**
+while equipped. On the recorded sheet that showed +6d6 sneak attack, the
+gloves raised her actual total to **+11d6** before other situational changes.
+Their origin, creator, destruction method, and any additional powers remain
+unrecorded.
 
 ## Visually confirmed signature items
 
@@ -40,3 +46,4 @@ her carried equipment.
 - [[Aristea of the Shifting Tides|Aristea]]
 - [[Animal Lord of the Tides]]
 - [[Scepter of Keto]]
+- [[Gloves of Sense Vitals]]

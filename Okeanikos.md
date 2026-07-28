@@ -31,13 +31,41 @@ The supplied miniature depicts him in scaled armor and a sweeping cloak, holding
 
 Before Okeanikos's birth, Maarin received a dark prophecy warning of his coming. The party hunted for him while he was still contained within an egg.
 
-Whoever recovered the egg would gain substantial influence over what Okeanikos became. The party reached and rescued him, preventing another power from shaping his development. The present record does not identify competing seekers, the wording of the prophecy, where the egg was found, or what would have happened if another faction had claimed it.
+Whoever recovered the egg would gain substantial influence over what Okeanikos became. The party reached and rescued him from the hidden temple at [[Lavawyn Point|Sunlit-Chain#lavawyn-point-and-the-hidden-temple]] on Volcaris, preventing another power from shaping his development. The present record does not identify competing seekers, the wording of the prophecy, the precise chamber and protections that concealed the egg, or what would have happened if another faction had claimed it.
+
+Echidna historically gives birth to either one child or three children at a
+time. The imagery in Maarin's vision indicates that Okeanikos's birth was
+probably intended to be a **tri-birth**. Echidna's death appears to have
+delayed the birth and weakened the children or eggs; two may have died
+prematurely. Their fate is not confirmed, and Okeanikos is the only known
+survivor.
+
+The sanctuary had reportedly been sealed by Echidna immediately before Sea
+Serpent Declan killed her thirty-eight years earlier. Pilgrims believed the
+seal could not be crossed without a divine patron. The record does not yet
+identify which patronage or intervention allowed the party to reach the egg.
+
+Its gate declares, **“No name binds the unborn. Only those who know what must
+not be chained may enter.”** Stone lamia guardians stand before it. One is
+rumored to animate when approached and ask, **“For what purpose do you approach
+the mother's lair?”** The inscription's reference to the unborn may concern
+Okeanikos, but that interpretation—and the party's answer to the guardian—has
+not been confirmed.
 
 ## Child of Echidna
 
 Okeanikos is a child of Echidna. His serpentine lower body and supernatural nature visibly express that heritage, while his sorcerous power and Dragon Disciple training provide a separate draconic magical identity.
 
-The record does not yet establish the identity of his other parent, how the egg was created or hidden, whether Echidna participated in the prophecy, or how much contact Okeanikos has had with his mother.
+The record does not yet establish the identity of his other parent, how the
+eggs were created or hidden, the identity or condition of the two possible
+siblings, whether Echidna participated in the prophecy, or how much contact
+Okeanikos has had with his mother.
+
+Although popular myths describe Echidna's offspring as naturally violent, the
+campaign's less-known account says only the Chimera independently chose to
+terrorize others. Many of Echidna's children fought in self-defense or were
+raised and weaponized by other gods. Echidna herself normally left her
+children to live their own lives rather than raising them.
 
 ## Maarin's cohort and chosen brother
 
@@ -46,6 +74,38 @@ After the rescue, Maarin took Okeanikos as her cohort. He has since become her w
 Okeanikos is also a named officer aboard Maarin's galleon, the [[Matcha Frappuccino]]. His exact shipboard department and duties have not yet been recorded.
 
 Okeanikos's worship of Maarin is especially significant because Maarin is herself a champion adopted by Persephone and possesses the strongest god-based powers in the group. The exact benefits, rites, obligations, and divine mechanics of his worship remain to be recorded.
+
+## After the hatching at Lavawyn Point
+
+After Okeanikos hatched at
+[[Lavawyn Point|Sunlit-Chain#lavawyn-point-and-the-hidden-temple]], Maarin petitioned [[Nereus]]. She
+thanked the sea god for caring for Okeanikos and declared her belief that he
+would become a good person who benefited the world rather than destroying it.
+Her prayer also apologized for the destruction of Nereus's temple and invited
+him to consider joining the New Gods. See
+[[Maarin's Petition to Nereus|Maarins-Petition-to-Nereus]].
+
+His birth coincided with a lava comet launched from Volcaris. Where the comet
+met the sea near
+[[Palmara Reef|Sunlit-Chain#palmara-reef-and-the-lava-haze]], it left an active
+Lava Haze: a sitting cloud of steam, hydrochloric acid, and tiny volcanic-glass
+shards capable of cutting exposed eyes and lungs. A successful Profession
+(sailor) check carried the party's ships out of the worst concentration, but
+the haze still surrounds the island.
+
+Lavawyn Point is riddled with fumaroles and was historically considered
+uninhabitable. The temple's existence became known to the wider world when
+Sea Serpent Declan slew Echidna there thirty-eight years ago; volcanic
+activity increased after her death. Competing histories identify the site's
+earliest dedication as either [[Echidna]] in Lodingen or [[Nereus]]. The
+sanctuary later served the Olympians as a divine testing ground before Echidna
+reclaimed it. Rumors associate the site
+with two lost shields: **Seabreaker**, granted by Nereus to
+[[Calico Bill|Council-of-Seven#calico-bill]], and **Rhos Aias**, the Shield of
+Ajax, which was broken into eight pieces entrusted to Echidna and her
+children. The record does not establish that the shields were related or that
+either remained in the temple when the egg was recovered. See [[Nereus]] and
+[[Shard of the Shield of Ajax]].
 
 ## Sorcerer and Dragon Disciple
 
@@ -59,7 +119,8 @@ The optimization record identifies him as a major raw-damage specialist. Demidiu
 - Sorcerer bloodline and the dragon associated with his Dragon Disciple abilities.
 - Identity of his other parent.
 - Exact text and source of Maarin's dark prophecy.
-- Location of the egg and the factions that sought it.
+- The precise chamber and protections that concealed the egg in the former
+  temple of Nereus at Lavawyn Point, and the factions that sought it.
 - How recovering the egg influenced Okeanikos's nature or alignment.
 - Personality, ideals, flaws, and goals beyond his bond with Maarin.
 - Current relationship with Echidna.
@@ -82,3 +143,4 @@ the kobold fled. He received **2 Boons** when the party completed the trial.
 - [[Aristea]]
 - [[Godling Bloodlines]]
 - [[Gods and Divine Factions]]
+- [[Maarin's Petition to Nereus|Maarins-Petition-to-Nereus]]

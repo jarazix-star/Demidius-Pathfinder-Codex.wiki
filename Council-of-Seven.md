@@ -32,6 +32,16 @@ Declan, called the **Sea Serpent**, was a cunning Pirate King reputed to possess
 
 Declan won his seat from the previous Pirate King, **Calico Bill**. He challenged Bill's fleet of seventy-five ships with only his own ship and no crew. When the fleets met, the kraken lifted Calico Bill's flagship and several other vessels from the water and crushed them. Declan offered the survivors a choice between fighting the kraken and swearing fealty; they accepted him as their new Pirate King.
 
+Thirty-eight years ago, Declan sailed to
+[[Lavawyn Point|Sunlit-Chain#lavawyn-point-and-the-hidden-temple]] on Volcaris
+and attacked [[Echidna]] at her hidden temple. Pilgrims said she appeared
+physically weak and repeatedly exposed herself while preventing Declan's crew
+from entering the sanctuary. Before Declan killed her, she sealed the temple.
+He then cut her heart from her body. The surviving pilgrims could not reenter
+and believed divine patronage was required to pass the seal. The event
+confirmed the temple's existence to the wider world. Volcanic activity at
+Lavawyn Point increased significantly after Echidna's death.
+
 Maarin killed Declan during the [[Battle for Tradegulf]]. The heroes now hold his Wayfinder and claim the right to succeed him as lord of the [[Sunlit Chain]]. [[Maarin]] and the party proposed transferring that claim to [[Dame Mathilda]], and Mathilda agreed, although the formal transfer and installation remain pending or unrecorded. Declan's second-in-command, [[Sly]], was killed by [[Eris]] during the same conflict.
 
 ## Smokey Roberts
@@ -129,7 +139,17 @@ A demigod of Poseidon who styled himself the **One True Pirate King**. Ardmore r
 
 ### Calico Bill
 
-The Pirate King who preceded Sea Serpent Declan. His fleet reportedly numbered seventy-five ships. Declan's kraken crushed his flagship and forced the surviving captains to swear fealty.
+The Pirate King who preceded Sea Serpent Declan. His fleet reportedly numbered
+seventy-five ships. Declan's kraken crushed his flagship and forced the
+surviving captains to swear fealty. A later temple tradition states explicitly
+that Calico Bill fell in this battle against the Sea Serpent.
+
+Calico Bill was reportedly blessed by [[Nereus]], who granted him the great
+shield **Seabreaker**. The shield was said to let its bearer strike with the
+full might of the sea. It was never recovered after Bill's death, and many
+believe it returned to Nereus's former temple at
+[[Lavawyn Point|Sunlit-Chain#lavawyn-point-and-the-hidden-temple]]. The record does not establish whether Seabreaker
+has any connection to [[Rhos Aias|Shard-of-the-Shield-of-Ajax]].
 
 ### Captain Steelhook McCoy
 
@@ -148,7 +168,8 @@ Her solution is to abdicate in favor of Dame Mathilda, whose Apollo-linked power
 - The individual territories, fleets, alliances, and present objectives of the five named living rulers.
 - The succession status of Declan's and Bloody Anne's seats and the custody of Bloody Anne's Wayfinder.
 - Whether Bloody Anne's late husband held the same council seat she now occupies.
-- The identity and fate of Calico Bill beyond Declan's challenge.
+- The circumstances by which Calico Bill received Seabreaker, the shield's
+  exact powers, and its present location.
 - Santiago's exact relationship to Blacksails Ardmore and his current relationship with Rosalind.
 - Whether the relative dates in the supplied histories are measured from the present campaign year.
 

@@ -6,10 +6,39 @@
 gunslinger is shown from behind while the ritual's structure takes visual
 priority.*
 
-**Tenor** was a gunslinger and the now-deceased fixer of
-[[Smokey Roberts|Council-of-Seven#smokey-roberts]]. His most consequential
-known act was creating a ritual connection among Smokey Roberts's many
-children.
+**Tenor** was a level 15 gunslinger, the **Left Hand** of
+[[Smokey Roberts|Council-of-Seven#smokey-roberts]], and the now-deceased fixer
+of Smokey's organization. He appeared shockingly weak for someone holding such
+a high position because he had deliberately sacrificed much of his personal
+power in two rituals intended to make him a more effective servant and
+recruiter.
+
+## The two sacrifices
+
+Tenor's first ritual sacrificed his potential to ever become stronger. In
+exchange, he stopped aging forever. This made him ageless, but not unkillable;
+Tenor is now confirmed dead.
+
+For his second ritual, Tenor sacrificed **ten character levels**, falling from
+level 25 to level 15, and surrendered one of his eyes. In return, his remaining
+sight could perceive and understand **all magic**. This included divine magic
+and the unrealized potential for divine power within people who had not yet
+manifested it.
+
+Tenor used that perception to identify demigods, quarter godlings, and other
+divinely promising recruits before they displayed obvious power. He raised a
+cadre of potent soldiers whose loyalty belonged first to Tenor and Smokey
+Roberts. Many of Smokey's children were included among those recruits.
+
+## His view of Smokey's children
+
+Tenor regarded Smokey Roberts's children as valuable tools. His view was
+exploitative rather than affectionate, but it was still less immediately
+hostile than that of Smokey's other lieutenants, many of whom preferred to kill
+Smokey's children rather than cultivate or recruit them.
+
+His most consequential known act was creating a ritual connection among
+Smokey Roberts's many children.
 
 Tenor later joined Smokey's agent [[Nyssa]] and Nyssa's husband in an attack
 on the party. The husband was an unnamed child of Smokey Roberts who looked
@@ -46,9 +75,9 @@ immediate personal and strategic threat to the captain of the *[[Dawnrunner]]*.
 
 ## Status and appearance
 
-Tenor is confirmed deceased. His ancestry, alignment, level, firearm,
-appearance, cause of death, loyalties beyond his service to Smokey, and motives
-for performing the rite remain unknown.
+Tenor is confirmed deceased. His ancestry, alignment, firearm, appearance,
+cause of death, the names and present status of the soldiers he recruited, and
+the precise limits of his magic-perceiving eye remain unknown.
 
 ## Related pages
 

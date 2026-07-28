@@ -18,6 +18,11 @@ Hermes was the quick-witted son of Zeus and Maia, famous from infancy for steali
 
 Hermes has a gnome avatar named [[Fizz]]. Fizz is in a relationship with [[Pete]], the gnome shopkeeper, artificer, and Dawnrunner petty officer. Fizz's powers, divine duties, and degree of independence from Hermes have not yet been recorded.
 
+[[Ulaa]], the spiritual leader of the grippli freed on Sounon, is a cleric of
+Hermes. Years before leaving the party, Ulaa stole the green-obsidian
+[[Ember Blade]] at Hermes's direction. Why Hermes wanted the blade taken and
+who possessed it beforehand remain unknown.
+
 > Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
 
 ## Artwork and mythology sources
@@ -32,3 +37,5 @@ Hermes has a gnome avatar named [[Fizz]]. Fizz is in a relationship with [[Pete]
 - [[Gods and Divine Factions]]
 - [[Fizz]]
 - [[Pete]]
+- [[Ulaa]]
+- [[The Ember Blade|Ember-Blade]]

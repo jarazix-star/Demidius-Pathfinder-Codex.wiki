@@ -17,6 +17,19 @@ P.A. means **Post-Arrival**, but the identity of the event defining year 0 is un
 
 Cronus's escape triggered the divine schism, dividing the old pantheon into the New Gods, Lords of Order, Neutral Immortal Alliance, Titans of the Golden Court, Dogs of War, and a group of primordial or undecided powers. That makes the release one candidate for the Arrival, but does not prove the P.A. calendar is reckoned from the schism. See [[Gods and Divine Factions]] and [[Zatera]].
 
+### Approximately 112 P.A. — Declan kills Echidna at Lavawyn Point
+
+Thirty-eight years before the current 150 P.A. campaign—approximately 112 P.A.
+if the interval is counted directly—[[Sea Serpent Declan|Council-of-Seven#sea-serpent-declan]]
+sailed to [[Lavawyn Point|Sunlit-Chain#lavawyn-point-and-the-hidden-temple]]
+on Volcaris and attacked [[Echidna]] at her hidden temple. Pilgrims reported
+that she was already physically weak and repeatedly endangered herself to
+prevent Declan's crew from entering. Echidna sealed the sanctuary before
+Declan killed her and removed her heart. The pilgrims could not reenter and
+believed divine patronage was required to cross the seal. The event confirmed
+the temple's existence to the wider world. Volcanic activity at Lavawyn Point
+increased significantly after Echidna's death.
+
 ### 150 P.A. — The campaign begins on Sounon
 
 Approximately one hundred years after the previous campaign ended, the current
@@ -253,6 +266,25 @@ Shortly after returning from Yuletown, Maarin received her first vision from the
 ### Maarin foresees Okeanikos and the party rescues his egg
 
 Maarin later received a prophecy of the coming birth of Okeanikos, a child of Echidna. Because whoever recovered his egg would greatly influence what he became, the party hunted for and rescued the egg. Maarin later took Okeanikos as her cohort. He became her worshiper and came to regard her as his sister. The relationship between this later prophecy and the Dark Prophecy Fatal Flaw remains unrecorded.
+
+### Maarin petitions Nereus after Okeanikos hatches
+
+After Okeanikos hatched at
+[[Lavawyn Point|Sunlit-Chain#lavawyn-point-and-the-hidden-temple]], Maarin
+sacrificed fifty pounds of meat and prayed to Nereus. She apologized for
+giving his shield to Tenor while
+protecting refugees from
+[[Palmara Reef|Sunlit-Chain#palmara-reef-and-the-lava-haze]] and for the
+explosion of his temple,
+thanked him for caring for Okeanikos, and invited the unaffiliated sea god to
+consider joining the New Gods. Nereus's answer remains unrecorded. See
+[[Maarin's Petition to Nereus|Maarins-Petition-to-Nereus]].
+
+Okeanikos's birth coincided with a lava comet launched from Volcaris. The
+comet produced an active Lava Haze around Palmara Reef: a sitting mixture of
+steam, hydrochloric acid, and volcanic-glass shards dangerous to the eyes and
+lungs. A successful Profession (sailor) check carried the party out of the
+worst concentration, but the haze remains around the island.
 
 ### Demidius receives Hermes's gifts
 
