@@ -38,6 +38,10 @@ Roy is the only pure mortal currently identified in the group. Every other confi
 
 ## Dawnrunner officers and crew
 
+The eight GM-authored recruits from Alecia through Jenqa are historical
+recruitment records. Their current ship assignments and present status remain
+unconfirmed, so they are listed separately from confirmed-current personnel.
+
 | Character | Position | Confirmed relationship |
 |---|---|---|
 | [[Demidius Thorne]] | Captain | Commands the Dawnrunner |
@@ -47,14 +51,14 @@ Roy is the only pure mortal currently identified in the group. Every other confi
 | [[Zujuck]] | Lookout | Level 15; Lilly's brother; air bloodline demigod |
 | [[Binky]] | Siege engineer and cannon specialist | Blessed of Ena; paid in cannon parts |
 | [[Bix]] | Officer | Grippli godling of Hermes; Demidius's longest-serving follower; married to another crew member |
-| [[Alecia]] | Healer | Level 9 human paladin of Apollo |
-| [[Unni]] | Bard | Level 10 half-elf bard of Apollo |
-| [[Erika]] | Cook | Level 6 half-elf sorcerer of Hestia |
-| [[Shas]] | Security and escort | Level 8 lizardfolk fighter of Hermes |
-| [[Zel]] | Healer | Level 7 sylph oracle of Hermes |
-| [[Matthias]] | Siege engineer | Level 7 human hunter of Artemis; partially immortal |
-| [[Rurd]] | Engineer | Level 7 gnome wizard of Hephaestus |
-| [[Jenqa the Green Revenger]] | Counter-piracy | Level 10 goblin zealot of Athena |
+| [[Alecia]] | Recorded recruit; current assignment unconfirmed | Level 9 human paladin of Apollo; healer |
+| [[Unni]] | Recorded recruit; current assignment unconfirmed | Level 10 half-elf bard of Apollo |
+| [[Erika]] | Recorded recruit; current assignment unconfirmed | Level 6 half-elf sorcerer of Hestia; cook |
+| [[Shas]] | Recorded recruit; current assignment unconfirmed | Level 8 lizardfolk fighter of Hermes; security and escort |
+| [[Zel]] | Recorded recruit; current assignment unconfirmed | Level 7 sylph oracle of Hermes; healer |
+| [[Matthias]] | Recorded recruit; current assignment unconfirmed | Level 7 human hunter of Artemis; partially immortal |
+| [[Rurd]] | Recorded recruit; current assignment unconfirmed | Level 7 gnome wizard of Hephaestus; engineer |
+| [[Jenqa the Green Revenger]] | Recorded recruit; current assignment unconfirmed | Level 10 goblin zealot of Athena; counter-piracy |
 | [[Pete]] | Shopkeeper; petty officer; skilled gnome artificer and mystery-box merchant | Owns a Glistria shop with portals to both sister ships; partner of Fizz, Hermes's avatar |
 | [Crystal, the Vengeful Bride](Crystal) | Petty officer; Elite; missing and believed dead | Kidnapped during the Culling; death unconfirmed; worships Artemis |
 | [[Gideon]] | Level 20 bard; petty officer; Elite; archer; missing and believed dead | Kidnapped during the Culling; death unconfirmed; male; probably blond; worships Apollo; plays his bowstring like a harp |

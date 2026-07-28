@@ -23,7 +23,13 @@ Maarin wears practical medium armor covered in living vines, moss, leaves, and
 flowers. The armor is definitive to her appearance, but no magical properties
 or artifact status have been confirmed.
 
-No other individually named artifact has yet been assigned to Maarin.
+### Tiara of the Ancients
+
+Later sea-raiding records state that Maarin claimed the **Tiara of the
+Ancients**. It combines wisdom, knowledge, and the power of love. Its
+catchphrase-activated magical-girl transformation grants immunity to
+mind-affecting effects and additional powers whose complete mechanics remain
+unrecorded.
 
 ## Related pages
 
@@ -32,3 +38,4 @@ No other individually named artifact has yet been assigned to Maarin.
 - [[Scepter of Keto]]
 - [[Matcha Frappuccino]]
 - [[Persephone]]
+- [[Recovered Artifacts and Magic Items]]

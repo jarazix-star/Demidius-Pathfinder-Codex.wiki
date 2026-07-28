@@ -210,6 +210,58 @@ This appendix is the canonical source for rulings used throughout **The Arrival*
 - **Power formula:** `Mythic Power points = 2 × godly powers + 2 × mythic path powers + mythic feats`.
 - **Counting note:** An unmatched path power does not add a tier, but it still contributes 2 Mythic Power points.
 
+### CR-31 — Renown and Leadership
+
+- **Status:** Verified Campaign Rule
+- **Ruling:** The party's current renown grants every party member a **+2 bonus to Leadership**.
+- **Application:** Add this after calculating the character's normal Leadership score and before reading cohort and follower results.
+
+### CR-32 — Realm-magic sources and blood vulnerability
+
+- **Status:** Verified Campaign Rule
+- **Source requirement:** Realm magic requires an Arcane Source or Divine Source. A sufficiently populated temple led by the caster or ruler can qualify as a Divine Source.
+- **Blood hazard:** When demigod blood is spilled across a battlefield, an enemy may be able to use it as a realm-magic link, including for **Bloodline Destruction**.
+- **Mitigation:** Divine Sources and protective rituals can interfere with or prevent this use.
+- **Demidius's source progression:** His earlier, weaker source was a **shrine** (Level 1, treated as Level 2). He later locked his Divine Source to a **temple**; the two statements describe successive stages.
+- **Current Demidius source:** Demidius's temple is a **Level 3 Divine Source**, treated as **Level 4** because he is Champion of Hermes. It can support realm magic **once per six months**; appropriate deeds and artifacts can improve it.
+- **Boundary:** This does not make every blood sample an automatic realm-magic component; the battlefield conditions and ritual still matter.
+
+### CR-33 — Isles of Berres navigation
+
+- **Status:** Verified Campaign Rule
+- **Base navigation DC:** **25**.
+- **Night penalty:** **-20** to the check.
+- **Coral-reef penalty:** **-10** to the check.
+- **Stacking:** Apply both penalties when both conditions are present.
+
+### CR-34 — Culling duration, endpoint, and eligibility
+
+- **Status:** Verified Campaign Rule
+- **Duration:** A Culling can last from **one day to ten years**, most commonly **six to twelve months**.
+- **Endpoint:** It ends when roughly **half of the world's powerful mortals have died**.
+- **Eligibility:** A person normally needs a capstone power to be Culling-eligible.
+
+### CR-35 — Captured-soul restoration
+
+- **Status:** Verified Campaign Rule
+- **Method:** Freeing a captured soul requires both *miracle* and *true resurrection*.
+- **Base chance:** **25%**.
+- **One Boon:** **50%**.
+- **Three Boons:** **75%**, the maximum chance.
+
+### CR-36 — Ship cargo calculation
+
+- **Status:** Verified Campaign Rule
+- **Order of operations:** Apply all percentage increases and decreases to base
+  cargo first. Then subtract cargo consumed by upgrades, weapons, supplies, or
+  other contents.
+
+### CR-37 — Extreme Aphrodite enchantment specialization
+
+- **Status:** Verified Campaign Rule
+- **Ruling:** A character who commits fully to Aphrodite's enchantment specialization may bypass ordinary **mind-affecting immunity** with qualifying enchantments.
+- **Boundary:** This is a narrow divine specialization, not a general rule that all enchantments ignore immunity.
+
 ## Dependency map
 
 | Rule | Primary dependents |
@@ -234,6 +286,13 @@ This appendix is the canonical source for rulings used throughout **The Arrival*
 | CR-24 | Influence and Magical Supremacy Engines, campaign timeline |
 | CR-25 | Mythic feat planning, templates, godling bloodlines, divine advancement, and negotiations with gods |
 | CR-26 | Divine Progression Engine, Mythic Tier, Mythic Power pool, godly powers, path powers, and Mythic Feats |
+| CR-31 | Leadership Engine, cohort level, and follower totals |
+| CR-32 | Realm magic, temple development, divine security, and blood-countermeasure planning |
+| CR-33 | Berres navigation, weather routing, and Profession (sailor) planning |
+| CR-34 | Culling timeline, casualty accounting, and eligibility |
+| CR-35 | Soul recovery, Boon reserves, and resurrection planning |
+| CR-36 | Ship upgrades, cargo capacity, supplies, and fleet logistics |
+| CR-37 | Aphrodite enchantment specialization and immunity-bypass analysis |
 
 ## Change control
 

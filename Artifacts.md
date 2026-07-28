@@ -42,6 +42,24 @@ visually iconic equipment whose magical properties have not yet been recorded.
 | [The Mother's Lament](The-Mothers-Lament) | Banned campaign artifact | Suppressed history of Keto, Echidna, and Gaia | Custody, powers, and surviving copies unknown |
 | [The Ember Blade](Ember-Blade) | Stolen by Ulaa at Hermes's direction | Named green-obsidian sword rumored to come from Volcaris | Powers, current bearer, and original owner unknown |
 
+## Recovered campaign-item catalog
+
+The [[Recovered Artifacts and Magic Items]] catalog records newly approved
+Discord-source mechanics and acquisition leads, including:
+
+- the complete [[Gorgon Artifact Set]];
+- the [[Obsidian Crown]], healing demiplane, and Saena's Mirror;
+- Pete's ioun-stone resonance rules;
+- artifacts distributed after the Silent Court;
+- later sea-raiding finds and incomplete item leads.
+
+Dedicated research stubs also preserve the [[Tiara of the Ancients]],
+[[Ring of Embers]], [Halfhead's Halfblade](Halfheads-Halfblade), [[Rhopalon]],
+and unresolved [[Mirror of True Divination]].
+
+The catalog distinguishes complete mechanics from names preserved only for
+future investigation.
+
 ## Dangerous consumables
 
 [[Blood of the Lernaean Hydra]] is recorded separately as a unique campaign poison rather than automatically classified as an artifact. Demidius holds two doses. Its lethal mechanics, ten-vial account, and unresolved handling questions are recorded on its dedicated page.

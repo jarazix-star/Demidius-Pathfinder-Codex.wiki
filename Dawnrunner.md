@@ -19,6 +19,17 @@ The crew's best-known song is preserved as
 [[The Ballad of the Dawnrunner]], a shanty celebrating the ship's officers,
 specialists, private jokes, and promise to carry its people home.
 
+## Recovered design history
+
+The original order for the *Dawnrunner* included an underwater-access
+smuggling hold intended for trafficking enslaved people. This records the
+builders' intended use, not Demidius's present purpose for the ship. The
+recovered detail is an important part of the vessel's history and of the
+corrupt network the crew later opposed.
+
+When recalculating the ship's cargo capacity, apply percentage changes first
+and subtract occupied cargo space afterward.
+
 ## Captain's quarters
 
 ![Four canonical views of the Dawnrunner captain's quarters](images/dawnrunner/captains-quarters/dawnrunner-captains-quarters-four-pane.png)
@@ -147,7 +158,11 @@ The reference represents shared Thorne Knight equipment rather than one soldier'
 
 ## Named petty officers and specialists
 
-The workbook lists the following quarter-share petty officers:
+The workbook lists the following quarter-share petty officers. The eight
+GM-authored recruits from Alecia through Jenqa are confirmed as having joined
+the Dawnrunner at the time of the source record, but their **current ship and
+status have not yet been reconfirmed**. They must not be counted as presently
+aboard until that reconciliation is complete.
 
 | Crew member | Recorded position or specialty | Level | Ancestry or status | Alignment | Deity |
 |---|---|---:|---|---|---|
@@ -155,14 +170,14 @@ The workbook lists the following quarter-share petty officers:
 | [[Bix]] | Officer | — | Grippli godling | CG | Hermes |
 | [[Lilly]] | Bosun and logistics | — | Demigod | — | Hermes |
 | [[Zujuck]] | Lookout | 15 | Demigod; air bloodline | CN | Hermes |
-| [[Alecia]] | Healer | 9 | Human paladin | LG | Apollo |
-| [[Unni]] | Bard and musician | 10 | Half-elf | LG | Apollo |
-| [[Erika]] | Cook | 6 | Half-elf sorcerer | NG | Hestia |
-| [[Shas]] | Security and escort | 8 | Lizardfolk fighter | NG | Hermes |
-| [[Zel]] | Healer | 7 | Sylph oracle | NG | Hermes |
-| [[Matthias]] | Siege engineer | 7 | Human hunter | LN | Artemis |
-| [[Rurd]] | Engineer | 7 | Gnome wizard | LG | Hephaestus |
-| [[Jenqa the Green Revenger]] | Counter-piracy | 10 | Goblin | LG/LN | Athena |
+| [[Alecia]] | Healer; recorded recruit, current assignment unconfirmed | 9 | Human paladin | LG | Apollo |
+| [[Unni]] | Bard and musician; recorded recruit, current assignment unconfirmed | 10 | Half-elf | LG | Apollo |
+| [[Erika]] | Cook; recorded recruit, current assignment unconfirmed | 6 | Half-elf sorcerer | NG | Hestia |
+| [[Shas]] | Security and escort; recorded recruit, current assignment unconfirmed | 8 | Lizardfolk fighter | NG | Hermes |
+| [[Zel]] | Healer; recorded recruit, current assignment unconfirmed | 7 | Sylph oracle | NG | Hermes |
+| [[Matthias]] | Siege engineer; recorded recruit, current assignment unconfirmed | 7 | Human hunter | LN | Artemis |
+| [[Rurd]] | Engineer; recorded recruit, current assignment unconfirmed | 7 | Gnome wizard | LG | Hephaestus |
+| [[Jenqa the Green Revenger]] | Counter-piracy; recorded recruit, current assignment unconfirmed | 10 | Goblin | LG/LN | Athena |
 | [[Binky]] | Siege engineer and cannon specialist | — | Goblin alchemist | — | Ena |
 | [Crystal, the Vengeful Bride](Crystal) | Elite; missing and believed dead | — | Kidnapped during the Culling; death unconfirmed | — | Artemis |
 | [[Gideon]] | Elite; archer-bard; missing and believed dead | 20 | Male bard; probably blond; kidnapped during the Culling; death unconfirmed | Plays his bowstring like a harp | Apollo |
@@ -231,7 +246,11 @@ A stronger direct propulsion candidate is the third-party spell *billow the sail
 
 ## Crew stories
 
-The eight full backgrounds extracted from the workbook are preserved on the individual pages for [[Alecia]], [[Unni]], [[Erika]], [[Shas]], [[Zel]], [[Matthias]], [[Rurd]], and [[Jenqa the Green Revenger]]. Each of those pages now includes a full Dawnrunner-format visual reference sheet.
+The eight full backgrounds extracted from the workbook are preserved on the
+individual pages for [[Alecia]], [[Unni]], [[Erika]], [[Shas]], [[Zel]],
+[[Matthias]], [[Rurd]], and [[Jenqa the Green Revenger]]. Each page includes a
+full Dawnrunner-format visual reference sheet. Those records establish that
+they were recruited, not that all eight remain assigned to the Dawnrunner now.
 
 ## Source and reconciliation note
 
@@ -250,5 +269,6 @@ The workbook spells Lilly as “Lily” and Zujuck as “Zujuc.” This wiki ret
 - [[Dawnrunner Officer and Guest Quarters|Dawnrunner-Officer-and-Guest-Quarters]]
 - [[Party Roster]]
 - [[Strategic Assets]]
+- [[Events and Timeline]]
 - [[Campaign Guide]]
 - [[Matcha Frappuccino]]

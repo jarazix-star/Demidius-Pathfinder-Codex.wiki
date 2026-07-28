@@ -8,6 +8,13 @@ The **Culling** is the campaign's current divine upheaval. It began early becaus
 
 The Culling started immediately after Declan died. The world shook, the ocean split open, Maarin's active storm faded, and the heavens broke. Its opening confrontation then occurred outside Tradegulf, where [[Ares]] challenged [[Queen Lidda Beaumont]]. Beaumont offered Ares a final chance to withdraw and reconcile with the New Gods. When he attacked, she decapitated him with one stroke and was proclaimed Queen of Nysia, Slayer of War, and Minor Goddess of Dueling.
 
+## Duration, endpoint, and eligibility
+
+A Culling can last from **one day to ten years**, although **six to twelve
+months** is the usual span. It ends when roughly **half of the world's powerful
+mortals have died**. Ordinarily, only people who possess a capstone power are
+Culling-eligible.
+
 ## The witnessed onset
 
 The Culling did not begin as an abstract announcement. Its arrival was witnessed through a world-scale rupture immediately after Declan's death:
@@ -53,6 +60,24 @@ This ledger records the major Culling losses currently confirmed by the campaign
 | The Hammer's vice admiral | Dead; **4** failed resurrection attempts |
 | The New Iron Tyrant | Dead; **4** failed resurrection attempts |
 | [[Sly]] | Dead; **3** failed resurrection attempts; explicitly **not Culling-eligible** |
+
+## Necropolis expedition
+
+See [[Necropolis Expedition]] for the dedicated event record.
+
+The Necropolis expedition produced another confirmed concentration of losses:
+
+| Group | Confirmed outcome |
+|---|---|
+| Persephone's force | **400 of 1,000 survived**; Kamryn died and was resurrected |
+| Hades's force | **500 of 1,000 survived**; Ezra died and refused resurrection |
+| Hermes's force | **100 of 250 remained**, transformed into ghouls; Leo died and could not be resurrected |
+| Prince Luis's force | **100 of 500 survived**; Prince Luis died and could not be resurrected |
+| The party's force | **200 of 250 survived** |
+
+[[Pete]] died during the expedition but was restored by Hermes away from the
+battle. [[Alley]] died and passed a God save. The other named petty officers
+present survived.
 
 The titles **Black Beard** and **War Lord Santiago** are retained exactly as reported. They are not automatically identified with [[Bluebeard the Valiant|Council-of-Seven#bluebeard-the-valiant]] or [[Wavelord Santiago|Council-of-Seven#wavelord-santiago]] without further confirmation.
 

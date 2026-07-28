@@ -21,6 +21,7 @@ supported relative order.
 | Event | Significance |
 |---|---|
 | [Awakening on Sounon](Awakening-on-Sounon) | Siopi, Maarin, Paradox, Kaelen, Alley, Tulip, and others awaken after ten years in magical stasis. |
+| [Sabotage toward Sounon](Sounon#the-opening-shipwreck-and-ten-year-stasis) | A recovered witch's journal records deliberate sabotage of a ship and its navigation toward Sounon, along with a Hermes demigod's assignment to assemble the Scepter of Keto for an invasion. |
 | Liberation on [Sounon](Sounon) | The survivors encounter the island's kuo-toa population and enslaved grippli, including [Bix](Bix). |
 | [Maarin's Petition to Nereus](Maarins-Petition-to-Nereus) | After Okeanikos hatches at Lavawyn Point, a lava comet from Volcaris leaves an active, toxic Lava Haze around Palmara Reef. Maarin apologizes for the loss of Nereus's shield and temple, thanks him for caring for Okeanikos, and invites him to consider the New Gods. |
 | [Wedding of Tulip and Alley](Wedding-of-Tulip-and-Alley) | Tulip and Alley marry shortly before the mission to recover Odysseus. |
@@ -49,6 +50,16 @@ supported relative order.
 | [Demidius's Speech to the Crafter's Bow](Demidius-Speech-to-the-Crafters-Bow) | With Maarin beside him, Demidius redirects the faction toward civic protection, temple relief, housing, and food aid while exposing its Maker's Knot leadership to the principals. |
 | [Succession of the Sunlit Chain](Succession-of-the-Sunlit-Chain) | Dame Mathilda accepts the party's proposal to take Declan's former place. |
 | [Battle Beneath the Champions' Garrison](Battle-Beneath-the-Champions-Garrison) | A few days after the Crafter's Bow address, the party exposes the false Oros as a kobold mortal god of Fel, defeats the garrison's hidden defenses, and completes a divine trial. Demidius becomes Champion of Hermes and Amparo becomes Champion of Hestia. |
+| [Necropolis Expedition](Necropolis-Expedition) | Divine forces suffer catastrophic losses: the party returns with 200 of 250, while several allied forces lose half or more of their members. Pete is restored by Hermes, Alley survives a God save, and several named leaders cannot be resurrected. |
+| [Recovery of the Silent Court ledgers](Makers-Knot#silent-court-ledgers) | Records expose the Maker's Knot slave-sales network, the Silent Council, the Ivory Ladder, compromised nobles and senators, and Praxius's hidden leadership. |
+| [Glistria cartography guild explosion](Glistria) | The guild's destruction kills approximately 500 people and removes navigational expertise of unusual value in the cursed waters of Berres. |
+
+## Recovered history and strategic consequences
+
+| Record | Consequence |
+|---|---|
+| [Dawnrunner's original order](Dawnrunner#recovered-design-history) | The builders included an underwater-access smuggling hold intended for trafficking enslaved people. This is recovered design history, not the ship's present use under Demidius. |
+| [Tradegulf-Glistria corridor](Tradegulf#strategic-importance) | Tradegulf has three monoliths; the recorded ferry journey between Tradegulf and Glistria takes approximately three hours. |
 
 ## Death, sacrifice, and return
 

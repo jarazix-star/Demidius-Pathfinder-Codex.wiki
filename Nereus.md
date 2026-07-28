@@ -13,6 +13,10 @@ Nereus was the gentle Old Man of the Sea, an early marine god known for truthful
 Nereus is the **Old Man of the Sea**, a primordial god of **Sea, Knowledge,
 and Prophecy**. His alignment and present faction remain unrecorded.
 
+**Canonical domain boundary:** Sea, Knowledge, and Prophecy are his confirmed
+campaign domains. Hospitality, Travelers, and Merchants are not part of his
+domain list.
+
 Campaign legends call Nereus the most accurate prophet in the cosmos. They
 also say that he does not volunteer his prophecies: a seeker must first
 capture him. Once caught, Nereus answers exactly **one question**, then escapes

@@ -12,7 +12,13 @@ The Dungeon Master's account states that the Apple of Discord having been eaten 
 
 The party discovered Sly's death only after Declan fell, [[Pat]] revealed Eris's presence, and Eris vanished in a blinding flash.
 
-The record does not yet identify the sword, who gave it to Sly, why he received it, or what role he played before his death.
+Sly was a **20th-level Inspired Blade** and a **Blessed of Eris**. He carried
+the **Sword of Eris**, a +5 weapon with the Foe-Biting, Unholy, Mythic Bane,
+and Bane (living) properties. His known mythic techniques included Mythic
+Whirlwind Attack and Mythic Vital Strike.
+
+The record still does not establish every circumstance under which the sword
+was given to him or what became of it after his death.
 
 ## Wayfinder
 

@@ -1,0 +1,134 @@
+# Recovered Artifacts and Magic Items
+
+![A reliquary of campaign-defining artifacts](images/artifacts/artifacts-reliquary-overview.png)
+
+This catalog preserves artifact and magic-item information recovered from the
+campaign's Discord records. Complete mechanics are recorded directly; items
+known only by name or ownership are explicitly marked as incomplete.
+
+## Eyebrow Piercing of Confidence
+
+The full mechanics are maintained on the
+[[Eyebrow Piercing of Confidence]] page. In addition to its mental-ability
+bonuses and Fatal Flaw drawback, twice per day its wearer may spend one Mythic
+Power as a swift action to give the next spell cast within one round **+5 to
+its save DC**.
+
+## Pete's ioun-stone resonance
+
+[[Pete]] can produce resonant effects in ioun stones:
+
+| Stone | Resonance chance |
+|---|---:|
+| Normal | 75% |
+| Cracked | 25% |
+| Flawed | 10% |
+
+A result of 100 can produce up to three resonant effects. A creator normally
+chooses whether resonance is set or random; Pete's shop stock uses random
+resonance.
+
+## [[Gorgon Artifact Set]]
+
+### Crown of the First Gorgon
+
+- +10 untyped Intimidate and +5 to fear-effect DCs.
+- Three times per day as a swift action, a 120-foot cone gaze petrifies for
+  1d6 rounds. Fortitude DC 20 + half the user's character level negates
+  petrification but leaves the target staggered for one round.
+- -10 Diplomacy.
+- A weekly Will save resists emotional muting.
+
+### Fang of the Gorgon
+
+- Immunity to petrification and poison from effects of Titan strength or less.
+- Resistance to transformation, +2 on saves against Transmutation, and
+  protection against aging.
+- Beneficial and self-directed transformations still require a save.
+
+### Serpent Lash of Stheno
+
+The lash can function as one powerful **+5 whip** or five lesser serpent
+lashes. Both configurations carry poison and petrification risks. On a natural
+1, the weapon can turn against its owner.
+
+### Set interaction
+
+The Fang grants +2 untyped natural armor per other set piece, to a maximum of
++6. Using more than one piece risks transforming the user into a gorgon. The
+complete set could be sacrificed for three boons for a player character or two
+for a cohort.
+
+The records also name the **Unblinking Idol Mask**, but do not preserve enough
+of its mechanics to define it safely.
+
+## [[Obsidian Crown]]
+
+- +20 competence bonus on Diplomacy and Intimidate, plus another +1 per caster
+  level to Intimidate.
+- Exceeding an Intimidate DC by 20 causes fear rather than merely shaken;
+  exceeding it by 40 causes panic.
+- Constant *true seeing* and *tongues*.
+- The wearer can be healed by positive or negative energy.
+- A Hermes-and-Dionysus curse makes the wearer appear as a seven-foot skeleton
+  and fuses the crown to the skull.
+
+## Healing demiplane
+
+Anyone who sleeps in this demiplane becomes fully healed. The first such rest
+also permanently grants **50 maximum hit points**. The cost is a
+[[Loyalty|Fatal-Flaws]] Fatal Flaw toward the demiplane's owner.
+
+## Saena's Mirror
+
+**Saena's Mirror** is a **+3 mithral light-fortification heavy steel shield**.
+Missile Shield works with it; Shield Focus can extend its defense to a ballista
+attack; Greater Spell Focus enables Ray Shield interaction; and Mythic Shield
+Focus can reflect magical ballista attacks and one area effect per hour.
+
+The exact timing language was not completely preserved and should be confirmed
+before strict mechanical implementation.
+
+## Silent Court acquisitions
+
+| Recipient | Recorded acquisition |
+|---|---|
+| Kamryn | Thousand-Wick Lantern |
+| [[Persephone]]'s Temple | Gauntlet of Strife, which becomes a scimitar |
+| [[Hades]]'s Temple | Netherworld Cauldron |
+| [[Filius]] | Artifact ioun stone |
+| [[Pete]] | Gloves associated with toughness |
+| Razen | Autobiography, later a Ring of Mythic Maximize Damage |
+| Valax | Artifact bow |
+| [[Zujuck]] | Demiplane |
+| [[Alley]] | Spine Blade |
+| [[Aelwyn]] | Demiplane |
+| [[Demidius Thorne|Demidius-Thorne]] | Final demiplane |
+
+These records establish acquisition or custody at that point in the story, not
+unrecorded mechanics.
+
+## Later sea-raiding finds
+
+| Item | Confirmed information |
+|---|---|
+| [[Echo Blade]] | +5 sword; preserves more than thirty former wielders' souls and memories; ignores voluntary attack penalties such as Power Attack; their arguments impose -10 Perception |
+| [[Tiara of the Ancients]] | Wisdom, knowledge, and love; a catchphrase-powered magical-girl transformation grants mind-affecting immunity and other unrevealed powers; claimed by [[Maarin]] |
+| [[Ring of Embers]] | +3 damage per fire-damage die; elemental casting becomes fire-only, while force, sonic, and non-elemental magic remain possible |
+| [Halfhead's Halfblade](Halfheads-Halfblade) | Exceptionally powerful dogslicer feared by canines, though not by horses |
+
+## Other item leads
+
+- **Fleet-Footed Sandals:** quickened *haste* once per day at CL 15.
+- **[[Rhopalon]]:** a greatclub containing lion teeth and skull fragments, retained
+  for auction.
+- **[[Mirror of True Divination]]:** appears in the treasure log, but its complete
+  properties remain unknown.
+
+## Related pages
+
+- [[Artifacts]]
+- [[Auction Artifact Catalog]]
+- [[Grand Artifact Auction]]
+- [[Strategic Assets]]
+- [[Fatal Flaws]]

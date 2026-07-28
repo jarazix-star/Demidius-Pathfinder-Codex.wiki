@@ -15,6 +15,9 @@ unrecorded.*
 of Weirworth Falls, and west of the Acis River corridor leading toward
 [[Glistria]].
 
+Tradegulf contains **three monoliths**. Its ferry connection to Glistria takes
+approximately **three hours** under the recorded conditions.
+
 ## Battle and immediate aftermath
 
 The [[Battle for Tradegulf]] killed Declan, [[Aristea]], and [[Sly]]. Its final
@@ -79,4 +82,4 @@ Nysian authority. Control of the city could influence:
 - [[Arverdon Palace]]
 - [[Grand Artifact Auction]]
 - [[The Culling]]
-
+- [[Events and Timeline]]

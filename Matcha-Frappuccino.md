@@ -6,6 +6,10 @@ The *Matcha Frappuccino* is a galleon and the Dawnrunner's sister ship. [[Maarin
 
 > **Ship design:** The Matcha now has a dedicated [[canonical exterior, figurehead, sail, flag, and rear-cabin reference|Matcha-Frappuccino-Ship-Design]]. Crew, officers, statistics, and service history remain on this page.
 
+## From the Pumpkin Spice to the sister galleons
+
+Before the *Matcha Frappuccino* and *Dawnrunner* were built, both allied crews served aboard the *Pumpkin Spice*. [[Maarin]] captained that earlier ship, with [[Aelwyn]] as her bosun. When the crews moved into the two new sister galleons, Aelwyn continued under Maarin as bosun of the *Matcha Frappuccino*.
+
 One of the two new galleons' first major operations was
 [[Queen Lidda Beaumont]]'s mission to recover [[Odysseus]] at [[Misthold]].
 The *Matcha Frappuccino* and *Dawnrunner* were teleported to Rosalind
@@ -66,11 +70,11 @@ Across all three proposals, individual ancestry, body shape, personal accessorie
 | [[Amparo Decoris Ignatius]] | First mate; level 17 undine life oracle and demigod |
 | [[Tulip]] | Head chef and healer; male gnome unicorn-bloodline sorcerer; demigod of Aphrodite; Demidius's half-brother; married Alley immediately before the Odysseus rescue mission; keeps [[Tulip's Top 10 Recipes|Tulips-Top-10-Recipes]] |
 | Valax | Officer; exact office not recorded |
-| [[Aelwyn]] | Platinum-skinned female paladin; child of Smokey Roberts and Demidius's paternal half-sister; regional folk hero hunted by the Sunken Enclave and cursed by Alexander |
+| [[Aelwyn]] | Bosun; formerly bosun of the *Pumpkin Spice* under Maarin; platinum-skinned female paladin; child of Smokey Roberts and Demidius's paternal half-sister; regional folk hero hunted by the Sunken Enclave and cursed by Alexander |
 | Razin | Officer; exact office not recorded |
 | [[Filius]] | Healer; male Oread, mortal god of the World Tree, and Mystic Theurge |
 
-The supplied list establishes officer status but does not assign departments or command order beyond Maarin's and Amparo's previously confirmed positions.
+The supplied list establishes officer status but does not assign departments or command order beyond Maarin as captain, Amparo as first mate, and Aelwyn as bosun.
 
 The *Matcha Frappuccino* is connected by portal to [[Pete]]'s artificer shop in [[Glistria]]. Pete is the Dawnrunner's male gnome shopkeeper, a petty officer, and a mystery-box merchant. The portal's exact location aboard the ship, operating rules, and security have not yet been recorded.
 

@@ -30,3 +30,4 @@ sonic, duplication, or time-based effect.
 - [[Auction Artifact Catalog]]
 - [[Grand Artifact Auction]]
 - [[Artifacts]]
+- [[Recovered Artifacts and Magic Items]]

@@ -25,7 +25,7 @@ magical stasis before awakening.
 | Persistent aura | Perpetually surrounded by plant life, animals, and vermin |
 | Character status | Player character |
 | Current level | 17 |
-| Shipboard position | Captain of the *Matcha Frappuccino* |
+| Shipboard position | Captain of the *Matcha Frappuccino*; formerly captain of the *Pumpkin Spice* |
 | First mate | [[Amparo Decoris Ignatius]] |
 | Divine role | Champion of Persephone |
 | Starting divine fraction | One-quarter godling |
@@ -87,9 +87,9 @@ Maarin's extreme command of weather gives the conflict a strong thematic symmetr
 
 ## Captain of the Matcha Frappuccino
 
-Maarin commands the *Matcha Frappuccino*, the Dawnrunner's sister ship. [[Amparo Decoris Ignatius]] serves as her first mate. This places Maarin and Demidius in parallel captaincies within the allied fleet and gives Maarin responsibility for a command separate from the Dawnrunner.
+Maarin commands the *Matcha Frappuccino*, the Dawnrunner's sister ship. Before either galleon was built, Maarin captained the *Pumpkin Spice*, which carried both allied crews, with [[Aelwyn]] serving as bosun. Aelwyn remained Maarin's bosun when the *Matcha Frappuccino* entered service. [[Amparo Decoris Ignatius]] serves as first mate. The sister galleons place Maarin and Demidius in parallel captaincies within the allied fleet and give Maarin responsibility for a command separate from the Dawnrunner.
 
-The *Matcha Frappuccino* has nine named officers: Maarin, [[Okeanikos]], [[Alley]], [[Amparo Decoris Ignatius]], [[Tulip]], Valax, Aelwyn, Razin, and [[Filius]]. Alley is a female goblin rogue, worshiper of Hermes, and Maarin's spymaster; she recently married Tulip. Tulip is the male gnome unicorn-bloodline sorcerer who serves as head chef and healer, and is both a demigod of Aphrodite and Demidius's half-brother. Filius is a very ancient male Oread, mortal god of the World Tree, Mystic Theurge, and current shipboard healer. The vessel also has a substantial recorded crew, magical upgrade suite, and siege battery. Exact duties for several officers and the ship's current mission remain to be documented. See [[Matcha Frappuccino]].
+The *Matcha Frappuccino* has nine named officers: Maarin, [[Okeanikos]], [[Alley]], [[Amparo Decoris Ignatius]], [[Tulip]], Valax, Aelwyn, Razin, and [[Filius]]. Aelwyn is the bosun. Alley is a female goblin rogue, worshiper of Hermes, and Maarin's spymaster; she recently married Tulip. Tulip is the male gnome unicorn-bloodline sorcerer who serves as head chef and healer, and is both a demigod of Aphrodite and Demidius's half-brother. Filius is a very ancient male Oread, mortal god of the World Tree, Mystic Theurge, and current shipboard healer. The vessel also has a substantial recorded crew, magical upgrade suite, and siege battery. Exact duties for several officers and the ship's current mission remain to be documented. See [[Matcha Frappuccino]].
 
 ## First Dark Prophecy and Filius
 

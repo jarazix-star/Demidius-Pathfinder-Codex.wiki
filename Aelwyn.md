@@ -2,7 +2,7 @@
 
 ![Aelwyn character reference sheet](images/aelwyn-reference-sheet.png)
 
-Aelwyn is a member and officer of [[Maarin]]'s crew aboard the *[[Matcha Frappuccino]]*. She is also a well-known folk hero in the Sunlit Chain region, making her Maarin's proposed choice to serve as [[Dame Mathilda]]'s second. Mathilda has accepted the succession proposal, but Aelwyn's appointment remains pending or unrecorded.
+Aelwyn is the bosun of [[Maarin]]'s crew aboard the *[[Matcha Frappuccino]]*. She previously served as bosun of the *Pumpkin Spice*, the ship that carried both allied crews before the *Matcha Frappuccino* and *[[Dawnrunner]]* were built. Maarin captained the *Pumpkin Spice*. Aelwyn is also a well-known folk hero in the Sunlit Chain region, making her Maarin's proposed choice to serve as [[Dame Mathilda]]'s second. Mathilda has accepted the succession proposal, but Aelwyn's appointment remains pending or unrecorded.
 
 ## Identity and family
 
@@ -20,7 +20,7 @@ The Sunken Enclave has placed a bounty on Aelwyn's head because of the killings 
 
 ## Current role and political significance
 
-Aelwyn remains a member of Maarin's crew. Following Declan's death, Maarin proposed Aelwyn as Dame Mathilda's second because Aelwyn's regional reputation could lend local credibility to Mathilda's succession as Lord of the Sunlit Chain. Mathilda accepted the larger succession proposal, but Aelwyn's appointment has not yet been confirmed or enacted.
+Aelwyn remains bosun of the *Matcha Frappuccino*, continuing the shipboard office she held under Maarin aboard the earlier *Pumpkin Spice*. Following Declan's death, Maarin proposed Aelwyn as Dame Mathilda's second because Aelwyn's regional reputation could lend local credibility to Mathilda's succession as Lord of the Sunlit Chain. Mathilda accepted the larger succession proposal, but Aelwyn's appointment has not yet been confirmed or enacted.
 
 ## Unresolved matters
 
@@ -28,7 +28,7 @@ Aelwyn remains a member of Maarin's crew. Following Declan's death, Maarin propo
 - Why the Sunken Enclave has placed bounties on the rest of the party.
 - The exact identity and organization of the Sunken Enclave.
 - The mechanics, symptoms, and removal conditions of Alexander's curse.
-- Aelwyn's ancestry, level, exact shipboard office, and personal goals beyond the recorded events.
+- Aelwyn's ancestry, level, and personal goals beyond the recorded events.
 
 ## Related pages
 

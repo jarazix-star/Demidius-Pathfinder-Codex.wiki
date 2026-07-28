@@ -38,8 +38,14 @@ The island was not uninhabited. It held many **kuo-toa** and a population of
 enslaved **grippli**. [[Bix]] was among the enslaved grippli. The current record
 also identifies [[Ulaa]], a cleric of Hermes, as their spiritual leader. The
 current record does not yet establish who enslaved them, how the kuo-toa were
-organized, how the shipwreck occurred, who imposed the stasis, or how the
-survivors freed Bix, Ulaa, and the other grippli.
+organized, who imposed the stasis, or how the survivors freed Bix, Ulaa, and
+the other grippli.
+
+A recovered witch's journal establishes that the ship and its navigation were
+deliberately sabotaged toward Sounon. It also records that a demigod of Hermes
+was tasked with assembling the [[Scepter of Keto]] for an invasion. The
+journal mentions a recovered claw and rumors concerning the scepter's
+connector, but it does not resolve every participant or motive.
 
 ## The grippli departure
 
@@ -85,7 +91,7 @@ These are planning implications rather than established improvements. No constru
 - Who controlled the kuo-toa and the enslaved grippli population.
 - The names of the other shipwreck survivors.
 - Whether Pete was shipwrecked, affected by the stasis, or present by another route.
-- What caused the shipwreck and the ten-year magical stasis.
+- Who ordered the sabotage toward Sounon and why the survivors were placed in ten-year magical stasis.
 - How Bix and the other enslaved grippli were freed.
 - Where Ulaa and the relocated grippli went, and whether they survived.
 - The history and current state of the Temple of Springs.

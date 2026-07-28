@@ -18,17 +18,23 @@ The artifact is a small, elegant eyebrow piercing with a distinct purple glow. I
   bonus by 1, producing a +6 bonus for Demidius when both apply.
 - Improves spellcasting, social authority, Leadership, Will saves, skill use, and divine-resource capacity through those ability scores.
 - Raises the DC of every Fatal Flaw by 5.
+- Twice per day, Demidius may spend one Mythic Power as a swift action. The
+  next spell he casts within one round gains **+5 to its save DC**.
 
 ## Strategic use
 
-The piercing is a permanent force multiplier rather than an encounter resource. Its bonuses reinforce nearly every part of Demidius's role, but its drawback makes preparation against Fatal Flaws more important, not less.
+The piercing is both a permanent force multiplier and a limited encounter
+resource. Its bonuses reinforce nearly every part of Demidius's role, while
+the twice-daily surge should be reserved for decisive save-based spells. Its
+drawback makes preparation against Fatal Flaws more important, not less.
 
 ## Hero Lab implementation
 
 The working Hero Lab item is `ioCdxEbCon`. It applies the base +4 luck bonuses,
 recognizes Fortune's Child, and adds the campaign's Fate's Favored increase.
 Hero Lab Classic has no Fatal Flaw subsystem, so the **+5 Fatal Flaw DC** remains
-a manual campaign effect.
+a manual campaign effect. The twice-daily Mythic Power expenditure and spell
+DC increase are also tracked manually.
 
 ## Related pages
 

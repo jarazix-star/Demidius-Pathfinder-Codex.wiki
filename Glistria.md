@@ -13,6 +13,10 @@ defensive works, parks, taverns, workshops, and ruins.
 
 The supplied map is cropped along portions of the southern and western edges. It establishes mapped names and relative positions but does not prove that every depicted site survives or retains the same function in 150 P.A. The map has been preserved without generative alteration so that its labels and spatial relationships remain authoritative.
 
+The destruction of Glistria's cartography guild killed approximately **500
+people**. This loss damaged both the city and a body of navigational expertise
+that was unusually valuable in the cursed waters of the Isles of Berres.
+
 ## Geographic setting
 
 - The **Acis River** borders or approaches Glistria from the northwest.
@@ -90,3 +94,4 @@ Glistria lies on the road and river corridor east of Tradegulf and near [[Arverd
 - [[Campaign Setting]]
 - [[People and Places]]
 - [[Kiss from a Rose]]
+- [[Events and Timeline]]

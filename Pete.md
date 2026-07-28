@@ -36,6 +36,16 @@ separate from the six grippli who also stayed and became Demidius's followers.
 
 Pete offers mystery boxes whenever the crew reaches port. Their prices, possible contents, construction process, magical properties, rarity distribution, and whether they are independent products or drawn from his Glistria inventory remain unrecorded. Demidius purchases more of them than any other known customer.
 
+### Ioun-stone resonance
+
+Pete also sells ioun stones with **random resonance**. A normal stone has a
+75% resonance chance, a cracked stone 25%, and a flawed stone 10%. A result of
+100 can produce as many as three resonant effects. Other creators normally
+choose whether a resonance is fixed or random; Pete's shop inventory uses the
+random method.
+
+The recovered rules are indexed in [[Recovered Artifacts and Magic Items]].
+
 ## Glistria shop and ship portals
 
 Pete's shop gives him a fixed commercial presence in Glistria while allowing direct access to both sister ships. This could support trade, resupply, travel, communication, and emergency withdrawal, but none of those uses should be assumed beyond the confirmed existence of the portals. It is not yet known whether Pete owns the portals, built them himself, can close them remotely, or restricts who may pass through.
@@ -59,3 +69,4 @@ The reference sheet preserves Pete's confirmed identity as a male gnome, artific
 - [[Party Roster]]
 - [[Zephyra Coralshade]]
 - [[Ulaa]]
+- [[Recovered Artifacts and Magic Items]]
