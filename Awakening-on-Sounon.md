@@ -1,6 +1,6 @@
 # Awakening on Sounon
 
-![Shipwrecked survivors awaken from magical stasis on Sounon while some companions remain frozen asleep](images/events/awakening-on-sounon-survivors-v3.jpg)
+![Maarin, Alear “Paradox” Vorex, Siopi, Kaelen Thorne, and Tulip awaken from magical stasis amid Sounon's tropical shipwreck ruins](images/events/awakening-on-sounon-survivors-v4.png)
 
 *Interpretive art. The island, stasis, shipwreck, kuo-toa, grippli, Temple of Poseidon, and Claw of Keto are campaign facts; faces and exact staging are illustrative.*
 
@@ -67,7 +67,7 @@ Worse, **ghouls and zombies broke free** and began turning others into undead.
 
 ### True Claw of Keto and the olive mural
 
-![Adventurers defending with Poseidon's holy symbol in the Temple of Poseidon while seeking the Claw of Keto](images/events/temple-of-poseidon-claw-of-keto-v1.jpg)
+![The flooded Temple of Poseidon on Sounon, with its older Athena chapel and submerged coral guardian](images/locations/temple-of-poseidon-v2.png)
 
 The party fought deeper into the temple, gathering tiles as they went, found a way into the water, and took the true **Claw of Keto** from where it was **stuck in a coral golem**.
 

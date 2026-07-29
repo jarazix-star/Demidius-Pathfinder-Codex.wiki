@@ -23,7 +23,12 @@ Evasion, Ring of Freedom of Movement, and Ring of the Ecclesiarch.
 
 - **Evasion.**
 - A continuous **freedom of movement** effect.
-- A **+5 competence bonus on Diplomacy checks**.
+- A **+5 competence bonus on all Charisma checks and Charisma-based skill
+  checks**.
+- A **+5 competence bonus on all Dexterity checks and Dexterity-based skill
+  checks**.
+- A **+5 competence bonus on Intelligence-based skill checks**.
+- A **+5 competence bonus on initiative checks**.
 - A **+5 competence bonus on Knowledge (religion) checks**.
 - The authority to use its divine signet for seals, marks, and symbols of
   office.

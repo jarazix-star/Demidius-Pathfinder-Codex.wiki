@@ -1,6 +1,6 @@
 # Claw of Keto
 
-![The Claw of Keto recovered in the Temple of Poseidon](images/events/temple-of-poseidon-claw-of-keto-v1.jpg)
+![The sea-forged Claw of Keto, recovered from the coral golem beneath the Temple of Poseidon](images/artifacts/claw-of-keto-v2.png)
 
 The **Claw of Keto** is one of **three components** of the **[[Scepter of Keto]]**, the campaign navigation artifact that can bypass [[Poseidon]]'s curse over the Isles of Berres.
 

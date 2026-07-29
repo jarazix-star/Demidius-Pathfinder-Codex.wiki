@@ -264,6 +264,13 @@ This appendix is the canonical source for rulings used throughout **The Arrival*
 - **Ruling:** A character who commits fully to Aphrodite's enchantment specialization may bypass ordinary **mind-affecting immunity** with qualifying enchantments.
 - **Boundary:** This is a narrow divine specialization, not a general rule that all enchantments ignore immunity.
 
+### CR-38 — Perception is always a class skill
+
+- **Status:** Verified Campaign Rule
+- **Ruling:** Perception is a class skill for every character, regardless of class, archetype, race, or multiclass combination.
+- **Application:** A character with at least 1 rank in Perception receives the normal +3 trained class-skill bonus. This changes only whether Perception is a class skill; ranks, ability modifiers, and other bonuses are calculated normally.
+- **Hero Lab:** Implemented as a global campaign mechanic that assigns the `ClassSkill.skPercep` tag to every hero.
+
 ## Dependency map
 
 | Rule | Primary dependents |
@@ -295,6 +302,7 @@ This appendix is the canonical source for rulings used throughout **The Arrival*
 | CR-35 | Soul recovery, Boon reserves, and resurrection planning |
 | CR-36 | Ship upgrades, cargo capacity, supplies, and fleet logistics |
 | CR-37 | Aphrodite enchantment specialization and immunity-bypass analysis |
+| CR-38 | Character skill totals, Perception checks, class-skill validation, and Hero Lab portfolios |
 
 ## Change control
 

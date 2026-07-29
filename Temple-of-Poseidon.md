@@ -1,6 +1,6 @@
 # Temple of Poseidon
 
-![The Temple of Poseidon and the struggle for the Claw of Keto](images/events/temple-of-poseidon-claw-of-keto-v1.jpg)
+![The flooded Temple of Poseidon on Sounon, with its older Athena chapel and submerged coral guardian](images/locations/temple-of-poseidon-v2.png)
 
 The **Temple of Poseidon** is the ancient temple complex on [[Sounon]] where the opening party first pursued the **[[Claw of Keto]]**, one of the three components of the **[[Scepter of Keto]]**.
 
