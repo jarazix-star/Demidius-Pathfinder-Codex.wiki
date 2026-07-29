@@ -177,7 +177,8 @@ This appendix is the canonical source for rulings used throughout **The Arrival*
 
 - **Status:** Verified Campaign Artifact
 - **Provenance:** Gift from Hermes.
-- **3/day:** As a free action, quicken a spell.
+- **Continuous:** Functions as boots of striding and springing.
+- **3/day:** As a free action, cast quickened *haste* at caster level 15.
 - **1/day:** Add +5 to the save DC of one spell.
 
 ### CR-24 — Glasses of Beaumont

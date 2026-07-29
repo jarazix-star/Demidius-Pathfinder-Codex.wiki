@@ -31,7 +31,7 @@ visually iconic equipment whose magical properties have not yet been recorded.
 | [[Eyebrow Piercing of Confidence]] | Legendary item | Raises mental ability scores through luck | Raises Fatal Flaw DCs by 5 |
 | [[Gloves of Sense Vitals]] | Aristea's minor artifact | Grants +5d6 sneak attack damage | Hero Lab equipment changes are restricted while polymorphed |
 | [[Ring of the Suzerain]] | Demidius's consolidated ring artifact | Evasion, freedom of movement, divine authority, and expanded Leadership | Some authority and follower benefits require table adjudication |
-| [[Hermes's Boots of Speed]] | Gift from Hermes | Free-action quickening and a daily +5 spell DC | Scarce encounter-defining uses |
+| [[Hermes's Boots of Speed]] | Gift from Hermes | Boots of striding and springing; free-action quickened *haste* (CL 15) 3/day; +5 spell DC 1/day | Scarce encounter-defining uses |
 | [Hermes' Earrings of Arcane Refrain](Hermes-Earrings-of-Arcane-Refrain) | Gift associated with Hermes | Grants three metamagic feats and four utility feats | Active worn item |
 | [Captain's Hat of the Dawnrunner](Captains-Hat-of-the-Dawnrunner) | Core Demidius artifact | Fleet communication and Profession (sailor) luck bonuses | Requires Demidius to wear it; own-ship and fleet bonuses differ |
 | [[Key of Daedalus]] | Campaign artifact; sacrificed to Persephone | Universal unlocking and planar corridors | No longer held by Demidius; Permanent Paranoia remains |
@@ -107,7 +107,7 @@ Leadership followers, and strengthens those followers against enchantment.
 
 ![Hermes's Boots of Speed](images/artifacts/hermes-boots-of-speed.png)
 
-Hermes's gift quickens a spell as a free action three times per day and adds +5 to one spell's save DC once per day. The free-action wording preserves Demidius's swift action. The DC increase belongs on a spell that can decide the encounter after protections are checked or removed.
+Hermes's gift functions as **boots of striding and springing**. Three times per day, as a free action, it casts **quickened *haste*** at **CL 15**. Once per day it adds **+5** to one spell's save DC. The free-action *haste* preserves Demidius's swift action. The DC increase belongs on a spell that can decide the encounter after protections are checked or removed.
 
 ## Captain's Hat of the Dawnrunner
 
