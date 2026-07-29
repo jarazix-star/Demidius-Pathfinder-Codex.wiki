@@ -122,7 +122,7 @@ Demidius's sailing skill brought the *Dawnrunner* through.
 | Officer | Position | Recorded details |
 |---|---|---|
 | [[Demidius Thorne]] | Captain | Level 17; neutral good; Champion of Hermes |
-| [[Roy]] | First mate | Level 17 bard; pure mortal; worships Hestia; legendary liar and trusted morale leader |
+| [[Roy]] | First mate | Level 17 chaotic-good bard; pure mortal; worships Hestia; legendary liar and trusted morale leader |
 | [[Aristea]] | Navigator and chief engineer before her death | Level 17 neutral-good mythic half-elf; Exploiter Wizard 9 / Crossblooded Wildblooded Sorcerer 1 / Arcane Trickster 7; worships Nereus; water-and-cold specialist, merchant-mage, [[Animal Lord of the Tides]], item creator, shapeshifter, healer, and Demidius's cohort |
 | [[Lilly]] | Bosun | Demigod of Hermes; runs logistics and helps keep Zujuck in line |
 

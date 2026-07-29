@@ -16,6 +16,7 @@ Roy is a level 17 player character, the first mate of the Dawnrunner, and the on
 | Group distinction | Only pure mortal in the group |
 | Class | Bard |
 | Level | 17 |
+| Alignment | Chaotic good |
 | Deity | Hestia |
 | Signature instrument | Ocarina |
 | Shipboard position | First mate of the Dawnrunner |
