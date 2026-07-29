@@ -19,9 +19,18 @@ No individually named artifact has yet been confirmed as Roy's personal
 property. This page is reserved for future discoveries without assigning
 party-held relics to him by inference.
 
+## Construct companion
+
+Roy's [[Adamantine Shield Guardian|Roys-Adamantine-Shield-Guardian]] is not a
+worn artifact, but it is now one of his most important supernatural assets.
+The flower-decorated construct is made from adamantine, can absorb spells, and
+strikes with a vorpal punch. It should be treated as a major independent
+companion rather than as an item carried in Roy's inventory.
+
 ## Related pages
 
 - [[Artifacts]]
 - [[Roy]]
+- [[Roy's Adamantine Shield Guardian|Roys-Adamantine-Shield-Guardian]]
 - [[Dawnrunner]]
 - [[Hestia]]

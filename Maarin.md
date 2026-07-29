@@ -2,7 +2,7 @@
 
 ![Maarin character reference sheet](images/maarin-reference-sheet.png)
 
-Maarin is a 17th-level mistsoul undine player character and captain of the *Matcha Frappuccino*, sister ship to the Dawnrunner. She is a champion of Persephone and possesses the strongest god-based powers in the adventuring group.
+Maarin is an 18th-level mistsoul undine warpriest and captain of the *Matcha Frappuccino*, sister ship to the Dawnrunner. She is a champion of Persephone and possesses the strongest god-based powers in the adventuring group.
 
 Maarin began with a different divine bloodline as a one-quarter godling. Through later boons she gained the strength of a demigod and was adopted by Persephone.
 
@@ -15,8 +15,11 @@ magical stasis before awakening.
 | Field | Confirmed information |
 |---|---|
 | Name | Maarin |
+| Player | Cathy |
 | Pronouns | She/her |
 | Ancestry | Mistsoul undine |
+| Class | Warpriest |
+| Archetype | Not yet recorded |
 | Skin | Blue |
 | Hair | Aqua and mistlike; worn up in a braided floral crown and bun |
 | Eyes | Pink since becoming Persephone's champion |
@@ -24,7 +27,11 @@ magical stasis before awakening.
 | Armor | Medium armor covered in living plant growth |
 | Persistent aura | Perpetually surrounded by plant life, animals, and vermin |
 | Character status | Player character |
-| Current level | 17 |
+| Current level | 18 |
+| Mythic path / tier | Not yet recorded |
+| Personality | No-nonsense, driven, and violent |
+| Combat role | Main damage dealer |
+| Signature tactics | Area-cleaving attacks combined with Vital Strike |
 | Shipboard position | Captain of the *Matcha Frappuccino*; formerly captain of the *Pumpkin Spice* |
 | First mate | [[Amparo Decoris Ignatius]] |
 | Divine role | Champion of Persephone |
@@ -35,6 +42,8 @@ magical stasis before awakening.
 | Group distinction | Strongest god-based powers in the group |
 | Defining loss | Her family was killed by a storm created by Poseidon |
 | Life goal | Take revenge and kill Poseidon |
+| Current location | Usually somewhere near the party |
+| Signature equipment | An intelligent sword that wants to kill lightning creatures, especially weather gods |
 | Cohort | [[Okeanikos]], a child of Echidna rescued by the party before his birth |
 | Relationship to Okeanikos | Rescuer, leader, object of worship, and chosen sister |
 
@@ -115,9 +124,43 @@ Gods. Nereus's answer remains unrecorded. See
 
 ## Group role
 
-The earlier optimization record identifies Maarin as a major raw-damage specialist whom Demidius should enable rather than imitate. Her newly confirmed divine profile adds campaign-scale weather control and a powerful relationship with animals and vermin.
+Maarin is the party's main damage dealer. Her signature combat approach combines area-cleaving attacks with Vital Strike, allowing her to threaten groups while still delivering decisive individual blows. Demidius's support doctrine treats her as a primary beneficiary of his control, defense removal, and probability manipulation rather than as someone whose damage role he should imitate.
 
-Her exact class, combat routine, damage method, and action economy remain unknown. Until those mechanics are recorded, the wiki should preserve both confirmed roles without assuming how they combine in play.
+Her warpriest build, champion powers, and extreme weather control make her both a battlefield damage specialist and a campaign-scale divine force. Her archetype, mythic path or tier, exact cleave chain, Vital Strike progression, and action economy remain unrecorded.
+
+## Personality, ideals, bonds, and flaws
+
+Maarin is no-nonsense, driven, and violent. She is action-oriented and willing
+to apply overwhelming force when she believes it is necessary. Her clearest
+recorded bond is to the party and the allied crews she has commanded; her most
+powerful personal objective is revenge against Poseidon for the storm that
+killed her family. More specific ideals and character flaws have not yet been
+recorded.
+
+## Important equipment and divine relationships
+
+Maarin carries an intelligent sword that wants to kill lightning creatures and
+especially weather gods. The sword's name, origin, game statistics, alignment,
+method of communication, and degree of influence over Maarin remain
+unrecorded.
+
+Her principal divine relationship is with Persephone, who adopted her and made
+her champion. Okeanikos is her cohort, worshiper, and chosen brother. Nereus is
+an important allied divine figure whom Maarin petitioned after Okeanikos's
+hatching.
+
+## History with Demidius and the Dawnrunner
+
+Before Demidius received command of the Dawnrunner, Maarin was his captain
+aboard the *Pumpkin Spice*. She commanded the combined allied crews until the
+*Dawnrunner* and *Matcha Frappuccino* entered service. The two now operate as
+parallel captains within the same allied fleet.
+
+## Current condition, location, and objectives
+
+Maarin is active and is usually somewhere near the party. She continues to
+command the *Matcha Frappuccino*. Her ultimate personal objective is to kill
+Poseidon in revenge for the destruction of her family.
 
 ## Saving Stormspire
 
@@ -145,21 +188,25 @@ Maarin proposed abdicating the claim in favor of [[Dame Mathilda]], a level-50 p
 
 ## Open character details
 
-- Class, archetype, and mythic progression.
+- Archetype and mythic path or tier.
 - Original divine bloodline and ancestor.
 - Exact boons that elevated her to demigod strength.
 - Whether Persephone formally replaced her original bloodline.
-- Personality, ideals, bonds, and flaws.
+- More specific ideals, bonds, and flaws beyond the confirmed personality and
+  revenge objective.
 - Rules for her weather control.
 - Rules for animals and vermin being drawn to her.
 - When Poseidon's storm occurred and why he created it.
 - Whether Maarin's family was deliberately targeted.
 - Maarin's plan, preparation, and required conditions for confronting Poseidon.
 - Duties, vows, and gifts as Persephone's champion.
-- History with Amparo, Demidius, and the *Matcha Frappuccino*.
+- Additional history with Amparo and the *Matcha Frappuccino* beyond her
+  confirmed command history with Demidius.
 - Exact wording and source of the later prophecy of Okeanikos and the story of the egg's rescue.
 - How Maarin's influence shaped Okeanikos and how she regards his worship of her.
-- Signature equipment, tactics, and campaign accomplishments.
+- The intelligent sword's name, origin, mechanics, and personality.
+- Exact feat chain, action economy, and statistics for her cleave and Vital
+  Strike tactics.
 
 ## Battle beneath the Champions' garrison
 

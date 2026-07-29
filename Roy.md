@@ -27,7 +27,9 @@ Roy is a level 17 player character, the first mate of the Dawnrunner, and the on
 
 ## Appearance
 
-Roy's confirmed portrait depicts a slender, masculine-presenting figure with pointed ears, warm brown skin, short curly blond hair, jewelry, and confident stage presence. They wear an elaborate purple, pink, and gold performance ensemble decorated with hearts, lace, embroidery, flowing fabric, and white boots.
+Roy's current iconic appearance depicts a slender, masculine-presenting figure with pointed ears, warm brown skin, short curly **black hair with selective pink and purple dyed sections**, jewelry, and confident stage presence. The dye is concentrated through parts of the curls rather than dividing the hair into broad color blocks. They wear an elaborate purple, pink, and gold performance ensemble decorated with hearts, lace, embroidery, flowing fabric, and white boots.
+
+Older artwork showing Roy with blond curls remains historically accurate: the black, pink, and purple coloring is a recent dye job. Future artwork should use the current dark-haired appearance unless a scene is explicitly set before the change.
 
 Roy holds a rounded, transverse purple ceramic **ocarina** decorated with gold filigree and a heart motif. Its mouthpiece and finger holes are clearly visible, matching Roy's confirmed signature instrument.
 
@@ -76,9 +78,18 @@ clone or abomination of Fel. The guardian killed the clone, creating the
 decisive opening in a battle that had reduced the party to only three standing
 members. Roy received **3 Boons** for the completed trial.
 
+## Adamantine shield guardian
+
+![Roy with his adamantine shield guardian](images/roy-adamantine-shield-guardian.png)
+
+Roy has since acquired an **adamantine shield guardian** that will be a major part of his identity and adventures going forward. The towering construct is distinguished by adamantine armor, purple arcane light, floral decoration selected by Roy, a devastating **vorpal punch**, and the ability to **absorb spells**.
+
+The guardian's exact name, control item, spell-absorption limits, and full statistics have not yet been recorded. See [[Roy's Adamantine Shield Guardian|Roys-Adamantine-Shield-Guardian]].
+
 ## Related pages
 
 - [[Roy's Artifacts and Signature Items|Roy-Artifacts]]
+- [[Roy's Adamantine Shield Guardian|Roys-Adamantine-Shield-Guardian]]
 - [[Party Roster]]
 - [[Demidius Thorne]]
 - [[Godling Bloodlines]]

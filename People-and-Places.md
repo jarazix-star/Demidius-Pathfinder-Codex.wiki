@@ -287,7 +287,7 @@ A female goblin alchemist with the gun chemist archetype who serves as a gunner 
 
 ### Roy
 
-A level 17 player character, the Dawnrunner's first mate, a male bard and Hestia worshiper, a trusted morale leader, and the only pure mortal in the group. Roy uses an ocarina, is exceptionally talented at telling lies, and proclaims himself the “gayest bard ever.” See [[Roy]].
+A level 17 player character, the Dawnrunner's first mate, a male bard and Hestia worshiper, a trusted morale leader, and the only pure mortal in the group. Roy uses an ocarina, is exceptionally talented at telling lies, and proclaims himself the “gayest bard ever.” His current iconic look has black curls with selective pink and purple dye, and he is now accompanied by a flower-decorated [[Roy's Adamantine Shield Guardian|Roys-Adamantine-Shield-Guardian]] with a vorpal punch and spell absorption. See [[Roy]].
 
 ### Bix
 

@@ -123,7 +123,7 @@ Goblin gun chemist, cannon specialist, and gunner aboard the Dawnrunner. Binky i
 
 ## Roy
 
-Level 17 player character, first mate of the Dawnrunner, male bard, Hestia worshiper, trusted morale leader, and the group's only pure mortal. Roy performs with an ocarina and possesses exceptional talent for telling lies. He is the self-proclaimed “gayest bard ever.” See [[Roy]].
+Level 17 player character, first mate of the Dawnrunner, male bard, Hestia worshiper, trusted morale leader, and the group's only pure mortal. Roy performs with an ocarina and possesses exceptional talent for telling lies. His current iconic appearance has black curls with selective pink and purple dye. A flower-decorated [[Roy's Adamantine Shield Guardian|Roys-Adamantine-Shield-Guardian]] with a vorpal punch and spell absorption is now a major feature of his adventures. He is the self-proclaimed “gayest bard ever.” See [[Roy]].
 
 ## Bix
 

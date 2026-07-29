@@ -64,7 +64,7 @@ Across all three proposals, individual ancestry, body shape, personal accessorie
 
 | Officer | Confirmed information |
 |---|---|
-| [[Maarin]] | Captain; level 17 undine champion of Persephone |
+| [[Maarin]] | Captain; level 18 mistsoul undine warpriest and champion of Persephone |
 | [[Okeanikos]] | Level 15 mortal god; Maarin's cohort and worshiper |
 | [[Alley]] | Spymaster; female goblin rogue; worshiper of Hermes; married Tulip immediately before the Odysseus rescue mission |
 | [[Amparo Decoris Ignatius]] | First mate; level 17 undine life oracle and demigod |
