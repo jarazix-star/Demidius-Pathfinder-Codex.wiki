@@ -6,12 +6,14 @@
 
 ## Continuous effect
 
-- Functions as **boots of striding and springing** (including the movement and Jump benefits of that item).
+- Functions as **boots of striding and springing** (+10 enhancement to land speed; +5 competence on Acrobatics checks made to jump).
+- Functions as **winged boots** (fly 60 ft., average; 3/day for up to 5 minutes per flight).
 
 ## Daily powers
 
 - **Three times per day:** as a **free action**, cast **quickened *haste*** at **caster level 15**.
 - **Once per day:** add **+5** to one spell's saving-throw DC.
+- Winged flight uses are separate from the quickened *haste* uses (both 3/day).
 
 The free-action *haste* does not consume Demidius's swift action, so it can share a round with other swift- or free-action tools.
 
