@@ -25,21 +25,27 @@ Sounon's role joins two otherwise independent galleons and command structures ar
 
 The campaign opened with a group of characters shipwrecked on Sounon. Every
 member of that shipwrecked group had spent **ten years in magical stasis**
-before awakening on the island. Confirmed members included [[Siopi]],
+before awakening on the island. Some companions remained **asleep and could not
+be woken, harmed, or moved**. Confirmed members included [[Siopi]],
 [[Maarin]], [[Paradox]], [[Kaelen Thorne]], [[Alley]], and [[Tulip]]. Other
 shipwreck survivors were present, but their names have not yet been recovered
-from the campaign record.
+from the campaign record. One early casualty, provisionally called **Josh**,
+was killed by octopuses on the way to the offshore wreck.
 
 [[Pete]] was also on Sounon during the opening events. It is not yet known
 whether he arrived in the same shipwreck, was caught in the same stasis, or was
 already present by another route.
 
 The island was not uninhabited. It held many **kuo-toa** and a population of
-enslaved **grippli**. [[Bix]] was among the enslaved grippli. The current record
-also identifies [[Ulaa]], a cleric of Hermes, as their spiritual leader. The
-current record does not yet establish who enslaved them, how the kuo-toa were
-organized, who imposed the stasis, or how the survivors freed Bix, Ulaa, and
-the other grippli.
+enslaved **grippli**, including Hermes-worshiping natives and later allies such
+as [[Bix]] and spiritual leader [[Ulaa]]. The kuo-toa forced surrendered
+survivors into a **weekly food quota** after trapping them at the offshore
+wreck. A grippli **statue of Hermes** turned would-be thieves into trees.
+
+The survivors later entered the **[[Temple of Poseidon]]**, recovered the true
+**[[Claw of Keto]]** (after first taking a fake claw), completed an olive-tree
+tile mural for a divine boon, and fled when undead overran the party and
+consumed [[Paradox]]. Full narrative: [[Awakening on Sounon]].
 
 A recovered witch's journal establishes that the ship and its navigation were
 deliberately sabotaged toward Sounon. It also records that a demigod of Hermes
@@ -63,10 +69,10 @@ afterward. His survival and current location are unknown.
 
 The supplied map depicts a tropical island or closely joined island landmass surrounded by open water. Its labeled features are:
 
-- **Temple of Springs** — a ruin or temple complex amid dense palms and water in the northwestern region.
+- **Temple of Springs** — a ruin or temple complex amid dense palms and water in the northwestern region. Relationship to the **[[Temple of Poseidon]]** of the opening arc is not yet fully mapped.
 - **Hidden Cove** — a sheltered western inlet below the Temple of Springs.
 - **Village Ruins** — a ruined settlement in the eastern interior, connected by waterways and roads or paths.
-- **Ship Wreck** — a wreck lying offshore to the southwest.
+- **Ship Wreck** — a wreck lying offshore to the southwest; site of the kuo-toa trap and food-quota surrender.
 
 Additional visible features include a central-southwestern mountain range, a rocky spire in the inner bay, a lily-covered northern pool above the Village Ruins, a smaller southeastern pond, and a network of watercourses or roads connecting the eastern interior.
 
@@ -113,6 +119,9 @@ These are planning implications rather than established improvements. No constru
 - [[Campaign Setting]]
 - [[Sunlit Chain]]
 - [[Awakening on Sounon]]
+- [[Temple of Poseidon]]
+- [[Claw of Keto]]
+- [[Scepter of Keto]]
 - [[Ulaa]]
 - [[The Ember Blade|Ember-Blade]]
 - [[Events and Timeline]]

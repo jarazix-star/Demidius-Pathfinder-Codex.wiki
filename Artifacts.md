@@ -37,7 +37,8 @@ visually iconic equipment whose magical properties have not yet been recorded.
 | [[Key of Daedalus]] | Campaign artifact; sacrificed to Persephone | Universal unlocking and planar corridors | No longer held by Demidius; Permanent Paranoia remains |
 | [[Glasses of Beaumont]] | Gift from Queen Beaumont | Alignment revelation and *true seeing* | Limited daily uses |
 | [[Deck of Many Things]] | Major artifact | Extreme, reality-altering variance | Untouched for good reason |
-| [[Scepter of Keto]] | Campaign navigation artifact | Bypasses Poseidon's navigation curse in the Isles of Berres | Current custody and complete mechanics remain incompletely recorded |
+| [[Scepter of Keto]] | Campaign navigation artifact | Bypasses Poseidon's navigation curse in the Isles of Berres | Three components; operational after Stormspire |
+| [[Claw of Keto]] | First major Scepter component | Recovered from a coral golem in the [[Temple of Poseidon]] on Sounon | True claw after a fake was taken during the undead breakout |
 | [Queen Beaumont's Red-Tasseled Longsword](Queen-Beaumonts-Red-Tasseled-Longsword) | Queen Lidda Beaumont and Perlot | The blade Beaumont used to kill Ares | Proper name and magical properties remain unrevealed |
 | [The Mother's Lament](The-Mothers-Lament) | Banned campaign artifact | Suppressed history of Keto, Echidna, and Gaia | Custody, powers, and surviving copies unknown |
 | [The Ember Blade](Ember-Blade) | Stolen by Ulaa at Hermes's direction | Named green-obsidian sword rumored to come from Volcaris | Powers, current bearer, and original owner unknown |

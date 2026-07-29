@@ -20,9 +20,15 @@ supported relative order.
 
 | Event | Significance |
 |---|---|
-| [Awakening on Sounon](Awakening-on-Sounon) | Siopi, Maarin, Paradox, Kaelen, Alley, Tulip, and others awaken after ten years in magical stasis. |
-| [Sabotage toward Sounon](Sounon#the-opening-shipwreck-and-ten-year-stasis) | A recovered witch's journal records deliberate sabotage of a ship and its navigation toward Sounon, along with a Hermes demigod's assignment to assemble the Scepter of Keto for an invasion. |
-| Liberation on [Sounon](Sounon) | The survivors encounter the island's kuo-toa population and enslaved grippli, including [Bix](Bix). |
+| [Awakening on Sounon](Awakening-on-Sounon) | Survivors wake from ten-year stasis; some remain unmovable asleep; party gathers on [Sounon](Sounon). |
+| Offshore wreck and kuo-toa quota | The wreck is a trap; after surrender the kuo-toa enforce a weekly food quota. |
+| Grippli of Hermes and Pete | Native Hermes-worshiping grippli, cursed Hermes statue, and gnome tradesman [Pete](Pete). |
+| Captain's mind control | The wrecked ship's captain uses an artifact to control survivors; she is killed after a second attempt. |
+| [Temple of Poseidon](Temple-of-Poseidon) | Paradox's sea-god bluff brings the party to the temple; grippli slaves, Athena statue, olive mural. |
+| [Claw of Keto](Claw-of-Keto) | False claw under ghouls; true Claw of Keto pulled from a coral golem; mural completed for a boon. |
+| Paradox overrun | Ghouls overrun the party; survivors flee as Paradox is consumed. |
+| [Sabotage toward Sounon](Sounon#the-opening-shipwreck-and-ten-year-stasis) | A recovered witch's journal records deliberate sabotage toward Sounon and a Hermes demigod's assignment to assemble the Scepter of Keto. |
+| Liberation on [Sounon](Sounon) | Enslaved grippli including [Bix](Bix) and leader [Ulaa](Ulaa); later departure and Ember Blade gift. |
 | [Maarin's Petition to Nereus](Maarins-Petition-to-Nereus) | After Okeanikos hatches at Lavawyn Point, a lava comet from Volcaris leaves an active, toxic Lava Haze around Palmara Reef. Maarin apologizes for the loss of Nereus's shield and temple, thanks him for caring for Okeanikos, and invites him to consider the New Gods. |
 | [Wedding of Tulip and Alley](Wedding-of-Tulip-and-Alley) | Tulip and Alley marry shortly before the mission to recover Odysseus. |
 

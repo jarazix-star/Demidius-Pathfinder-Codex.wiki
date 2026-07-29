@@ -34,13 +34,26 @@ increased significantly after Echidna's death.
 
 Approximately one hundred years after the previous campaign ended, the current
 campaign began with a group shipwrecked on an unidentified island in the Isles
-of Berres. Every member of the shipwrecked group had spent ten years in magical
-stasis. Confirmed survivors included [[Siopi]], [[Maarin]], [[Paradox]],
-[[Kaelen Thorne]], [[Alley]], and [[Tulip]], with other survivors not yet
-recalled. [[Pete]] was present, although whether he was part of the shipwreck is
-uncertain. The island, now known as [[Sounon]], was home to many kuo-toa and an
-enslaved grippli population that included [[Bix]]. It will become the shared
-home of Demidius's and Maarin's crews.
+of Berres. Survivors began to wake and find one another; some companions
+remained asleep and could not be woken, harmed, or moved. Every member of the
+shipwrecked group had spent ten years in magical stasis. Confirmed survivors
+included [[Siopi]], [[Maarin]], [[Paradox]], [[Kaelen Thorne]], [[Alley]], and
+[[Tulip]], with other survivors not yet recalled. [[Pete]] was present,
+although whether he was part of the shipwreck is uncertain. The island, now
+known as [[Sounon]], was home to many kuo-toa and an enslaved grippli
+population that included [[Bix]] and Hermes-worshiping natives led later by
+[[Ulaa]].
+
+#### Opening arc (relative order)
+
+1. Investigation of the offshore wreck; a companion provisionally called **Josh** dies to octopuses.
+2. Kuo-toa ambush at the wreck; the party surrenders and is forced into a **weekly food quota**.
+3. Contact with grippli Hermes-worshipers, the cursed Hermes statue, Pete, Tulip, Alley, a bounty hunter, and the mind-controlling **captain** (later killed).
+4. Maarin's vision of the **[[Claw of Keto]]** in the **[[Temple of Poseidon]]**; Paradox's accidental sea-god bluff brings the party to the temple.
+5. False claw under ghoul attack (Poseidon holy symbol); undead breakout; true **Claw of Keto** recovered from a **coral golem**; olive mural completed for a divine boon.
+6. Ghouls overrun the party; survivors flee as Paradox is consumed.
+
+Full narrative: [[Awakening on Sounon]]. Sounon later becomes the shared home of Demidius's and Maarin's crews.
 
 By this year, new pantheons had risen, the Lodingen Republic had become the Lodingen Empire, the Fye Empire had fallen, Nysia had risen as a semi-constitutional monarchy, and the Isles of Berres had expanded. See [[Campaign Setting]].
 

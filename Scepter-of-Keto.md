@@ -8,6 +8,10 @@
 
 The Scepter of Keto can bypass the spell [[Poseidon]] placed over the Isles of Berres that makes navigation exceptionally difficult. This makes it a potential alternative to reliance on the fourteen Wayfinders controlled by the Pirate Kings, Queens, and their seconds.
 
+## Three components
+
+The scepter is assembled from **three parts**. The first major piece recovered in the current campaign was the **[[Claw of Keto]]**, taken from a **coral golem** in the **[[Temple of Poseidon]]** on [[Sounon]] during [[Awakening on Sounon]]. An earlier “claw” recovered under ghoul attack was a **fake**. A connector piece and the final component (stolen at [[Stormspire]]) complete the set. Exact assembly steps remain incompletely recorded.
+
 ## Final component
 
 After the party recovered [[Odysseus]] at [[Misthold]], they carried him to
@@ -48,6 +52,9 @@ military operations, rescue missions, and the political power of the
 
 ## Related pages
 
+- [[Claw of Keto]]
+- [[Temple of Poseidon]]
+- [[Awakening on Sounon]]
 - [[Campaign Setting]]
 - [[Strategic Assets]]
 - [[Stormspire]]

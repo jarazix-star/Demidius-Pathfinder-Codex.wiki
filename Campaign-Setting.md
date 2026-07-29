@@ -33,17 +33,24 @@ See [[Isles of Berres]] for the regional map index linking the [[Sunlit Chain]],
 The Isles form a kingdom of scattered and frequently isolated islands. [[Poseidon]] is their patron deity. His “protection” makes unauthorized movement through the region extraordinarily difficult and gives the ruling [[Pirate Kings and Queens|Council-of-Seven]] enormous control over travel.
 
 The campaign began with a group shipwrecked on an unidentified island within
-the Isles after spending ten years in magical stasis. Confirmed survivors
-included [[Siopi]], [[Maarin]], [[Paradox]], [[Kaelen Thorne]], [[Alley]], and
-[[Tulip]], plus others not yet recalled. [[Pete]] was present, but his
-connection to the shipwreck is uncertain. The island was home to many kuo-toa
-and an enslaved grippli population that included [[Bix]]. That island is now
-known as [[Sounon]], lies within the [[Sunlit Chain]], and will become the
+the Isles after spending ten years in magical stasis. Survivors woke and found
+one another; some companions remained asleep and could not be woken, harmed, or
+moved. Confirmed survivors included [[Siopi]], [[Maarin]], [[Paradox]],
+[[Kaelen Thorne]], [[Alley]], and [[Tulip]], plus others not yet recalled.
+[[Pete]] was present, but his connection to the shipwreck is uncertain. Kuo-toa
+enforced a food quota after trapping the group at the offshore wreck. The
+opening arc climaxed at the **[[Temple of Poseidon]]**, where the party
+recovered the **[[Claw of Keto]]** (one of three parts of the
+[[Scepter of Keto]]). Full narrative: [[Awakening on Sounon]]. That island is
+now known as [[Sounon]], lies within the [[Sunlit Chain]], and will become the
 shared home of Demidius's and Maarin's crews.
 
 ## The Shipbreaker Sea
 
-The [[Scepter of Keto]] can bypass Poseidon's navigation spell. The heroes recovered its final required component during the operation at [[Stormspire]], though the artifact's present assembly, custody, activation, and limits remain unrecorded.
+The [[Scepter of Keto]] can bypass Poseidon's navigation spell. The heroes
+recovered the **[[Claw of Keto]]** on Sounon and the final required component
+during the operation at [[Stormspire]], though the artifact's present assembly,
+custody, activation, and limits remain incompletely recorded.
 
 Poseidon cursed the **Shipbreaker Sea** approximately five hundred years ago:
 

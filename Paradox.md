@@ -126,9 +126,28 @@ between the kraken attack, the stasis, and Sounon remain unresolved.
 The confirmed shipwrecked group also included [[Maarin]], [[Kaelen Thorne]],
 [[Alley]], and [[Tulip]], with additional survivors not yet recalled.
 
+### Sounon: disguise, bluff, and the Temple of Poseidon
+
+During the opening arc Paradox used magic to **hide his distinctive eyes and
+hair** because a **bounty hunter** with the party appeared to be hunting him
+for one of his wives (who had a child about ten years old). He accidentally
+**bluffed** that the survivors were worshipers of the sea god, which caused the
+kuo-toa to take them to the **[[Temple of Poseidon]]**.
+
+Inside the temple arc he proposed holding ghouls at bay with a **large holy
+symbol of Poseidon** while the party seized what proved a **fake** claw. The
+party later recovered the true **[[Claw of Keto]]**. When undead overran the
+group, the survivors fled as ghouls **consumed Paradox**. Full narrative:
+[[Awakening on Sounon]].
+
 ## Death and legacy
 
-Paradox is confirmed deceased. The date, location, cause, witnesses, and consequences of his death remain unrecorded. His death leaves seven reported wives, six reported biological children, and two adopted nephew figures distributed across politically unstable regions and competing pirate territories.
+Paradox is confirmed deceased. The best current account places his loss on
+[[Sounon]] when ghouls overran the party during the Temple of Poseidon /
+Claw of Keto events. Exact date and any later resurrection attempts remain
+incompletely recorded. His death leaves seven reported wives, six reported
+biological children, and two adopted nephew figures distributed across
+politically unstable regions and competing pirate territories.
 
 It is not yet known which members of his extended family know he is dead, whether he left a will or inheritance, what became of his crescent weapon, or whether any divine or magical path to his return exists. His death also leaves Demidius without another of the scattered siblings he originally set out to find.
 
@@ -144,7 +163,7 @@ It is not yet known which members of his extended family know he is dead, whethe
 - The identities of the Pirate Kings connected to Thalassa, Lyra, Hekateia, Kalliopeia, and Phoebe's recent histories.
 - The identity of Dione's darker patron or faction.
 - The tomb and artifact sought by Nemea.
-- The date, place, cause, and consequences of Paradox's death.
+- Whether any account contradicts the Sounon ghoul-overrun death and what happened to his crescent weapon afterward.
 - The state of Paradox's relationships with Siopi, Demidius, his wives, and his children before his death.
 - The name and powers of his crescent weapon.
 - Whether the Godclaw still considered Paradox a viable candidate before his death and what his death did to the project.
