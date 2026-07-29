@@ -13,8 +13,8 @@ that merely resemble objects.
 | [[Eyebrow Piercing of Confidence]] | Legendary luck bonuses to Intelligence, Wisdom, and Charisma | Active; raises Fatal Flaw DCs by 5 |
 | [[Ring of the Suzerain]] | Evasion, freedom of movement, ecclesiastical authority, and expanded Leadership | Active consolidated ring artifact |
 | [[Hermes's Boots of Speed]] | Free-action spell quickening and a daily spell-DC increase | Active divine gift |
-| [[Hermes' Earrings of Arcane Refrain|Hermes-Earrings-of-Arcane-Refrain]] | Grants three metamagic feats and four utility feats | Active; worn by [[Demidius Thorne]] |
-| [[Captain's Hat of the Dawnrunner|Captains-Hat-of-the-Dawnrunner]] | Fleet communications and Profession (sailor) luck bonuses | Active core artifact |
+| [Hermes' Earrings of Arcane Refrain](Hermes-Earrings-of-Arcane-Refrain) | Grants three metamagic feats and four utility feats | Active; worn by [[Demidius Thorne]] |
+| [Captain's Hat of the Dawnrunner](Captains-Hat-of-the-Dawnrunner) | Fleet communications and Profession (sailor) luck bonuses | Active core artifact |
 | [[Glasses of Beaumont]] | Alignment revelation and *true seeing* | Active gift from [[Queen Lidda Beaumont]] |
 | [[Deck of Many Things]] | Reality-altering draws | Held but untouched |
 

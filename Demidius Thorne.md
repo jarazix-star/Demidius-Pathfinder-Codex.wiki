@@ -37,7 +37,7 @@ The rapier remains a thematic backup weapon. Personal weapon damage is not the s
 | Signature statistic | Charisma |
 | Signature ability | Seven-Pipped Gem |
 | Legendary item | Eyebrow Piercing of Confidence |
-| Magic item | [[Hermes’ Earrings of Arcane Refrain|Hermes-Earrings-of-Arcane-Refrain]]; grants Quicken Spell, Reach Spell, and Selective Spell |
+| Magic item | [Hermes' Earrings of Arcane Refrain](Hermes-Earrings-of-Arcane-Refrain); grants Quicken Spell, Reach Spell, and Selective Spell |
 | Long-term arc | Growth into divine, campaign-scale authority |
 
 ## Appearance
