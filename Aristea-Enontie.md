@@ -122,3 +122,8 @@ rays. She helped complete the trial and received **2 Boons**.
 - [[Animal Lord of the Tides]]
 - [[Party Roster]]
 - [[Dawnrunner]]
+
+## Engagement to Demidius
+
+Days after the [Battle Beneath the Champions Garrison](Battle-Beneath-the-Champions-Garrison), [Demidius Thorne](Demidius-Thorne) proposed. Aristea first slapped him for the years he had made her wait, then accepted with: “About time. Yes.” See [Demidius and Aristea's Engagement](Demidius-and-Aristeas-Engagement).
+

@@ -102,3 +102,8 @@ supported relative order.
 - [Campaign Guide](Campaign-Guide)
 - [Party Roster](Party-Roster)
 - [People and Places](People-and-Places)
+
+## Demidius and Aristea's Engagement
+
+Days after the [Battle Beneath the Champions Garrison](Battle-Beneath-the-Champions-Garrison), Demidius finally proposed to Aristea. Her first answer was an earned slap for the years he had made her wait; her second was yes. See [Demidius and Aristea's Engagement](Demidius-and-Aristeas-Engagement).
+

@@ -82,3 +82,8 @@ These **Boons** are the campaign reward currency described on [[Boons]], not obe
 - [[Aristea Enontië|Aristea-Enontie]]
 - [[Roy]]
 - [[Okeanikos]]
+
+## Personal aftermath
+
+In the days after the victory, Demidius decided he would no longer trust fate to leave time for the life he wanted. He proposed to Aristea, beginning the next chapter of their long relationship. See [Demidius and Aristea's Engagement](Demidius-and-Aristeas-Engagement).
+
