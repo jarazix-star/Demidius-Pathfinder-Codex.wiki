@@ -1,4 +1,6 @@
-# Divine Anchoring
+﻿# Divine Anchoring
+
+![False Oros revealed below the Champions' garrison](images/events/false-oros-revealed.png)
 
 > **Timeline:** Immediately after the [Battle Beneath the Champions' Garrison](Battle-Beneath-the-Champions-Garrison)
 
@@ -8,9 +10,13 @@ To protect themselves, the party members deliberately tied themselves to **Divin
 
 ## Why It Mattered
 
+![False Oros revealed below the Champions' garrison](images/events/false-oros-revealed.png)
+
 The decision was not merely an increase in personal power. It was a defensive response to a new class of threat. The party had already faced divine disguises, domination, false identities, and agents of the Lords of Order. After the battle, remaining unanchored was no longer considered safe.
 
 ## Confirmed Details
+
+![False Oros revealed below the Champions' garrison](images/events/false-oros-revealed.png)
 
 - The active party established Divine Source bonds after the false-Oros battle.
 - The purpose of the bonds was protection from Realm Magic.
@@ -19,9 +25,13 @@ The decision was not merely an increase in personal power. It was a defensive re
 
 ## Continuity Notes
 
+![False Oros revealed below the Champions' garrison](images/events/false-oros-revealed.png)
+
 The exact Divine Source chosen by each hero should remain unspecified until confirmed. Future character records should identify each source, its level, its location or manifestation, and any domains or realm effects associated with it.
 
 ## Related Pages
+
+![False Oros revealed below the Champions' garrison](images/events/false-oros-revealed.png)
 
 - [Battle Beneath the Champions' Garrison](Battle-Beneath-the-Champions-Garrison)
 - [Events and Timeline](Events-and-Timeline)
@@ -31,3 +41,4 @@ The exact Divine Source chosen by each hero should remain unspecified until conf
 - [Maarin](Maarin)
 - [Maarin's Divine Anchor](Maarins-Divine-Anchor)
 - [Amparo Decoris Ignatius](Amparo-Decoris-Ignatius)
+

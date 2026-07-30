@@ -8,15 +8,15 @@
 ![Demidius proposes to Aristea](images/events/demidius-aristea-engagement.png)
 
 > **When:** Days after the [Battle Beneath the Champions Garrison](Battle-Beneath-the-Champions-Garrison)  
-> **Outcome:** [Demidius Thorne](Demidius-Thorne) and [Aristea EnontiÃ«](Aristea-Enontie) became engaged.
+> **Outcome:** [Demidius Thorne](Demidius-Thorne) and [Aristea Enontie](Aristea-Enontie) became engaged.
 
 After the battle beneath the Champions' garrison, Demidius decided that Aristea had waited long enough. He proposed beneath the moonlit sky, with the harbor and its ships behind them.
 
-Aristea's first answer was a slapâ€”payment, as she saw it, for the years he had made her wait.
+Aristea's first answer was a slap—payment, as she saw it, for the years he had made her wait.
 
 Her second answer was the one that mattered:
 
-> **â€œAbout time. Yes.â€**
+> **“About time. Yes.”**
 
 ## Their history
 
@@ -26,7 +26,7 @@ Their paths eventually separated. Demidius traveled the [Isles of Berres](Isles-
 
 That future was nearly stolen during the [Battle for Tradegulf](Battle-for-Tradegulf). Through Eris's intervention, Aristea was slain and her soul was drawn into Tartarus. Demidius later laid the [Key of Daedalus](Key-of-Daedalus) among Persephone's narcissus flowers and surrendered the artifact, asking [Persephone](Persephone) to return Aristea to life.
 
-Persephone answered. Aristea returned as a kobold and took the name **Aristea EnontiÃ«**â€”â€œreincarnatedâ€ in High Elvish. Different scales, same soul.
+Persephone answered. Aristea returned as a kobold and took the name **Aristea Enontie**—“reincarnated” in High Elvish. Different scales, same soul.
 
 After surviving the Champions' garrison and seeing once again how quickly a promised future could vanish, Demidius finally stopped waiting.
 
@@ -37,7 +37,7 @@ The engagement joins two lives already deeply entwined with the [Dawnrunner](Daw
 ## Related pages
 
 - [Demidius Thorne](Demidius-Thorne)
-- [Aristea EnontiÃ«](Aristea-Enontie)
+- [Aristea Enontie](Aristea-Enontie)
 - [Demidius's Romantic History](Demidius-Romantic-History)
 - [Aristea's Reincarnation](Aristeas-Reincarnation)
 - [Battle Beneath the Champions Garrison](Battle-Beneath-the-Champions-Garrison)
