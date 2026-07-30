@@ -218,8 +218,19 @@ there, but Demidius and Amparo reached and revived her before her final breath.
 The party won, and Maarin received **3 Boons**. See
 [[Battle Beneath the Champions' Garrison|Battle-Beneath-the-Champions-Garrison]].
 
+## Magical girl transformation
+
+Maarin can use a magical **ring and tiara** to transform into a magical girl:
+a living-bloom champion form shaped by her bond with Persephone. The
+transformation preserves her mistsoul-undine identity and formidable build
+while clothing her in black-and-gold floral armor, pink divine light, and
+underworld mist.
+
+See [[Maarin's Magical Girl Transformation|Maarins-Magical-Girl-Transformation]].
+
 ## Related pages
 
+- [[Maarin's Magical Girl Transformation|Maarins-Magical-Girl-Transformation]]
 - [[Maarin's Artifacts and Signature Items|Maarin-Artifacts]]
 - [[Party Roster]]
 - [[Matcha Frappuccino]]
