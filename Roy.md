@@ -45,6 +45,12 @@ Roy is a bard whose confirmed instrument is the ocarina. Their exact archetype, 
 
 Roy's exceptional ability to tell lies is a defining skill. The source of that talent—skill ranks, feats, magic, class abilities, artifacts, or personal aptitude—has not yet been recorded.
 
+## Magical girl transformation
+
+Roy has gained the ability to use a magical wand to transform into a magical girl. The transformed appearance retains Roy's current black curls with pink and purple dyed sections and replaces their usual performance attire with layered pink-and-lavender regalia built around heart, star, ribbon, and musical motifs.
+
+The wand's origin and the transformation's exact mechanical effects have not yet been recorded. See [[Roy's Magical Girl Transformation|Roys-Magical-Girl-Transformation]] for the canonical visual reference and current details.
+
 ## Pure mortal among godlings
 
 The bloodline system grants pure mortals a different progression from divine bloodlines. Roy's lack of godling ancestry is therefore mechanically and narratively significant rather than an absence of character power.
@@ -88,6 +94,7 @@ The guardian's exact name, control item, spell-absorption limits, and full stati
 
 ## Related pages
 
+- [[Roy's Magical Girl Transformation|Roys-Magical-Girl-Transformation]]
 - [[Roy's Artifacts and Signature Items|Roy-Artifacts]]
 - [[Roy's Adamantine Shield Guardian|Roys-Adamantine-Shield-Guardian]]
 - [[Party Roster]]
