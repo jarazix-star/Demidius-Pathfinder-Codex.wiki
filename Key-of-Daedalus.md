@@ -64,6 +64,8 @@ The Paranoia Fatal Flaw already created by the Key is not known to have ended.
 
 ## Related pages
 
+- [[Demidius and Aristea's Engagement|Demidius-and-Aristeas-Engagement]]
+
 - [[Artifacts]]
 - [[Strategic Assets]]
 - [[Fatal Flaws]]

@@ -1,5 +1,11 @@
 # Events and Timeline
 
+## Divine Anchoring
+
+Immediately after defeating the false Oros beneath the Champions' garrison, the party tied themselves to Divine Sources to gain protection against Realm Magic. Demidius established a temple-level bond, replacing the weaker shrine-level source he had possessed before. The individual sources chosen by the other heroes have not yet been recorded.
+
+**Full event:** [[Divine Anchoring|Divine-Anchoring]]
+
 ![A living chart-table chronicle of the Arrival](images/events/events-and-timeline-v2.png)
 
 This is the master event index for **The Arrival**. Dates are included only
@@ -97,6 +103,11 @@ supported relative order.
   the future of the exposed [Champions](Champions) faction.
 
 ## Related indexes
+
+- [Demidius's Address to the Senate of Tradegulf](Address-to-the-Senate-of-Tradegulf)
+- [Demidius, Mayor of Tradegulf](Demidius-Mayor-of-Tradegulf)
+- [Divine Anchoring](Divine-Anchoring)
+- [Maarin's Divine Anchor](Maarins-Divine-Anchor)
 
 - [Campaign Timeline](Campaign-Timeline) — the earlier detailed chronology retained for compatibility.
 - [Campaign Guide](Campaign-Guide)

@@ -52,6 +52,8 @@ Demidius's romantic-intentions [[Fatal Flaw|Fatal-Flaws]] may make some intentio
 
 ## Related pages
 
+- [[Demidius and Aristea's Engagement|Demidius-and-Aristeas-Engagement]]
+
 - [[Demidius Thorne]]
 - [[Aristea]]
 - [[Aristea Enontië|Aristea-Enontie]]

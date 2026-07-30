@@ -112,6 +112,9 @@ rays. She helped complete the trial and received **2 Boons**.
 
 ## Related pages
 
+- [[Demidius and Aristea's Engagement|Demidius-and-Aristeas-Engagement]]
+- [[Demidius, Mayor of Tradegulf|Demidius-Mayor-of-Tradegulf]]
+
 - [[Aristea's Artifacts and Signature Items|Aristea-Artifacts]]
 - [[Aristea’s Reincarnation|Aristeas-Reincarnation]]
 - [[Aristea of the Shifting Tides|Aristea]]

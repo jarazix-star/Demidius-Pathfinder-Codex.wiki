@@ -225,6 +225,10 @@ These are operational constraints requiring prearranged extraction authority, in
 
 ## Related pages
 
+- [[Demidius's Address to the Senate of Tradegulf|Address-to-the-Senate-of-Tradegulf]]
+- [[Demidius, Mayor of Tradegulf|Demidius-Mayor-of-Tradegulf]]
+- [[Divine Anchoring]]
+
 - [[Demidius — Canonical Art|Demidius-Art]]
 - [[Build Philosophy]]
 - [[Demidius Optimization Update]]
@@ -250,3 +254,4 @@ These are operational constraints requiring prearranged extraction authority, in
 - [[Paradox]]
 - [[Hellknight Order of the Godclaw]]
 - [[Kiss from a Rose]]
+- [[Demidius and Aristea's Engagement|Demidius-and-Aristeas-Engagement]]

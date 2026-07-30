@@ -249,6 +249,9 @@ The original `Gods` sheet is historical. Current faction membership should be up
 
 ## Related pages
 
+- [[Divine Anchoring]]
+- [[Maarin's Divine Anchor|Maarins-Divine-Anchor]]
+
 - [[Campaign Guide]]
 - [[Campaign Timeline]]
 - [[Notable Figures]]

@@ -260,6 +260,8 @@ The workbook spells Lilly as “Lily” and Zujuck as “Zujuc.” This wiki ret
 
 ## Related pages
 
+- [[Demidius and Aristea's Engagement|Demidius-and-Aristeas-Engagement]]
+
 - [[The Ballad of the Dawnrunner]]
 - [[Dawnrunner Ship Design|Dawnrunner-Ship-Design]]
 - [[Dawnrunner — Captain's Quarters|Dawnrunner-Captains-Quarters]]

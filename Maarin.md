@@ -230,6 +230,9 @@ See [[Maarin's Magical Girl Transformation|Maarins-Magical-Girl-Transformation]]
 
 ## Related pages
 
+- [[Maarin's Divine Anchor|Maarins-Divine-Anchor]]
+- [[Divine Anchoring]]
+
 - [[Maarin's Magical Girl Transformation|Maarins-Magical-Girl-Transformation]]
 - [[Maarin's Artifacts and Signature Items|Maarin-Artifacts]]
 - [[Party Roster]]

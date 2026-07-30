@@ -1,5 +1,9 @@
 # Hermes
 
+## The journey as worship
+
+Among Hermes's followers in [[Tradegulf]], pilgrimage is woven into ordinary religious practice. Most travel to [[Glistria]] for services, either by a half-day walk or a two-hour ferry crossing. Because Hermes governs roads, travelers, and safe passage, the journey to the temple is considered part of the service rather than merely the means of reaching it.
+
 ![Hermes, god of trickery, travel, community, liberation, and luck](images/deities/hermes-arrival-v2.png)
 
 ## In Greek myth
@@ -32,6 +36,11 @@ who possessed it beforehand remain unknown.
 - Locally cached artwork source: [Wikimedia image](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Hermes_Ingenui_Pio-Clementino_Inv544.jpg/330px-Hermes_Ingenui_Pio-Clementino_Inv544.jpg). Licensing and attribution details are available through the linked encyclopedia record.
 
 ## Related pages
+
+- [[Tradegulf]]
+- [[Glistria]]
+- [[Demidius's Address to the Senate of Tradegulf|Address-to-the-Senate-of-Tradegulf]]
+- [[Demidius, Mayor of Tradegulf|Demidius-Mayor-of-Tradegulf]]
 
 - [[Greek Mythology]]
 - [[Gods and Divine Factions]]

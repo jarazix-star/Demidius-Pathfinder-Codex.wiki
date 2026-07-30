@@ -40,6 +40,9 @@ Maker's Knot.
 
 ## Related pages
 
+- [[Demidius, Mayor of Tradegulf|Demidius-Mayor-of-Tradegulf]]
+- [[Demidius's Address to the Senate of Tradegulf|Address-to-the-Senate-of-Tradegulf]]
+
 - [[Vornix Drazgul]]
 - [[Dawnrunner]]
 - [[Demidius Thorne]]

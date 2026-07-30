@@ -7,6 +7,8 @@
 - [[Nysia]]
 - [[Isles of Berres]]
 - [[Events and Timeline]]
+- [[Divine Anchoring]]
+- [[Maarin's Divine Anchor|Maarins-Divine-Anchor]]
 - [[Campaign Timeline]]
 - [[Awakening on Sounon]]
 - [[Maarin's Petition to Nereus|Maarins-Petition-to-Nereus]]
@@ -74,6 +76,9 @@
 - [[Achilles]]
 - [[Battle for Tradegulf]]
 - [[Tradegulf]]
+- [[Demidius's Address to the Senate of Tradegulf|Address-to-the-Senate-of-Tradegulf]]
+- [[Demidius, Mayor of Tradegulf|Demidius-Mayor-of-Tradegulf]]
+- [[Demidius and Aristea's Engagement|Demidius-and-Aristeas-Engagement]]
 - [[Old Nysian Power Vacuum|Old-Nysian-Power-Vacuum]]
 - [[Champions]]
 - [[The Crafter's Bow|Crafter's-Bow]]
@@ -165,6 +170,4 @@
 - [[Option Index]]
 - [[Getting Started]]
 - [[Editorial Standards]]
-
-- [Demidius and Aristea's Engagement](Demidius-and-Aristeas-Engagement)
 

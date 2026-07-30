@@ -1,5 +1,9 @@
 # Tradegulf
 
+## Hermes worship and the Glistria journey
+
+Tradegulf's followers of [[Hermes]] generally travel to [[Glistria]] for formal services rather than maintaining a major local temple of their own. The journey is practical—approximately a half-day walk or a two-hour ferry ride—but it is also devotional. For these worshippers, traveling to the temple is itself part of the act of worship, honoring Hermes through the road, the crossing, and safe arrival.
+
 ![Members of both crews helping Tradegulf recover](images/locations/tradegulf-recovery-crossroads.png)
 
 *Interpretive recovery scene: Amparo, Filius, Tulip, and a helmeted Rickard
@@ -76,6 +80,10 @@ Nysian authority. Control of the city could influence:
 - The party's objectives in Tradegulf after the vigilante confrontation.
 
 ## Related pages
+
+- [[Demidius's Address to the Senate of Tradegulf|Address-to-the-Senate-of-Tradegulf]]
+- [[Demidius, Mayor of Tradegulf|Demidius-Mayor-of-Tradegulf]]
+- [[Maarin's Divine Anchor|Maarins-Divine-Anchor]]
 
 - [[Old Nysian Power Vacuum|Old-Nysian-Power-Vacuum]]
 - [[Glistria]]

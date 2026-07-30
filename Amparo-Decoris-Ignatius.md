@@ -1,5 +1,7 @@
 # Amparo Decoris Ignatius
 
+> **Current divine-source connection:** Following the battle beneath the Champions' garrison, Amparo continued their community service and connected themself to the Hestian temple in Clankton. The temple is a **Level 6 Divine Source**, which Amparo treats as **Level 7**.
+
 ![Amparo Decoris Ignatius character reference sheet](images/amparo-reference-sheet.png)
 
 Amparo Decoris Ignatius is a 17th-level player character, life oracle, first
@@ -136,6 +138,10 @@ festivities helped distract the storm giants while [[Odysseus]] stole the final
 component of the [[Scepter of Keto]].
 
 ## Related pages
+
+- [[Demidius's Address to the Senate of Tradegulf|Address-to-the-Senate-of-Tradegulf]]
+- [[Divine Anchoring]]
+- [[Demidius, Mayor of Tradegulf|Demidius-Mayor-of-Tradegulf]]
 
 - [[Amparo's Artifacts and Signature Items|Amparo-Artifacts]]
 - [[Party Roster]]

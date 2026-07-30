@@ -104,6 +104,9 @@ or developed a lasting command structure.
 
 ## Related pages
 
+- [[Demidius's Address to the Senate of Tradegulf|Address-to-the-Senate-of-Tradegulf]]
+- [[Demidius, Mayor of Tradegulf|Demidius-Mayor-of-Tradegulf]]
+
 - [[The Crafter's Bow|Crafter's-Bow]]
 - [[Grand Artifact Auction]]
 - [[Old Nysian Power Vacuum|Old-Nysian-Power-Vacuum]]

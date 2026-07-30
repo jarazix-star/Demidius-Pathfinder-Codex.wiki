@@ -83,6 +83,9 @@ organization.
 
 ## Related pages
 
+- [[Demidius's Address to the Senate of Tradegulf|Address-to-the-Senate-of-Tradegulf]]
+- [[Demidius, Mayor of Tradegulf|Demidius-Mayor-of-Tradegulf]]
+
 - [[Champions]]
 - [[Cobras]]
 - [[Makers Knot|Makers-Knot]]

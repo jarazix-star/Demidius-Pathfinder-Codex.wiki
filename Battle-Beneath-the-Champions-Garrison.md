@@ -1,5 +1,7 @@
 # Battle Beneath the Champions' Garrison
 
+> **Lasting consequence:** Following this battle, the party undertook the [[Divine Anchoring|Divine-Anchoring]], tying themselves to Divine Sources for protection against Realm Magic.
+
 ![The false Oros revealed as a kobold mortal god of Fel](images/events/false-oros-revealed.png)
 
 A few days after [[Demidius's Speech to the Crafter's Bow|Demidius-Speech-to-the-Crafters-Bow]], [[Maarin]] asked [[Demidius Thorne]] to accompany her to meet [[Oros of the Blossom and the Champions|Champions]]. Several companions intended to go, so the full party came with them.
@@ -70,6 +72,10 @@ These **Boons** are the campaign reward currency described on [[Boons]], not obe
 - What becomes of the Champions faction after the exposure of its leader?
 
 ## Related pages
+
+- [[Divine Anchoring]]
+- [[Maarin's Divine Anchor|Maarins-Divine-Anchor]]
+- [[Demidius and Aristea's Engagement|Demidius-and-Aristeas-Engagement]]
 
 - [[Events and Timeline]]
 - [[Campaign Timeline]]

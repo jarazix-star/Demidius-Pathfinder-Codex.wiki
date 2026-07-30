@@ -313,3 +313,10 @@ When a campaign ruling changes:
 3. Search the repository for the affected CR identifier.
 4. Re-evaluate every dependent recommendation.
 5. Record the change in `CHANGELOG.md`.
+
+## Related pages
+
+- [[Divine Anchoring]]
+- [[Maarin's Divine Anchor|Maarins-Divine-Anchor]]
+- [[Divine Progression Engine]]
+- [[Gods and Divine Factions]]

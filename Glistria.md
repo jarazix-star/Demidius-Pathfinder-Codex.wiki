@@ -1,5 +1,9 @@
 # Glistria
 
+## Regional worship of Hermes
+
+Glistria serves as the principal center of [[Hermes]] worship for nearby [[Tradegulf]]. Most of Tradegulf's Hermetic faithful make the half-day walk or take the roughly two-hour ferry to attend services here. The trip is not merely transportation: the journey to the temple is regarded as part of the worship itself.
+
 ![Canonical map of Glistria](images/locations/glistria-map-canonical.png)
 
 *[Open the full-resolution 6144 × 4608 map](images/locations/glistria-map-canonical.png). This lossless source is the canonical visual record for Glistria's mapped geography, districts, and landmarks.*
@@ -85,6 +89,10 @@ Glistria lies on the road and river corridor east of Tradegulf and near [[Arverd
 - Sites beyond the cropped southern and western edges of the supplied map.
 
 ## Related pages
+
+- [[Demidius's Address to the Senate of Tradegulf|Address-to-the-Senate-of-Tradegulf]]
+- [[Demidius, Mayor of Tradegulf|Demidius-Mayor-of-Tradegulf]]
+- [[Hermes]]
 
 - [[Nysia]]
 - [[Zatera]]

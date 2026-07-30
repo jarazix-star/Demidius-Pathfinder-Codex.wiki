@@ -65,6 +65,11 @@ long after Declan's fall Demidius departed.
 
 ## Related pages
 
+- [[Demidius and Aristea's Engagement|Demidius-and-Aristeas-Engagement]]
+- [[Demidius's Address to the Senate of Tradegulf|Address-to-the-Senate-of-Tradegulf]]
+- [[Demidius, Mayor of Tradegulf|Demidius-Mayor-of-Tradegulf]]
+- [[Demidius's Speech to the Crafter's Bow|Demidius-Speech-to-the-Crafters-Bow]]
+
 - [[Campaign Timeline]]
 - [[Aristea]]
 - [[Sly]]

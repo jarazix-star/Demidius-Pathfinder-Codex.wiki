@@ -85,6 +85,8 @@ Not yet recorded:
 
 ## Related pages
 
+- [[Demidius and Aristea's Engagement|Demidius-and-Aristeas-Engagement]]
+
 - [[Aristea Enontië|Aristea-Enontie]]
 - [[Aristea of the Shifting Tides|Aristea]]
 - [[One Spring of My Own|Sacrifice-of-the-Key-of-Daedalus]]
