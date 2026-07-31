@@ -2,7 +2,7 @@
 
 ![The simulacra of Demidius and Aristea welcoming travelers at Kiss from a Rose](images/locations/kiss-from-a-rose-hostel.png)
 
-**Kiss from a Rose** is a hostel owned by [[Demidius Thorne]] in a suburb of [[Glistria]]. [[Siopi]] donated half of the money needed to open it. That contribution is part of Siopi's legacy, but the current record identifies Demidius—not Siopi—as the hostel's owner.
+**Kiss from a Rose** is a hostel owned by [[Demidius Thorne]] in a suburb of [[Glistria]]. [[Siopi]] donated half of the money needed to open it as part of what she left behind when she departed the party (see [[Siopi]]), alongside a great deal of other gold and equipment. That contribution is part of Siopi's legacy, but the current record identifies Demidius—not Siopi—as the hostel's owner.
 
 ## Recorded profile
 

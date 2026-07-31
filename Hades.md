@@ -33,3 +33,5 @@ Hades was the eldest son of Kronos and Rhea and received the Underworld when he 
 - [[The Mother's Lament|The-Mothers-Lament]]
 - [[Obsidian Crown]]
 - [[Terra Obscura]]
+- [[The Attack on the Warehouse|The-Attack-on-the-Warehouse]]
+- [[Siopi]]

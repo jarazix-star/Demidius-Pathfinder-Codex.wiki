@@ -5,9 +5,11 @@
 *The expedition returned only fragments of the divine forces that entered the Necropolis.*
 
 The **Necropolis Expedition** was one of the largest known mass-casualty
-operations of [[The Culling]]. Its objective, route, and exact
-calendar date have not yet been recovered, but the surviving force counts and
-several named outcomes are established.
+operations of [[The Culling]]. Its exact route and calendar date have not
+yet been recovered, but its motivating cause, the surviving force counts,
+and several named outcomes are established.
+
+**Why the expedition happened:** [[Maarin's Fourth Dark Prophecy|Maarins-Fourth-Dark-Prophecy]] warned that if the group did not go to the Necropolis, Prince Luis and many others would die. Shortly after that vision, [[Hermes]] and [[Persephone]] cursed [[Siopi]] and [[Demidius Thorne]] directly (halving Demidius's Suzerain Template bonus; giving Siopi a −20 penalty on all Knowledge checks) and made clear that eliminating the Necropolis was their **penance** — very likely connected to the fallout of [[The Attack on the Warehouse|The-Attack-on-the-Warehouse]] and Siopi's Hastur affliction, though that link is not stated outright. Around this same time, [[Roy]] reappeared and revealed the connection between the Ivory Ladder, the [[Maker's Knot|Makers-Knot]], [[Terra Obscura]], and the Merchant Guild (see [[Court of Roses]]); the Crown then formally tasked the party with taking out the Maker's Knot first, and the Necropolis afterward. A scouting mission ahead of the assault discovered the Maker's Knot was running slaves **to the Necropolis itself**, tying its slave trade directly to [[Praxius]]'s forges. See [[Maarin's Fourth Dark Prophecy|Maarins-Fourth-Dark-Prophecy]] for the full account of the prophecy and penance.
 
 **The Necropolis itself was led by [[Aurellion|Grave-Regent]], the Grave Regent** — a human demigod of Aphrodite and third, secret brother of [[Demidius Thorne]], publicly thought dead and covertly protected by [[Aphrodite]]. At the time of this expedition, Aurellion was a **Lich**, ruling the Necropolis through its **[[Silent Council]]** alongside **[[Praxius]]** (the Drow Flesh Artisan, head of the forges), **[[Vorun]]** (the Ravenous King, ghoul champion of [[Pik]]), and **[[Seraphel]]** (the Fallen General, a Wight and Oracle of Bones). Most of the Council besides Aurellion himself began as servants of rival pantheons that had invaded during previous Cullings, whom Aurellion had defeated and dominated into defending Nysia rather than attacking it. The full story connecting his leadership to this expedition's casualties and outcome has not yet been written; do not assume the party or any allied force knew whose domain — or whose brother — they were entering.
 
@@ -55,7 +57,7 @@ Reaction to the apparent defeat of the Necropolis's Lich ruler was mixed: many o
 
 The following details remain open for later campaign evidence:
 
-- the expedition's original mission and destination within the Necropolis;
+- the expedition's exact destination and route within the Necropolis (motivating cause is now known — see [[Maarin's Fourth Dark Prophecy|Maarins-Fourth-Dark-Prophecy]]);
 - the full story of the Grave Regent's leadership of the Necropolis and its relationship to this expedition, including how he survived his own apparent defeat (forthcoming from the user);
 - the enemy forces or hazards responsible for the casualties elsewhere in the expedition, beyond the confirmed [[Silent Council]] membership and the [[Battle of the Feeding Pits|Battle-of-the-Feeding-Pits]];
 - why part of Hermes's force remained as ghouls, and whether [[Vorun]] or [[Pik]] are connected to that outcome;
@@ -79,5 +81,11 @@ The following details remain open for later campaign evidence:
 - [[Vorun]]
 - [[Seraphel]]
 - [[Kamryn]]
+- [[Court of Roses]]
+- [[Maker's Knot|Makers-Knot]]
+- [[Terra Obscura]]
+- [[Roy]]
+- [[Maarin's Fourth Dark Prophecy|Maarins-Fourth-Dark-Prophecy]]
+- [[The Attack on the Warehouse|The-Attack-on-the-Warehouse]]
 - [[Pik]]
 - [[Battle of the Feeding Pits|Battle-of-the-Feeding-Pits]]

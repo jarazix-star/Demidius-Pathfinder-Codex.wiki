@@ -11,6 +11,8 @@ became a demigod. That transformation gave Eris a separate claim over them.
 
 Amparo and the minor goddess Ena share the same father and are half-sisters.
 
+Amparo's player, Calliopie (they/them), previously played **[[Siopi]]**. Amparo joined the party in Siopi's place after Siopi departed. See [[Siopi]] for that departure.
+
 ## Character identity
 
 | Field | Confirmed information |
@@ -141,6 +143,7 @@ component of the [[Scepter of Keto]].
 
 - [[Demidius's Address to the Senate of Tradegulf|Address-to-the-Senate-of-Tradegulf]]
 - [[Divine Anchoring]]
+- [[Siopi]]
 - [[Demidius, Mayor of Tradegulf|Demidius-Mayor-of-Tradegulf]]
 
 - [[Amparo's Artifacts and Signature Items|Amparo-Artifacts]]

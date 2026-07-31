@@ -252,6 +252,8 @@ Isolated by the fallout — Roy vanished afterward, and Maarin, at the time at b
 
 Demidius's progress is not free. Known Fatal Flaws require daily gambling, make disengaging from battle difficult, impair some judgments of intent, and impose paranoia after use of the Key of Daedalus. The inherited demiplane adds a Loyalty Fatal Flaw to those who receive its sleep blessing.
 
+Hermes and Persephone also cursed Demidius directly, halving the bonus granted by his Suzerain Template, as part of the penance imposed on him and [[Siopi]] ahead of the [[Necropolis Expedition|Necropolis-Expedition]] (see [[Maarin's Fourth Dark Prophecy|Maarins-Fourth-Dark-Prophecy]]). Whether this curse was ever lifted has not been recorded.
+
 These are operational constraints requiring prearranged extraction authority, independent verification, controlled daily routines, corridor security, and careful consent around the demiplane.
 
 ## Related pages
@@ -264,6 +266,8 @@ These are operational constraints requiring prearranged extraction authority, in
 - [[Prince Luis|Prince-Luis]]
 - [[Necropolis Expedition]]
 - [[Battle of the Feeding Pits|Battle-of-the-Feeding-Pits]]
+- [[Maarin's Fourth Dark Prophecy|Maarins-Fourth-Dark-Prophecy]]
+- [[The Attack on the Warehouse|The-Attack-on-the-Warehouse]]
 - [[Court of Roses]]
 - [[Terra Obscura]]
 

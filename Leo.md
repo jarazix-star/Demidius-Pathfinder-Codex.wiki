@@ -20,9 +20,9 @@ Leo assisted in a raid on the [[Maker's Knot|Makers-Knot]]. This raid is now kno
 
 ## Bringing Siopi to justice
 
-**[[Siopi]]** came under the spell of **[[Hastur]]** — the first confirmed instance of Hastur's influence reaching into an actual campaign event rather than remaining background lore. In response, the gods sent Leo, as Champion of Hermes, to bring Siopi to justice on their behalf.
+**[[Siopi]]** came under the spell of **[[Hastur]]** — the first confirmed instance of Hastur's influence reaching into an actual campaign event rather than remaining background lore. In response, the gods sent Leo, as Champion of Hermes, to bring Siopi to justice on their behalf: leading a combined force of [[Hades]], [[Hermes]], and [[Persephone]] in the [[The Attack on the Warehouse|The-Attack-on-the-Warehouse]], where the party's own Yellow Sign-afflicted crew turned on their allies as Siopi tried to flee.
 
-This was a precipitating event in the chain that eventually led to Siopi's death — but Siopi was not killed by Leo, and the exact cause of her death remains separately unrecorded. What Siopi did or became while under Hastur's spell, and whether the gods' judgment against them was just, has not been resolved.
+**Leo struck Siopi down himself** as she tried to run. She did not stay dead: Maarin and Demidius spent Boons to petition the gods to cure and spare her, and the gods agreed — at the cost of taking her recovered family from her a second time. Siopi survived, devastated, and left the party soon after. Her actual final death came later, off-camera, at the hands of **[[Tenor]]** — see [[Siopi]]. What Siopi did or became while under Hastur's spell, and whether the gods' judgment against her was just given the circumstances, has not been resolved.
 
 ## The Necropolis Expedition and death
 
@@ -38,8 +38,8 @@ Because Leo's soul could not be recovered, the office of Champion of Hermes stoo
 
 - Leo's ancestry, class, level, and full combat history as Champion of Hermes.
 - The details of the Maker's Knot raid he assisted in.
-- The full circumstances of Hastur's spell over Siopi — how it began, what it made them do or become, and how it ended.
-- What "justice for the gods" against Siopi actually consisted of, and how it led toward her eventual death.
+- The full circumstances of Hastur's spell over Siopi — how it began and what it made her do or become.
+- Whether the gods' judgment against Siopi was just, given she was acting under Hastur's influence rather than freely.
 - Who or what locked Leo's soul away, and whether it could ever be undone.
 - The first, earlier encounter between Leo and Vorun, which has not been recorded.
 
@@ -56,3 +56,7 @@ Because Leo's soul could not be recovered, the office of Champion of Hermes stoo
 - [[Battle Beneath the Champions' Garrison|Battle-Beneath-the-Champions-Garrison]]
 - [[Hermes]]
 - [[Notable Figures]]
+- [[The Attack on the Warehouse|The-Attack-on-the-Warehouse]]
+- [[Hades]]
+- [[Persephone]]
+- [[Terra Obscura]]

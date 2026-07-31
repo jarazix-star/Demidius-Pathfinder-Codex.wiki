@@ -1,10 +1,12 @@
-# Maarin's First Dark Prophecy
+# Maarin's Third Dark Prophecy
 
 ![Maarin, Okeanikos, Filius, and Amparo discussing the golden-scythe prophecy aboard the Matcha Frappuccino](images/scenes/filius-prophecy-council.png)
 
 *Interpretive scene: the Matcha Frappuccino officers consider the warned future after Filius has been found.*
 
-Shortly after returning from **Yuletown**, [[Maarin]] experienced her first vision from the **Dark Prophecy** Fatal Flaw. The vision led the party to [[Filius]], but the catastrophic future it depicted has not occurred and should not be treated as inevitable.
+> **Renumbered.** This page's file name and some older cross-links still say "First," but the user has confirmed this is actually Maarin's **third** confirmed **Dark Prophecy** vision — after the one concerning [[Okeanikos]] ([[Maarin's Second Dark Prophecy|Maarins-Second-Dark-Prophecy]]), and before the one concerning the [[Necropolis Expedition|Necropolis-Expedition]] ([[Maarin's Fourth Dark Prophecy|Maarins-Fourth-Dark-Prophecy]]). Maarin's actual first Dark Prophecy has not yet been recorded. The file itself keeps its original name for link stability.
+
+Shortly after returning from **Yuletown**, [[Maarin]] experienced this vision from the **Dark Prophecy** Fatal Flaw. The vision led the party to [[Filius]], but the catastrophic future it depicted has not occurred and should not be treated as inevitable.
 
 ## The vision
 
@@ -41,7 +43,7 @@ Filius is now alive and serves as a healer aboard the *[[Matcha Frappuccino]]*. 
 The following are established facts:
 
 - Maarin rolled Dark Prophecy as a Fatal Flaw.
-- This was her first vision from that flaw.
+- This is her third confirmed vision from that flaw, after the Okeanikos prophecy and before the Necropolis one.
 - It occurred shortly after the party returned from Yuletown.
 - The vision led the party to Filius.
 - Filius is currently alive.
@@ -58,7 +60,7 @@ The death of Filius, Gaia's war, destruction of the pantheons, collapse of the M
 - Why the pantheons' destruction causes reality to fail.
 - The identity of the galaxy-eyed observer and the nature of the “experiment.”
 - Whether the vision is inevitable, conditional, symbolic, or one possible future.
-- How this first vision relates to Maarin's later prophecy concerning [[Okeanikos]].
+- The content of Maarin's still-unrecorded **first** Dark Prophecy.
 
 ## Related pages
 
@@ -67,3 +69,5 @@ The death of Filius, Gaia's war, destruction of the pantheons, collapse of the M
 - [[Gaia]]
 - [[Fatal Flaw Catalog]]
 - [[Campaign Timeline]]
+- [[Maarin's Second Dark Prophecy|Maarins-Second-Dark-Prophecy]]
+- [[Maarin's Fourth Dark Prophecy|Maarins-Fourth-Dark-Prophecy]]

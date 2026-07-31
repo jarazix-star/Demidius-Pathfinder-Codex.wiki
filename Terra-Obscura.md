@@ -72,15 +72,22 @@ While the rest of the party dealt with the Black Rose fallout and the Maker's Kn
 - Adds a rare recorded loss: the party fighting and losing a direct confrontation.
 - Gives Queen Lidda Beaumont a second confirmed instance of decisive, trusted intervention on the party's behalf.
 
-## A later, much larger destruction
+## Siopi's return, the Yellow Sign, and a later, much larger destruction
 
-Sometime after the Crown closed Terra Obscura, an explosion erased the guild and most of the surrounding district entirely, killing roughly 500 people. The stated reason: someone had left "the key to Tartarus" behind at Terra Obscura, and [[Hades]] personally destroyed the site to retrieve it rather than risk anyone else finding it. Reaction among the party and onlookers was confusion — the guildmaster had already been dealt with, so the explosion seemed to come from nowhere. Whether the "artifact of overwhelming magic" seen in the archmage's pocket during the original takedown is the same object as this later "key to Tartarus" has not been confirmed. See [[Tartarus]].
+After the Crown's closure, **[[Siopi]]** took a job at Terra Obscura as a cartographer. Around the same time, symbols of the **Yellow King** began appearing around town, and people — including crew members — started falling into the madness that follows exposure to them (see [[Hastur]] and the Yellow Sign). Siopi began writing a book about **[[Hastur]]**, and used her position at Terra Obscura to have it printed **en masse** on the guild's presses.
+
+How Siopi came to possess **"the key to Tartarus"** has not been recorded in detail; the leading theory is that she opened Terra Obscura's own vaults to get it. That night, **[[Hades]] and [[Persephone]]** together smote Terra Obscura, killing **over 500 people** — the destruction previously recorded on this page only as Hades's act, and only vaguely explained. Whether the "artifact of overwhelming magic" seen in the archmage's pocket during the original takedown is the same object as "the key to Tartarus" remains unconfirmed. See [[Tartarus]].
+
+This is very likely the "justice for the gods" episode that led the gods to send [[Leo]] after Siopi (see [[Siopi]] and [[Hastur]]), though that connection has not been stated outright.
 
 ## Open questions
 
 - The archmage mapmaker's name.
 - The exact nature and origin of the reality-altering ink, and of the "artifact of overwhelming magic" seen in his pocket.
-- What became of that artifact after the Crown took Terra Obscura — and whether it is the same object later referenced elsewhere as "the key to Tartarus," whose recovery is said to have caused Terra Obscura's later, far more total destruction. This page does not assert that connection; it is only a candidate.
+- What became of that artifact after the Crown took Terra Obscura — and whether it is the same object later referenced elsewhere as "the key to Tartarus."
+- How Siopi actually obtained the key to Tartarus, and whether she really opened Terra Obscura's vaults to get it.
+- The content of Siopi's book on Hastur, and how many copies were printed and distributed before the destruction.
+- Whether "Terra Obscura's vaults" and "the Vaults in the Necropolis" (see [[Vorun]] and [[Battle for the Bone Market|Battle-for-the-Bone-Market]]) are connected in any way.
 - The exact mechanism and Boon cost of retrieving people from outside time and space, and whether it could be repeated for others.
 - Whether the corrupted-magistrate lead and the Maker's Knot arson lead were ever separately followed up.
 - This event's exact date relative to the rest of the party's time in Tradegulf.
@@ -100,3 +107,9 @@ Sometime after the Crown closed Terra Obscura, an explosion erased the guild and
 - [[Old Nysian Power Vacuum|Old-Nysian-Power-Vacuum]]
 - [[Isles of Berres|Isles-of-Berres]]
 - [[Boons]]
+- [[Hades]]
+- [[Persephone]]
+- [[Hastur]]
+- [[Leo]]
+- [[Vorun]]
+- [[Battle for the Bone Market|Battle-for-the-Bone-Market]]

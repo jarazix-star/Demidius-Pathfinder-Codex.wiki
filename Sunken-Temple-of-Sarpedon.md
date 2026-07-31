@@ -40,7 +40,7 @@ When the party moved the connector piece, **the temple's petrification curse end
 
 ## An uneasy peace
 
-Freeing the curse released everyone it had turned to stone, including [[Filius]] — the mortal god of the World Tree whom [[Maarin]] had already glimpsed, stone-covered, in her first Dark Prophecy vision. See [[Maarin's First Dark Prophecy|Maarins-First-Dark-Prophecy]].
+Freeing the curse released everyone it had turned to stone, including [[Filius]] — the mortal god of the World Tree whom [[Maarin]] had already glimpsed, stone-covered, in her third Dark Prophecy vision. See [[Maarin's Third Dark Prophecy|Maarins-First-Dark-Prophecy]].
 
 The party made peace with the newly freed people of the temple, who gave them rewards. They did not tell their hosts that the "guardians" and golems outside — killed by Siopi and Maarin before anyone knew the curse's truth — had very likely been temple people as well, petrified rather than monstrous. That silence remains an open thread; the freed temple community has not learned what happened to their own outside the walls.
 
@@ -70,7 +70,7 @@ One of the temple people freed when the petrification curse ended turned out to 
 - [[Filius]]
 - [[Nyssa]]
 - [[Siopi]]
-- [[Maarin's First Dark Prophecy|Maarins-First-Dark-Prophecy]]
+- [[Maarin's Third Dark Prophecy|Maarins-First-Dark-Prophecy]]
 - [[Demidius Thorne]]
 - [[Roy]]
 - [[Maarin]]

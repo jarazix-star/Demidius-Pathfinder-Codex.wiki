@@ -46,7 +46,7 @@ A pre-Tradegulf side quest saw the party recover a **Seed of the World Tree**, w
 
 [[Maarin]] found Filius because her first vision from the Dark Prophecy Fatal Flaw showed a stone-covered man wielding a staff that appeared to be made from a branch of Yggdrasil. A cloaked figure with a golden scythe killed the man, triggering Gaia's awakening, a primordial war against every pantheon, the collapse of the Material Plane, and the erasure and recreation of the cosmos by an unidentified observer outside reality.
 
-The vision's stone-covered man is identified with Filius because it led the party to him. Filius remains alive, so his prophesied death and its consequences have not occurred. The vision does not establish that his actual staff is literally a branch of Yggdrasil. See [[Maarin's First Dark Prophecy|Maarins-First-Dark-Prophecy]].
+The vision's stone-covered man is identified with Filius because it led the party to him. Filius remains alive, so his prophesied death and its consequences have not occurred. The vision does not establish that his actual staff is literally a branch of Yggdrasil. See [[Maarin's Third Dark Prophecy|Maarins-First-Dark-Prophecy]].
 
 ## Mystic Theurge and healer
 
@@ -97,7 +97,7 @@ During downtime, Filius visits a park and plays cards with a group of three old 
 - [[Okeanikos]]
 - [[Alley]]
 - [[Tulip]]
-- [[Maarin's First Dark Prophecy|Maarins-First-Dark-Prophecy]]
+- [[Maarin's Third Dark Prophecy|Maarins-First-Dark-Prophecy]]
 - [[Battle for the Bone Market|Battle-for-the-Bone-Market]]
 - [[Bone Market]]
 - [[Vorun]]

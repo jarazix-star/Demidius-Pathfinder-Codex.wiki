@@ -63,6 +63,10 @@ The record does not yet establish:
 - whether the rite can be detected, suppressed, transferred, or broken;
 - whether Tenor could alter or revoke it before his death.
 
+## Killing Siopi
+
+**Tenor personally killed [[Siopi]], off-camera**, around the time she had already left the party (following [[Amparo Decoris Ignatius]]'s arrival in her place). Siopi cannot be resurrected. Because Tenor killed her directly rather than one of Smokey Roberts's other children doing so, it is not established that his own bloodline rite below — which transfers power specifically between siblings — applies to her death.
+
 ## The Misthold consequence
 
 After [[Siopi]], the eldest of Smokey Roberts's children, died, a
@@ -89,3 +93,5 @@ the precise limits of his magic-perceiving eye remain unknown.
 - [[Nyssa]]
 - [[Tenor's Bloodline Rite|Tenors-Bloodline-Rite]]
 - [[Events and Timeline]]
+- [[Amparo Decoris Ignatius]]
+- [[Kiss from a Rose]]

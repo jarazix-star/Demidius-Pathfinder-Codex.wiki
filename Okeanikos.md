@@ -29,7 +29,7 @@ The supplied miniature depicts him in scaled armor and a sweeping cloak, holding
 
 ## The dark prophecy and the egg
 
-Before Okeanikos's birth, Maarin received a dark prophecy warning of his coming. The party hunted for him while he was still contained within an egg.
+Before Okeanikos's birth, Maarin received her second confirmed Dark Prophecy — see [[Maarin's Second Dark Prophecy|Maarins-Second-Dark-Prophecy]] — warning of his coming. The party hunted for him while he was still contained within an egg.
 
 Whoever recovered the egg would gain substantial influence over what Okeanikos became. The party reached and rescued him from the hidden temple at [[Lavawyn Point|Sunlit-Chain#lavawyn-point-and-the-hidden-temple]] on Volcaris, preventing another power from shaping his development. The present record does not identify competing seekers, the wording of the prophecy, the precise chamber and protections that concealed the egg, or what would have happened if another faction had claimed it.
 
@@ -152,5 +152,6 @@ the kobold fled. He received **2 Boons** when the party completed the trial.
 - [[Godling Bloodlines]]
 - [[Gods and Divine Factions]]
 - [[Maarin's Petition to Nereus|Maarins-Petition-to-Nereus]]
+- [[Maarin's Second Dark Prophecy|Maarins-Second-Dark-Prophecy]]
 - [[Aelwyn]]
 - [[Filius]]

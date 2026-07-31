@@ -39,6 +39,8 @@ connecting the Maker's Knot to an Underdark city-state, the Silent Council,
 the head of the Merchant Guild, the Ivory Ladder, multiple nobles, roughly
 fifteen senators, and several magistrates.
 
+A scouting mission ahead of the [[Necropolis Expedition|Necropolis-Expedition]] later confirmed this directly: the Maker's Knot was running slaves **to the Necropolis itself**, tying its slave-sales network to [[Praxius]]'s forges there.
+
 The records identified **[[Praxius]]** as both the hidden fourth owner of the
 Merchant Guild and the leader of the Ivory Ladder. They also recorded
 contracts priced at roughly **1,000 gp each**, with buyers supplied +1 weapons,

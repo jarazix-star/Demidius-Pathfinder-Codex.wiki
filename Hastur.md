@@ -64,22 +64,25 @@ around hidden chambers, and they actively work to bring innocents into the
 fold by exposing them to the Yellow Sign. The cult's defining themes are
 decadence, disorder, and nihilism.
 
-None of this has yet been placed in Zatera. Whether a Yellow King cult
-exists anywhere in the campaign, whether it survived or followed Hastur's
-crossing at the Arrival, and what it might look like transplanted into
-Zatera's ports and courts remain open story hooks.
+**This has now been placed in Zatera, through Siopi.** After the Nightmare-gate incident fractured her mind (see below), Siopi's Hastur-aware personality took a cartographer's job at **[[Terra Obscura]]**, began writing a book about Hastur, and used the guild's own presses to print it **en masse**. Around the same time, symbols of the Yellow Sign began appearing around Tradegulf, and people — including party crew members — started falling into the madness that follows exposure to it. This is the campaign's first confirmed Yellow King cult activity, and it matches [[Dream]]'s general rule that this is how Old One cults actually start.
 
 ## Siopi under Hastur's spell
 
 **[[Siopi]]** came under Hastur's spell — the first confirmed instance of his
 influence reaching into an actual campaign event rather than remaining
 background lore. In response, the gods sent **[[Leo]]**, then Champion of
-Hermes, to bring Siopi to justice on their behalf. That act became a
-precipitating event in the chain that eventually led to Siopi's death,
-though she was not killed by Leo directly, and the exact circumstances of
-her death remain separately unrecorded. See [[Leo]] and [[Siopi]].
+Hermes, to bring Siopi to justice on their behalf, leading a combined force
+of Hades, Hermes, and Persephone in the **[[The Attack on the
+Warehouse|The-Attack-on-the-Warehouse]]**. **Leo struck Siopi down** as
+she tried to flee, but she did not stay dead: Maarin and Demidius spent
+Boons to petition the gods to cure and spare her, and the gods agreed — at
+the cost of taking her recovered family from her a second time. Siopi
+survived, devastated, left the party, and was later killed off-camera by
+**[[Tenor]]**. She cannot be resurrected. See [[Leo]] and [[Siopi]].
 
-**The mechanism is now confirmed.** Researching ingredients for Terra Obscura's reality-altering ink, Siopi accidentally opened a gate to a [[Nightmare]] realm inside the party's Tradegulf warehouse — breaching a ward that had until then kept [[Nysia]] immune to Nightmare Creatures. Something crossed through the gate and into her mind, fracturing it into multiple personalities. At least one of those personalities became aware of, and came under the spell of, Hastur. This matches [[Dream]]'s general rule that gods and Old Ones can communicate with mortals through dream — and is likely how a Yellow King cult could begin in Zatera, if one ever does.
+**The mechanism is now confirmed.** Researching ingredients for Terra Obscura's reality-altering ink, Siopi accidentally opened a gate to a [[Nightmare]] realm inside the party's Tradegulf warehouse — breaching a ward that had until then kept [[Nysia]] immune to Nightmare Creatures. Something crossed through the gate and into her mind, fracturing it into multiple personalities. At least one of those personalities became aware of, and came under the spell of, Hastur.
+
+That Hastur-aware personality eventually obtained **"the key to Tartarus"** — most likely, though unconfirmed, by opening Terra Obscura's own vaults. **[[Hades]] and [[Persephone]]** together destroyed Terra Obscura in response, killing over 500 people. See [[Terra Obscura]] and [[Tartarus]].
 
 This confirms Hastur is not merely dormant background lore: his influence
 has directly shaped at least one major campaign event.
@@ -93,7 +96,8 @@ has directly shaped at least one major campaign event.
 - What "justice for the gods" against Siopi actually required, and whether
   the gods' judgment was just given that Siopi was under Hastur's influence
   rather than acting freely.
-- Whether any cult of the Yellow King exists in Zatera, and if so, where.
+- How many people in Tradegulf were affected by the spreading Yellow Sign before Terra Obscura's destruction, and whether the madness has since spread further or been contained.
+- The content of Siopi's book and how many printed copies survive.
 - Hastur's relationship to Fel and to the other outsiders who arrived with
   them.
 - Whether Hastur holds any relationship to the Lords of Order, the New Gods,
@@ -111,6 +115,9 @@ has directly shaped at least one major campaign event.
 - [[Nightmare]]
 - [[Terra Obscura]]
 - [[Nysia]]
+- [[The Attack on the Warehouse|The-Attack-on-the-Warehouse]]
+- [[Hades]]
+- [[Persephone]]
 - [[Fel]]
 - [[Gods and Divine Factions]]
 - [[Campaign Setting]]

@@ -282,7 +282,7 @@ Poseidon created a storm that killed Maarin's family. The date, location, reason
 
 ### Maarin's first Dark Prophecy leads to Filius
 
-Shortly after returning from Yuletown, Maarin received her first vision from the Dark Prophecy Fatal Flaw. It showed Filius being killed by a cloaked golden-scythe wielder roughly ten years into a possible future, followed by Gaia's awakening, a primordial war against every pantheon, the collapse of the Material Plane, and an unidentified observer erasing and restarting the cosmos. The vision led the party to Filius, who is presently alive. See [[Maarin's First Dark Prophecy|Maarins-First-Dark-Prophecy]].
+Shortly after returning from Yuletown, Maarin received her third confirmed Dark Prophecy vision (her first two remain separately recorded — see [[Maarin]]). It showed Filius being killed by a cloaked golden-scythe wielder roughly ten years into a possible future, followed by Gaia's awakening, a primordial war against every pantheon, the collapse of the Material Plane, and an unidentified observer erasing and restarting the cosmos. The vision led the party to Filius, who is presently alive. See [[Maarin's Third Dark Prophecy|Maarins-First-Dark-Prophecy]].
 
 ### Maarin foresees Okeanikos and the party rescues his egg
 

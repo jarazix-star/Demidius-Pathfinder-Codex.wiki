@@ -23,7 +23,7 @@ Smokey. Both Siopi and Paradox are now deceased.
 | Known accomplishment | Worked with [[Nyssa]] to decipher the map in [[The Mother's Lament|The-Mothers-Lament]] |
 | Ancestry and class | Not yet recorded |
 | Birth order | Eldest known child of Smokey Roberts |
-| Current status | Deceased |
+| Current status | Deceased; killed by Tenor, off-camera; cannot be resurrected |
 
 ## Appearance
 
@@ -81,24 +81,41 @@ Both [[Demidius Thorne]] and [[Maarin]] advised Siopi to stop this research. Dem
 
 For a stretch of downtime, Siopi holed up almost entirely with her crafting equipment, trying and failing to replicate the power of **a compass** — most likely a reference to the Wayfinders that bypass Poseidon's navigation curse (see [[Strategic Assets]]), though this is not stated outright. She does not need to sleep, but also did not take the time to meditate and recover her own resources; her research included examining every inch of the map of the Isles of Berres alongside countless alchemical and magical experiments. Isolating herself this way left her Will save at only **+15**.
 
+## The Yellow Sign, the book, and Terra Obscura's destruction
+
+Siopi later took a job at **[[Terra Obscura]]** as a cartographer. Around the same time, symbols of the **Yellow King** began appearing around town, and people — including crew members — began falling into the madness that follows exposure to them. Siopi began writing a book about **[[Hastur]]**, and used her position at Terra Obscura to have it printed **en masse** on the guild's own presses.
+
+How Siopi came to possess **"the key to Tartarus"** is unrecorded in detail; the leading theory is that she opened Terra Obscura's own vaults to obtain it. That night, **[[Hades]] and [[Persephone]]** together destroyed Terra Obscura, killing over 500 people. See [[Terra Obscura]] for the fuller account of that destruction.
+
+This is very likely what the gods judged as grounds for sending [[Leo]] after Siopi "to justice for the gods" (see below) — though that connection has not been stated outright.
+
 ## Death and legacy
 
 Siopi is confirmed deceased and was the eldest of Smokey Roberts's many
 children. Their death was followed by the [[Misthold Bloodline Tournament]],
 whose magical-peach prize could exempt a recipient from [[The Culling]].
 
-The date, location, cause, killer, and witnesses of Siopi's death remain
-unrecorded. The current account does not establish that a sibling killed them
-or that their power transferred through [[Tenor]]'s bloodline rite.
+**A near-death, not the final one.** After her mind was fractured into multiple personalities by whatever crossed the Nightmare gate she opened, and after that Hastur-aware personality spread the Yellow Sign and printed a book on Hastur through Terra Obscura (see above), the gods sent **[[Leo]]**, then Champion of Hermes, to bring her "to justice for the gods." Leo led a combined force of **[[Hades]], [[Hermes]], and [[Persephone]]** in the **[[The Attack on the Warehouse|The-Attack-on-the-Warehouse]]**, striking the party's own Tradegulf warehouse while the party (minus [[Roy]]) was gathered there. As Siopi tried to flee, crew members who had themselves fallen under the Yellow Sign's spell turned and attacked; the unaffected crew and the party put them down. **Leo struck Siopi down as she tried to run.**
 
-One precipitating event is now confirmed: after her mind was fractured into multiple personalities by whatever crossed the Nightmare gate she opened (see above), at least one of those personalities came under the
-spell of **[[Hastur]]**, and in response the gods sent **[[Leo]]**, then
-Champion of Hermes, to bring Siopi "to justice for the gods." This event
-eventually led to Siopi's death — but Siopi was not killed by Leo, and the
-exact cause, date, and location of her death remain separately unrecorded.
-What Siopi did or became while under Hastur's spell, and whether the gods'
-judgment against them was just, has not been resolved. See [[Leo]] and
-[[Hastur]].
+The book was recovered afterward, and everyone found to know of Hastur through it was given a choice: have that knowledge erased, or die. The party itself was now on the gods' **very bad side**. **[[Maarin]] and [[Demidius Thorne]] spent Boons to petition the gods directly, asking them to cure Siopi and let her live. The gods agreed** — at the cost of taking Siopi's recovered family from her a **second** time. Siopi survived, devastated, and never truly recovered.
+
+Separately, **[[Hermes]] and [[Persephone]]** also cursed Siopi with a **−20 penalty on all Knowledge checks**, alongside a matching curse on Demidius, as part of the penance that led to the [[Necropolis Expedition|Necropolis-Expedition]] — see [[Maarin's Fourth Dark Prophecy|Maarins-Fourth-Dark-Prophecy]].
+
+**Her confirmed "deceased" status today is therefore not the result of this attack.** Her actual, final death was a separate, later event (see "Her actual, final death" below) — this is the second time in the current record she has "died... in ways she was unable to control" and been brought back, per her own accounting of herself above.
+
+## Leaving the party
+
+Around this same time, **[[Demidius Thorne]] came close to leaving the party — and the gods — entirely.** **Siopi did leave.** She departed the party, leaving behind a great deal of gold and equipment, including the money that funded her half-share of **[[Kiss from a Rose]]**, Demidius's hostel in Glistria. This was her exit from active adventuring, distinct from — and prior to — her final death below.
+
+It was around this same time that **[[Roy]] reappeared**, revealing the connection between the Ivory Ladder, the Maker's Knot, Terra Obscura, and the Merchant Guild (see [[Court of Roses]]). The Crown then tasked the party with taking out the Maker's Knot, and afterward the Necropolis. A scouting mission ahead of that assault discovered that the Maker's Knot was running slaves **to the Necropolis** itself — tying its slave trade directly to [[Praxius]]'s forges and the wider Necropolis economy. See [[Necropolis Expedition|Necropolis-Expedition]].
+
+Siopi's player, Calliopie (they/them), then created a new character, **[[Amparo Decoris Ignatius]]**, who joined the party in Siopi's place.
+
+## Her actual, final death
+
+**Siopi's final death is now confirmed: [[Tenor]] killed her, off-camera, around this same time** — after she had already left the party, following Amparo's arrival. This resolves the question left open above and elsewhere on this page. **Siopi cannot be resurrected.** Her death still preceded the [[Misthold Bloodline Tournament]] (see [[Tenor]] and [[Tenor's Bloodline Rite|Tenors-Bloodline-Rite]]), and it is not established that Tenor's bloodline rite — which transfers power only when one of Smokey Roberts's children kills another — applies here, since Tenor killed her directly rather than a sibling doing so.
+
+The current account does not establish that a sibling killed her or that her power transferred through [[Tenor]]'s bloodline rite. What Siopi did or became while under Hastur's spell, and whether the gods' judgment against her was just given she was acting under that influence, has not been resolved. See [[Leo]], [[Hastur]], and [[The Attack on the Warehouse|The-Attack-on-the-Warehouse]].
 
 Their deciphering of *The Mother's Lament* remains their clearest documented
 contribution to the current campaign: it preserved the trail to the Scepter of
@@ -106,7 +123,7 @@ Keto even after Nyssa stole the book.
 
 Siopi also donated half of the money required to open [[Kiss from a Rose]], [[Demidius's|Demidius Thorne]] hostel in a suburb of [[Glistria]]. The record identifies Demidius as the owner and does not establish that Siopi held an ownership share.
 
-No memorial, burial place, surviving equipment, will, divine afterlife, or possibility of resurrection has yet been established.
+Siopi cannot be resurrected. No memorial, burial place, surviving equipment, will, or divine afterlife has yet been established.
 
 ## Artwork record
 
@@ -123,10 +140,12 @@ No memorial, burial place, surviving equipment, will, divine afterlife, or possi
 - The fuller history of their voyages with Paradox and the rest of their former party.
 - Who placed the siblings and the others in magical stasis, and how it followed the kraken attack.
 - Circumstances under which they met Demidius.
-- Date, place, and cause of death.
+- Exact date and location of her final death at Tenor's hands, and why it happened off-camera.
 - Fate of their equipment, remains, soul, and unfinished obligations.
-- The full circumstances of Hastur's spell over Siopi's afflicted personality, and exactly what "justice for the gods" against them entailed.
-- Whether the recovery of her people and mother from Terra Obscura connects to her later fate, and how their return affected her afterward.
+- The full circumstances of Hastur's spell over Siopi's afflicted personality.
+- How Siopi actually obtained "the key to Tartarus," and whether opening Terra Obscura's vaults is really how.
+- The content of Siopi's book on Hastur and how widely it spread before Terra Obscura's destruction.
+- What became of Siopi in the time between losing her family a second time and her actual, final death — how she declined, and whether anyone was able to help her.
 - The exact mechanism and number of Boons spent to retrieve people from outside time and space, and whether this could be repeated for others.
 - The full details of the Seed of the World Tree side quest, and why Siopi was forced to choose someone to age near death during it.
 - Whether Demidius and Siopi's relationship recovered at all before her death, given his belief that she betrayed him.
@@ -154,3 +173,11 @@ No memorial, burial place, surviving equipment, will, divine afterlife, or possi
 - [[Nightmare]]
 - [[Filius]]
 - [[Strategic Assets]]
+- [[Hades]]
+- [[Persephone]]
+- [[Hermes]]
+- [[Roy]]
+- [[The Attack on the Warehouse|The-Attack-on-the-Warehouse]]
+- [[Maarin's Fourth Dark Prophecy|Maarins-Fourth-Dark-Prophecy]]
+- [[Necropolis Expedition|Necropolis-Expedition]]
+- [[Tartarus]]

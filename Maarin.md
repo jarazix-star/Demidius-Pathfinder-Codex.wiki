@@ -100,17 +100,25 @@ Maarin commands the *Matcha Frappuccino*, the Dawnrunner's sister ship. Before e
 
 The *Matcha Frappuccino* has nine named officers: Maarin, [[Okeanikos]], [[Alley]], [[Amparo Decoris Ignatius]], [[Tulip]], [[Valax]], Aelwyn, Razin, and [[Filius]]. Aelwyn is the bosun. Alley is a female goblin rogue, worshiper of Hermes, and Maarin's spymaster; she recently married Tulip. Tulip is the male gnome unicorn-bloodline sorcerer who serves as head chef and healer, and is both a demigod of Aphrodite and Demidius's half-brother. Filius is a very ancient male Oread, mortal god of the World Tree, Mystic Theurge, and current shipboard healer. The vessel also has a substantial recorded crew, magical upgrade suite, and siege battery. Exact duties for several officers and the ship's current mission remain to be documented. See [[Matcha Frappuccino]].
 
-## First Dark Prophecy and Filius
+## Four Dark Prophecies, in order
 
-Shortly after returning from Yuletown, Maarin experienced her first vision from the Dark Prophecy Fatal Flaw. She saw a future ten years ahead in which a cloaked figure with a golden scythe killed a stone-covered man carrying a staff resembling a branch of Yggdrasil. The death awakened Gaia, unleashed serpentine-limbed giants and the Primordials against every pantheon, destabilized the Material Plane, and ended with a galaxy-eyed observer erasing and restarting creation.
+Maarin's **Dark Prophecy** Fatal Flaw has produced (at least) four confirmed visions. Her actual first has not yet been recorded; what follows are the second through fourth, in order.
 
-The prophecy led the party to [[Filius]], identifying him with the stone-covered victim. Filius is currently alive aboard the *Matcha Frappuccino*, so the catastrophic sequence remains a warned future rather than completed history. See [[Maarin's First Dark Prophecy|Maarins-First-Dark-Prophecy]].
+### Second: Okeanikos
 
-## Okeanikos and a later prophecy
-
-Maarin later received a prophecy foretelling the birth of [[Okeanikos]], a child of Echidna. Because whoever recovered his egg would exert great influence over what he became, the party hunted for the egg and rescued him before another power could claim it. The exact relationship between this later prophecy and her Dark Prophecy Fatal Flaw remains unrecorded.
+Maarin received a vision foretelling the birth of [[Okeanikos]], a child of Echidna, while he was still contained within an egg. Because whoever recovered the egg would exert great influence over what he became, the party hunted for it and rescued him before another power could claim it. See [[Maarin's Second Dark Prophecy|Maarins-Second-Dark-Prophecy]].
 
 Maarin took Okeanikos as her cohort. He later became a worshiper of Maarin and came to think of her as his sister. Maarin is therefore simultaneously his rescuer, cohort leader, object of worship, and chosen sister. The wording of the prophecy, the rival seekers, and the exact mechanism by which possession of the egg shaped Okeanikos remain unrecorded.
+
+### Third: Filius
+
+Shortly after returning from Yuletown, Maarin experienced this vision from the Dark Prophecy Fatal Flaw. She saw a future ten years ahead in which a cloaked figure with a golden scythe killed a stone-covered man carrying a staff resembling a branch of Yggdrasil. The death awakened Gaia, unleashed serpentine-limbed giants and the Primordials against every pantheon, destabilized the Material Plane, and ended with a galaxy-eyed observer erasing and restarting creation.
+
+The prophecy led the party to [[Filius]], identifying him with the stone-covered victim. Filius is currently alive aboard the *Matcha Frappuccino*, so the catastrophic sequence remains a warned future rather than completed history. See [[Maarin's Third Dark Prophecy|Maarins-First-Dark-Prophecy]] (the page keeps its original file name for link stability).
+
+### Fourth: penance at the Necropolis
+
+Maarin received a vision of a future in which the group did not go to the Necropolis, leading to many deaths including [[Prince Luis|Prince-Luis]], though the Prince's men eventually rallied and defeated most of the undead while several of their leaders escaped. Shortly after the vision, [[Hermes]] and [[Persephone]] cursed [[Siopi]] and [[Demidius Thorne]] directly, making clear that eliminating the Necropolis was their **penance**. See [[Maarin's Fourth Dark Prophecy|Maarins-Fourth-Dark-Prophecy]] for the full account — this is what motivated the [[Necropolis Expedition|Necropolis-Expedition]].
 
 ### Petition to Nereus
 
@@ -255,6 +263,11 @@ After the Crown closed [[Terra Obscura]], Maarin separately revealed Demidius's 
 - [[Gods and Divine Factions]]
 - [[Demidius Thorne]]
 - [[Maarin's Petition to Nereus|Maarins-Petition-to-Nereus]]
+- [[Maarin's Second Dark Prophecy|Maarins-Second-Dark-Prophecy]]
+- [[Maarin's Third Dark Prophecy|Maarins-First-Dark-Prophecy]]
+- [[Maarin's Fourth Dark Prophecy|Maarins-Fourth-Dark-Prophecy]]
+- [[Necropolis Expedition|Necropolis-Expedition]]
+- [[Prince Luis|Prince-Luis]]
 - [[Court of Roses]]
 - [[Terra Obscura]]
 - [[Maker's Knot|Makers-Knot]]

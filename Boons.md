@@ -54,6 +54,10 @@ Boons can change a divine bloodline or increase divine status. Adoption by a dei
 
 The party spent Boons on one of the largest banked favors recorded: retrieving **[[Siopi]]'s** family — including her mother — after magic revealed they had not died when erased by [[Terra Obscura]]'s reality-altering map, but had instead been sent somewhere outside time and space. See [[Terra Obscura]] and [[Siopi]] for the full account. The exact number of Boons spent has not been recorded.
 
+## Sparing Siopi's life
+
+After Leo struck Siopi down during **[[The Attack on the Warehouse|The-Attack-on-the-Warehouse]]**, **[[Maarin]]** and **[[Demidius Thorne]]** spent Boons petitioning the gods directly to cure Siopi and let her live. The gods agreed — at the cost of taking her recovered family from her a second time. See [[The Attack on the Warehouse|The-Attack-on-the-Warehouse]] and [[Siopi]].
+
 ## Related pages
 
 - [[Campaign Rules]]
