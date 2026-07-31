@@ -6,4 +6,4 @@
 
 Seven-Pipped Gem is a divine ability, not an artifact.
 
-At 17 HD it grants +8 luck to any d20 roll, or +17 for Gambling and Sleight of Hand. Fortune's Child and Fate's Favored each add +1, producing +10 or +19. It may be declared after seeing the die but before the GM announces success or failure, uses an immediate action, and is usable up to Demidius's Charisma-bonus uses.
+At 18 HD it grants +9 luck to any d20 roll, or +18 for Gambling and Sleight of Hand. Fortune's Child and Fate's Favored each add +1, producing +11 or +20. It may be declared after seeing the die but before the GM announces success or failure, uses an immediate action, and is usable up to Demidius's Charisma-bonus uses.

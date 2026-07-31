@@ -291,7 +291,7 @@ A level 18 player character, the Dawnrunner's first mate, a male bard and Hestia
 
 ### Bix
 
-A chaotic-good male grippli godling of Hermes, Dawnrunner officer, newlywed to another crew member, and Demidius's longest-serving follower. Bix has one red eye and one blue eye. He may be the reincarnation of Demidius's deceased brother, although this is unconfirmed and Demidius does not know about the possibility. See [[Bix]].
+A chaotic-good male grippli godling of Hermes, Dawnrunner officer, newlywed to another crew member, and Demidius's longest-serving follower. Bix has one red eye and one blue eye. He is confirmed as the reincarnation of [[Paradox]], Demidius's deceased half-brother — Demidius does not know it. See [[Bix]].
 
 ### Vornix Drazgul
 
@@ -311,7 +311,7 @@ A lawful-good minor god of Law, War, and Community whose favored weapon is the l
 
 ### Demidius's deceased brother
 
-The former owner of the inherited demiplane. Bix may be his reincarnation, but the possibility is unconfirmed and unknown to Demidius. His name, history, death, and the circumstances of inheritance are not yet recorded.
+The former owner of the inherited demiplane. **Not Bix** — Bix is confirmed as Paradox's reincarnation instead. The strongest current candidate is the **[[Grave Regent]]**, a third brother thought dead and secretly protected by Aphrodite, though this is not confirmed. His name, history, death, and the circumstances of inheritance are not yet recorded.
 
 ## Organizations and vessels
 

@@ -46,9 +46,15 @@ Her class, level, specific divine abilities, present location after the rescue,
 full knowledge of the Godclaw project, and current relationship with Smokey
 Roberts remain unrecorded.
 
+## Mother of Tulip
+
+Philomela is the shared parent behind Demidius's and [[Tulip]]'s Aphrodite bloodline: both are demigods of Aphrodite and half-brothers, and Demidius's own connection to Aphrodite runs through Philomela rather than his father (a demigod of Athena instead). Philomela is therefore the necessary shared parent for Tulip as well, making the two maternal half-brothers — though this has not been stated in so many words and should be reconciled with direct confirmation if one becomes available. This is separate from Demidius's paternal half-siblings ([[Siopi]], [[Paradox]], [[Aelwyn]]) through Smokey Roberts, none of whom carry Aphrodite blood.
+
 ## Related pages
 
 - [[Demidius Thorne]]
+- [[Tulip]]
+- [[Grave Regent]]
 - [[Motu Leilani]]
 - [[Tagata Fetu]]
 - [[Hellknight Order of the Godclaw]]

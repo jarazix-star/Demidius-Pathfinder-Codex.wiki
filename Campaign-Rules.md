@@ -41,11 +41,11 @@ This appendix is the canonical source for rulings used throughout **The Arrival*
 ### CR-05 — Seven-Pipped Gem
 
 - **Status:** Verified Campaign Rule
-- **Base effect at 17 HD:** **+8 luck** to any d20 roll, equal to one-half Hit Dice.
-- **Gambling or Sleight of Hand:** **+17 luck**, equal to full Hit Dice.
+- **Base effect at 18 HD:** **+9 luck** to any d20 roll, equal to one-half Hit Dice.
+- **Gambling or Sleight of Hand:** **+18 luck**, equal to full Hit Dice.
 - **After CR-01 and CR-02:**
-  - Standard d20 roll: **+10 luck**.
-  - Gambling or Sleight of Hand: **+19 luck**.
+  - Standard d20 roll: **+11 luck**.
+  - Gambling or Sleight of Hand: **+20 luck**.
 - **Timing:** May be declared before or after seeing the die, but before the GM announces success or failure.
 - **Action:** Immediate action; therefore normally once per round.
 - **Uses:** Up to Demidius's Charisma-bonus uses.

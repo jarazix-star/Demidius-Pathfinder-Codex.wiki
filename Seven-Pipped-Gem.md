@@ -4,12 +4,12 @@
 
 Seven-Pipped Gem is a divine ability granted through Demidius's custom Hermes progression. Despite its name and appearance, it is **not an artifact**.
 
-## Current effect at 17 Hit Dice
+## Current effect at 18 Hit Dice
 
 | Use | Base luck bonus | With Fortune's Child and Fate's Favored |
 |---|---:|---:|
-| Any d20 roll | +8 | **+10** |
-| Gambling or Sleight of Hand | +17 | **+19** |
+| Any d20 roll | +9 | **+11** |
+| Gambling or Sleight of Hand | +18 | **+20** |
 
 ## Timing and limits
 

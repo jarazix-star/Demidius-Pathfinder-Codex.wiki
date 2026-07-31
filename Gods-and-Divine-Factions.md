@@ -211,7 +211,7 @@ Hestia is a major New God with the domains of Magic, Community, Fire, Healing, P
 
 ### Ena
 
-Ena is a chaotic-good minor goddess of Healing, Phoenix, Industry, Home, Cooperation, and Liberation. Her favored weapon is the crossbow and her favored statistics are Intelligence and Dexterity.
+[[Ena]] is a chaotic-good minor goddess of Healing, Phoenix, Industry, Home, Cooperation, and Liberation. Her favored weapon is the crossbow and her favored statistics are Intelligence and Dexterity.
 
 - Ena and Amparo share the same father and are half-sisters.
 - Binky is blessed by Ena.

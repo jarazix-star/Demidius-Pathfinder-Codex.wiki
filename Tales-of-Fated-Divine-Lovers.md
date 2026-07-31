@@ -93,7 +93,7 @@ Whether any of the three pairs were "real" in the strict campaign sense is besid
 - [[Demidius and Aristea's Engagement|Demidius-and-Aristeas-Engagement]]
 - [[Aristea Enontië|Aristea-Enontie]]
 - [[Gods and Divine Factions]]
-- [[The Arrival]]
+- [[The Arrival|Home]]
 - [[The Culling]]
 - [[Misthold Bloodline Tournament]]
 - [[Roy's Ten Favorite Dirty Limericks|Roys-Five-Favorite-Dirty-Limericks]]

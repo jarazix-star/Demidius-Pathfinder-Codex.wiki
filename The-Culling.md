@@ -63,7 +63,7 @@ This ledger records the major Culling losses currently confirmed by the campaign
 
 ## Necropolis expedition
 
-See [[Necropolis Expedition]] for the dedicated event record.
+See [[Necropolis Expedition]] for the dedicated event record. The Necropolis itself was led by the **[[Grave Regent]]**, a secret third brother of [[Demidius Thorne]] — the full story connecting his leadership to this expedition's casualties is still forthcoming from the user.
 
 The Necropolis expedition produced another confirmed concentration of losses:
 
@@ -102,6 +102,7 @@ unrecorded.
 
 ## Related pages
 
+- [[Grave Regent]]
 - [[Battle for Tradegulf]]
 - [[Campaign Timeline]]
 - [[Queen Lidda Beaumont]]

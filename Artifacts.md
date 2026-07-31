@@ -79,7 +79,7 @@ classification remain unrecorded.
 
 ![Seven-Pipped Gem](images/artifacts/seven-pipped-gem.png)
 
-Despite its visual form, Seven-Pipped Gem is a **divine ability**, not an artifact. At 17 Hit Dice it grants a campaign-adjusted +10 luck to an ordinary d20 roll or +19 to Gambling and Sleight of Hand. It may be used after seeing the die and before the outcome is announced. Its doctrine is simple: spend certainty only where failure matters.
+Despite its visual form, Seven-Pipped Gem is a **divine ability**, not an artifact. At 18 Hit Dice it grants a campaign-adjusted +11 luck to an ordinary d20 roll or +20 to Gambling and Sleight of Hand. It may be used after seeing the die and before the outcome is announced. Its doctrine is simple: spend certainty only where failure matters.
 
 ## Eyebrow Piercing of Confidence
 

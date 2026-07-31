@@ -48,7 +48,7 @@ graph TD
     WILL --> FATAL["Resistance to Fatal Flaws"]
     PIERCE["Eyebrow Piercing: +6 Charisma score"] --> CHA
     PIERCE --> FLAWDC["+5 Fatal Flaw DC"]
-    GEM --> LUCK["Reactive +10 luck to a d20 at 17 HD"]
+    GEM --> LUCK["Reactive +11 luck to a d20 at 18 HD"]
     LUCK --> DISPEL["Dispel certainty"]
     LUCK --> FATAL
 ```

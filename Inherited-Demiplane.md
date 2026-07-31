@@ -2,7 +2,7 @@
 
 ![The inherited demiplane, stone gate, and Dionysian nexus](images/inherited-demiplane.png)
 
-Formerly owned by Demidius's deceased brother, the inherited demiplane is a strategic sanctuary with powerful restorative magic and a permanent ethical cost.
+Formerly owned by Demidius's deceased brother, the inherited demiplane is a strategic sanctuary with powerful restorative magic and a permanent ethical cost. The strongest current candidate for that brother's identity is the **[[Grave Regent]]** — thought dead, secretly protected by Aphrodite — though this has not been confirmed.
 
 ## Time control
 
@@ -47,6 +47,7 @@ Because the benefit and Loyalty effect are inseparable, allowing someone to slee
 
 ## Related pages
 
+- [[Grave Regent]]
 - [[Campaign Guide]]
 - [[Strategic Assets]]
 - [[Fatal Flaws]]

@@ -49,7 +49,7 @@ Because Binky is paid in cannon parts, compensation directly advances both her p
 
 ## Blessing of Ena
 
-Binky is blessed by Ena, a minor goddess who is the half-sister of [[Amparo Decoris Ignatius]] through their shared father. The source, terms, benefits, obligations, and visible signs of Binky's blessing remain to be documented.
+Binky is blessed by [[Ena]], a minor goddess who is the half-sister of [[Amparo Decoris Ignatius]] through their shared father. The source, terms, benefits, obligations, and visible signs of Binky's blessing remain to be documented.
 
 ## Rescue at Misthold
 

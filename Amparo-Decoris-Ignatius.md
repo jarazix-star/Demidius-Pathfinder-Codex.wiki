@@ -95,7 +95,7 @@ established.
 
 ### Ena
 
-Amparo and Ena are half-sisters through their shared father. Their father's identity and the maternal branches of their family remain unrecorded.
+Amparo and [[Ena]] are half-sisters through their shared father. Their father's identity and the maternal branches of their family remain unrecorded.
 
 ## Group role
 

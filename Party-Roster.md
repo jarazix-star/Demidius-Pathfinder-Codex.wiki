@@ -71,7 +71,7 @@ Zujuck is a member of the Dawnrunner's crew, but he is **not a player character*
 
 Both siblings worship Hermes. Lilly is a demigod of Hermes and serves as the practical restraint on Zujuck's poor impulse control.
 
-Bix is a male grippli godling of Hermes with one red eye and one blue eye. He has served Demidius longer than any other current follower. The workbook identifies him as an officer and says that his spouse is another member of the standard crew, but does not name them. Bix may be the reincarnation of Demidius's deceased brother, but this remains uncertain and Demidius does not know about the possibility.
+Bix is a male grippli godling of Hermes with one red eye and one blue eye. He has served Demidius longer than any other current follower. The workbook identifies him as an officer and says that his spouse is another member of the standard crew, but does not name them. Bix is confirmed as the reincarnation of [[Paradox]], Demidius's deceased half-brother — Demidius does not know about it.
 
 Vornix, Qarvel, and Zephyra were confirmed separately from the workbook roster. Their crew shares and whether any were previously counted among the fourteen unnamed one-eighth-share petty officers remain unknown. The ship also has fourteen additional one-eighth-share petty-officer entries and fifteen general crew members of approximately 3rd level whose names are not recorded in the workbook. See [[Dawnrunner]] for the consolidated vessel and crew record.
 

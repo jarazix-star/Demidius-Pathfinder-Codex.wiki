@@ -67,7 +67,7 @@ Roy is the group's only pure mortal and an exceptionally talented liar. His firs
 
 Binky's continually upgraded special cannon is an emerging artillery asset. Because she is paid in cannon parts, her compensation doubles as a direct investment in the Dawnrunner's weapons capability. Its present statistics and mounting remain unrecorded.
 
-Bix is Demidius's longest-serving follower and therefore represents unusual continuity and institutional memory within the crew. He may also be the reincarnation of Demidius's deceased brother, though the possibility is unconfirmed and Demidius does not know it.
+Bix is Demidius's longest-serving follower and therefore represents unusual continuity and institutional memory within the crew. He is confirmed as the reincarnation of [[Paradox]], Demidius's deceased half-brother, though Demidius does not know it.
 
 ## Kiss from a Rose
 
