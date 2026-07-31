@@ -22,7 +22,8 @@ magical stasis before awakening.
 | Shipboard role | Head chef and healer |
 | Captain | [[Maarin]] |
 | First mate | [[Amparo Decoris Ignatius]] |
-| Half-brother | [[Demidius Thorne]]; both are demigods of Aphrodite |
+| Mother | [[Philomela Thorne]] — the parent through whom the Aphrodite bloodline passes |
+| Half-brother | [[Demidius Thorne]]; maternal half-brothers through Philomela, both demigods of Aphrodite |
 | Spouse | [[Alley]]; recently married |
 | Defining fear | Deathly afraid of enchanters |
 
@@ -44,7 +45,11 @@ His bloodline powers, spells known, source of the unicorn ancestry, and relation
 
 ## Demigod of Aphrodite
 
-Tulip and [[Demidius Thorne]] are half-brothers and both are demigods of [[Aphrodite]]. Their shared divine parentage or lineage connects the command circles of the Dawnrunner and the *Matcha Frappuccino* through family as well as alliance.
+Tulip and [[Demidius Thorne]] are half-brothers and both are demigods of [[Aphrodite]]. Demidius's own Aphrodite lineage runs through his mother, [[Philomela Thorne]] — not through his father [[Smokey Roberts|Council-of-Seven#smokey-roberts]], who is a demigod of Athena instead. Since Tulip shares both the sibling bond and the Aphrodite bloodline, Philomela is the most consistent shared parent, making them maternal half-brothers; this has not been separately stated in so many words and should be reconciled with a direct confirmation if one becomes available.
+
+**Paradox, by contrast, is not connected to Aphrodite at all.** He and Demidius share only their father, Smokey Roberts (a demigod of Athena), so Paradox's paternal line carries no Aphrodite blood. The same applies to [[Bix]], Paradox's reincarnation, and to [[Aelwyn]], another of Smokey's children.
+
+Their shared divine parentage or lineage connects the command circles of the Dawnrunner and the *Matcha Frappuccino* through family as well as alliance.
 
 The identity of Tulip's other parent, the details of his childhood, when the brothers learned of one another, and the present state of their relationship remain unrecorded.
 
@@ -61,9 +66,13 @@ guest list, or how they balance marriage with sensitive shipboard duties.
 
 ## Nyssa's betrayal and domination
 
-Tulip is deathly afraid of enchanters. He was dominated by [[Nyssa]], a character who joined the crew and later betrayed the party. The event establishes a direct personal history with coercive magic and betrayal.
+Tulip has a confirmed **Fatal Flaw: deathly fear of enchanters**, caused by his domination at the hands of [[Nyssa]], a character who joined the crew and later betrayed the party. The event establishes a direct personal history with coercive magic and betrayal.
 
-The record does not yet establish Nyssa's class, whether Nyssa was specifically an enchanter, the exact magic used, what Tulip was compelled to do, how long the domination lasted, or how he was freed. No mechanical fear condition or penalty should be assigned until the campaign rules provide one.
+**This creates an ongoing problem within his own family.** [[Demidius Thorne]] — Tulip's half-brother — is a heavy enchantment caster; his Juju Mystery is explicitly enchantment-oriented, and his Aphroditean bloodline lets his enchantment magic pierce protections that would normally hold. Tulip's flaw does not exempt his own brother, which makes ordinary closeness between them a standing source of tension: Demidius's signature magic is the exact category of magic Tulip cannot help fearing.
+
+**Their confirmed solution is distance, not confrontation:** Tulip and Demidius navigate the problem by serving on different ships — Tulip aboard the *Matcha Frappuccino* under Maarin, Demidius captaining the *Dawnrunner*. Simply not sharing a deck keeps the flaw from becoming a standing crisis between them.
+
+The record does not yet establish Nyssa's class, whether Nyssa was specifically an enchanter, the exact magic used, what Tulip was compelled to do, how long the domination lasted, or how he was freed, or the flaw's precise mechanical trigger and penalty.
 
 ## Appearance
 
@@ -81,7 +90,7 @@ Numerous pouches, bottles, spoons, tools, and small containers hang from his bel
 - Details of his shared Aphrodite lineage and relationship with Demidius.
 - Story of his courtship and wedding with Alley.
 - Circumstances, effects, and resolution of Nyssa's domination.
-- Scope and triggers of his fear of enchanters.
+- The flaw's precise mechanical trigger and penalty.
 - Names and properties of his carried bottles, utensils, and tools.
 
 ## Stormspire cookoff

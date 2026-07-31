@@ -5,7 +5,7 @@
 **Alear “Paradox” Vorex** was a male former party member, sailor, thief, and
 silver-tongued pirate. His mother was **Drazila Vorex**, his maternal
 grandfather was the Hellknight captain **Korin Vorex**, and [[Siopi]] was his
-sibling and former party mate. Both Paradox and Siopi are now deceased.
+sibling and former party mate. Paradox's adventuring life ended in death, but his soul was reincarnated as **[[Bix]]**, the grippli officer now serving aboard the Dawnrunner. This is confirmed — though [[Demidius Thorne]] does not know it. Siopi remains deceased with no such reincarnation recorded.
 
 Paradox's father was
 [[Smokey Roberts|Council-of-Seven#smokey-roberts]], a demigod of [[Athena]].
@@ -179,6 +179,7 @@ It is not yet known which members of his extended family know he is dead, whethe
 
 ## Related pages
 
+- [[Bix]]
 - [[Demidius Thorne]]
 - [[Siopi]]
 - [[Smokey Roberts|Council-of-Seven#smokey-roberts]]

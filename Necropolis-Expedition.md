@@ -5,9 +5,11 @@
 *The expedition returned only fragments of the divine forces that entered the Necropolis.*
 
 The **Necropolis Expedition** was one of the largest known mass-casualty
-operations of [[The Culling]]. Its objective, route, opposition, and exact
+operations of [[The Culling]]. Its objective, route, and exact
 calendar date have not yet been recovered, but the surviving force counts and
 several named outcomes are established.
+
+**The Necropolis itself was led by the [[Grave Regent]]** — a third, secret brother of [[Demidius Thorne]], publicly thought dead and covertly protected by [[Aphrodite]]. The full story connecting his leadership to this expedition's casualties and outcome has not yet been written; do not assume the party or any allied force knew whose domain they were entering.
 
 ## Recorded returns and casualties
 
@@ -48,6 +50,7 @@ the death of roughly half of the world's powerful mortals.
 The following details remain open for later campaign evidence:
 
 - the expedition's original mission and destination within the Necropolis;
+- the full story of the Grave Regent's leadership of the Necropolis and its relationship to this expedition (forthcoming from the user);
 - the enemy forces or hazards responsible for the casualties;
 - why part of Hermes's force remained as ghouls;
 - the identities and current status of the surviving commanders; and
@@ -55,6 +58,7 @@ The following details remain open for later campaign evidence:
 
 ## Related pages
 
+- [[Grave Regent]]
 - [[Leo]]
 - [[Prince Luis|Prince-Luis]]
 - [[The Culling]]

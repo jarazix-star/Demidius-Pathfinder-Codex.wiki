@@ -4,7 +4,7 @@
 
 Bix is a chaotic-good male grippli godling of Hermes and an officer aboard the Dawnrunner. He has one red eye and one blue eye, is newly married to another member of the ship's standard crew, and is Demidius's longest-serving follower.
 
-Bix may also be the reincarnation of Demidius's deceased brother. This possibility is not confirmed, and Demidius does not know about it.
+Bix is the reincarnation of **[[Paradox]]**, Demidius's deceased half-brother and son of [[Smokey Roberts|Council-of-Seven#smokey-roberts]]. This is now confirmed. **Demidius does not know it.**
 
 ## Enslavement on Sounon
 

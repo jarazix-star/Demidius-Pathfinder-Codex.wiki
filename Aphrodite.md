@@ -18,7 +18,9 @@ Aphrodite governed desire, beauty, sexuality, and attraction; one famous traditi
 
 ## Campaign family
 
-[[Demidius Thorne]] and [[Tulip]] are half-brothers and both are demigods of Aphrodite. Demidius commands the Dawnrunner, while Tulip serves as head chef and healer aboard the *Matcha Frappuccino*. The exact nature of their shared divine parentage and their individual relationships with Aphrodite remain to be recorded.
+[[Demidius Thorne]] and [[Tulip]] are half-brothers and both are demigods of Aphrodite. The lineage passes through [[Philomela Thorne]], Demidius's mother — not through his father, a demigod of Athena — making Philomela the most consistent shared parent for Tulip as well. Demidius commands the Dawnrunner, while Tulip serves as head chef and healer aboard the *Matcha Frappuccino*.
+
+Aphrodite is also secretly protecting a third brother, the **[[Grave Regent]]**, who is widely believed dead. Why she conceals his survival, and from whom, has not been recorded. He is said to resemble Demidius closely, but with far greater personal investment in his own appearance.
 
 > Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
 
@@ -34,3 +36,5 @@ Aphrodite governed desire, beauty, sexuality, and attraction; one famous traditi
 - [[Gods and Divine Factions]]
 - [[Demidius Thorne]]
 - [[Tulip]]
+- [[Grave Regent]]
+- [[Philomela Thorne]]

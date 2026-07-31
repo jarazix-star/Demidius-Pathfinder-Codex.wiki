@@ -124,12 +124,18 @@ He has wandered the Isles ever since, relying on charm and wit more often than h
 [[Philomela Thorne]] is Demidius's mother.
 [[Smokey Roberts|Council-of-Seven#smokey-roberts]] is his father and a demigod
 of Athena. [[Siopi]] and [[Paradox]] are Smokey's children and therefore
-Demidius's half-siblings. Both Siopi and Paradox are deceased. Siopi was
+Demidius's half-siblings. Siopi is deceased. Siopi was
 Smokey's eldest child.
 Paradox left seven reported wives and six reported biological children across
 the Isles. [[Tulip]] is another half-brother and fellow demigod of Aphrodite.
 
 [[Aelwyn]], a platinum-skinned female paladin and officer aboard the *Matcha Frappuccino*, is Demidius's paternal half-sister because she is also a child of Smokey Roberts. The history of their sibling relationship has not yet been recorded.
+
+### Two brothers he knows, and one he doesn't
+
+Demidius currently has two confirmed brothers within his own circle: **[[Tulip]]** (a fellow demigod of Aphrodite) and **[[Bix]]** (son of Smokey Roberts). Demidius knows Tulip is his brother. He does **not** know that Bix is [[Paradox]] reincarnated — see [[Bix]] for the character-knowledge boundary.
+
+A third brother has a strong role in the wider campaign: the figure known as the **[[Grave Regent]]**, thought dead and secretly protected by [[Aphrodite]]. Whether the Grave Regent is the same "deceased brother" who formerly owned Demidius's inherited demiplane has not been confirmed; see [[Grave Regent]] for what is currently known.
 
 Siopi donated half of the money required to open [[Kiss from a Rose]], Demidius's hostel in a suburb of [[Glistria]]. Simulacra of Demidius and [[Aristea]] now operate it in humble clothing.
 

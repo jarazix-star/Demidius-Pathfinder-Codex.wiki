@@ -75,7 +75,7 @@ Level 18 player character, first mate of the Dawnrunner, male bard, Hestia worsh
 
 ### Bix
 
-Chaotic-good male grippli godling of Hermes, Dawnrunner officer, newlywed to another crew member, and Demidius's longest-serving follower. Bix has one red eye and one blue eye. He may be the reincarnation of Demidius's deceased brother, but this remains uncertain and Demidius does not know about the possibility. See [[Bix]].
+Chaotic-good male grippli godling of Hermes, Dawnrunner officer, newlywed to another crew member, and Demidius's longest-serving follower. Bix has one red eye and one blue eye. He is confirmed to be the reincarnation of [[Paradox]], Demidius's deceased half-brother and son of Smokey Roberts — Demidius does not know this. See [[Bix]].
 
 ### Vornix Drazgul
 
@@ -172,9 +172,13 @@ biological children are spread across seven regions. See [[Paradox]] and
 
 Platinum-skinned female paladin, officer aboard Maarin's *Matcha Frappuccino*, child of Smokey Roberts, half-sister of Demidius, and a well-known folk hero in the Sunlit Chain. Aelwyn killed slavers, the Iron Tyrant's heir, and the Iron Tyrant's daughter while opposing a platinum mine on Ironclaw Isle where captives were worked to death. Because the daughter was a quarter-godling of Alexander and heir of one of his demigods, Alexander cursed Aelwyn. The Sunken Enclave has placed bounties on Aelwyn and the party. See [[Aelwyn]].
 
+### The Grave Regent
+
+A third brother of Demidius, alongside the confirmed [[Tulip]] and [[Bix]]. Thought dead, but secretly protected by [[Aphrodite]]. Described as having a strong role in the wider campaign. Whether he is the same figure as "Demidius's deceased brother" below, and whether he is the "other brother" from [[Demidius's Plan to Save Tradegulf|Demidius-Plan-to-Save-Tradegulf]], are open questions rather than confirmed facts. See [[Grave Regent]].
+
 ### Demidius's deceased brother
 
-Former owner of the inherited demiplane. Bix may be his reincarnation, although this remains unconfirmed and unknown to Demidius. His name, history, and manner of death are not yet present in the canonical record. Demidius's plan to approach Aphrodite about "his other brother" (see [[Demidius's Plan to Save Tradegulf|Demidius-Plan-to-Save-Tradegulf]]) may or may not refer to this same sibling; the two threads have not been reconciled.
+Former owner of the inherited demiplane. **Not Bix** — Bix is now confirmed as the reincarnation of [[Paradox]] instead. His name, history, and manner of death are not yet present in the canonical record. The strongest current candidate for his identity is the **[[Grave Regent]]**, a third brother thought dead and secretly protected by Aphrodite; this has not been confirmed. Demidius's plan to approach Aphrodite about "his other brother" (see [[Demidius's Plan to Save Tradegulf|Demidius-Plan-to-Save-Tradegulf]]) most likely refers to the Grave Regent as well, though this too remains unconfirmed rather than stated outright.
 
 ## The Necropolis Expedition's Legacy
 
