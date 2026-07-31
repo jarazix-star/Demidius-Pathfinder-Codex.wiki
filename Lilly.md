@@ -38,6 +38,8 @@ Lilly is a demigod of Hermes and worships him. Zujuck also worships Hermes. The 
 
 Alcohol becomes water in proximity to Zujuck. Zujuck believes Lilly causes the transformation. The record does not yet establish whether Lilly encourages this belief, whether she knows the true cause, or whether her divine powers have any actual connection to the effect.
 
+During a bar crawl the party took through Tradegulf under the [[Court of Roses]] alias (see [[Terra Obscura]]), Zujuck's effect repeatedly ruined rounds across three or four bars. Lilly spent the night quietly paying off the affected waitresses to smooth things over.
+
 ## Open character details
 
 - Whether Lilly is a player character, cohort, follower, or NPC.
@@ -56,3 +58,5 @@ Alcohol becomes water in proximity to Zujuck. Zujuck believes Lilly causes the t
 - [[Demidius Thorne]]
 - [[Strategic Assets]]
 - [[People and Places]]
+- [[Court of Roses]]
+- [[Terra Obscura]]

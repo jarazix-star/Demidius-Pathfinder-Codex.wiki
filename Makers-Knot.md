@@ -12,6 +12,10 @@ The party's first encounter with the Maker's Knot came long before Vornix's prop
 
 The attitude there was curious: part black market, part almost-militant teamsters' operation, willing to steal from anyone who crossed its workers. At the time this registered only as an odd first impression, not as evidence of the wider corrupt network later exposed by the Silent Court ledgers below.
 
+## Rumored arson against abusive employers
+
+While investigating Tradegulf's underbelly as the [[Court of Roses]] (see [[Terra Obscura]]), the party heard stories that the Maker's Knot had burned down places that had mistreated their workers — alongside a separate lead about a corrupted magistrate and the one they ultimately followed, the mapmaker at [[Terra Obscura]]. This arson lead was never separately confirmed or followed up; it fits the Maker's Knot's established militant, teamster-like character but should not be treated as verified fact beyond "rumored."
+
 ## Vornix's proposed partnership
 
 Vornix proposes that the Maker's Knot help identify or act against corrupt enterprises, distribute seized goods through merchants at reduced prices, direct all proceeds to charity, support workers displaced by the fall of corrupt employers, and help honest replacement businesses take root.
@@ -61,3 +65,5 @@ Maker's Knot.
 - [[Lilly]]
 - [[Zujuck]]
 - [[Fatal Flaws]]
+- [[Terra Obscura]]
+- [[Court of Roses]]

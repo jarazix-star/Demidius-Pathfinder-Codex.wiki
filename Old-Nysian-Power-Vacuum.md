@@ -13,8 +13,8 @@ removal therefore dismantled essential services without immediately replacing
 them.
 
 This collapse was caused primarily by the actions of [[Roy]],
-[[Demidius Thorne]], and [[Siopi]], rather than by [[The Culling]]. The Culling later
-intensified the crisis through panic, looting, and competition for supplies.
+[[Demidius Thorne]], and [[Siopi]], operating under the alias **[[Court of Roses]]**, rather than by [[The Culling]]. The Culling later
+intensified the crisis through panic, looting, and competition for supplies. The confirmed [[Court of Roses]] takedown of **[[Terra Obscura]]** is one recorded incident in this collapse; at least two further guild takedowns are referenced in surviving records but do not yet have full accounts.
 
 ## Municipal collapse
 
@@ -129,3 +129,5 @@ remain unrecorded.
 - [[The Culling]]
 - [[People and Places]]
 - [[Events and Timeline]]
+- [[Court of Roses]]
+- [[Terra Obscura]]

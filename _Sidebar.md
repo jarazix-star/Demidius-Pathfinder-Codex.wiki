@@ -84,6 +84,8 @@
 - [[Demidius, Mayor of Tradegulf|Demidius-Mayor-of-Tradegulf]]
 - [[Demidius and Aristea's Engagement|Demidius-and-Aristeas-Engagement]]
 - [[Old Nysian Power Vacuum|Old-Nysian-Power-Vacuum]]
+- [[Court of Roses]]
+- [[Terra Obscura]]
 - [[Champions]]
 - [[The Crafter's Bow|Crafter's-Bow]]
 - [[Demidius's Speech to the Crafter's Bow|Demidius-Speech-to-the-Crafters-Bow]]

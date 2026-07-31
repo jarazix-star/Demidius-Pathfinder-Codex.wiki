@@ -39,9 +39,10 @@ Zujuck's good intentions make him a natural protector of the crew. His poor impu
 
 In Zujuck's proximity, all alcohol becomes water. Zujuck believes Lilly causes this transformation. The phenomenon is centered on his proximity, but its true cause and precise mechanics are not yet documented.
 
+**Confirmed radius:** during a bar crawl the party took through Tradegulf (see [[Court of Roses]] and [[Terra Obscura]]), the effect was observed to reach roughly **10 feet**, repeatedly causing chaos across three or four bars. [[Lilly]] spent the night quietly paying off the affected waitresses.
+
 Important questions include:
 
-- The radius of “proximity.”
 - Whether containers or magical storage block the effect.
 - Whether transformation is immediate or gradual.
 - Whether transformed alcohol remains water after leaving the area.
@@ -78,3 +79,5 @@ Both siblings worship Hermes. Lilly is specifically a demigod of Hermes; Zujuck'
 - [[Demidius Thorne]]
 - [[Strategic Assets]]
 - [[People and Places]]
+- [[Court of Roses]]
+- [[Terra Obscura]]

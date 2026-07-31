@@ -47,6 +47,10 @@ Roy's exceptional ability to tell lies is a defining skill. The source of that t
 
 His tavern repertoire includes a well-worn set of morale-boosting bawdy limericks (ten favorites, including Dawnrunner crew-targeted verses); see [[Roy's Ten Favorite Dirty Limericks|Roys-Five-Favorite-Dirty-Limericks]].
 
+## The Court of Roses
+
+Roy is the character most closely tied to the **[[Court of Roses]]** — the alternate identity the party has used while investigating and sabotaging corrupt institutions in [[Tradegulf]], most notably in bringing down [[Terra Obscura]]'s archmage mapmaker. A fear aura and "suzerain" designation referenced elsewhere in play are tied specifically to Roy and to the Court of Roses as a group, though the exact mechanics have not yet been recorded here.
+
 ## Magical girl transformation
 
 Roy has gained the ability to use a magical wand to transform into a magical girl. The transformed appearance retains Roy's current black curls with pink and purple dyed sections and replaces his usual performance attire with layered pink-and-lavender regalia built around heart, star, ribbon, and musical motifs.
@@ -107,3 +111,5 @@ The guardian's exact name, control item, spell-absorption limits, and full stati
 - [[Lilly]]
 - [[Zujuck]]
 - [[Binky]]
+- [[Court of Roses]]
+- [[Terra Obscura]]

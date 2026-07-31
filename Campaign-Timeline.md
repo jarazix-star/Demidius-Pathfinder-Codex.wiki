@@ -205,6 +205,10 @@ illustrated event record.
 
 After the party reached Stormspire, [[Smokey Roberts|Council-of-Seven#smokey-roberts]] supercharged Odysseus's curse. Almost every other ship traveling with the heroes was lost at sea during the ensuing retreat. Maarin found her way by means of the now-complete [[Scepter of Keto]], while Demidius brought the *[[Dawnrunner]]* through by exceptional sailing skill despite hosting Odysseus. Which other vessels were lost and the exact mechanics of Smokey's intervention remain unrecorded.
 
+### Court of Roses: the fall of Terra Obscura
+
+At some point during the party's residence in Tradegulf — date and exact placement relative to other Tradegulf-era events unrecorded — [[Roy]], [[Demidius Thorne]], and [[Siopi]] began operating under the alias **[[Court of Roses]]**. A crew bar crawl (interrupted repeatedly by [[Zujuck]]'s alcohol-to-water curse) turned up a lead on **[[Terra Obscura]]**, Tradegulf's Cartography Guild, whose archmage mapmaker's reality-altering ink had unknowingly erased people from existence, including Siopi's own people and mother. A direct confrontation with the mapmaker failed outright; the party then infiltrated Terra Obscura, failed again, and was only saved when [[Queen Lidda Beaumont]] personally intervened and closed the guild. See [[Terra Obscura]] for the full account. The same Court of Roses operation is credited elsewhere with toppling Tradegulf's corrupt guild system more broadly (see [[Old Nysian Power Vacuum|Old-Nysian-Power-Vacuum]]).
+
 ### The Battle for Tradegulf: Declan falls and Eris intervenes
 
 The heroes fought for Tradegulf, a city mapped in [[Old Nysia]]. During the [[battle|Battle-for-Tradegulf]], [[Maarin]] killed Declan and the party defeated his forces. Declan's second-in-command was [[Sly]]. [[Eris]] used *death knell* to kill both Sly and [[Aristea]], made Aristea appear alive but unconscious, and pulled her soul into Tartarus.
@@ -384,4 +388,5 @@ fate remains unknown.
 - When did the two crews decide to make Sounon their home?
 - When and where did Poseidon's storm kill Maarin's family?
 - What date did the Battle for Tradegulf occur, and what forces fought there?
+- Exact date of the Court of Roses' Terra Obscura operation, and whether it came before or after the other guild takedowns credited to the same alias.
 - When will the party formally transfer its claim and Declan's Wayfinder to Dame Mathilda, and when will she be installed?

@@ -40,6 +40,10 @@ Beaumont's visual reference depicts a short, youthful-looking queen with warm br
 
 She carries a tall heater shield decorated with a radiant gold sword or compass-like emblem and the full-length longsword described in the account of Ares's death. Its red hilt wrapping and multiple prominent red tassels make the battle weapon unmistakable. The white, gold, lavender, and crimson palette combines royal, sacred, and martial imagery. Her crown, shield, armor, and gemstones have no recorded magical properties.
 
+## Closing Terra Obscura
+
+Beaumont personally responded when her forces were summoned by the alarms the party triggered while trying to steal the reality-altering artifact from [[Terra Obscura]]'s archmage mapmaker. Rather than flee past her, the party — operating as the [[Court of Roses]] — chose to tell her directly what they'd learned and hand over their research. She took the danger seriously: her forces took over Terra Obscura, the mapmaker and his artifact were never seen again, and she personally closed the guild. See [[Terra Obscura]] for the full account.
+
 ## Information still needed
 
 - Ancestry, class, level, alignment, and abilities before and after ascension.
@@ -57,6 +61,8 @@ She carries a tall heater shield decorated with a radiant gold sword or compass-
 
 - [[Quest to Rescue Odysseus]]
 - [[Rescue of the Champions and Blessed|Rescue-of-the-Champions-and-Blessed]]
+- [[Terra Obscura]]
+- [[Court of Roses]]
 - [[Campaign Timeline]]
 - [[Campaign Guide]]
 - [[Ares]]

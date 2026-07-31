@@ -55,6 +55,12 @@ stasis. Confirmed fellow survivors included [[Maarin]], [[Kaelen Thorne]],
 stasis and the exact chain of events connecting the kraken attack to Sounon
 remain unknown.
 
+## Terra Obscura: her people and mother erased
+
+Before Siopi's death, they helped the party (operating as the [[Court of Roses]]) investigate **[[Terra Obscura]]**, Tradegulf's Cartography Guild. Its archmage mapmaker used ink that made whatever it drew real — and made whatever a map left out cease to exist. When the party confirmed this by testing the ink themselves, they also confirmed its cost: the mapmaker's "impossible" map of the Isles of Berres had already erased **Siopi's own people and her mother** from existence simply by omitting them.
+
+The current record does not state how directly this loss shaped Siopi's later path, but it stands as the clearest documented source of personal grief in their story, distinct from and prior to the circumstances of their own death below. See [[Terra Obscura]] for the full account.
+
 ## Death and legacy
 
 Siopi is confirmed deceased and was the eldest of Smokey Roberts's many
@@ -100,6 +106,7 @@ No memorial, burial place, surviving equipment, will, divine afterlife, or possi
 - Date, place, and cause of death.
 - Fate of their equipment, remains, soul, and unfinished obligations.
 - The full circumstances of Hastur's spell over Siopi, and exactly what "justice for the gods" against them entailed.
+- Whether the loss of her people and mother at Terra Obscura connects to her later fate, and whether any memorial or record of her lost homeland survives.
 
 ## Related pages
 
@@ -115,3 +122,5 @@ No memorial, burial place, surviving equipment, will, divine afterlife, or possi
 - [[Kiss from a Rose]]
 - [[Tenor]]
 - [[Misthold Bloodline Tournament]]
+- [[Terra Obscura]]
+- [[Court of Roses]]
