@@ -32,6 +32,10 @@ Part of [[Hermes]]'s force was transformed into ghouls during the [[Necropolis E
 - Vorun's status following the expedition — killed, captured, or still active.
 - The full nature of Pik's role as "Lord of Hunger" and patron of ghouls, and how that squares with his separate, sparser record among the New Gods.
 
+## Source
+
+Recorded from Discord chat logs.
+
 ## Related pages
 
 - [[Silent Council]]

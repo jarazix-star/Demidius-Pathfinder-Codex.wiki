@@ -30,6 +30,10 @@ The Silent Council's domain was the target of the [[Necropolis Expedition|Necrop
 - Whether any Council members besides Aurellion were removed or killed during the Necropolis Expedition, or whether only he was.
 - The Council's current status and leadership, if any, following the expedition.
 
+## Source
+
+Recorded from Discord chat logs.
+
 ## Related pages
 
 - [[Silent Court]]

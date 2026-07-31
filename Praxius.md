@@ -27,6 +27,8 @@ Under his leadership, the forges have increased production of low-tier alchemica
 
 Praxius is a skilled wizard but has never hidden that he is not a combat specialist. He compensates by always keeping at least two of his greatest creations within reach, and by staying close to his **Bone Golem Shield Guardian**.
 
+Praxius keeps his own private tower, separate from Aurellion's [[Silent Court]] — see [[Praxius's Tower|Praxius-Tower]] for its known residents and strict access rules. The industrial complex he runs as head of the forges, including its two castes of slave labor, is recorded on [[The Forges]].
+
 ## The Silent Court exposure
 
 Ledgers recovered from the Silent Court exposed the network Praxius leads. The exposure explained why the rank and file of the [[Crafter's Bow]] could sincerely believe they were fighting corruption while their own leadership secretly served the [[Makers Knot|Makers-Knot]] — Praxius's network runs through exactly the kind of "legitimate" commercial and civic institutions (the Merchant Guild, the Senate, the magistracy) that a reform movement like the Crafter's Bow would otherwise trust.
@@ -56,5 +58,7 @@ Recorded in `DISCORD_CAMPAIGN_DUMP_EXTRACTION_2026-07-28.md` (downtime-actions-a
 - [[Notable Figures]]
 - [[Silent Council]]
 - [[Silent Court]]
+- [[Praxius's Tower|Praxius-Tower]]
+- [[The Forges]]
 - [[Aurellion|Grave-Regent]]
 - [[Necropolis Expedition|Necropolis-Expedition]]

@@ -27,6 +27,10 @@ Aurellion keeps a bodyguard in his laboratory on the second floor. Their identit
 - The Silent Court's exterior appearance and its place within the wider Necropolis.
 - Whether ledgers recovered from "the Silent Court" (see [[Praxius]] and [[Maker's Knot|Makers-Knot]]) were taken from this specific building.
 
+## Source
+
+Recorded from Discord chat logs.
+
 ## Related pages
 
 - [[Silent Council]]

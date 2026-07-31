@@ -12,6 +12,10 @@ Kamryn is the source of the party's confirmation that **[[Vorun]]**, the Ravenou
 - How and when he learned Vorun's identity as Pik's Champion.
 - His status and activities following the Necropolis Expedition.
 
+## Source
+
+Recorded from Discord chat logs.
+
 ## Related pages
 
 - [[Necropolis Expedition|Necropolis-Expedition]]

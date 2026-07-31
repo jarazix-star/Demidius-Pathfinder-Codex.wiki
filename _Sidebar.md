@@ -126,6 +126,8 @@
 - [[Silent Council]]
 - [[Silent Court]]
 - [[Praxius]]
+- [[Praxius's Tower|Praxius-Tower]]
+- [[The Forges]]
 - [[Vorun]]
 - [[Seraphel]]
 - [[Kamryn]]

@@ -43,6 +43,10 @@ The **[[Silent Court]]** — Aurellion's residence and the Necropolis's main gov
 - Whether the Shroud of the Last Light has been recovered, destroyed, or remains in her possession.
 - Her current status following the Necropolis Expedition and the apparent defeat of [[Aurellion|Grave-Regent]].
 
+## Source
+
+Recorded from Discord chat logs.
+
 ## Related pages
 
 - [[Silent Council]]
