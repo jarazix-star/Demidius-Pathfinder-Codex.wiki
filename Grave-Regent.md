@@ -15,10 +15,11 @@
 | Relationship to Demidius | Brother |
 | Public status | Thought dead |
 | Actual status | Alive, protected in secret by Aphrodite |
-| Role | Leader of the **[[Necropolis Expedition|Necropolis-Expedition]]** (the Necropolis itself); full story pending |
+| Role | Leader of the **[[Necropolis Expedition|Necropolis-Expedition]]** (the Necropolis itself) and head of its **[[Silent Council]]** |
+| Status during the Necropolis raid | A **Lich** |
 | Demidius's knowledge | Not established — see open questions |
 
-> **Full story pending.** The user has confirmed the Grave Regent led the Necropolis and intends to write out the complete story before it's added here. Until then, treat this page as a placeholder for that confirmed fact rather than a finished account — do not invent the narrative connecting him to the Necropolis Expedition's events or casualties.
+> **Full story still pending in places.** The user has now confirmed the major shape of it: Aurellion led the Necropolis and its **[[Silent Council]]** as a **Lich**, and the Necropolis Expedition appears to be the event that "removed" that Lich — the event the wider world (and presumably Demidius) takes as his death. Some detail beyond this remains for the user to write out; treat unconfirmed specifics as open questions below rather than invented narrative.
 
 ## Appearance
 
@@ -32,9 +33,13 @@ Aurellion being fully **human** is notable set against the rest of Demidius's co
 
 The wider world — and possibly Demidius himself — believes the Grave Regent is dead. In fact, [[Aphrodite]] is protecting him, presumably in secret. Why she conceals his survival, from whom, and what "protection" specifically entails have not been recorded.
 
-## Leader of the Necropolis
+## Leader of the Necropolis and the Silent Council
 
-The Grave Regent led **the Necropolis** — presumably the same Necropolis targeted by the [[Necropolis Expedition|Necropolis-Expedition]], where Persephone's, Hades's, Hermes's, and Prince Luis's forces (plus the party's own) suffered heavy losses, and where [[Leo]] died with his soul locked away. If so, that expedition was fought against domain led by Demidius's own secretly-living brother — without anyone on the party's side knowing it. The exact relationship between his leadership and the expedition's events, casualties, and outcome is the story the user still has to write out.
+The Grave Regent led **the Necropolis** — the same Necropolis targeted by the [[Necropolis Expedition|Necropolis-Expedition]], where Persephone's, Hades's, Hermes's, and Prince Luis's forces (plus the party's own) suffered heavy losses, and where [[Leo]] died with his soul locked away. He headed the Necropolis's ruling body, the **[[Silent Council]]**, whose other confirmed members are **[[Praxius]]** (the Drow Flesh Artisan, head of the forges), **[[Vorun]]** (the Ravenous King, ghoul champion of [[Pik]]), and **[[Seraphel]]** (the Fallen General, a Wight and Oracle of Bones).
+
+Most of the Silent Council besides Aurellion himself began as servants of **rival pantheons that invaded during previous Cullings**. Aurellion defeated and dominated them, then turned them into tools defending **Nysia** rather than attacking it — meaning the Necropolis, whatever else it was, also functioned as a captured line of defense against outside invasion.
+
+That expedition was fought against a domain led by Demidius's own secretly-living brother — apparently without anyone on the party's side knowing it. At the time of the raid, Aurellion himself was a **Lich**. The reaction to his apparent defeat was mixed: many of the New Gods were glad to see "a Lich" gone, but this page does not yet establish whether anyone recognized who that Lich actually was. The exact relationship between his leadership, the expedition's events and casualties, and how he survived his own apparent destruction to end up alive and hidden under Aphrodite's protection is the story the user still has to write out in full.
 
 ## Possible connection to the inherited demiplane
 
@@ -49,10 +54,11 @@ Similarly, [[Demidius's Plan to Save Tradegulf|Demidius-Plan-to-Save-Tradegulf]]
 - Whether he is the "other brother" referenced in Demidius's Tradegulf plan, whose memory was removed from Demidius.
 - Why Aphrodite protects him and from whom.
 - Whether Demidius has any memory or awareness of him at all, and if that memory was deliberately removed.
-- The nature and scope of his "strong role" in the wider campaign.
 - Why he is called the Grave Regent, and what domain or office that title implies.
-- The full story connecting his leadership of the Necropolis to the Necropolis Expedition's casualties and outcome (forthcoming from the user).
-- Whether the party or any allied force knew, during the expedition, whose domain they were entering.
+- How and when he became a Lich, and whether that happened before or after he took the Necropolis and dominated the Silent Council.
+- How he survived his own apparent defeat at the Necropolis (a destroyed Lich ordinarily leaves a phylactery to recover from) to end up alive and hidden under Aphrodite's protection.
+- Whether the party or any allied force recognized, during or after the expedition, whose domain — and whose brother — they were fighting.
+- What relationship, if any, his rule over dominated former invaders has to his current "protection" by Aphrodite.
 
 ## Related pages
 
@@ -67,3 +73,7 @@ Similarly, [[Demidius's Plan to Save Tradegulf|Demidius-Plan-to-Save-Tradegulf]]
 - [[Inherited Demiplane]]
 - [[Demidius's Plan to Save Tradegulf|Demidius-Plan-to-Save-Tradegulf]]
 - [[Notable Figures]]
+- [[Silent Council]]
+- [[Praxius]]
+- [[Vorun]]
+- [[Seraphel]]

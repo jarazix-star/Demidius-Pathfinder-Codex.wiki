@@ -174,7 +174,7 @@ Platinum-skinned female paladin, officer aboard Maarin's *Matcha Frappuccino*, c
 
 ### Aurellion, the Grave Regent
 
-A human demigod of Aphrodite and third brother of Demidius, alongside the confirmed [[Tulip]] and [[Bix]]. Thought dead, but secretly protected by [[Aphrodite]]. Led the Necropolis targeted by the [[Necropolis Expedition|Necropolis-Expedition]]. Whether he is the same figure as "Demidius's deceased brother" below, and whether he is the "other brother" from [[Demidius's Plan to Save Tradegulf|Demidius-Plan-to-Save-Tradegulf]], are open questions rather than confirmed facts. See [[Grave Regent]].
+A human demigod of Aphrodite and third brother of Demidius, alongside the confirmed [[Tulip]] and [[Bix]]. Thought dead, but secretly protected by [[Aphrodite]]. Led the Necropolis and its [[Silent Council]] as a **Lich**, targeted by the [[Necropolis Expedition|Necropolis-Expedition]]. Whether he is the same figure as "Demidius's deceased brother" below, and whether he is the "other brother" from [[Demidius's Plan to Save Tradegulf|Demidius-Plan-to-Save-Tradegulf]], are open questions rather than confirmed facts. See [[Grave Regent]].
 
 ### Demidius's deceased brother
 

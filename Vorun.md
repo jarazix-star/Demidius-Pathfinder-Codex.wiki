@@ -1,0 +1,44 @@
+# Vorun
+
+> **No art yet.**
+
+**Vorun, the Ravenous King**, is a barbarian ghoul and a member of the Necropolis's **[[Silent Council]]**. [[Kamryn]] — leader of [[Persephone]]'s force during the [[Necropolis Expedition|Necropolis-Expedition]] — revealed to the party that Vorun is a **Suzerain** and the **Champion of [[Pik]]**, the Lord of Hunger, patron god of ghouls.
+
+## Confirmed identity
+
+| Field | Recorded information |
+|---|---|
+| Name | Vorun |
+| Title | The Ravenous King |
+| Ancestry/type | Ghoul |
+| Class | Barbarian |
+| Divine status | Suzerain; Champion of [[Pik]], the Lord of Hunger |
+| Council role | Member of the Necropolis's [[Silent Council]] |
+| Source | Revealed by [[Kamryn]] |
+
+## Champion of the Lord of Hunger
+
+[[Pik]] is recorded elsewhere as a chaotic evil fungus-leshy god among the New Gods; this is the first confirmed record of Pik also carrying the title **Lord of Hunger** and serving as patron god of ghouls specifically. Vorun's role as Pik's Champion, combined with his ghoul nature and barbarian class, marks him as a frontline, physically dangerous member of the Silent Council rather than a spellcaster or strategist like [[Praxius]] or [[Seraphel]].
+
+## Possible connection to the Necropolis Expedition's ghouls
+
+Part of [[Hermes]]'s force was transformed into ghouls during the [[Necropolis Expedition|Necropolis-Expedition]] rather than counted as a clean survival or casualty. Vorun's presence as the Silent Council's ghoul champion makes him a plausible connection to that transformation, though this page does not assert that link as confirmed.
+
+## Open questions
+
+- Vorun's exact appearance, level, and combat statistics.
+- The "Suzerain" template's exact mechanics as they apply to Vorun (compare [[Roy]]'s and [[Demidius Thorne]]'s own Suzerain-related items and abilities).
+- Whether Vorun caused, participated in, or is otherwise connected to the transformation of Hermes's force into ghouls during the Necropolis Expedition.
+- Vorun's status following the expedition — killed, captured, or still active.
+- The full nature of Pik's role as "Lord of Hunger" and patron of ghouls, and how that squares with his separate, sparser record among the New Gods.
+
+## Related pages
+
+- [[Silent Council]]
+- [[Pik]]
+- [[Kamryn]]
+- [[Necropolis Expedition|Necropolis-Expedition]]
+- [[Aurellion|Grave-Regent]]
+- [[Praxius]]
+- [[Seraphel]]
+- [[Hermes]]

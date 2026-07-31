@@ -2,18 +2,30 @@
 
 > **No art yet.**
 
-**Praxius** is the hidden fourth owner of Old Nysia's **Merchant Guild** and the leader of the **Ivory Ladder**, exposed by ledgers recovered from the Silent Court. He sits at the center of a slave-sales network connecting the [[Makers Knot|Makers-Knot]] to an Underdark city-state, the Silent Council, the Merchant Guild's other ownership, the Ivory Ladder, multiple nobles, roughly fifteen senators, and several magistrates.
+**Praxius** — also recorded as **Praxus, the Flesh Artisan** — is a **Drow noble wizard** who sits on the Necropolis's **[[Silent Council]]** as head of its forges, and separately, the hidden fourth owner of Old Nysia's **Merchant Guild** and the leader of the **Ivory Ladder**, exposed by ledgers recovered from the Silent Court. He sits at the center of a slave-sales network connecting the [[Maker's Knot|Makers-Knot]] to an Underdark city-state, the [[Silent Council]], the Merchant Guild's other ownership, the Ivory Ladder, multiple nobles, roughly fifteen senators, and several magistrates. His Drow ancestry gives that Underdark connection a direct, personal explanation.
 
 ## Confirmed identity
 
 | Field | Recorded information |
 |---|---|
-| Name | Praxius |
+| Name | Praxius (also recorded as Praxus) |
+| Title | The Flesh Artisan |
+| Ancestry | Drow noble |
+| Class | Wizard, specializing in item creation, alchemy, and fleshcrafting |
+| Role | Member of the Necropolis's [[Silent Council]]; head of its forges |
 | Role | Hidden fourth owner of the Merchant Guild |
 | Role | Leader of the Ivory Ladder |
 | Network | Silent Court slave-sales network, connected to an Underdark city-state, the Silent Council, nobles, roughly fifteen senators, and several magistrates |
 | Recorded dealings | Contracts priced at roughly 1,000 gp each, supplying buyers with +1 weapons, armor, and shields |
 | Status | Exposed; not confirmed captured, killed, or otherwise dealt with |
+
+## The Flesh Artisan
+
+Before joining the Necropolis, Praxius had already become infamous around the world for his many chimera-like creations — including making the **first Drider**. Since joining the Necropolis, he has risen to a seat on the Silent Council and become head of its forges.
+
+Under his leadership, the forges have increased production of low-tier alchemical items, poisons, and necromantic magic items for sale on the black market. He has also created an entirely new caste of **chimeric-living slaves** with enhanced mining and smithing capabilities, revolutionizing both the Necropolis's armies and its ability to sell arms and armor to outside buyers.
+
+Praxius is a skilled wizard but has never hidden that he is not a combat specialist. He compensates by always keeping at least two of his greatest creations within reach, and by staying close to his **Bone Golem Shield Guardian**.
 
 ## The Silent Court exposure
 
@@ -23,11 +35,12 @@ His identification as the Merchant Guild's silent fourth owner means he had a pu
 
 ## Open questions
 
-- Praxius's ancestry, appearance, level, class, and combat capability.
+- Praxius's exact appearance, level, and combat statistics for his Bone Golem Shield Guardian and other "greatest creations."
 - Whether he has been confronted, and if so, the outcome.
-- The full membership of the Ivory Ladder and the Silent Council.
+- The full membership of the Ivory Ladder and the Silent Council beyond the members already confirmed on [[Silent Council]].
 - His relationship to the Underdark city-state and to the exposed senators and magistrates.
 - Whether his exposure has changed the Merchant Guild's public leadership or operations.
+- Whether he was present for, or affected by, the Necropolis Expedition's confrontation with [[Aurellion|Grave-Regent]].
 
 ## Source
 
@@ -35,9 +48,12 @@ Recorded in `DISCORD_CAMPAIGN_DUMP_EXTRACTION_2026-07-28.md` (downtime-actions-a
 
 ## Related pages
 
-- [[Makers Knot|Makers-Knot]]
+- [[Maker's Knot|Makers-Knot]]
 - [[Crafter's Bow]]
 - [[Old Nysian Power Vacuum]]
 - [[Demidius, Mayor of Tradegulf|Demidius-Mayor-of-Tradegulf]]
 - [[Vornix Drazgul]]
 - [[Notable Figures]]
+- [[Silent Council]]
+- [[Aurellion|Grave-Regent]]
+- [[Necropolis Expedition|Necropolis-Expedition]]

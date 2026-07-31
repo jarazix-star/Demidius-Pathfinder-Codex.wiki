@@ -1,0 +1,49 @@
+# Seraphel
+
+> **No art yet.**
+
+**Seraphel, the Fallen General**, is a **Wight** and a member of the Necropolis's **[[Silent Council]]**, identified through past scrying. Centuries ago, Seraphel served as a **Solar General** under [[Apollo]] before being defeated in battle and later raised as undead.
+
+> **Pronoun note.** The dictation introducing Seraphel used "him" once and "she/her" throughout the rest. This page uses **she/her**, matching the majority of the source material, but the pronoun has not been separately confirmed — flag for correction if the user specifies otherwise.
+
+## Confirmed identity
+
+| Field | Recorded information |
+|---|---|
+| Name | Seraphel |
+| Title | The Fallen General |
+| Type | Wight |
+| Former role | Solar General in service to [[Apollo]] |
+| Fall | Defeated in battle centuries ago; later raised as undead |
+| Current role | Oracle of Bones; general of the Necropolis's undead army |
+| Council role | Member of the Necropolis's [[Silent Council]] |
+| Identified by | Past scrying |
+
+## From Solar General to Oracle of Bones
+
+Seraphel lost all of her innate Solar magic when she fell and was later raised as a Wight. Rather than remaining diminished, she quickly became an **Oracle of Bones**, gaining significant power in that role and rising to general of the Necropolis's undead army.
+
+## The Shroud of the Last Light
+
+Seraphel is believed to carry the **Shroud of the Last Light**, a minor artifact that is, in fact, her own funeral shroud — cursed at the moment she was raised as undead. It is believed to grant two effects:
+
+- The ability to see souls through all forms of concealment, including effects like *nondetection* and *mindblank*.
+- The ability to cast **Mythic Enervation** as a mass spell, three times per day.
+
+## Open questions
+
+- Seraphel's correct pronouns, to be confirmed directly.
+- The circumstances of her original defeat as a Solar General, and who or what raised her as a Wight.
+- Her exact level, combat statistics, and role (if any) during the Necropolis Expedition.
+- Whether the Shroud of the Last Light has been recovered, destroyed, or remains in her possession.
+- Her current status following the Necropolis Expedition and the apparent defeat of [[Aurellion|Grave-Regent]].
+
+## Related pages
+
+- [[Silent Council]]
+- [[Apollo]]
+- [[Aurellion|Grave-Regent]]
+- [[Praxius]]
+- [[Vorun]]
+- [[Necropolis Expedition|Necropolis-Expedition]]
+- [[Artifacts]]

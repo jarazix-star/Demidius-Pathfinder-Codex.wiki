@@ -51,6 +51,7 @@ Discord-source mechanics and acquisition leads, including:
 - the complete [[Gorgon Artifact Set]];
 - the [[Obsidian Crown]], healing demiplane, and Saena's Mirror;
 - the [[Thousand Wick Lantern|Thousand-Wick-Lantern]];
+- the [[Shroud of the Last Light|Recovered-Artifacts-and-Magic-Items#shroud-of-the-last-light]], believed carried by [[Seraphel]];
 - Pete's ioun-stone resonance rules;
 - artifacts distributed after the Silent Court;
 - later sea-raiding finds and incomplete item leads.

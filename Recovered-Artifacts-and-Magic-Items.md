@@ -75,6 +75,13 @@ of its mechanics to define it safely.
 - A Hermes-and-Dionysus curse makes the wearer appear as a seven-foot skeleton
   and fuses the crown to the skull.
 
+## Shroud of the Last Light
+
+Believed carried by **[[Seraphel]]**, the Fallen General — a minor artifact that is, in fact, her own funeral shroud, cursed when she was raised as a Wight.
+
+- Lets the wearer see souls through all forms of concealment, including *nondetection* and *mindblank*.
+- Casts **Mythic Enervation** as a mass spell, three times per day.
+
 ## [[Thousand Wick Lantern|Thousand-Wick-Lantern]]
 
 - Discerns the true name or a secret of any being the wielder can connect it

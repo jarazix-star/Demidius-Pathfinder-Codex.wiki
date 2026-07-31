@@ -9,7 +9,9 @@ operations of [[The Culling]]. Its objective, route, and exact
 calendar date have not yet been recovered, but the surviving force counts and
 several named outcomes are established.
 
-**The Necropolis itself was led by [[Aurellion|Grave-Regent]], the Grave Regent** — a human demigod of Aphrodite and third, secret brother of [[Demidius Thorne]], publicly thought dead and covertly protected by [[Aphrodite]]. The full story connecting his leadership to this expedition's casualties and outcome has not yet been written; do not assume the party or any allied force knew whose domain they were entering.
+**The Necropolis itself was led by [[Aurellion|Grave-Regent]], the Grave Regent** — a human demigod of Aphrodite and third, secret brother of [[Demidius Thorne]], publicly thought dead and covertly protected by [[Aphrodite]]. At the time of this expedition, Aurellion was a **Lich**, ruling the Necropolis through its **[[Silent Council]]** alongside **[[Praxius]]** (the Drow Flesh Artisan, head of the forges), **[[Vorun]]** (the Ravenous King, ghoul champion of [[Pik]]), and **[[Seraphel]]** (the Fallen General, a Wight and Oracle of Bones). Most of the Council besides Aurellion himself began as servants of rival pantheons that had invaded during previous Cullings, whom Aurellion had defeated and dominated into defending Nysia rather than attacking it. The full story connecting his leadership to this expedition's casualties and outcome has not yet been written; do not assume the party or any allied force knew whose domain — or whose brother — they were entering.
+
+[[Kamryn]], leader of Persephone's force here, later revealed that Vorun is a Suzerain and Champion of Pik, the Lord of Hunger and patron god of ghouls — a plausible, unconfirmed connection to why part of Hermes's force below was transformed into ghouls rather than simply killed.
 
 ## Recorded returns and casualties
 
@@ -45,14 +47,16 @@ Leo's permanent loss.
 The scale of the losses further advanced the Culling toward its end condition:
 the death of roughly half of the world's powerful mortals.
 
+Reaction to the apparent defeat of the Necropolis's Lich ruler was mixed: many of the New Gods were glad to see "a Lich" gone. This page does not establish whether anyone recognized that Lich as Demidius's own brother.
+
 ## Unresolved record
 
 The following details remain open for later campaign evidence:
 
 - the expedition's original mission and destination within the Necropolis;
-- the full story of the Grave Regent's leadership of the Necropolis and its relationship to this expedition (forthcoming from the user);
-- the enemy forces or hazards responsible for the casualties;
-- why part of Hermes's force remained as ghouls;
+- the full story of the Grave Regent's leadership of the Necropolis and its relationship to this expedition, including how he survived his own apparent defeat (forthcoming from the user);
+- the enemy forces or hazards responsible for the casualties beyond the confirmed [[Silent Council]] membership;
+- why part of Hermes's force remained as ghouls, and whether [[Vorun]] or [[Pik]] are connected to that outcome;
 - the identities and current status of the surviving commanders; and
 - the precise relationship between this expedition and other Culling fronts.
 
@@ -68,3 +72,9 @@ The following details remain open for later campaign evidence:
 - [[Hades]]
 - [[Pete]]
 - [[Alley]]
+- [[Silent Council]]
+- [[Praxius]]
+- [[Vorun]]
+- [[Seraphel]]
+- [[Kamryn]]
+- [[Pik]]
