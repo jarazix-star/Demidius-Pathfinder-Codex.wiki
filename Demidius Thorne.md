@@ -228,6 +228,7 @@ These are operational constraints requiring prearranged extraction authority, in
 
 - [[Demidius's Address to the Senate of Tradegulf|Address-to-the-Senate-of-Tradegulf]]
 - [[Demidius, Mayor of Tradegulf|Demidius-Mayor-of-Tradegulf]]
+- [[Demidius's Plan to Save Tradegulf|Demidius-Plan-to-Save-Tradegulf]]
 - [[Divine Anchoring]]
 - [[Leo]]
 - [[Prince Luis|Prince-Luis]]
@@ -241,6 +242,7 @@ These are operational constraints requiring prearranged extraction authority, in
 - [[Charisma Engine]]
 - [[Fatal Flaws]]
 - [[Demidius Romantic History]]
+- [[Tales of Fated Divine Lovers|Tales-of-Fated-Divine-Lovers]] — three flavor legends of godling lovers (happy, tragic, bittersweet)
 - [[Tenor]]
 - [[Misthold Bloodline Tournament]]
 - [[Hermes’ Earrings of Arcane Refrain|Hermes-Earrings-of-Arcane-Refrain]]
