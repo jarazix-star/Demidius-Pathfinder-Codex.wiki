@@ -267,6 +267,7 @@ After the Crown closed [[Terra Obscura]], Maarin separately revealed Demidius's 
 - [[Maarin's Third Dark Prophecy|Maarins-First-Dark-Prophecy]]
 - [[Maarin's Fourth Dark Prophecy|Maarins-Fourth-Dark-Prophecy]]
 - [[Necropolis Expedition|Necropolis-Expedition]]
+- [[The Party's Assault on the Necropolis|The-Partys-Assault-on-the-Necropolis]]
 - [[Prince Luis|Prince-Luis]]
 - [[Court of Roses]]
 - [[Terra Obscura]]

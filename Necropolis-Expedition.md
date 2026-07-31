@@ -25,7 +25,7 @@ The expedition opened with the **[[Battle of the Feeding Pits|Battle-of-the-Feed
 | [[Hades]]'s force | approximately 1,000 | approximately 500 survived | Ezra died and refused resurrection |
 | [[Hermes]]'s force | approximately 250 | approximately 100 remained as ghouls | [[Leo]] led them into a trap at the [[Battle of the Feeding Pits|Battle-of-the-Feeding-Pits]], died fighting [[Vorun]], and could not be resurrected — his soul was locked away, vacating the Champion of Hermes office [[Demidius Thorne]] later claimed |
 | [[Prince Luis|Prince-Luis]]'s force | approximately 500 | approximately 100 survived | Prince Luis died shortly after becoming Culling-eligible; later revived through an expensive ritual performed by [[Demidius Thorne]] |
-| Party-aligned force | approximately 250 | approximately 200 survived | [[Pete]] died but Hermes restored him away from the field; [[Alley]] died and passed her God save |
+| Party-aligned force | approximately 250 | approximately 200 survived | [[Pete]] died but Hermes restored him away from the field; [[Alley]] died and passed her God save. See [[The Party's Assault on the Necropolis|The-Partys-Assault-on-the-Necropolis]] for the full account of this front. |
 
 The other named petty officers present survived.
 
@@ -90,3 +90,4 @@ The following details remain open for later campaign evidence:
 - [[The Attack on the Warehouse|The-Attack-on-the-Warehouse]]
 - [[Pik]]
 - [[Battle of the Feeding Pits|Battle-of-the-Feeding-Pits]]
+- [[The Party's Assault on the Necropolis|The-Partys-Assault-on-the-Necropolis]]

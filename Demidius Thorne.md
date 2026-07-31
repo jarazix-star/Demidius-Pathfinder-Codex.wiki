@@ -186,6 +186,10 @@ At 18 Hit Dice, Seven-Pipped Gem provides a campaign-adjusted **+11 luck bonus t
 
 Demidius specializes in exposing protected enemies. Dispel checks, anti-recovery tools, spell-resistance penetration, and follow-up control form a single sequence. The objective is to make the party's strongest action possible and reliable.
 
+### Divine allies
+
+Demidius can cast **Greater Planar Ally**, confirmed when he used it to bring a **planetar** into [[The Party's Assault on the Necropolis|The-Partys-Assault-on-the-Necropolis]], where it worked to dispel the enemy general's spells.
+
 ### Command and influence
 
 Epic Leadership, a reported Leadership score of 49, the Dawnrunner's officers and crew, divine alliances, and social magic make Demidius more than an adventurer. His influence can operate through people and institutions even when he is not personally present.
@@ -265,6 +269,7 @@ These are operational constraints requiring prearranged extraction authority, in
 - [[Leo]]
 - [[Prince Luis|Prince-Luis]]
 - [[Necropolis Expedition]]
+- [[The Party's Assault on the Necropolis|The-Partys-Assault-on-the-Necropolis]]
 - [[Battle of the Feeding Pits|Battle-of-the-Feeding-Pits]]
 - [[Maarin's Fourth Dark Prophecy|Maarins-Fourth-Dark-Prophecy]]
 - [[The Attack on the Warehouse|The-Attack-on-the-Warehouse]]

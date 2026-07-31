@@ -30,6 +30,10 @@ Seraphel is believed to carry the **Shroud of the Last Light**, a minor artifact
 - The ability to see souls through all forms of concealment, including effects like *nondetection* and *mindblank*.
 - The ability to cast **Mythic Enervation** as a mass spell, three times per day.
 
+## Role in the expedition: escaped
+
+During **[[The Party's Assault on the Necropolis|The-Partys-Assault-on-the-Necropolis]]**, an enemy general fought the party's contingent while Demidius's summoned planetar worked to dispel her spells. That general — very likely Seraphel, though not directly confirmed — **escaped** the battle rather than being captured or killed. Her whereabouts since are unrecorded.
+
 ## Possible quarters at the Silent Court
 
 The **[[Silent Court]]** — Aurellion's residence and the Necropolis's main government building — has a General's office and General's quarters on its main floor. Seraphel, as general of the Necropolis's undead army, is the most likely occupant of both, though this page does not assert that identification as directly confirmed.
@@ -42,6 +46,7 @@ The **[[Silent Court]]** — Aurellion's residence and the Necropolis's main gov
 - Her exact level, combat statistics, and role (if any) during the Necropolis Expedition.
 - Whether the Shroud of the Last Light has been recovered, destroyed, or remains in her possession.
 - Her current status following the Necropolis Expedition and the apparent defeat of [[Aurellion|Grave-Regent]].
+- Whether she is confirmed as the general who escaped [[The Party's Assault on the Necropolis|The-Partys-Assault-on-the-Necropolis]], and where she went afterward.
 
 ## Source
 
@@ -57,3 +62,4 @@ Recorded from Discord chat logs.
 - [[Vorun]]
 - [[Necropolis Expedition|Necropolis-Expedition]]
 - [[Artifacts]]
+- [[The Party's Assault on the Necropolis|The-Partys-Assault-on-the-Necropolis]]

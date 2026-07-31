@@ -1,6 +1,12 @@
 # Battle of the Feeding Pits
 
-> **No art yet.**
+![The alchemical chain blast at the Battle of the Feeding Pits](images/events/battle-of-the-feeding-pits.png)
+
+*Canonical battle panorama: the opening alchemical chain blast tears through
+the central Feeding Pit while Persephone's collapsing paladin line and
+Hermes's embattled troops struggle against the surviving undead. Leo and
+Vorun's fatal clash remains deliberately distant, preserving their exact
+appearances for their own unique artwork.*
 
 The **Battle of the Feeding Pits** was the opening engagement of the **[[Necropolis Expedition|Necropolis-Expedition]]**, fought by [[Hermes]]'s and [[Persephone]]'s forces against the ghouls and ghasts held at the Feeding Pits. It is also where **[[Leo]]**, then Champion of Hermes, died.
 
