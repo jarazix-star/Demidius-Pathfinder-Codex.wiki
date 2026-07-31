@@ -8,6 +8,9 @@ Reverse-chronological record of substantive changes to this wiki: new pages, cam
 
 ## 2026-07-31
 
+- Reorganized `Notable-Figures.md` into categories (Party and Allies, Dawnrunner Officers and Crew, Gods and Divine Figures, Family/Godclaw/Lost Siblings, Necropolis Expedition's Legacy, Deceased and Departed) instead of one flat 30+ entry list. Split Perlot off into his own page (`Perlot.md`) now that he has real substance as Prince Luis's father, and updated every `Notable Figures#Perlot` anchor link across the wiki to point there instead.
+- Rewrote `Divine-Anchoring.md`: it's not a settled one-time event from the Champions' Garrison arc — the party's growing power now makes them plausible Bloodline Destruction targets, and protective rituals must be actively maintained, not just established once. Cross-referenced `Campaign-Rules.md` CR-32.
+- Checked `CULLING_CASUALTY_LEDGER.md` against `The-Culling.md` for further gap-analysis candidates: already comprehensively covered (including Leo and Prince Luis), no further pages needed from that source.
 - Added lead art for each tale on `Tales-of-Fated-Divine-Lovers.md` (Cloud Imagine, house-style pass: dark romantic baroque, not storybook/pastel). Images under `images/scenes/fated-lovers-*.jpg`.
 - Added `Tales-of-Fated-Divine-Lovers.md`: three original flavor legends of children of the gods as fated or star-crossed lovers (happy twin-lantern ending; tragic pearl-and-storm-crown; bittersweet second-choice ending). Linked from `Demidius Thorne.md` Related pages and Romantic history. Marked non-canon-as-event / lore-only.
 - Expanded `Roys-Five-Favorite-Dirty-Limericks.md` from five to **ten** limericks: kept the original port standards (1–5) and added five Dawnrunner-crew verses (Demidius, Aristea, Lilly, Zujuck, Pete). Title on-page is now “Ten Favorite”; wiki slug unchanged for link stability. Updated `Roy.md` repertoire pointer.

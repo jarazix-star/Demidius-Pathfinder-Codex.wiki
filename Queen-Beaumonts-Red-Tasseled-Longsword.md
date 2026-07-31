@@ -14,7 +14,7 @@ Immediately after the [[Battle for Tradegulf]] triggered [[The Culling]],
 withdraw and reconcile with the New Gods. When he refused, Beaumont drew this
 sword and decapitated him with one strike.
 
-While drawing it, she addressed [[Perlot|Notable Figures#Perlot]] and called it
+While drawing it, she addressed [[Perlot]] and called it
 “our blade.” That wording confirms a connection between Perlot and the weapon,
 but the exact relationship remains unknown.
 

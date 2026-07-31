@@ -153,7 +153,7 @@ Demidius possesses an untouched standard Pathfinder Deck of Many Things. No one 
 
 [[Queen Lidda Beaumont]] used this unmistakable red-tasseled longsword to
 decapitate Ares at the opening of the Culling. She called it “our blade” while
-addressing [[Perlot|Notable Figures#Perlot]], suggesting a shared history or
+addressing [[Perlot]], suggesting a shared history or
 bond that has not yet been explained. Its proper name and magical powers are
 still unknown; the sword is listed because its confirmed deed makes it one of
 the campaign's defining divine weapons.

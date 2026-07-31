@@ -2,14 +2,14 @@
 
 > **No art yet.**
 
-**Prince Luis** is the child of **[[Perlot|Notable Figures#Perlot]]** and **[[Queen Lidda Beaumont]]**. He led a force of roughly 500 into the [[Necropolis Expedition]] shortly after becoming Culling-eligible, and died there — but unlike most of the expedition's dead, he did not stay dead. He has survived death often enough that people have taken to calling him **Luis the Roach**.
+**Prince Luis** is the child of **[[Perlot]]** and **[[Queen Lidda Beaumont]]**. He led a force of roughly 500 into the [[Necropolis Expedition]] shortly after becoming Culling-eligible, and died there — but unlike most of the expedition's dead, he did not stay dead. He has survived death often enough that people have taken to calling him **Luis the Roach**.
 
 ## Confirmed identity
 
 | Field | Recorded information |
 |---|---|
 | Name | Prince Luis |
-| Father | [[Perlot|Notable Figures#Perlot]] |
+| Father | [[Perlot]] |
 | Mother | [[Queen Lidda Beaumont]] |
 | Title | Prince |
 | Culling eligibility | Became eligible shortly before the [[Necropolis Expedition]] |
