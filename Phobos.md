@@ -12,7 +12,7 @@ Phobos personified panic and fear and accompanied his father Ares into battle. W
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | Dogs of War |
+| Post-Arrival faction or grouping | Dogs of War |
 | Alignment | CE |
 | Domains or status | Madness, Riot, Curse; recorded as being in Tartarus |
 

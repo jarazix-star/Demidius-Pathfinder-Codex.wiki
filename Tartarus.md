@@ -12,7 +12,7 @@ Tartarus was both a primordial being and the deepest abyss beneath the Underworl
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | Primordials and undecided powers |
+| Post-Arrival faction or grouping | Primordials and undecided powers |
 | Alignment | Not recorded |
 | Domains or status | Not yet recorded |
 

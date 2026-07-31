@@ -12,7 +12,7 @@ Thanatos personified peaceful death and was the twin brother of Hypnos. Sisyphus
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | Primordials and undecided powers |
+| Post-Arrival faction or grouping | Primordials and undecided powers |
 | Alignment | LE |
 | Domains or status | Death, Repose, Law, Darkness |
 

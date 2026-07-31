@@ -4,15 +4,33 @@
 
 > **Type:** Navigation artifact  
 > **Strategic function:** Bypasses Poseidon's navigation spell over the Isles of Berres  
-> **State:** Operational after Stormspire; used by Maarin during the cursed retreat; later custody unrecorded
+> **State:** Fully assembled following a ritual at [[Volcaris|Sunlit-Chain]]; used by Maarin during the cursed retreat; later custody unrecorded
 
 The Scepter of Keto can bypass the spell [[Poseidon]] placed over the Isles of Berres that makes navigation exceptionally difficult. This makes it a potential alternative to reliance on the fourteen Wayfinders controlled by the Pirate Kings, Queens, and their seconds.
 
 ## Three components
 
-The scepter is assembled from **three parts**. The first major piece recovered in the current campaign was the **[[Claw of Keto]]**, taken from a **coral golem** in the **[[Temple of Poseidon]]** on [[Sounon]] during [[Awakening on Sounon]]. An earlier “claw” recovered under ghoul attack was a **fake**. A connector piece and the final component (stolen at [[Stormspire]]) complete the set. Exact assembly steps remain incompletely recorded.
+The scepter is assembled from **three parts**, each entrusted to a different
+guardian per the map [[Siopi]] and [[Nyssa]] deciphered in
+*[[The Mother's Lament|The-Mothers-Lament]]*:
 
-## Final component
+1. **The Claw of Keto** — taken from a **coral golem** in the
+   **[[Temple of Poseidon]]** on [[Sounon]] during
+   [[Awakening on Sounon]]. An earlier “claw” recovered under ghoul attack was
+   a **fake**.
+2. **The connector, or mounting piece** — guarded by the immortal Gorgon
+   sisters in the [[Sunken Temple of Sarpedon|Sunken-Temple-of-Sarpedon]].
+   Recovered by [[Siopi]], [[Demidius Thorne]], [[Roy]], [[Maarin]], and
+   [[Okeanikos]] in the same expedition that rescued [[Filius]] from that
+   temple. See [[Nyssa]] and [[Siopi]] for the map that first located it.
+3. **The Shaft** — the bottom part, stolen by [[Odysseus]] at [[Stormspire]]
+   (below). Its identity as the scepter's lower end, opposite the claw, is the
+   party's working inference from where it fit during assembly rather than a
+   confirmed guardian-and-lore account like the other two pieces.
+
+All three pieces have been recovered and assembled.
+
+## The Shaft and Stormspire
 
 After the party recovered [[Odysseus]] at [[Misthold]], they carried him to
 [[Stormspire]]. The heroes concealed the operation inside a festival-like
@@ -21,12 +39,18 @@ diversion: elven [[Aristea]] sold large quantities of goods,
 [[Amparo Decoris Ignatius]], [[Tulip]], and others held a cookoff in a huge
 pavilion Demidius erected for the storm giants.
 
-While [[The Storm King]] and the crowds were occupied, Odysseus stole the final
-component. The theft and his deliberate sabotage prompted the floating city to
-fall; [[Maarin]] used her weather power to prevent it from crashing into the
-settlement below. The record confirms that this was the last required piece,
-and its later use confirms that the artifact became operational after the
-theft. Its exact assembly process remains unrecorded.
+While [[The Storm King]] and the crowds were occupied, Odysseus stole the
+Shaft. The theft and his deliberate sabotage prompted the floating
+city to fall; [[Maarin]] used her weather power to prevent it from crashing
+into the settlement below.
+
+## Ritual assembly at Volcaris
+
+With all three pieces in hand, the party carried them to
+[[Volcaris|Sunlit-Chain]] and performed a ritual there to fully assemble the
+Scepter of Keto. The ritual's exact requirements, participants, and duration
+have not yet been recorded, but its result is confirmed: the Scepter emerged
+from it as a complete, operational artifact.
 
 ## Navigation during the cursed retreat
 
@@ -36,10 +60,10 @@ than the party's own vessels was lost at sea. Maarin found her route through
 the curse by using the Scepter of Keto. [[Demidius Thorne]] kept his vessel on
 course through his extraordinary Profession (sailor) skill.
 
-This confirms that the Scepter was assembled or otherwise usable by that point
-and could overcome at least this navigation curse for Maarin. Its custody
-afterward, number of ships protected per use, activation, range, duration, and
-interaction with Poseidon's original spell remain unrecorded.
+This confirms the completed Scepter could overcome at least this navigation
+curse for Maarin. Its custody afterward, number of ships protected per use,
+activation, range, duration, and interaction with Poseidon's original spell
+remain unrecorded.
 
 ## Strategic value
 
@@ -58,6 +82,11 @@ military operations, rescue missions, and the political power of the
 - [[Campaign Setting]]
 - [[Strategic Assets]]
 - [[Stormspire]]
+- [[Volcaris|Sunlit-Chain]]
+- [[Sunken Temple of Sarpedon|Sunken-Temple-of-Sarpedon]]
+- [[Filius]]
+- [[Nyssa]]
+- [[Siopi]]
 - [[Odysseus]]
 - [[Poseidon]]
 - [[Keto]]

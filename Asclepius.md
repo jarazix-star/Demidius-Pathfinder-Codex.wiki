@@ -12,7 +12,7 @@ Asclepius, son of Apollo and the mortal Coronis, became a healer so skilled that
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | Minor gods |
+| Post-Arrival faction or grouping | Minor gods |
 | Alignment | LG |
 | Domains or status | Healing, Education |
 

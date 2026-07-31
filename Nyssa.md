@@ -39,6 +39,8 @@ With Nyssa's assistance, [[Siopi]] deciphered a map hidden in [[The Mother's Lam
 
 The immortal Gorgon sisters guarded the connector or mounting piece in a grand temple on their home island of Sarpedon. Sarpedon sank about 160 years ago during the Sundering of Lodingen, part of [[The Arrival|Campaign-Setting]]. Old sea charts placed the island south-southwest of Dreadtide, raising the possibility that the coral reef south of Dreadtide grew over the drowned island and temple.
 
+The party later recovered the connector from that sunken temple and rescued [[Filius]] there in the same expedition. Full account: [[The Sunken Temple of Sarpedon|Sunken-Temple-of-Sarpedon]].
+
 ## Disappearance and theft
 
 After three days at sea, the party encountered a strange glowing city off the coast of Ironclaw Isle. The following morning, Nyssa and two crew members were missing, and *The Mother's Lament* had been stolen.

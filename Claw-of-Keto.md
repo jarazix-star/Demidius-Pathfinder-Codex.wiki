@@ -18,7 +18,7 @@ Later downtime research (witch's journal and related lore) also describes a **Po
 
 ## Place in the Scepter
 
-The Scepter of Keto has **three parts**. The Claw of Keto is the piece obtained on Sounon. A connector piece and a further component (later tied to [[Stormspire]] / [[Odysseus]]) complete the set. Assembly, final custody, and full component list remain incompletely recorded.
+The Scepter of Keto has **three parts**. The Claw of Keto is the piece obtained on Sounon. The connector, or mounting piece, was guarded by the immortal Gorgon sisters on the sunken island of Sarpedon. The bottom part, called **the Shaft**, was stolen by [[Odysseus]] at [[Stormspire]]. All three have been recovered, and the party fully assembled the Scepter in a ritual at [[Volcaris|Sunlit-Chain]]. Final custody remains unrecorded.
 
 ## Related pages
 

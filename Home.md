@@ -19,7 +19,7 @@ This wiki is the reader-facing guide to **The Arrival**. It separates establishe
 | The world and calendar | [[Campaign Setting]] and [[Zatera]] |
 | The Isles of Berres and its mapped regions | [[Isles of Berres]] |
 | The world map of Zatera | [[Zatera]] |
-| The gods and post-schism factions | [[Gods and Divine Factions]] |
+| The gods and post-Arrival factions | [[Gods and Divine Factions]] |
 | Campaign rules, godling bloodlines, Fatal Flaws, and epic spells | [[Rules]] |
 | Demidius's build, engines, pillars, and current priorities | [[Demidius Optimization]] |
 | Divine gifts and dangerous relics | [[Artifacts]] and [[Divine Abilities]] |
@@ -34,7 +34,7 @@ strongest contribution is making decisive rolls reliable, removing hostile
 magic, preserving allied actions, and shaping the conditions of a conflict
 before it begins.
 
-**The Arrival** began in **150 P.A. (Post-Arrival)** on the then-unidentified island of [[Sounon]] in the Isles of Berres. The calendar's Arrival may refer to [[Fel]]'s coming from the Outer Realms or [[Kronos]]'s release. The 55 deaths at the [[Battle for Tradegulf]] triggered [[The Culling]] early. When Declan died, the world shook, the ocean split open, Maarin's storm faded, and the heavens broke. Immediately afterward, Queen Lidda Beaumont of Nysia killed Ares outside Tradegulf and ascended as a minor goddess of Dueling. Demidius's own divine progression continues through his relationships with Aphrodite and Hermes, while his strategic reach expands through the Dawnrunner and an inherited demiplane. The [[Key of Daedalus]] is no longer available because he sacrificed it to Persephone.
+**The Arrival** began in **150 P.A. (Post-Arrival)** on the then-unidentified island of [[Sounon]] in the Isles of Berres. The calendar's Arrival is [[Fel]]'s coming from the Outer Realms, bringing with him [[Hastur]] (the Yellow King) and other outsider entities; [[Kronos]]'s release from the Underworld happened in the same span and split the old pantheon apart, but it is not why the era carries Fel's name. The 55 deaths at the [[Battle for Tradegulf]] triggered [[The Culling]] early. When Declan died, the world shook, the ocean split open, Maarin's storm faded, and the heavens broke. Immediately afterward, Queen Lidda Beaumont of Nysia killed Ares outside Tradegulf and ascended as a minor goddess of Dueling. Demidius's own divine progression continues through his relationships with Aphrodite and Hermes, while his strategic reach expands through the Dawnrunner and an inherited demiplane. The [[Key of Daedalus]] is no longer available because he sacrificed it to Persephone.
 
 Persephone answered Demidius's plea by returning Aristea to the living as
 [[Aristea Enontië|Aristea-Enontie]], a permanently enlarged kobold who stands

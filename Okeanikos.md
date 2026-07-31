@@ -2,7 +2,7 @@
 
 ![Okeanikos character reference sheet](images/okeanikos-reference-sheet.png)
 
-Okeanikos is a 15th-level male mortal god, sorcerer, Dragon Disciple, and one of the group's primary raw-damage specialists. He is a child of Echidna and the cohort of [[Maarin]], whom he worships and regards as his sister.
+Okeanikos is a 16th-level male mortal god, sorcerer, Dragon Disciple, and one of the group's primary raw-damage specialists. He is a child of Echidna and the cohort of [[Maarin]], whom he worships and regards as his sister.
 
 ## Character identity
 
@@ -10,7 +10,7 @@ Okeanikos is a 15th-level male mortal god, sorcerer, Dragon Disciple, and one of
 |---|---|
 | Name | Okeanikos |
 | Gender and pronouns | Male; he/him |
-| Current level | 15 |
+| Current level | 16 |
 | Divine status | Mortal god |
 | Mother | Echidna |
 | Class | Sorcerer |

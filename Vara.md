@@ -12,11 +12,11 @@ Vara is a good-aligned member of the [[New Gods|Gods and Divine Factions#New God
 | Status | Goddess |
 | Alignment | Neutral good |
 | Domains | Dream, Espionage, Thought, Memory, Industry, Fate, Imagination, Good |
-| Post-schism faction | New Gods |
+| Post-Arrival faction | New Gods |
 
 ## Campaign role
 
-Vara's precise history, worship, trials, champions, and part in the divine schism have not yet been recorded. Her portfolio suggests an unusual union of inspiration, hidden knowledge, purposeful creation, and the shaping of possible futures, but those implications should not be treated as established canon without further campaign information.
+Vara's precise history, worship, trials, champions, and part in the divine order after the Arrival have not yet been recorded. Her portfolio suggests an unusual union of inspiration, hidden knowledge, purposeful creation, and the shaping of possible futures, but those implications should not be treated as established canon without further campaign information.
 
 ## Artwork note
 

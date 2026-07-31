@@ -14,7 +14,7 @@ Hera was queen of the gods, sister and wife of Zeus, and guardian of marriage an
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | Lords of Order |
+| Post-Arrival faction or grouping | Lords of Order |
 | Rank and title | Primary god; Lord of the Sea |
 | Alignment | LN |
 | Domains or status | Water, Nobility, Law, Glory |

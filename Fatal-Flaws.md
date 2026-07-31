@@ -20,7 +20,7 @@ The progression grants more flaws and powers at different levels according to di
 
 ## Demidius's character-specific DC
 
-Demidius's confirmed campaign rule uses `20 + caster level`. The Eyebrow Piercing of Confidence adds 5, producing `25 + caster level`; at caster level 17, the DC is 42.
+Demidius's confirmed campaign rule uses `20 + caster level`. The Eyebrow Piercing of Confidence adds 5, producing `25 + caster level`; at caster level 18, the DC is 43.
 
 This character-specific ruling remains authoritative for Demidius.
 

@@ -13,11 +13,11 @@ Pik is a chaotic evil fungus-leshy deity recorded among the [[New Gods|Gods and 
 | Appearance | Plant-and-fungus body with a large mushroom cap atop his head |
 | Alignment | Chaotic evil |
 | Domains | Not yet recorded |
-| Post-schism faction | New Gods |
+| Post-Arrival faction | New Gods |
 
 ## An unresolved place among the New Gods
 
-Pik's presence is an important reminder that the New Gods are a post-schism faction rather than a single moral alignment. No motive should yet be assigned to Pik's membership, and no relationship with the faction's other gods is currently established.
+Pik's presence is an important reminder that the New Gods are a post-Arrival faction rather than a single moral alignment. No motive should yet be assigned to Pik's membership, and no relationship with the faction's other gods is currently established.
 
 ## Appearance
 

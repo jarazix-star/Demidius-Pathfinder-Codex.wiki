@@ -10,12 +10,12 @@ This roster tracks player characters, cohorts, and close adventuring companions 
 
 | Character | Known role | Current status | Page completeness |
 |---|---|---|---|
-| [[Demidius Thorne]] | Level 17 captain, oracle, mythic controller, party face, and Suzerain | Active | Extensive |
-| [[Amparo Decoris Ignatius]] | Level 17 nonbinary undine life oracle; demigod; first mate of the *Matcha Frappuccino* | Not recorded | Partial |
-| [[Roy]] | Level 17 chaotic-good bard; first mate of the Dawnrunner; only pure-mortal PC; accompanied by an adamantine shield guardian | Active | Current appearance and guardian recorded; mechanics partial |
+| [[Demidius Thorne]] | Level 18 captain, oracle, mythic controller, party face, and Suzerain | Active | Extensive |
+| [[Amparo Decoris Ignatius]] | Level 18 nonbinary undine life oracle; demigod; first mate of the *Matcha Frappuccino* | Not recorded | Partial |
+| [[Roy]] | Level 18 chaotic-good bard; first mate of the Dawnrunner; only pure-mortal PC; accompanied by an adamantine shield guardian | Active | Current appearance and guardian recorded; mechanics partial |
 | [Aristea Enontië](Aristea-Enontie) | Reincarnated kobold; permanently enlarged to party-scale height; devotee of Nereus; Demidius's cohort; crafter, ray striker, water-and-cold specialist, healer, shapeshifter, and [[Animal Lord of the Tides]] | Living; returned through Persephone's mercy | [Reunited with Demidius and Philomela in Tradegulf](Aristeas-Reincarnation); post-return mechanics need reconciliation |
 | [[Maarin]] | Level 18 mistsoul undine warpriest; captain of the *Matcha Frappuccino*; champion of Persephone; main damage dealer | Active | Archetype and mythic progression not yet recorded |
-| [[Okeanikos]] | Level 15 male mortal god; sorcerer and Dragon Disciple; child of Echidna; Maarin's cohort and worshiper; *Matcha Frappuccino* officer; damage specialist | Active status not recorded | Partial |
+| [[Okeanikos]] | Level 16 male mortal god; sorcerer and Dragon Disciple; child of Echidna; Maarin's cohort and worshiper; *Matcha Frappuccino* officer; damage specialist | Active status not recorded | Partial |
 
 ![Roy, Demidius, Maarin, Amparo, Aristea Enontië, and Okeanikos planning around a tavern map during a storm](images/scenes/party-storm-map-table.png)
 
@@ -45,7 +45,7 @@ unconfirmed, so they are listed separately from confirmed-current personnel.
 | Character | Position | Confirmed relationship |
 |---|---|---|
 | [[Demidius Thorne]] | Captain | Commands the Dawnrunner |
-| [[Roy]] | First mate and bard | Level 17; chaotic good; only pure mortal; Hestia worshiper and trusted morale leader; current black hair with pink/purple dye; accompanied by an adamantine shield guardian |
+| [[Roy]] | First mate and bard | Level 18; chaotic good; only pure mortal; Hestia worshiper and trusted morale leader; current black hair with pink/purple dye; accompanied by an adamantine shield guardian |
 | [Aristea Enontië](Aristea-Enontie) | Post-return office not yet reconfirmed | Reincarnated kobold continuation of the former navigator and chief engineer; permanently enlarged to party-scale height |
 | [[Lilly]] | Bosun and logistics | Zujuck's sister; demigod of Hermes |
 | [[Zujuck]] | Lookout | Level 15; Lilly's brother; air bloodline demigod |

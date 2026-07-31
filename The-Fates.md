@@ -12,7 +12,7 @@ The Moirai—Clotho, Lachesis, and Atropos—spun, measured, and cut the thread 
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | Primordials and undecided powers |
+| Post-Arrival faction or grouping | Primordials and undecided powers |
 | Alignment | N |
 | Domains or status | Legend, Fate, Truth, Revelation |
 

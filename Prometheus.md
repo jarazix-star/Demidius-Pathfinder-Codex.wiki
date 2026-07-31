@@ -12,7 +12,7 @@ Prometheus championed humanity, tricked Zeus over sacrificial portions, and stol
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | Titans — the Golden Court |
+| Post-Arrival faction or grouping | Titans — the Golden Court |
 | Alignment | NG |
 | Domains or status | Fire, Fate, Knowledge, Magic, Cloud, Solitude |
 

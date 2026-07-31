@@ -4,7 +4,7 @@
 
 ## In Greek myth
 
-Hestia, firstborn child of Cronus and Rhea, embodied the household hearth and the sacred fire of the community. Though she appears in few adventures, every domestic and civic sacrifice acknowledged her central place.
+Hestia, firstborn child of Kronos and Rhea, embodied the household hearth and the sacred fire of the community. Though she appears in few adventures, every domestic and civic sacrifice acknowledged her central place.
 
 **Traditional classification:** Olympian goddess.
 
@@ -12,7 +12,7 @@ Hestia, firstborn child of Cronus and Rhea, embodied the household hearth and th
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | New Gods |
+| Post-Arrival faction or grouping | New Gods |
 | Alignment | NG |
 | Domains or status | Magic, Community, Fire, Healing, Protection, Good |
 

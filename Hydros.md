@@ -12,7 +12,7 @@ Hydros was the primordial water in some Orphic cosmogonies. Together with earth 
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | Primordials and undecided powers |
+| Post-Arrival faction or grouping | Primordials and undecided powers |
 | Alignment | Not recorded |
 | Domains or status | Not yet recorded |
 

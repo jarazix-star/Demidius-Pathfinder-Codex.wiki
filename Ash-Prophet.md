@@ -28,7 +28,7 @@ domains of **Freedom, Destruction, Fire, and Chaos**. She was the Ravager: a
 divine destroyer who would burn the corrupted world away so that an unspoiled
 world could be reborn from its ashes like a phoenix.
 
-This is not the same profile as the post-schism minor goddess Ena recorded
+This is not the same profile as the post-Arrival minor goddess Ena recorded
 elsewhere in the campaign, who is chaotic good and associated with Healing,
 Phoenix, Industry, Home, Cooperation, and Liberation. Whether the two Enas are
 different divine beings, successive forms, competing traditions, or something

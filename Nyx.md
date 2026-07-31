@@ -12,7 +12,7 @@ Nyx was the primordial Night, born near the beginning of creation and mother of 
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | Primordials and undecided powers |
+| Post-Arrival faction or grouping | Primordials and undecided powers |
 | Alignment | NE |
 | Domains or status | Darkness, Night, Stars, Thought, Magic |
 

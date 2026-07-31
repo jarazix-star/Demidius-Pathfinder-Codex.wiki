@@ -12,7 +12,7 @@ Hypnos personified sleep and dwelt at the edge of the world with his twin brothe
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | Lords of Order |
+| Post-Arrival faction or grouping | Lords of Order |
 | Alignment | N |
 | Domains or status | Air, Darkness, Protection, Dream |
 

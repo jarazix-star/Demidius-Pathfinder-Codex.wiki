@@ -2,11 +2,11 @@
 
 ![A panoramic view of Zatera in the era of The Arrival](images/locations/zatera-setting-panorama.png)
 
-**The Arrival** takes place in **150 P.A.**, approximately one hundred years after the previous campaign ended. **P.A. means Post-Arrival**, but the identity of the calendar's Arrival remains disputed: it may refer to [[Fel]] coming to Zatera from the Outer Realms or to [[Kronos]] being freed from the Underworld. The campaign begins on [[Sounon]], an island whose identity and location within the Isles of Berres were initially unknown to the heroes.
+**The Arrival** takes place in **150 P.A.**, approximately one hundred years after the previous campaign ended. **P.A. means Post-Arrival**: the calendar's Arrival is [[Fel]] coming to Zatera from the Outer Realms, bringing with him [[Hastur]] (the Yellow King) and other outsider entities. [[Kronos]] was also freed from the Underworld in the same span, splitting the old pantheon apart, but that split is a consequence of the Arrival rather than the reason it bears Fel's name. The campaign begins on [[Sounon]], an island whose identity and location within the Isles of Berres were initially unknown to the heroes.
 
 ## The world in 150 P.A.
 
-The current year is 150 years after the calendar's disputed Arrival. The world map is titled **Zatera: 150 P.A.** See [[Zatera]] for the continental map and global geography.
+The current year is 150 years after the Arrival. The world map is titled **Zatera: 150 P.A.** See [[Zatera]] for the continental map and global geography.
 
 The intervening century reshaped the political and divine order:
 
@@ -48,9 +48,11 @@ shared home of Demidius's and Maarin's crews.
 ## The Shipbreaker Sea
 
 The [[Scepter of Keto]] can bypass Poseidon's navigation spell. The heroes
-recovered the **[[Claw of Keto]]** on Sounon and the final required component
-during the operation at [[Stormspire]], though the artifact's present assembly,
-custody, activation, and limits remain incompletely recorded.
+recovered all three of its parts — the **[[Claw of Keto]]** on Sounon, the
+Sarpedon connector, and the Shaft during the operation at
+[[Stormspire]] — then fully assembled the Scepter in a ritual at
+[[Volcaris|Sunlit-Chain]]. Its present custody, activation, and limits remain
+incompletely recorded.
 
 Poseidon cursed the **Shipbreaker Sea** approximately five hundred years ago:
 
@@ -114,7 +116,7 @@ Outpost lanes remain vulnerable. Pirates frequently attack them, especially when
 
 ## Open setting details
 
-- Whether the Arrival was Fel's coming, Cronus's release, or another event.
+- The exact route, purpose, and date of Fel's crossing, and the identities and current activity of [[Hastur]] and any other outsiders who arrived with him.
 - The causes and chronology of the Lodingen Republic's fall and imperial transformation.
 - The circumstances surrounding the fall of the Fye Empire.
 - Nysia's constitution, crown, representative institutions, and rise to power.

@@ -12,7 +12,7 @@ Polemos personified war itself rather than a particular style of fighting. Greek
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | Dogs of War |
+| Post-Arrival faction or grouping | Dogs of War |
 | Alignment | Not recorded |
 | Domains or status | Not yet recorded |
 

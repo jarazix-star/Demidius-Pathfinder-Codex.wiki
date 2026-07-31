@@ -6,7 +6,7 @@
 
 Divine Progression covers Hermes's gifts, demigod abilities, custom obedience progression, legendary-item development, apotheosis, and the costs imposed by Fatal Flaws.
 
-The campaign-wide progression is documented in [[Godling Bloodlines]]. The post-schism pantheon and current allegiances are recorded in [[Gods and Divine Factions]].
+The campaign-wide progression is documented in [[Godling Bloodlines]]. The post-Arrival pantheon and current allegiances are recorded in [[Gods and Divine Factions]].
 
 ## Mythic progression formula
 

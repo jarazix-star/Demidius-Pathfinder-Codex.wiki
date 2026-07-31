@@ -12,7 +12,7 @@ Apollo, a son of Zeus and Leto and twin of Artemis, became the god of prophecy, 
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | New Gods |
+| Post-Arrival faction or grouping | New Gods |
 | Alignment | LG |
 | Domains or status | Sun, Healing, Strength, Good |
 | Current status | Temporarily dead during the Culling |

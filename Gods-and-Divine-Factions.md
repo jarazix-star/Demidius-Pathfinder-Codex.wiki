@@ -1,23 +1,34 @@
 # Gods and Divine Factions
 
-![The divine factions arrayed after the Schism](images/factions/divine-factions-schism.png)
+![The divine factions arrayed after the Arrival](images/factions/divine-factions-schism.png)
 
 See [[Greek Mythology]] for individual pages, traditional histories, and artwork for every figure drawn from Greek myth.
 
-This page records the divine order after Kronos escaped the Underworld and the old pantheon fractured. The Dawnrunner group fights for the **New Gods** and has already fought the **Lords of Order** and the **Dogs of War**.
+This page records the divine order after the Arrival, when [[Fel]] crossed into Zatera from the Outer Realms and the old pantheon fractured in the aftermath. The Dawnrunner group fights for the **New Gods** and has already fought the **Lords of Order** and the **Dogs of War**.
 
 The source workbook contains two distinct records:
 
-- **Gods:** the pantheon as it existed before the schism.
-- **Updated Gods:** the post-schism factions and revised divine profiles used here.
+- **Gods:** the pantheon as it existed before the Arrival.
+- **Updated Gods:** the post-Arrival factions and revised divine profiles used here.
 
 Blank alignments, domains, weapons, or favored statistics mean the workbook has not yet defined them.
 
-## The schism
+## The Arrival
 
-Kronos's escape from the Underworld triggered a major division among gods, titans, immortals, and primordial beings. The former pantheon no longer functions as a single order. Its members separated into competing factions, an alliance of neutral immortals, a restored Titan court, and an undecided primordial bloc.
+**The Arrival** is [[Fel]]'s crossing into Zatera from the Outer Realms, bringing with him a retinue of alien outsider entities that includes [[Hastur]], also known as **the Yellow King**. This crossing is the event the P.A. calendar is named for and marks year 0.
 
-P.A. means **Post-Arrival**. Kronos's release is one candidate for the Arrival that defines year 0, but Fel's coming from the Outer Realms is another. The present record does not establish whether the schism and the start of the calendar are the same event.
+**Kronos's** escape from the Underworld happened in the same span and triggered a major division among gods, titans, immortals, and primordial beings. The former pantheon no longer functions as a single order; its members separated into competing factions, an alliance of neutral immortals, a restored Titan court, and an undecided primordial bloc. That division is a consequence of the Arrival, not its namesake — Fel's coming, not Kronos's release, is why the era is called the Arrival.
+
+P.A. means **Post-Arrival**.
+
+## Outer Realms entities
+
+These beings crossed into Zatera at the Arrival and stand outside the Greek-derived pantheon entirely. They are not assigned to New Gods, Lords of Order, Neutral Immortal Alliance, Titans, Dogs of War, or Primordials unless individually noted.
+
+| Being | Status |
+|---|---|
+| [[Fel]] | Joined the Lords of Order as one of its four primary gods, Lord of the Underworld |
+| [[Hastur]] | Unaffiliated; also known as the Yellow King |
 
 ## New Gods
 
@@ -95,7 +106,7 @@ The workbook does not identify this alliance as hostile or allied to the Dawnrun
 | [[Themis]] | Not recorded | Not yet recorded |
 | [[Eos]] | Not recorded | Not yet recorded |
 
-Kronos's escape caused the schism, but the exact relationship between the Golden Court and each other faction remains to be documented.
+Kronos's escape caused the divine split, but the exact relationship between the Golden Court and each other faction remains to be documented.
 
 ## Dogs of War
 
@@ -150,7 +161,7 @@ remain unrecorded.
 
 ## Minor gods
 
-The updated workbook lists these minor gods separately without assigning them to a post-schism faction.
+The updated workbook lists these minor gods separately without assigning them to a post-Arrival faction.
 
 | God | Alignment | Domains |
 |---|---|---|
@@ -167,7 +178,7 @@ The updated workbook lists these minor gods separately without assigning them to
 
 ### Two records of Ena
 
-The post-schism minor goddess **Ena** recorded above is chaotic good and holds
+The post-Arrival minor goddess **Ena** recorded above is chaotic good and holds
 Healing, Phoenix, Industry, Home, Cooperation, and Liberation.
 
 [[The Ash Prophet|Ash-Prophet]] preserves a different Lodingen tradition. He
@@ -252,6 +263,8 @@ The original `Gods` sheet is historical. Current faction membership should be up
 - [[Divine Anchoring]]
 - [[Maarin's Divine Anchor|Maarins-Divine-Anchor]]
 
+- [[Fel]]
+- [[Hastur]]
 - [[Campaign Guide]]
 - [[Campaign Timeline]]
 - [[Notable Figures]]

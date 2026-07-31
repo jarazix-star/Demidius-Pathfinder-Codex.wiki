@@ -12,7 +12,7 @@ Dionysus was the god of wine, ecstasy, theater, and transformed identity, born f
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | Primordials and undecided powers |
+| Post-Arrival faction or grouping | Primordials and undecided powers |
 | Alignment | CN |
 | Domains or status | Madness, Chaos, Plants, Travel |
 

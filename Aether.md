@@ -12,7 +12,7 @@ Aether personified the bright upper air breathed by the gods, distinct from the 
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | Primordials and undecided powers |
+| Post-Arrival faction or grouping | Primordials and undecided powers |
 | Alignment | LN |
 | Domains or status | Cloud, Light, Life, Air, Heavens |
 

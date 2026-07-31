@@ -19,6 +19,15 @@ Filius is a very ancient male Oread, a mortal god of the World Tree, and a Mysti
 | Captain | [[Maarin]] |
 | First mate | [[Amparo Decoris Ignatius]] |
 
+## Rescued from the sunken temple on Sarpedon
+
+The party found and rescued Filius from the [[Sunken Temple of Sarpedon|Sunken-Temple-of-Sarpedon]], the same Gorgon-guarded
+temple that held the connector, or mounting piece, of the
+[[Scepter of Keto]]. His petrification, and that of everyone else freed
+there, was caused by a temple idol powering a reset trap — not confirmed to
+be the Gorgon sisters' own gaze. The curse ended when the party removed the
+connector piece. Full account: [[Sunken Temple of Sarpedon|Sunken-Temple-of-Sarpedon]].
+
 ## Petrified for millennia
 
 Filius is extremely old, but much of that span was spent petrified. He remained in stone for millennia before returning to active life. The record does not yet establish who or what petrified him, where he stood during those ages, who restored him, or how much awareness he retained while immobile.
@@ -64,10 +73,14 @@ His bare stone feet, worn surfaces, living growth, and solemn expression combine
 - Whether healer is his permanent officer department or current assignment.
 - Names and properties of his staff, shield, armor, and World Tree emblems.
 - Relationship with Maarin, Amparo, Okeanikos, and the other officers.
-- The exact operation by which the party found him after Maarin's prophecy and how he joined the *Matcha Frappuccino*.
+- Who undertook the Sarpedon expedition beyond the five recorded, and when, and how Filius joined the *Matcha Frappuccino* afterward.
+- The idol's origin and whether its petrification magic is tied to the Gorgon sisters.
 
 ## Related pages
 
+- [[Scepter of Keto]]
+- [[Nyssa]]
+- [[Siopi]]
 - [[Matcha Frappuccino]]
 - [[Maarin]]
 - [[Amparo Decoris Ignatius]]

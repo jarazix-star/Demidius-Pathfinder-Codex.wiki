@@ -12,7 +12,7 @@ The nine Muses, daughters of Zeus and Mnemosyne, inspired poetry, music, history
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | Minor gods |
+| Post-Arrival faction or grouping | Minor gods |
 | Alignment | N |
 | Domains or status | Artifice, Knowledge, Luck, Charm |
 

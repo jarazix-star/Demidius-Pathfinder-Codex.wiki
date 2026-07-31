@@ -2,7 +2,7 @@
 
 ![Roy character reference sheet](images/roy-reference-sheet.png)
 
-Roy is a level 17 player character, the first mate of the Dawnrunner, and the only pure mortal in the adventuring group. He is a male bard and worshiper of Hestia, uses an ocarina, possesses exceptional talent for telling lies, and is the self-proclaimed “gayest bard ever.” The ship's crew record describes him as a trusted morale leader.
+Roy is a level 18 player character, the first mate of the Dawnrunner, and the only pure mortal in the adventuring group. He is a male bard and worshiper of Hestia, uses an ocarina, possesses exceptional talent for telling lies, and is the self-proclaimed “gayest bard ever.” The ship's crew record describes him as a trusted morale leader.
 
 ## Character identity
 
@@ -10,12 +10,12 @@ Roy is a level 17 player character, the first mate of the Dawnrunner, and the on
 |---|---|
 | Name | Roy |
 | Gender | Male |
-| Pronouns | They/them, based on the current description |
+| Pronouns | He/him |
 | Character status | Player character |
 | Divine fraction | Pure mortal |
 | Group distinction | Only pure mortal in the group |
 | Class | Bard |
-| Level | 17 |
+| Level | 18 |
 | Alignment | Chaotic good |
 | Deity | Hestia |
 | Signature instrument | Ocarina |
@@ -27,7 +27,7 @@ Roy is a level 17 player character, the first mate of the Dawnrunner, and the on
 
 ## Appearance
 
-Roy's current iconic appearance depicts a slender, masculine-presenting figure with pointed ears, warm brown skin, short curly **black hair with selective pink and purple dyed sections**, jewelry, and confident stage presence. The dye is concentrated through parts of the curls rather than dividing the hair into broad color blocks. They wear an elaborate purple, pink, and gold performance ensemble decorated with hearts, lace, embroidery, flowing fabric, and white boots.
+Roy's current iconic appearance depicts a slender, masculine-presenting figure with pointed ears, warm brown skin, short curly **black hair with selective pink and purple dyed sections**, jewelry, and confident stage presence. The dye is concentrated through parts of the curls rather than dividing the hair into broad color blocks. He wears an elaborate purple, pink, and gold performance ensemble decorated with hearts, lace, embroidery, flowing fabric, and white boots.
 
 Older artwork showing Roy with blond curls remains historically accurate: the black, pink, and purple coloring is a recent dye job. Future artwork should use the current dark-haired appearance unless a scene is explicitly set before the change.
 
@@ -35,19 +35,19 @@ Roy holds a rounded, transverse purple ceramic **ocarina** decorated with gold f
 
 ## First mate of the Dawnrunner
 
-Roy serves directly beneath Demidius in the Dawnrunner's command structure. Their appointment makes a pure mortal the ship's second-ranking officer within a group otherwise dominated by godlings, demigods, divine champions, and supernatural bloodlines.
+Roy serves directly beneath Demidius in the Dawnrunner's command structure. His appointment makes a pure mortal the ship's second-ranking officer within a group otherwise dominated by godlings, demigods, divine champions, and supernatural bloodlines.
 
-The exact scope of Roy's command authority, watch duties, and role when Demidius is absent or incapacitated remains to be documented. Their exceptional deception may support negotiation, misdirection, intelligence work, or shipboard operations, but those applications are not yet confirmed campaign facts.
+The exact scope of Roy's command authority, watch duties, and role when Demidius is absent or incapacitated remains to be documented. His exceptional deception may support negotiation, misdirection, intelligence work, or shipboard operations, but those applications are not yet confirmed campaign facts.
 
 ## Bardic identity
 
-Roy is a bard whose confirmed instrument is the ocarina. Their exact archetype, performances, spell selection, skill distribution, and combat routine remain unknown.
+Roy is a bard whose confirmed instrument is the ocarina. His exact archetype, performances, spell selection, skill distribution, and combat routine remain unknown.
 
 Roy's exceptional ability to tell lies is a defining skill. The source of that talent—skill ranks, feats, magic, class abilities, artifacts, or personal aptitude—has not yet been recorded.
 
 ## Magical girl transformation
 
-Roy has gained the ability to use a magical wand to transform into a magical girl. The transformed appearance retains Roy's current black curls with pink and purple dyed sections and replaces their usual performance attire with layered pink-and-lavender regalia built around heart, star, ribbon, and musical motifs.
+Roy has gained the ability to use a magical wand to transform into a magical girl. The transformed appearance retains Roy's current black curls with pink and purple dyed sections and replaces his usual performance attire with layered pink-and-lavender regalia built around heart, star, ribbon, and musical motifs.
 
 The wand's origin and the transformation's exact mechanical effects have not yet been recorded. See [[Roy's Magical Girl Transformation|Roys-Magical-Girl-Transformation]] for the canonical visual reference and current details.
 
@@ -55,7 +55,7 @@ The wand's origin and the transformation's exact mechanical effects have not yet
 
 The bloodline system grants pure mortals a different progression from divine bloodlines. Roy's lack of godling ancestry is therefore mechanically and narratively significant rather than an absence of character power.
 
-The current workbook progression gives pure mortals bonus feats at levels 5, 20, and 35 while divine bloodlines accumulate powers, Fatal Flaws, immortality, godhood, and domains. Roy is currently level 17; his use of the level-5 bonus feat remains to be documented.
+The current workbook progression gives pure mortals bonus feats at levels 5, 20, and 35 while divine bloodlines accumulate powers, Fatal Flaws, immortality, godhood, and domains. Roy is currently level 18; his use of the level-5 bonus feat remains to be documented.
 
 ## Misthold and Stormspire
 

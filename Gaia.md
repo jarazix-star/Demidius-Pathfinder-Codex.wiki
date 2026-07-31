@@ -4,7 +4,7 @@
 
 ## In Greek myth
 
-Gaia was Earth itself, emerging at the beginning of the cosmos and bearing Uranus, the mountains, and the sea. She drove successive struggles against oppressive rulers, first aiding Cronus and later producing challengers to Zeus.
+Gaia was Earth itself, emerging at the beginning of the cosmos and bearing Uranus, the mountains, and the sea. She drove successive struggles against oppressive rulers, first aiding Kronos and later producing challengers to Zeus.
 
 **Traditional classification:** Primordial goddess.
 
@@ -12,7 +12,7 @@ Gaia was Earth itself, emerging at the beginning of the cosmos and bearing Uranu
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | Primordials and undecided powers |
+| Post-Arrival faction or grouping | Primordials and undecided powers |
 | Alignment | N |
 | Domains or status | Earth, Nature, Plants, Animal |
 

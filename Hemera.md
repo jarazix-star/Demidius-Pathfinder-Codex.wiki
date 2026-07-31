@@ -12,7 +12,7 @@ Hemera personified Day and followed Night in the daily cosmic cycle. In Hesiod's
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | Primordials and undecided powers |
+| Post-Arrival faction or grouping | Primordials and undecided powers |
 | Alignment | Not recorded |
 | Domains or status | Not yet recorded |
 

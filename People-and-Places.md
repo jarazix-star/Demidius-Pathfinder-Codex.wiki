@@ -111,13 +111,13 @@ longer verified notes remain below.
 
 ### Demidius Thorne
 
-Level 17 oracle, mythic controller, captain of the Dawnrunner, party face,
+Level 18 oracle, mythic controller, captain of the Dawnrunner, party face,
 Suzerain, demigod of Aphrodite, and Champion of Hermes after three completed
 Hermes trials. See [[Demidius Thorne]].
 
 ### Amparo Decoris Ignatius
 
-A level 17 nonbinary undine player-character life oracle, first mate of the
+A level 18 nonbinary undine player-character life oracle, first mate of the
 *Matcha Frappuccino*, and Champion of Hestia after three completed Hestian
 trials. Amparo has vitiligo and a feminine physical appearance. They were born
 into Hestia's bloodline as a one-quarter godling, and eating an Apple of
@@ -267,11 +267,11 @@ A level-30 rogue of an unspecified specialization and tactical genius whom the p
 
 ### Maarin
 
-A level 17 undine player character, captain of the *Matcha Frappuccino*, and champion adopted by Persephone. Maarin began as a one-quarter godling of another bloodline, gained demigod strength through boons, and possesses the group's strongest god-based powers. She exercises extreme control over weather, and animals and vermin are drawn to her. Her family was killed by a storm created by Poseidon; revenge and killing Poseidon are among her life goals. See [[Maarin]].
+A level 18 undine player character, captain of the *Matcha Frappuccino*, and champion adopted by Persephone. Maarin began as a one-quarter godling of another bloodline, gained demigod strength through boons, and possesses the group's strongest god-based powers. She exercises extreme control over weather, and animals and vermin are drawn to her. Her family was killed by a storm created by Poseidon; revenge and killing Poseidon are among her life goals. See [[Maarin]].
 
 ### Okeanikos
 
-A level 15 male mortal god, sorcerer, Dragon Disciple, child of Echidna, and one of the group's primary raw-damage specialists. The party rescued his egg after Maarin received a dark prophecy of his coming birth. Maarin took him as her cohort; he now worships her and regards her as his sister. See [[Okeanikos]].
+A level 16 male mortal god, sorcerer, Dragon Disciple, child of Echidna, and one of the group's primary raw-damage specialists. The party rescued his egg after Maarin received a dark prophecy of his coming birth. Maarin took him as her cohort; he now worships her and regards her as his sister. See [[Okeanikos]].
 
 ### Zujuck
 
@@ -287,7 +287,7 @@ A female goblin alchemist with the gun chemist archetype who serves as a gunner 
 
 ### Roy
 
-A level 17 player character, the Dawnrunner's first mate, a male bard and Hestia worshiper, a trusted morale leader, and the only pure mortal in the group. Roy uses an ocarina, is exceptionally talented at telling lies, and proclaims himself the “gayest bard ever.” His current iconic look has black curls with selective pink and purple dye, and he is now accompanied by a flower-decorated [[Roy's Adamantine Shield Guardian|Roys-Adamantine-Shield-Guardian]] with a vorpal punch and spell absorption. See [[Roy]].
+A level 18 player character, the Dawnrunner's first mate, a male bard and Hestia worshiper, a trusted morale leader, and the only pure mortal in the group. Roy uses an ocarina, is exceptionally talented at telling lies, and proclaims himself the “gayest bard ever.” His current iconic look has black curls with selective pink and purple dye, and he is now accompanied by a flower-decorated [[Roy's Adamantine Shield Guardian|Roys-Adamantine-Shield-Guardian]] with a vorpal punch and spell absorption. See [[Roy]].
 
 ### Bix
 
@@ -424,9 +424,9 @@ A private sanctuary formerly owned by Demidius's brother. It has adjustable time
 - The structure of the Sunlit Chain and the authority conveyed by Declan's Wayfinder.
 - The domains, fleets, alliances, and current objectives of the five named living Pirate Kings and Queens.
 - The succession status of Declan's and Bloody Anne's council seats.
-- The identity and capabilities of the Scepter proposed for the Nysian invasion.
+- Full assembly, current custody, activation, and limits of the [[Scepter of Keto]] beyond its confirmed ability to bypass Poseidon's navigation curse over the Shipbreaker Sea, and whether it can serve the Nysian invasion beyond that navigation role.
 - The name and location of the Berresian capital and the known outpost lanes through the Shipbreaker Sea.
 - The present borders, capital, and surviving settlements of Nysia compared with the Old Nysia map.
-- Whether the Post-Arrival calendar begins with Fel's coming or Cronus's release.
+- The exact route, purpose, and date of Fel's crossing at the Arrival, and the identities and current activity of Hastur and any other outsiders who arrived with him.
 
 See [[Gods and Divine Factions]] for the full pantheon and faction rosters.

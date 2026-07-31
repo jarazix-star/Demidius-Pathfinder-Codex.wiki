@@ -15,7 +15,7 @@ Alexander is a lawful neutral **primordial silver dragon**, the **Lord of the Ea
 | Rank and title | Primary god of the Lords of Order; Lord of the Earth |
 | Alignment | Lawful neutral |
 | Domains | Earth, Protection, War, Tyranny |
-| Post-schism faction | Lords of Order |
+| Post-Arrival faction | Lords of Order |
 | Campaign relationship | Member of a confirmed enemy faction already fought by the group |
 
 ## Emperor of Lodingen

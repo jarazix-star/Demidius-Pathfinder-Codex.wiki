@@ -12,7 +12,7 @@ Hephaestus was the divine smith and master of fire, metalwork, and ingenious dev
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | Neutral Immortal Alliance |
+| Post-Arrival faction or grouping | Neutral Immortal Alliance |
 | Alignment | CG |
 | Domains or status | Artifice, Fire, Rune, Solitude, Good |
 

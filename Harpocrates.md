@@ -12,7 +12,7 @@ Harpocrates was the Greek and Roman adaptation of the Egyptian child Horus. A mi
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | Minor gods |
+| Post-Arrival faction or grouping | Minor gods |
 | Alignment | LG |
 | Domains or status | Solitude, Purity, Knowledge |
 

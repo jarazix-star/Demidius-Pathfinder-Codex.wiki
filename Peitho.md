@@ -12,7 +12,7 @@ Peitho personified persuasion, seductive speech, and the social power of agreeme
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | Minor gods |
+| Post-Arrival faction or grouping | Minor gods |
 | Alignment | N |
 | Domains or status | Charm |
 

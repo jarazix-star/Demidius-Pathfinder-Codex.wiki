@@ -12,7 +12,7 @@ Persephone, daughter of Demeter, became queen of the Underworld after Hades carr
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | New Gods |
+| Post-Arrival faction or grouping | New Gods |
 | Alignment | NG |
 | Domains or status | Plants, Life, Repose, Seasons, Redemption |
 

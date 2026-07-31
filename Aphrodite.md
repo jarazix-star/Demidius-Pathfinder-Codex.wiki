@@ -12,7 +12,7 @@ Aphrodite governed desire, beauty, sexuality, and attraction; one famous traditi
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | Neutral Immortal Alliance |
+| Post-Arrival faction or grouping | Neutral Immortal Alliance |
 | Alignment | CN |
 | Domains or status | Charm, Chaos, Flotsam, Glory |
 

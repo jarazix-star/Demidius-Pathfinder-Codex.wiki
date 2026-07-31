@@ -104,7 +104,7 @@ absorbed portions of their power, became a mortal god, and swore to kill
 
 - Whether Misthold names the entire region, its principal settlement, or both.
 - Where the region lies on the world map of Zatera.
-- Its ruler, government, population, factions, faiths, and relationship to the divine schism.
+- Its ruler, government, population, factions, faiths, and relationship to the divine order after the Arrival.
 - Which sites remain inhabited and who controls them.
 - The origin and purpose of the Diamond Palace, Lovers' Tower, and Felkin's Wall.
 - Whether Juniper Light remains operational.

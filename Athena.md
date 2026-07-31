@@ -12,7 +12,7 @@ Athena sprang fully armed from Zeus's head and became patron of wisdom, skilled 
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | New Gods |
+| Post-Arrival faction or grouping | New Gods |
 | Alignment | LG |
 | Domains or status | War, Law, Artifice, Knowledge, Protection |
 

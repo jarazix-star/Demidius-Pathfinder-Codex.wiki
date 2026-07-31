@@ -12,7 +12,7 @@ Tethys was a Titan daughter of Uranus and Gaia and wife of Oceanus. She mothered
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | Primordials and undecided powers |
+| Post-Arrival faction or grouping | Primordials and undecided powers |
 | Alignment | Not recorded |
 | Domains or status | Not yet recorded |
 

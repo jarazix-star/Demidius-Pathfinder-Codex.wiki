@@ -4,7 +4,7 @@
 
 ## In Greek myth
 
-Hades was the eldest son of Cronus and Rhea and received the Underworld when he and his brothers divided the cosmos. He ruled the dead with stern order and was associated with the hidden wealth beneath the earth.
+Hades was the eldest son of Kronos and Rhea and received the Underworld when he and his brothers divided the cosmos. He ruled the dead with stern order and was associated with the hidden wealth beneath the earth.
 
 **Traditional classification:** Underworld god.
 
@@ -12,7 +12,7 @@ Hades was the eldest son of Cronus and Rhea and received the Underworld when he 
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | New Gods |
+| Post-Arrival faction or grouping | New Gods |
 | Alignment | LN |
 | Domains or status | Death, Law, Earth, Darkness |
 

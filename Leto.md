@@ -12,7 +12,7 @@ Leto, daughter of the Titans Coeus and Phoebe, bore Apollo and Artemis to Zeus. 
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | New Gods |
+| Post-Arrival faction or grouping | New Gods |
 | Alignment | N |
 | Domains or status | Family, Healing, Retribution, Curse |
 

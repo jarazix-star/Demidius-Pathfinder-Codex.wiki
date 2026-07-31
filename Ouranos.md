@@ -4,7 +4,7 @@
 
 ## In Greek myth
 
-Ouranos was the starry Sky, born from and joined with Gaia to father the Titans, Cyclopes, and Hundred-Handers. Cronus castrated and deposed him after he imprisoned several of their children.
+Ouranos was the starry Sky, born from and joined with Gaia to father the Titans, Cyclopes, and Hundred-Handers. Kronos castrated and deposed him after he imprisoned several of their children.
 
 **Traditional classification:** Primordial god.
 
@@ -12,7 +12,7 @@ Ouranos was the starry Sky, born from and joined with Gaia to father the Titans,
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | Primordials and undecided powers |
+| Post-Arrival faction or grouping | Primordials and undecided powers |
 | Alignment | Not recorded |
 | Domains or status | Not yet recorded |
 

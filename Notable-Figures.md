@@ -8,7 +8,7 @@ Only confirmed relationships and campaign facts are recorded here. Unknown biogr
 
 ## Demidius Thorne
 
-Level 17 Charisma-centered oracle, mythic controller, captain, party face,
+Level 18 Charisma-centered oracle, mythic controller, captain, party face,
 Suzerain, demigod of Aphrodite, and Champion of Hermes. Demidius completed his
 third Hermes trial by helping defeat the leader of the Champions and commands
 the Dawnrunner. His doctrine emphasizes certainty, magical defense removal,
@@ -52,7 +52,7 @@ unrecorded.
 
 ## Amparo Decoris Ignatius
 
-A level 17 nonbinary undine player-character life oracle, first mate of the
+A level 18 nonbinary undine player-character life oracle, first mate of the
 *Matcha Frappuccino*, and Champion of Hestia. Amparo completed their third
 Hestian trial by helping defeat the leader of the Champions. They have vitiligo
 and a feminine physical appearance, were born into Hestia's bloodline as a
@@ -123,7 +123,7 @@ Goblin gun chemist, cannon specialist, and gunner aboard the Dawnrunner. Binky i
 
 ## Roy
 
-Level 17 player character, first mate of the Dawnrunner, male bard, Hestia worshiper, trusted morale leader, and the group's only pure mortal. Roy performs with an ocarina and possesses exceptional talent for telling lies. His current iconic appearance has black curls with selective pink and purple dye. A flower-decorated [[Roy's Adamantine Shield Guardian|Roys-Adamantine-Shield-Guardian]] with a vorpal punch and spell absorption is now a major feature of his adventures. He is the self-proclaimed “gayest bard ever.” See [[Roy]].
+Level 18 player character, first mate of the Dawnrunner, male bard, Hestia worshiper, trusted morale leader, and the group's only pure mortal. Roy performs with an ocarina and possesses exceptional talent for telling lies. His current iconic appearance has black curls with selective pink and purple dye. A flower-decorated [[Roy's Adamantine Shield Guardian|Roys-Adamantine-Shield-Guardian]] with a vorpal punch and spell absorption is now a major feature of his adventures. He is the self-proclaimed “gayest bard ever.” See [[Roy]].
 
 ## Bix
 
@@ -178,7 +178,7 @@ Former owner of the inherited demiplane. Bix may be his reincarnation, although 
 
 ## Mentioned associates
 
-The optimization record names level 17 [[Maarin]] and level 15 [[Okeanikos]] as stronger personal damage dealers whom Demidius should enable rather than imitate. Maarin is an undine PC, captain of the *Matcha Frappuccino*, champion of Persephone, and the wielder of the group's strongest god-based powers. Poseidon created the storm that killed Maarin's family, and one of her life goals is to take revenge and kill him. Okeanikos is a male mortal god, sorcerer, Dragon Disciple, and child of Echidna. The party rescued his egg after Maarin received a dark prophecy of his birth. He is now Maarin's cohort and worshiper and regards her as his sister.
+The optimization record names level 18 [[Maarin]] and level 16 [[Okeanikos]] as stronger personal damage dealers whom Demidius should enable rather than imitate. Maarin is an undine PC, captain of the *Matcha Frappuccino*, champion of Persephone, and the wielder of the group's strongest god-based powers. Poseidon created the storm that killed Maarin's family, and one of her life goals is to take revenge and kill him. Okeanikos is a male mortal god, sorcerer, Dragon Disciple, and child of Echidna. The party rescued his egg after Maarin received a dark prophecy of his birth. He is now Maarin's cohort and worshiper and regards her as his sister.
 
 ## Related pages
 

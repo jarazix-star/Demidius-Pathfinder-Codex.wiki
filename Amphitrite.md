@@ -12,7 +12,7 @@ Amphitrite was a Nereid or Oceanid who became queen of the sea and wife of Posei
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | Neutral Immortal Alliance |
+| Post-Arrival faction or grouping | Neutral Immortal Alliance |
 | Alignment | CG |
 | Domains or status | Water, Nobility, Animal |
 

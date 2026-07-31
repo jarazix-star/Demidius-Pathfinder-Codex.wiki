@@ -10,7 +10,7 @@ Echidna was a deathless woman-serpent who dwelt apart from gods and mortals. Wit
 
 ## Campaign record
 
-The current post-schism faction table does not provide Echidna's alignment,
+The current post-Arrival faction table does not provide Echidna's alignment,
 domains, or faction. She is the mother of [[Okeanikos]], whose egg the party
 recovered after [[Maarin]] received a dark prophecy about his coming birth.
 Echidna's role in the prophecy remains unknown.

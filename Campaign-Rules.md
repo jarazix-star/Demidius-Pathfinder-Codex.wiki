@@ -123,7 +123,7 @@ This appendix is the canonical source for rulings used throughout **The Arrival*
 - **Status:** Verified Campaign Rule
 - **Base DC:** `20 + caster level`.
 - **Legendary-item modifier:** The Eyebrow Piercing of Confidence increases every Fatal Flaw DC by **5**.
-- **Current formula:** `25 + caster level`; at caster level 17, **DC 42**.
+- **Current formula:** `25 + caster level`; at caster level 18, **DC 43**.
 - **Save:** Will, benefiting from CR-15 and any applicable luck effects.
 
 ### CR-17 — Demidius's Fatal Flaws

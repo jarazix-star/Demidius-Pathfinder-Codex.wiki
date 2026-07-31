@@ -8,6 +8,11 @@ Reverse-chronological record of substantive changes to this wiki: new pages, cam
 
 ## 2026-07-30
 
+- Continuity pass: corrected Roy's pronouns to he/him throughout `Roy.md`; standardized "Kronos" everywhere (was inconsistently "Cronus" in several deity pages' Greek-myth sections); leveled up Demidius, Aristea Enontië, Amparo, and Roy to 18 and Okeanikos to 16 across every wiki mention, and fixed a stray "level 17 Maarin" that should have read 18.
+- Recorded the Scepter of Keto's completion: all three parts (the Claw of Keto, the Sarpedon connector, and the Shaft Odysseus stole at Stormspire) are now recovered and fully assembled via a ritual at Volcaris. Closed the long-open Sarpedon/Gorgon-sisters thread from `Nyssa.md` and `Siopi.md`: the connector was recovered from that sunken temple, and Filius was rescued there in the same expedition — updated `Filius.md` accordingly.
+- Added `Sunken-Temple-of-Sarpedon.md`, recording the full expedition: Siopi, Demidius, Roy, Maarin, and Okeanikos vs. petrified guardians and coral golems outside, undead floating gorgon heads and a merfolk-and-gorgon chamber with a resetting poison-coral trap inside, and the idol whose removal ended the temple's petrification curse and freed Filius and others.
+- Added the Hastur page, recording him as the Yellow King and one of the outsider entities who crossed with Fel at the Arrival; added his Yellow Sign symbol and linked him from the Arrival's related pages.
+- Corrected the Arrival: it is confirmed as Fel's crossing from the Outer Realms (with Hastur and other outsiders), not a disputed choice between Fel and Kronos; Kronos's escape is recorded as a consequence of the Arrival rather than its namesake. Removed "the Schism" as a proper name throughout, replacing it with Arrival/post-Arrival phrasing.
 - Added the Changelog page and gave Boons its first artwork (altar of divine tokens).
 - Fixed wiki encoding artifacts and added missing page art.
 - Cross-referenced Tradegulf and related wiki pages.

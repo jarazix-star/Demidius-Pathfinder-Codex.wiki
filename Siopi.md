@@ -37,6 +37,8 @@ With assistance from [[Nyssa]], Siopi deciphered the map contained in *The Mothe
 
 The immortal Gorgon sisters guarded the connector or mounting piece within a grand temple on Sarpedon. The island sank about 160 years ago during the Sundering of Lodingen, part of [[the Arrival|Campaign-Setting]]. Old charts placed Sarpedon south-southwest of Dreadtide, suggesting that a coral reef south of Dreadtide may conceal the island and temple ruins.
 
+The party later recovered the connector from that sunken temple and rescued [[Filius]] there in the same expedition. Full account: [[The Sunken Temple of Sarpedon|Sunken-Temple-of-Sarpedon]].
+
 This translation became especially important after Nyssa betrayed the crew and stole *The Mother's Lament*.
 
 ## Family and Demidius's search

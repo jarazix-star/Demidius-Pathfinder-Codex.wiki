@@ -12,7 +12,7 @@ Eleos personified mercy, compassion, and pity. Her altar at Athens was remembere
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | New Gods |
+| Post-Arrival faction or grouping | New Gods |
 | Alignment | NG |
 | Domains or status | Good, Healing, Renewal, Purity |
 

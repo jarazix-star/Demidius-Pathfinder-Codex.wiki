@@ -12,7 +12,7 @@ Ares embodied the violent frenzy and physical danger of battle, in contrast with
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | Dogs of War |
+| Post-Arrival faction or grouping | Dogs of War |
 | Alignment | CE |
 | Domains or status | War, Chaos, Strength, Destruction, Fortifications, Fear; slain by [[Queen Lidda Beaumont]] |
 

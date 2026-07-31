@@ -12,7 +12,7 @@ Morpheus was a divine shaper of dreams who specialized in appearing in human for
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | Primordials and undecided powers |
+| Post-Arrival faction or grouping | Primordials and undecided powers |
 | Alignment | NG |
 | Domains or status | Air, Protection, Good, Imagination, Night, Dream |
 

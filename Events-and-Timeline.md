@@ -16,7 +16,7 @@ supported relative order.
 
 | Event | Significance |
 |---|---|
-| [The Arrival](Home) | The disputed event from which the P.A. calendar is measured. |
+| [The Arrival](Home) | Fel's crossing into Zatera from the Outer Realms, alongside [Hastur](Hastur) (the Yellow King) and other outsiders; the event from which the P.A. calendar is measured. |
 | [The Mother's Lament](The-Mothers-Lament) is banned | The Olympian council suppresses the account of Keto, Echidna, Gaia, and their children. |
 | [Sea Serpent Declan kills Echidna at Lavawyn Point](Sunlit-Chain#lavawyn-point-and-the-hidden-temple) | Thirty-eight years before the current campaign, Declan attacks the hidden temple. A visibly weakened Echidna defends and seals it before Declan kills her and removes her heart; pilgrims cannot reenter without divine patronage, and volcanic activity subsequently increases. |
 | [Hellknight Order of the Godclaw](Hellknight-Order-of-the-Godclaw) bloodline program | The Godclaw attempts to raise a child of Smokey Roberts into a new god of war. |
@@ -35,6 +35,7 @@ supported relative order.
 | Paradox overrun | Ghouls overrun the party; survivors flee as Paradox is consumed. |
 | [Sabotage toward Sounon](Sounon#the-opening-shipwreck-and-ten-year-stasis) | A recovered witch's journal records deliberate sabotage toward Sounon and a Hermes demigod's assignment to assemble the Scepter of Keto. |
 | Liberation on [Sounon](Sounon) | Enslaved grippli including [Bix](Bix) and leader [Ulaa](Ulaa); later departure and Ember Blade gift. |
+| [The Sunken Temple of Sarpedon](Sunken-Temple-of-Sarpedon) | Siopi, Demidius, Roy, Maarin, and Okeanikos recover the Scepter of Keto's connector piece from the Gorgon-guarded temple, surviving a resetting poison-coral trap and freeing Filius and other petrified captives; occurs before Siopi's death. |
 | [Maarin's Petition to Nereus](Maarins-Petition-to-Nereus) | After Okeanikos hatches at Lavawyn Point, a lava comet from Volcaris leaves an active, toxic Lava Haze around Palmara Reef. Maarin apologizes for the loss of Nereus's shield and temple, thanks him for caring for Okeanikos, and invites him to consider the New Gods. |
 | [Wedding of Tulip and Alley](Wedding-of-Tulip-and-Alley) | Tulip and Alley marry shortly before the mission to recover Odysseus. |
 

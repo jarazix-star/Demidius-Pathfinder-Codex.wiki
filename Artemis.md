@@ -12,7 +12,7 @@ Artemis, daughter of Zeus and Leto and twin of Apollo, was the virgin goddess of
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | New Gods |
+| Post-Arrival faction or grouping | New Gods |
 | Alignment | CG |
 | Domains or status | Liberation, Animal, Purity, Hunting, Moon |
 | Current status | Temporarily dead during the Culling |

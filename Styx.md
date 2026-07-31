@@ -12,7 +12,7 @@ Styx was both an Oceanid goddess and the dreadful river that marked the boundary
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | Lords of Order |
+| Post-Arrival faction or grouping | Lords of Order |
 | Alignment | LE |
 | Domains or status | Death, Law, Water |
 

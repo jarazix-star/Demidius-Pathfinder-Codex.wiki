@@ -12,7 +12,7 @@ Typhon, a gigantic storm-monster born of Gaia and Tartarus in a common account, 
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | Dogs of War |
+| Post-Arrival faction or grouping | Dogs of War |
 | Alignment | CE |
 | Domains or status | Domains not yet recorded |
 

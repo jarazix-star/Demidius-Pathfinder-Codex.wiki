@@ -12,7 +12,7 @@ Demeter governed grain, agriculture, and the fertility of the earth. Her grief o
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | Lords of Order |
+| Post-Arrival faction or grouping | Lords of Order |
 | Alignment | LG |
 | Domains or status | Community, Healing, Animal, Famine, Plant, Seasons |
 

@@ -28,7 +28,7 @@ different souls.
 | Ancestry | Kobold |
 | Apparent stature | Permanently enlarged; comparable in height to the other player characters |
 | Previous incarnation | [Aristea of the Shifting Tides](Aristea), mythic half-elf |
-| Class and level | Latest confirmed pre-reincarnation record: level 17, Exploiter Wizard 9 / Crossblooded Wildblooded Sorcerer 1 / Arcane Trickster 7 |
+| Class and level | Level 18. Class breakdown carried forward from the pre-reincarnation record (Exploiter Wizard 9 / Crossblooded Wildblooded Sorcerer 1 / Arcane Trickster 7 = 17) and not yet reconciled with the new total; which class received the 18th level is unconfirmed |
 | Alignment | Neutral good |
 | Deity | [[Nereus]] |
 | Divine mantle | [[Animal Lord of the Tides]] |

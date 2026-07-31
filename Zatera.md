@@ -4,7 +4,7 @@
 
 **Zatera** is the world of the campaign. The supplied world map depicts it in **150 P.A.**, or **150 Post-Arrival**.
 
-The event called the **Arrival** is not settled in the current record. It may refer to the coming of [[Fel]], a primordial dragon from the Outer Realms, or to the freeing of [[Kronos]] from the Underworld. Until that history is confirmed, the wiki does not equate year 0 P.A. with either event definitively.
+The event called the **Arrival** is the coming of [[Fel]], a primordial dragon from the Outer Realms, bringing with him [[Hastur]] (the Yellow King) and other outsider entities. [[Kronos]] was also freed from the Underworld in the same span and the old pantheon split apart as a result, but that split is a consequence of the Arrival, not its namesake — year 0 P.A. is reckoned from Fel's crossing.
 
 ## Major mapped lands
 
@@ -81,8 +81,7 @@ The printed scale runs from 0 to 2,500 miles. The map is suitable for continenta
 
 ## Open details
 
-- Whether the Arrival was Fel's arrival, Cronus's release, or another event.
-- The exact spelling and identity of Cronus or Kronos in the campaign record.
+- The exact route, purpose, and date of Fel's crossing, and the identities and current activity of [[Hastur]] and any other outsiders who arrived with him.
 - The political borders and capitals of the major lands in 150 P.A.
 - The relationship between the two areas labeled Lodingen.
 - The identity and distribution of the Chamenes island groups.

@@ -12,7 +12,7 @@ Anteros embodied returned or requited love and sometimes punished those who scor
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | Lords of Order |
+| Post-Arrival faction or grouping | Lords of Order |
 | Alignment | LN |
 | Domains or status | Love, Judgment |
 

@@ -12,7 +12,7 @@ Enyo was a goddess of battle, destruction, and the sack of cities, closely assoc
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | Dogs of War |
+| Post-Arrival faction or grouping | Dogs of War |
 | Alignment | CE |
 | Domains or status | War, Destruction, Revelry |
 

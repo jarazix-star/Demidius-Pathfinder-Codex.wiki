@@ -2,7 +2,7 @@
 
 ![Greek divine pantheon](images/greek-pantheon-banner.png)
 
-This index collects every divine or supernatural figure in the campaign wiki who also appears in Greek myth. Each page separates traditional mythology from the campaign's altered post-schism record.
+This index collects every divine or supernatural figure in the campaign wiki who also appears in Greek myth. Each page separates traditional mythology from the campaign's altered post-Arrival record.
 
 Campaign-original gods and powers are intentionally excluded. Monsters and personified powers such as Echidna, Typhon, Tartarus, the Fates, and the Furies are included because the campaign treats them alongside divine powers and Greek tradition gives them divine ancestry or cosmic status.
 

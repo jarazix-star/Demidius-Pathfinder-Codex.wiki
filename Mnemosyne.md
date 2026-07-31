@@ -12,7 +12,7 @@ Mnemosyne personified memory and, by Zeus, became mother of the nine Muses. Her 
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | Titans — the Golden Court |
+| Post-Arrival faction or grouping | Titans — the Golden Court |
 | Alignment | Not recorded |
 | Domains or status | Not yet recorded |
 

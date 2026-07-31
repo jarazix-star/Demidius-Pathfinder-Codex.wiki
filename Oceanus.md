@@ -12,7 +12,7 @@ Oceanus personified the immense freshwater river believed to encircle the inhabi
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | Titans — the Golden Court |
+| Post-Arrival faction or grouping | Titans — the Golden Court |
 | Alignment | Not recorded |
 | Domains or status | Water |
 

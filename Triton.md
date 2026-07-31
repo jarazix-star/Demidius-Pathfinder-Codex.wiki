@@ -12,7 +12,7 @@ Triton was the sea-born son of Poseidon and Amphitrite, commonly shown with a hu
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | New Gods |
+| Post-Arrival faction or grouping | New Gods |
 | Alignment | N |
 | Domains or status | Glory, Water, War, Leadership |
 

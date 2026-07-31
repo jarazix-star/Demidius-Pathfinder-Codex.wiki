@@ -12,7 +12,7 @@ Galatea was a Nereid loved by the Cyclops Polyphemus, though she favored the you
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | Minor gods |
+| Post-Arrival faction or grouping | Minor gods |
 | Alignment | N |
 | Domains or status | Water, Captivation, Love |
 

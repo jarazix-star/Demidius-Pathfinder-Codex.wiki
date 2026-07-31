@@ -12,7 +12,7 @@ Calypso was a divine nymph who detained Odysseus on Ogygia and offered him immor
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | Titans — the Golden Court |
+| Post-Arrival faction or grouping | Titans — the Golden Court |
 | Alignment | Not recorded |
 | Domains or status | Charm, Oceans, Solitude, Curse |
 

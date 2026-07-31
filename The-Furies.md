@@ -12,7 +12,7 @@ The Erinyes, later commonly numbered as Alecto, Megaera, and Tisiphone, pursued 
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | Minor gods |
+| Post-Arrival faction or grouping | Minor gods |
 | Alignment | LN |
 | Domains or status | Family, Judgment, Ferocity, Blood |
 

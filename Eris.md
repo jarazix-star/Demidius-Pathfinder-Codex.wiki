@@ -12,7 +12,7 @@ Eris personified strife and discord. Excluded from a divine wedding, she cast th
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | Dogs of War |
+| Post-Arrival faction or grouping | Dogs of War |
 | Alignment | CE |
 | Domains or status | Discord, Destruction, Rivalry |
 

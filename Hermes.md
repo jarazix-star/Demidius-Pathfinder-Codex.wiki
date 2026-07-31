@@ -16,7 +16,7 @@ Hermes was the quick-witted son of Zeus and Maia, famous from infancy for steali
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | New Gods |
+| Post-Arrival faction or grouping | New Gods |
 | Alignment | CG |
 | Domains or status | Trickery, Travel, Community, Liberation, Luck |
 

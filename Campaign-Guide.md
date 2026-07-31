@@ -4,12 +4,12 @@
 
 *The Dawnrunner and Matcha Frappuccino navigate the island labyrinth as the heavens fracture, the divine order changes, and Tartarus waits beneath the sea.*
 
-**The Arrival** takes place in **150 P.A. (Post-Arrival)**, approximately one hundred years after the previous campaign. The calendar's Arrival may have been the coming of [[Fel]] from the Outer Realms or the freeing of [[Kronos]]; its origin remains disputed. The campaign combines Pathfinder 1e, mythic rules, compatible third-party material, custom divine progression, and advancement beyond level 20. Its present shape is defined by a transformed political world, divine upheaval, planar rescue, and Demidius's growth from adventuring captain into a campaign-scale power. See [[Campaign Setting]] and [[Zatera]].
+**The Arrival** takes place in **150 P.A. (Post-Arrival)**, approximately one hundred years after the previous campaign. The calendar's Arrival is the coming of [[Fel]] from the Outer Realms, alongside other outsider entities including [[Hastur]], also known as the Yellow King. The campaign combines Pathfinder 1e, mythic rules, compatible third-party material, custom divine progression, and advancement beyond level 20. Its present shape is defined by a transformed political world, divine upheaval, planar rescue, and Demidius's growth from adventuring captain into a campaign-scale power. See [[Campaign Setting]] and [[Zatera]].
 
 ## Present situation
 
 - **The Culling has begun.** Gods may be challenged, killed, replaced, or reconciled with the New Gods. Queen Beaumont's defeat of Ares proves that the divine order is changing in public and permanent ways.
-- **The old pantheon has fractured.** Kronos's escape from the Underworld triggered a schism. The group fights for the New Gods and has already fought the Lords of Order and the Dogs of War.
+- **The old pantheon has fractured.** Kronos's escape from the Underworld, in the same span as the Arrival, triggered a major division. The group fights for the New Gods and has already fought the Lords of Order and the Dogs of War.
 - **Aristea has returned in a new body.** Persephone accepted the Key of Daedalus and returned her as [[Aristea Enontië|Aristea-Enontie]], a permanently enlarged kobold. Her deceased elven incarnation remains recorded under [[Aristea of the Shifting Tides|Aristea]].
 - **Demidius's reach is outgrowing one adventuring party.** The Dawnrunner, Epic Leadership, divine alliances, and inherited demiplane all require officers, procedures, and security. The Key of Daedalus is no longer an available asset.
 - **Sounon is becoming the crews' shared home.** The campaign began there after Siopi, Maarin, Paradox, Kaelen, Alley, Tulip, and other survivors were shipwrecked and held in ten years of magical stasis. The island held many kuo-toa and an enslaved grippli population that included Bix. It will support both Demidius's and Maarin's crews, although its government, facilities, defenses, and exact anchorage arrangements remain undeveloped in the record.
@@ -21,7 +21,7 @@ The first dated event in the record occurred outside Tradegulf on 2026-06-28. Ar
 
 The heavens proclaimed her **Queen of Nysia, Slayer of War, and Minor Goddess of Dueling (War Subdomain)**. Her later gift of the Glasses of Beaumont places Demidius in a direct relationship with one of the newly ascended powers.
 
-See [[Gods and Divine Factions]] for the post-schism faction map.
+See [[Gods and Divine Factions]] for the post-Arrival faction map.
 
 ## The Aristea objective — achieved
 

@@ -12,7 +12,7 @@ Hecate was a goddess of crossroads, night, torches, spirits, and magic who retai
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | Dogs of War |
+| Post-Arrival faction or grouping | Dogs of War |
 | Alignment | NE |
 | Domains or status | Magic, Undead, Darkness, Evil |
 

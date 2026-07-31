@@ -4,7 +4,7 @@
 
 ![Amparo Decoris Ignatius character reference sheet](images/amparo-reference-sheet.png)
 
-Amparo Decoris Ignatius is a 17th-level player character, life oracle, first
+Amparo Decoris Ignatius is an 18th-level player character, life oracle, first
 mate of the *Matcha Frappuccino*, and Champion of Hestia. Born into Hestia's
 bloodline as a one-quarter godling, Amparo later ate an Apple of Discord and
 became a demigod. That transformation gave Eris a separate claim over them.

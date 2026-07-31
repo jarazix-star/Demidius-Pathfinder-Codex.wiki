@@ -6,7 +6,7 @@ In the campaign's Lords of Order, **Zeus is Lord of the Air** and one of the fac
 
 ## In Greek myth
 
-Zeus escaped being swallowed by Cronus, freed his siblings, and led the Olympians to victory in the Titanomachy. As ruler of sky and thunder, he guarded kingship, hospitality, oaths, and the divine order.
+Zeus escaped being swallowed by Kronos, freed his siblings, and led the Olympians to victory in the Titanomachy. As ruler of sky and thunder, he guarded kingship, hospitality, oaths, and the divine order.
 
 **Traditional classification:** Olympian god.
 
@@ -14,7 +14,7 @@ Zeus escaped being swallowed by Cronus, freed his siblings, and led the Olympian
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | Lords of Order |
+| Post-Arrival faction or grouping | Lords of Order |
 | Rank and title | Primary god; Lord of the Air |
 | Alignment | LN |
 | Domains or status | Nobility, Air, Law, Strength |

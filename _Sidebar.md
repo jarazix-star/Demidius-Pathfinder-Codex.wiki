@@ -11,6 +11,7 @@
 - [[Maarin's Divine Anchor|Maarins-Divine-Anchor]]
 - [[Campaign Timeline]]
 - [[Awakening on Sounon]]
+- [[The Sunken Temple of Sarpedon|Sunken-Temple-of-Sarpedon]]
 - [[Maarin's Petition to Nereus|Maarins-Petition-to-Nereus]]
 - [[The Culling]]
 - [[Misthold Bloodline Tournament]]
@@ -103,6 +104,7 @@
 - [[Greek Mythology]]
 - [[Alexander]]
 - [[Fel]]
+- [[Hastur]]
 
 ## Demidius
 

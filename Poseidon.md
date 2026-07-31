@@ -4,7 +4,7 @@
 
 ## In Greek myth
 
-Poseidon received dominion over the sea after the defeat of Cronus and wielded the trident as lord of waves, earthquakes, and horses. His rivalries with Athena and Odysseus made his anger a major force in heroic myth.
+Poseidon received dominion over the sea after the defeat of Kronos and wielded the trident as lord of waves, earthquakes, and horses. His rivalries with Athena and Odysseus made his anger a major force in heroic myth.
 
 **Traditional classification:** Olympian god.
 
@@ -12,7 +12,7 @@ Poseidon received dominion over the sea after the defeat of Cronus and wielded t
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | Neutral Immortal Alliance |
+| Post-Arrival faction or grouping | Neutral Immortal Alliance |
 | Alignment | CN |
 | Domains or status | Weather, Water, Chaos, Erosion, Destruction |
 

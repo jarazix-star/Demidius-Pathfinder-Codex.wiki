@@ -11,11 +11,11 @@ This chronology separates dated events from verified milestones whose exact camp
 
 ## Dated events
 
-### 0 P.A. — The disputed Arrival
+### 0 P.A. — The Arrival
 
-P.A. means **Post-Arrival**, but the identity of the event defining year 0 is uncertain. It may be the arrival of [[Fel]], a primordial dragon from the Outer Realms, or the freeing of [[Kronos]] from the Underworld. The current record does not establish which interpretation is correct.
+P.A. means **Post-Arrival**. Year 0 is defined by [[Fel]]'s crossing into Zatera from the Outer Realms, bringing with him a retinue of alien outsider entities including [[Hastur]], also known as **the Yellow King**.
 
-Cronus's escape triggered the divine schism, dividing the old pantheon into the New Gods, Lords of Order, Neutral Immortal Alliance, Titans of the Golden Court, Dogs of War, and a group of primordial or undecided powers. That makes the release one candidate for the Arrival, but does not prove the P.A. calendar is reckoned from the schism. See [[Gods and Divine Factions]] and [[Zatera]].
+[[Kronos]]'s escape from the Underworld happened in the same span and triggered a major division, splitting the old pantheon into the New Gods, Lords of Order, Neutral Immortal Alliance, Titans of the Golden Court, Dogs of War, and a group of primordial or undecided powers. That division is a consequence of the Arrival, not its namesake — the era is named for Fel's coming, not for Kronos's release. See [[Gods and Divine Factions]] and [[Zatera]].
 
 ### Approximately 112 P.A. — Declan kills Echidna at Lavawyn Point
 

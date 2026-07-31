@@ -12,7 +12,7 @@ Ate personified ruinous delusion, reckless impulse, and the blindness that leads
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | Dogs of War |
+| Post-Arrival faction or grouping | Dogs of War |
 | Alignment | CE |
 | Domains or status | Trickery, Ruin, Madness, Charm |
 

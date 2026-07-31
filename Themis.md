@@ -12,7 +12,7 @@ Themis personified divine law, custom, and the proper order of gods and mortals.
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | Titans — the Golden Court |
+| Post-Arrival faction or grouping | Titans — the Golden Court |
 | Alignment | Not recorded |
 | Domains or status | Not yet recorded |
 

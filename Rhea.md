@@ -4,7 +4,7 @@
 
 ## In Greek myth
 
-Rhea, daughter of Gaia and Uranus, was the mother of the first Olympian generation. She saved Zeus from Cronus by substituting a swaddled stone, enabling the eventual overthrow of the Titans.
+Rhea, daughter of Gaia and Uranus, was the mother of the first Olympian generation. She saved Zeus from Kronos by substituting a swaddled stone, enabling the eventual overthrow of the Titans.
 
 **Traditional classification:** Titan goddess.
 
@@ -12,7 +12,7 @@ Rhea, daughter of Gaia and Uranus, was the mother of the first Olympian generati
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | Lords of Order |
+| Post-Arrival faction or grouping | Lords of Order |
 | Alignment | LG |
 | Domains or status | Healing, Trickery |
 

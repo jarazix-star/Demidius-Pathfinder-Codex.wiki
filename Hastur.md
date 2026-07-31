@@ -1,0 +1,92 @@
+# Hastur
+
+> **No canonical portrait yet.** A Demidius-style character LoRA is currently in training; Hastur's campaign portrait is deferred until that process is complete. Only his symbol, the Yellow Sign, is illustrated below.
+
+**Hastur**, also known as **the Yellow King**, is one of the outsider entities who crossed into Zatera alongside [[Fel]] at [[the Arrival|Gods-and-Divine-Factions#the-arrival]]. He is not part of the Greek-derived pantheon and holds no seat among the New Gods, Lords of Order, Neutral Immortal Alliance, Titans, Dogs of War, or Primordials. He is an entity of the Outer Realms in his own right.
+
+## Confirmed identity
+
+| Field | Recorded information |
+|---|---|
+| Titles | Hastur; the Yellow King; the King in Yellow |
+| Nature | One of the Great Old Ones, possibly ranking among the Outer Gods |
+| Origin | The Outer Realms; came to Zatera at the Arrival, alongside [[Fel]] |
+| Faction | Unaffiliated with the post-Arrival factions |
+| Symbol | The Yellow Sign |
+| Home realm (traditional lore) | Carcosa, on the shores of the Lake of Hali |
+
+## Traditional lore
+
+The following is drawn from published Pathfinder material on Hastur and is
+treated as background lore, not automatically confirmed campaign canon. It
+should be reconciled with actual campaign events as they occur.
+
+Hastur is described as the most mysterious of the Great Old Ones, and some
+scholarship ranks him among the Outer Gods themselves. His physical
+manifestation, the **King in Yellow**, appears as a skeletal human form
+hidden beneath tattered yellow robes, moving with unsettling, inhuman grace.
+Scholars debate whether the King in Yellow is Hastur's true form or merely an
+avatar. His actual visage is said to be so horrible that witnessing it causes
+paralysis and drains the mind.
+
+Hastur's influence on a world is tied to the stars: his power is strongest
+when the baleful light of Carcosa's star is visible in that world's night
+sky. This is traditionally why his Yellow Signs only function on certain
+nights — a detail worth watching for if the campaign ever ties Hastur's
+strength to Zatera's calendar or astronomy.
+
+Like other Great Old Ones, Hastur reportedly serves and worships still
+greater powers, among them Azathoth, Nyarlathotep, Shub-Niggurath, and
+Yog-Sothoth.
+
+**Source:** [Hastur, Archives of Nethys](https://www.aonprd.com/MonsterDisplay.aspx?ItemName=Hastur).
+
+## The Yellow Sign
+
+![The Yellow Sign](images/deities/hastur-yellow-sign.png)
+
+*Symbol reference, not generated campaign artwork. Source: [Speex Realms wiki](https://static.wikia.nocookie.net/speex-realms/images/a/a6/The_Yellow_Sign.jpg).*
+
+The Yellow Sign is Hastur's primary symbol and his mechanism of influence.
+Traditionally, a creature that views the sign risks domination by Hastur, as
+though affected by *dominate monster*; the effect can be removed through
+*dispel chaos*, *dispel evil*, or *erase*. Copies made by Hastur's cultists
+are markedly weaker than a sign inscribed by Hastur himself, which matters if
+the campaign ever needs to distinguish a minor cult trinket from a
+first-hand mark of his attention.
+
+## The cult of the Yellow King
+
+Hastur's traditional cult draws in decadent nobles, playwrights, and
+aristocrats chasing ever more bizarre gratification. Their temples are
+opulent and excessive — opera houses, manors, and similar venues — built
+around hidden chambers, and they actively work to bring innocents into the
+fold by exposing them to the Yellow Sign. The cult's defining themes are
+decadence, disorder, and nihilism.
+
+None of this has yet been placed in Zatera. Whether a Yellow King cult
+exists anywhere in the campaign, whether it survived or followed Hastur's
+crossing at the Arrival, and what it might look like transplanted into
+Zatera's ports and courts remain open story hooks.
+
+## Open questions
+
+- Whether Hastur is presently active in Zatera, dormant, or acting only
+  through remnants of the Yellow Sign.
+- Whether any cult of the Yellow King exists in Zatera, and if so, where.
+- Hastur's relationship to Fel and to the other outsiders who arrived with
+  them.
+- Whether Hastur holds any relationship to the Lords of Order, the New Gods,
+  or any other post-Arrival faction, given that Fel joined the Lords of
+  Order despite a shared Outer Realms origin.
+- Whether Hastur's traditional link between Carcosa's star and his power on
+  a world has any equivalent in Zatera's night sky.
+
+## Related pages
+
+- [[Fel]]
+- [[Gods and Divine Factions]]
+- [[Campaign Setting]]
+- [[Campaign Timeline]]
+- [[Events and Timeline]]
+- [[Zatera]]

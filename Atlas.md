@@ -12,7 +12,7 @@ Atlas fought against Zeus in the Titanomachy and was condemned to hold the heave
 
 | Field | Recorded information |
 |---|---|
-| Post-schism faction or grouping | Titans — the Golden Court |
+| Post-Arrival faction or grouping | Titans — the Golden Court |
 | Alignment | Not recorded |
 | Domains or status | War, Endurance, Strength, Protection, Legend, Rage |
 

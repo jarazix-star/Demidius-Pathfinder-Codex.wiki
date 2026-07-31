@@ -107,7 +107,7 @@ The instrument provides reliable navigation where ordinary tools fail, can enabl
 
 ## Scepter of Keto
 
-The [[Scepter of Keto]] can bypass Poseidon's navigation spell over the Isles of Berres. During the [[Stormspire]] operation, the crews distracted [[The Storm King]] while [[Odysseus]] stole the final required component. Whether the Scepter has now been assembled, who carries it, and how broadly it can protect ships or fleets remain unrecorded.
+The [[Scepter of Keto]] can bypass Poseidon's navigation spell over the Isles of Berres. Its three parts — the Claw of Keto, the Sarpedon connector, and the Shaft (stolen by [[Odysseus]] during the [[Stormspire]] operation) — have all been recovered, and the party fully assembled the Scepter in a ritual at [[Volcaris|Sunlit-Chain]]. Who carries it now and how broadly it can protect ships or fleets remain unrecorded.
 
 ## Information and tempo assets
 
@@ -130,7 +130,7 @@ The Deck is deliberately excluded from normal procedure. It remains untouched an
 - Formalize the accepted transfer of the Sunlit Chain claim and Declan's Wayfinder to Dame Mathilda; determine when Mathilda will be installed and whether Aelwyn will be appointed as her second.
 - Secure Declan's Wayfinder and record any powers beyond curse-proof navigation.
 - Determine who now controls the Wayfinder associated with [[Sly]], Declan's deceased second-in-command.
-- Confirm the Scepter of Keto's assembly, custody, activation, range, and ship or fleet capacity.
+- Confirm the Scepter of Keto's current custody, activation, range, and ship or fleet capacity now that it is fully assembled.
 
 ## Related pages
 
