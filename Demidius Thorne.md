@@ -150,6 +150,11 @@ Rosalind Galeheart. The last of these was caused by an Aphroditean curse and
 ended when the curse was lifted; Demidius and Rosalind have never met. See
 [[Demidius Romantic History]] for the complete account.
 
+Among godlings and demigods he also keeps a small set of **fated-love legends**
+used as charts of reefs rather than scripture—stories of children of the gods
+who were star-crossed or sworn to each other, some ending happy, some not. See
+**[[Tales of Fated Divine Lovers|Tales-of-Fated-Divine-Lovers]]**.
+
 ## Why Charisma matters
 
 For Demidius, Charisma is infrastructure rather than merely a spellcasting statistic. It supports oracle spell DCs and bonus spells, social authority, Leadership, Seven-Pipped Gem uses, all Will saves under the campaign's Steadfast Personality ruling, and resistance to Fatal Flaws.
