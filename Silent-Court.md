@@ -19,6 +19,10 @@ The Silent Court has few actual residents but many servants, housed in the basem
 
 The Silent Court was the site of **[[The Assault on the Silent Court|The-Assault-on-the-Silent-Court]]**, the party's final push against Aurellion during the [[Necropolis Expedition|Necropolis-Expedition]] — opening with long-range cannon fire that killed Demidius's summoned planetar almost instantly, followed by a fight at the keep walls and a push inside to confront Aurellion's followers directly.
 
+## A location that empowers spells
+
+When Demidius cast Speak with Dead on the fallen Aurellion at the Silent Court, something about the Necropolis itself **empowered the spell** beyond its normal function — Aurellion became a lasting Haunt rather than answering briefly and falling silent again. Whether this property belongs to the Silent Court specifically or to the wider Necropolis, and what else it might affect, has not been recorded. See [[Grave Regent]] and [[The Assault on the Silent Court|The-Assault-on-the-Silent-Court]].
+
 ## The Grave Regent's bodyguard
 
 Aurellion keeps a bodyguard in his laboratory on the second floor. Their identity, nature, and capabilities have not been recorded.
@@ -34,6 +38,7 @@ Source material separately describes **[[Lady Morveth]]**, who runs the **[[Bone
 - Whether the Silent Council convenes in the first-floor meeting room specifically, or elsewhere in the building.
 - The Silent Court's exterior appearance and its place within the wider Necropolis.
 - Whether ledgers recovered from "the Silent Court" (see [[Praxius]] and [[Maker's Knot|Makers-Knot]]) were taken from this specific building.
+- The extent and mechanics of the spell-empowering property, and whether it's unique to this building.
 
 ## Source
 

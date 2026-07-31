@@ -46,6 +46,16 @@ Freed across the Necropolis, those liberated undead — no longer bound to Aurel
 
 This resolves the moment-by-moment confrontation itself. What still isn't told is how Aurellion survived being brought down this way and ended up alive and hidden under Aphrodite's protection afterward — that connecting piece remains to come from the user.
 
+## Dying words: a warning about the queen
+
+As he died, Aurellion said it was too bad he would not be there **to save the queen** — a line that left Demidius deeply worried. Which queen he meant is unconfirmed; the strongest candidate is **[[Queen Lidda Beaumont]]**, given her established prominence in the campaign, but this page does not assert that identification directly. Tracked as an open threat on [[Strategic Assets]].
+
+## Speak with Dead, empowered — and a Haunt
+
+Troubled by the warning, Demidius cast **Speak with Dead** to press Aurellion further. Something about the Necropolis itself **empowered the spell** beyond its normal function: rather than a brief, limited exchange, **Aurellion became a Haunt**. He began speaking with Demidius directly. When Demidius ignored him, he grew angry and caused minor trouble, moving small objects.
+
+This exchange had not concluded as of the last account received. This page does not assert how, or whether, it resolves, nor exactly how a Haunt forming at Aurellion's death site relates to his separately established survival, alive, under Aphrodite's protection — see [[Grave Regent|Grave-Regent]] for the fuller discussion of that open tension.
+
 ## Why it matters
 
 - Confirms the planetar from [[The Party's Assault on the Necropolis|The-Partys-Assault-on-the-Necropolis]] did not survive the assault.
@@ -55,6 +65,8 @@ This resolves the moment-by-moment confrontation itself. What still isn't told i
 - Explains the freeing of every soul trapped in the tome, and the resulting chaos of freed-vs-controlled undead fighting across the Necropolis — likely context for [[Battle for the Bone Market|Battle-for-the-Bone-Market]] shortly after.
 - Reveals Aurellion's Fatal Flaw (must always give family a chance) and the moment he recognized Demidius as his brother.
 - Surfaces a likely, unconfirmed dramatic irony: Aphrodite's quest to kill an "ugly," undead demigod of hers may point at Aurellion himself.
+- Introduces a major unresolved threat: Aurellion's dying warning that he would not be there to save "the queen."
+- Establishes that the Necropolis empowers spells beyond their normal function, at least Speak with Dead — and turned Aurellion into a Haunt still capable of speaking with, and acting against, Demidius.
 
 ## Open questions
 
@@ -67,6 +79,9 @@ This resolves the moment-by-moment confrontation itself. What still isn't told i
 - The artifact book's origin, its current location, and whether it connects to any other artifact-book recorded elsewhere in the campaign.
 - How Aurellion survived being brought down by the overfilled tome, to end up alive and hidden under Aphrodite's protection.
 - What became of the freed souls and the freed undead once the immediate chaos settled.
+- Which queen Aurellion meant, what threat he foresaw, and whether it is still coming.
+- What empowers spells within the Necropolis, and whether that property is unique to the Silent Court.
+- How Demidius's ongoing exchange with the Haunt concludes.
 
 ## Related pages
 
@@ -76,6 +91,8 @@ This resolves the moment-by-moment confrontation itself. What still isn't told i
 - [[Seraphel]]
 - [[Necropolis Expedition|Necropolis-Expedition]]
 - [[Demidius Thorne]]
+- [[Queen Lidda Beaumont]]
+- [[Strategic Assets]]
 
 ## Source
 

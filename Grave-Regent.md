@@ -48,7 +48,7 @@ Aurellion's residence — and the Necropolis's main government building — is t
 
 That expedition was fought against a domain led by Demidius's own secretly-living brother — apparently without anyone on the party's side knowing it. At the time of the raid, Aurellion himself was a **Lich**. The reaction to his apparent defeat was mixed: many of the New Gods were glad to see "a Lich" gone, but this page does not yet establish whether anyone recognized who that Lich actually was. The exact relationship between his leadership, the expedition's events and casualties, and how he survived his own apparent destruction to end up alive and hidden under Aphrodite's protection is the story the user still has to write out in full.
 
-**Confirmed sequence:** the final push against Aurellion is recorded on **[[The Assault on the Silent Court|The-Assault-on-the-Silent-Court]]** — cannon fire that killed Demidius's summoned planetar, a fight at the keep walls against ghouls and a general, and the party's choice to push inside and confront Aurellion's followers directly rather than the general holding the walls. Moving in, the party was caught between the general and Aurellion at once, defeated the general, and pressed on toward Aurellion himself. Fought straight, Aurellion would have won — he continually pulled his punches, especially against Demidius. The party instead beat him by overfilling his soul-tome, which freed every soul it held and threw the Necropolis into chaos as the freed undead turned on those still bound. How Aurellion survived being brought down this way, to end up alive and hidden under Aphrodite's protection, remains untold. Afterward, over Discord between live sessions, the party fought the **[[Battle for the Bone Market|Battle-for-the-Bone-Market]]** against the Necropolis's remaining vampires, wights, and skeletons — the clearest evidence yet that his defeat actually happened, even without the connecting narrative.
+**Confirmed sequence:** the final push against Aurellion is recorded on **[[The Assault on the Silent Court|The-Assault-on-the-Silent-Court]]** — cannon fire that killed Demidius's summoned planetar, a fight at the keep walls against ghouls and a general, and the party's choice to push inside and confront Aurellion's followers directly rather than the general holding the walls. Moving in, the party was caught between the general and Aurellion at once, defeated the general, and pressed on toward Aurellion himself. Fought straight, Aurellion would have won — he continually pulled his punches, especially against Demidius. The party instead beat him by overfilling his soul-tome, which freed every soul it held and threw the Necropolis into chaos as the freed undead turned on those still bound. As he died, he warned Demidius he would not be there to save the queen; Demidius's Speak with Dead, empowered by something about the Necropolis itself, turned Aurellion into a Haunt rather than a brief exchange. How Aurellion survived being brought down this way, to end up alive and hidden under Aphrodite's protection, remains untold. Afterward, over Discord between live sessions, the party fought the **[[Battle for the Bone Market|Battle-for-the-Bone-Market]]** against the Necropolis's remaining vampires, wights, and skeletons — the clearest evidence yet that his defeat actually happened, even without the connecting narrative.
 
 ## Recognition: he knew his brother
 
@@ -67,6 +67,14 @@ That same book was also his undoing: it functioned as a **soul-tome**, and it wa
 ## Aphrodite's quest: a possible, unconfirmed connection
 
 Separately, as the party entered the Necropolis, [[Aphrodite]] gave [[Demidius Thorne]] a quest to kill one of her demigods — one who had "become ugly" through undeath. Aurellion's glamour (see Appearance, above) exists specifically to hide the fact that he is undead. The overlap is strong enough to flag: **this page treats Aurellion as the likely, though unconfirmed, target of that quest.** If correct, Aphrodite unknowingly sent Demidius after his own brother. See [[The Assault on the Silent Court|The-Assault-on-the-Silent-Court]] for the fuller discussion.
+
+## Death, a warning about the queen, and a Haunt
+
+As Aurellion died, he said it was too bad he would not be there **to save the queen** — a line that worried Demidius deeply. Which queen he meant is not confirmed; the strongest current candidate is **[[Queen Lidda Beaumont]]**, given her established prominence, but this page does not assert that identification directly. See [[Queen Lidda Beaumont]] and [[Strategic Assets]] for this warning tracked as an open threat.
+
+Troubled by the warning, Demidius cast **Speak with Dead** to question him further. Something about the Necropolis itself **empowered the spell** beyond its normal function — instead of a brief, limited exchange, **Aurellion became a Haunt**. He began speaking with Demidius directly; when Demidius ignored him, he grew angry and caused minor trouble, moving small objects.
+
+This exchange had not concluded as of the last account received; this page does not assert how, or whether, it resolves. How a Haunt manifesting at the site of Aurellion's death squares with his separately established status as alive and hidden under Aphrodite's protection is not resolved either — the two could coexist (a Haunt as a residual echo of a traumatic death, distinct from a soul preserved elsewhere by a goddess), but this page treats that reconciliation as plausible, not confirmed. See [[The Assault on the Silent Court|The-Assault-on-the-Silent-Court]] for the fuller account, and [[Silent Court]] for the location's apparent spell-empowering property.
 
 ## Possible connection to the inherited demiplane
 
@@ -88,6 +96,10 @@ Similarly, [[Demidius's Plan to Save Tradegulf|Demidius-Plan-to-Save-Tradegulf]]
 - What relationship, if any, his rule over dominated former invaders has to his current "protection" by Aphrodite.
 - Whether Aurellion is confirmed as the target of Aphrodite's "kill my ugly, undead demigod" quest to Demidius, or whether that is a different figure entirely.
 - What became of the freed souls and the freed undead once the immediate post-battle chaos settled.
+- Which queen Aurellion meant with his dying warning, what threat he foresaw, and whether it is still coming.
+- What empowers Speak with Dead (and possibly other spells) within the Necropolis, and whether that property is unique to the Silent Court or wider.
+- How Demidius's ongoing exchange with the Haunt concludes, and whether the Haunt can be laid to rest, bargained with, or is a lasting fixture of the Silent Court.
+- How a Haunt manifesting at Aurellion's death site relates to his separately established survival under Aphrodite's protection.
 
 ## Related pages
 
@@ -112,3 +124,5 @@ Similarly, [[Demidius's Plan to Save Tradegulf|Demidius-Plan-to-Save-Tradegulf]]
 - [[Seraphel]]
 - [[Fatal Flaws]]
 - [[Fatal Flaw Catalog]]
+- [[Queen Lidda Beaumont]]
+- [[Strategic Assets]]

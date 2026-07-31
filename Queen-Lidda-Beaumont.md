@@ -54,6 +54,10 @@ The coming Culling will be the **fourth** on record, and the fourth that Beaumon
 
 Beaumont personally responded when her forces were summoned by the alarms the party triggered while trying to steal the reality-altering artifact from [[Terra Obscura]]'s archmage mapmaker. Rather than flee past her, the party — operating as the [[Court of Roses]] — chose to tell her directly what they'd learned and hand over their research. She took the danger seriously: her forces took over Terra Obscura, the mapmaker and his artifact were never seen again, and she personally closed the guild. See [[Terra Obscura]] for the full account.
 
+## Aurellion's dying warning
+
+As **[[Aurellion|Grave-Regent]]**, the Grave Regent, died at the end of **[[The Assault on the Silent Court|The-Assault-on-the-Silent-Court]]**, he said it was too bad he would not be there to save the queen — a line that deeply worried Demidius. The user has not confirmed which queen he meant; this page treats Beaumont as the strongest candidate given her established prominence, but the identification is not certain. Tracked as an open threat on [[Strategic Assets]].
+
 ## Information still needed
 
 - Class, level, and abilities before and after ascension (ancestry now confirmed: halfling-shaped aasimar).
@@ -75,6 +79,9 @@ Beaumont personally responded when her forces were summoned by the alarms the pa
 - [[Court of Roses]]
 - [[Campaign Timeline]]
 - [[Campaign Guide]]
+- [[Grave Regent]]
+- [[The Assault on the Silent Court|The-Assault-on-the-Silent-Court]]
+- [[Strategic Assets]]
 - [[Ares]]
 - [[Perlot]]
 - [[Prince Luis|Prince-Luis]]

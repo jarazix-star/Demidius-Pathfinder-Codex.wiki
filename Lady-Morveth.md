@@ -1,6 +1,10 @@
 # Lady Morveth
 
-> **No art yet.**
+![Lady Morveth, the Keeper, in her records chamber](images/people/lady-morveth.png)
+
+*Canonical portrait: Morveth's ledgers, keys, and chained archives embody her
+own administrative and information power, while the Bone Warden's immense
+shadow reveals the borrowed force that secures her position.*
 
 **Lady Morveth** is a vampire who runs the **[[Bone Market]]**. In the criminal underworld of Nysia, she goes by a second title: **The Keeper**. She is known as an expert administrator, information broker, and bookkeeper. Rumor holds that she is one of the founding members of the **Ivory Ladder** — the same criminal organization [[Praxius]] now leads.
 
