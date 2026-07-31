@@ -6,13 +6,9 @@ Maarin has bound herself to the Divine Source within the [[Temple of Persephone|
 
 ## Position in the temple
 
-![Maarin before the temple of Persephone](images/events/maarins-petition-to-nereus.png)
-
 Maarin now serves as a **Minor Leader** in the Temple of Persephone.
 
 ## Divine Source
-
-![Maarin before the temple of Persephone](images/events/maarins-petition-to-nereus.png)
 
 | Detail | Current status |
 |---|---|
@@ -25,8 +21,6 @@ Maarin now serves as a **Minor Leader** in the Temple of Persephone.
 This bond was established after the battle beneath the Champions' garrison, when the party began tying themselves to Divine Sources to protect their identities, loyalties, and souls from hostile divine and realm-level interference.
 
 ## Related pages
-
-![Maarin before the temple of Persephone](images/events/maarins-petition-to-nereus.png)
 
 - [[Maarin]]
 - [[Temple of Persephone|Persephone]]

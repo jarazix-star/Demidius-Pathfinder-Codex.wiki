@@ -10,8 +10,6 @@ Demidius then brought the same appeal before the Senate of [[Tradegulf]]. He ack
 
 ## The Offer
 
-![Demidius addresses the Senate of Tradegulf](images/events/aristea-tradegulf-rebuilding-night.png)
-
 Demidius offered his voice, influence, and personal presence to the restoration of Tradegulf. He proposed to help coordinate:
 
 - housing for displaced residents;
@@ -26,8 +24,6 @@ He asked for no title or Senate seat. His request was for practical freedom to h
 **Current status:** The address has been delivered. The Senate's vote, formal response, and any conditions placed upon Demidius's work have not yet been recorded.
 
 ## Full Address
-
-![Demidius addresses the Senate of Tradegulf](images/events/aristea-tradegulf-rebuilding-night.png)
 
 Honorable Senators of Tradegulf,
 
@@ -80,8 +76,6 @@ I have already admitted the error of my earlier judgment. I will not compound it
 I am ready when you are.
 
 ## Related Pages
-
-![Demidius addresses the Senate of Tradegulf](images/events/aristea-tradegulf-rebuilding-night.png)
 
 - [[Demidius Thorne]]
 - [[Demidius, Mayor of Tradegulf|Demidius-Mayor-of-Tradegulf]]
