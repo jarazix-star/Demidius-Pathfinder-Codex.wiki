@@ -1,5 +1,7 @@
 # Divine Boons
 
+![Rune-carved divine tokens hover above a baroque altar, each bearing a different god's emblem](images/systems/boons.png)
+
 Gods sometimes reward the party with **Boons**. Boons are a persistent campaign currency used to purchase Mythic Feats, templates, bloodline changes, divine advancement, or future favors from the gods. A character may also save them indefinitely rather than spending them immediately.
 
 ## Uses of Boons

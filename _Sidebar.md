@@ -170,4 +170,5 @@
 - [[Option Index]]
 - [[Getting Started]]
 - [[Editorial Standards]]
+- [[Changelog]]
 
