@@ -63,6 +63,16 @@ While the rest of the party dealt with the Maker's Knot and the Black Rose fallo
 
 This makes Terra Obscura's cost to Siopi a recovered loss rather than a permanent one, though the current record does not establish how the ordeal — the erasure, the reclusiveness, or the recovery — shaped Siopi's later path toward the circumstances of their own death below. See [[Terra Obscura]] for the full account.
 
+## Obsession, a breakthrough, and a shattered psyche
+
+Even after her family's recovery, Siopi did not stop studying the mapmaker's ink. She became **obsessed**, continuing to explore it on her own, and eventually made a **breakthrough** — at the cost of **severe mental damage**.
+
+Both [[Demidius Thorne]] and [[Maarin]] advised Siopi to stop. Whatever the breakthrough required, it forced Siopi to choose someone to magically age to near death, with the available choices including someone she had only just met. **Siopi chose her own brother, Demidius, instead — and very nearly killed him.**
+
+Demidius considered this a betrayal, and afterward did not push hard to make Siopi stop. Maarin, by contrast, remained desperate to help her. Despite her shattered psyche, Siopi pressed forward regardless.
+
+This episode is a strong, though unconfirmed, candidate explanation for how Siopi later became vulnerable to **[[Hastur]]**'s spell (see below): a mind already broken by the map's breakthrough may have been easier to seize.
+
 ## Death and legacy
 
 Siopi is confirmed deceased and was the eldest of Smokey Roberts's many
@@ -110,6 +120,10 @@ No memorial, burial place, surviving equipment, will, divine afterlife, or possi
 - The full circumstances of Hastur's spell over Siopi, and exactly what "justice for the gods" against them entailed.
 - Whether the recovery of her people and mother from Terra Obscura connects to her later fate, and how their return affected her afterward.
 - The exact mechanism and number of Boons spent to retrieve people from outside time and space, and whether this could be repeated for others.
+- What the "breakthrough" Siopi made with the map's ink actually was, and why it required aging a chosen person near death.
+- Why Siopi chose Demidius over a stranger she had just met, and whether it was deliberate or a symptom of her deteriorating mind.
+- Whether Demidius and Siopi's relationship recovered at all before her death, given his belief that she betrayed him.
+- Whether the shattered psyche from this breakthrough directly enabled Hastur's later spell over her.
 
 ## Related pages
 

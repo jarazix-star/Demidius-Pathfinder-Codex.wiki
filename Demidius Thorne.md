@@ -142,6 +142,12 @@ A third brother has a strong role in the wider campaign: **[[Aurellion|Grave-Reg
 
 Siopi donated half of the money required to open [[Kiss from a Rose]], Demidius's hostel in a suburb of [[Glistria]]. Simulacra of Demidius and [[Aristea]] now operate it in humble clothing.
 
+### Siopi's betrayal
+
+After the recovery of her erased family (see [[Terra Obscura]]), Siopi became obsessed with the mapmaker's ink and kept studying it despite Demidius's and [[Maarin]]'s warnings to stop. A breakthrough she made left her psyche shattered — and forced her to choose someone to magically age near death, from a set of choices that included a stranger she had only just met. **Siopi chose Demidius instead, and very nearly killed him.**
+
+Demidius considered this a betrayal. Afterward, he did not push hard to make Siopi stop, unlike Maarin, who remained desperate to help her. Whether this incident contributed to Siopi's later vulnerability to [[Hastur]]'s spell has not been confirmed. See [[Siopi]] for the full account.
+
 Demidius's deceased brother, whose demiplane he inherited and whose possible reincarnation as [[Bix]] remains uncertain, is a separate sibling. Other siblings remain unidentified and are the object of Demidius's continuing search.
 
 That search is now shadowed by [[Tenor]]'s bloodline rite. At the

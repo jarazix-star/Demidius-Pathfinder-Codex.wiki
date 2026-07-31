@@ -228,6 +228,10 @@ underworld mist.
 
 See [[Maarin's Magical Girl Transformation|Maarins-Magical-Girl-Transformation]].
 
+## Desperate to help Siopi
+
+After [[Siopi]] recovered her erased family (see [[Terra Obscura]]), she became obsessed with the mapmaker's ink and would not stop studying it. Both Maarin and [[Demidius Thorne]] urged Siopi to stop; when a resulting breakthrough left Siopi's psyche shattered and, in the process, saw Siopi nearly kill Demidius by choosing him as the target of a forced aging effect, Demidius pulled back and stopped pushing. Maarin did not — she remained **desperate to help Siopi** despite everything. See [[Siopi]] for the full account.
+
 ## Opinion of the Maker's Knot
 
 Maarin was openly dismissive of the [[Maker's Knot|Makers-Knot]]'s claim to represent Hermes: "Why? They kind of suck and they don't even know who Fiz is. Fakers." — pointing to their failure to recognize [[Fizz]], an actual avatar of Hermes, as proof of their illegitimacy.
