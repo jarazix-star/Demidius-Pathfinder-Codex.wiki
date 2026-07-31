@@ -45,7 +45,7 @@ Roy is a bard whose confirmed instrument is the ocarina. His exact archetype, pe
 
 Roy's exceptional ability to tell lies is a defining skill. The source of that talent—skill ranks, feats, magic, class abilities, artifacts, or personal aptitude—has not yet been recorded.
 
-His tavern repertoire includes a well-worn set of morale-boosting bawdy limericks; see [[Roy's Five Favorite Dirty Limericks|Roys-Five-Favorite-Dirty-Limericks]].
+His tavern repertoire includes a well-worn set of morale-boosting bawdy limericks (ten favorites, including Dawnrunner crew-targeted verses); see [[Roy's Ten Favorite Dirty Limericks|Roys-Five-Favorite-Dirty-Limericks]].
 
 ## Magical girl transformation
 

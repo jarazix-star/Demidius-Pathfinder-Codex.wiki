@@ -6,8 +6,13 @@ Reverse-chronological record of substantive changes to this wiki: new pages, cam
 
 ---
 
+## 2026-07-31
+
+- Expanded `Roys-Five-Favorite-Dirty-Limericks.md` from five to **ten** limericks: kept the original port standards (1–5) and added five Dawnrunner-crew verses (Demidius, Aristea, Lilly, Zujuck, Pete). Title on-page is now “Ten Favorite”; wiki slug unchanged for link stability. Updated `Roy.md` repertoire pointer.
+
 ## 2026-07-30
 
+- Writing/formatting pass: fixed four pages (`Address-to-the-Senate-of-Tradegulf.md`, `Demidius-Mayor-of-Tradegulf.md`, `Divine-Anchoring.md`, `Maarins-Divine-Anchor.md`) that repeated the same single image 4-8 times down the page, including before the Related Pages list — a copy-paste artifact. Each now carries one lead image.
 - Added `Prince-Luis.md` and `Leo.md`. Prince Luis: child of Perlot and Queen Lidda Beaumont, died at the Necropolis Expedition shortly after becoming Culling-eligible, revived through an expensive ritual by Demidius, nicknamed "Luis the Roach." Leo: the Champion of Hermes before Demidius, led Hermes's contingent into a fatal trap at the Necropolis with his soul locked beyond recovery — explaining why the office was vacant for Demidius to claim — and brought Siopi to justice for the gods after Siopi came under Hastur's spell, a precipitating event in Siopi's eventual death. Updated `Necropolis-Expedition.md`, `Siopi.md`, `Hastur.md`, `Demidius Thorne.md`, and `Queen-Lidda-Beaumont.md` to cross-link the full causal chain.
 - Added `Valax.md`: pure mortal male fighter, Matcha Frappuccino officer, holds four of the eight known pieces of the Shield of Ajax. Updated `Shard-of-the-Shield-of-Ajax.md` with this major new fact and linked Valax from every officer-roster mention across the wiki.
 - Added `Drowsy-Dread.md` and `Praxius.md`, surfaced from a gap-analysis pass against the Discord campaign-dump extraction: a level-30 mortal god of Hypnos/Hecate whose plan was never recorded on the wiki, and the Silent Court network's named leader, previously only a one-paragraph mention inside `Makers-Knot.md`.
