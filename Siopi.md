@@ -55,11 +55,13 @@ stasis. Confirmed fellow survivors included [[Maarin]], [[Kaelen Thorne]],
 stasis and the exact chain of events connecting the kraken attack to Sounon
 remain unknown.
 
-## Terra Obscura: her people and mother erased
+## Terra Obscura: her people lost, then recovered
 
 Before Siopi's death, they took part in the investigation of **[[Terra Obscura]]**, Tradegulf's Cartography Guild — not as part of the [[Court of Roses]] alias that Roy and Demidius used, since Siopi generally followed [[Maarin]]'s lead rather than theirs, but alongside the operation all the same. Its archmage mapmaker used ink that made whatever it drew real — and made whatever a map left out cease to exist. When the party confirmed this by testing the ink themselves, they also confirmed its cost: the mapmaker's "impossible" map of the Isles of Berres had already erased **Siopi's own people and her mother** from existence simply by omitting them.
 
-The current record does not state how directly this loss shaped Siopi's later path, but it stands as the clearest documented source of personal grief in their story, distinct from and prior to the circumstances of their own death below. See [[Terra Obscura]] for the full account.
+While the rest of the party dealt with the Maker's Knot and the Black Rose fallout, Siopi spent this period obsessively studying the map and grew **increasingly reclusive**. The party eventually used magic to determine that Siopi's family was never actually dead: those overwritten by the map had instead been sent **somewhere outside time and space**. Spending **Boons** (see [[Boons]]), the party retrieved Siopi's people — including her mother — and returned them.
+
+This makes Terra Obscura's cost to Siopi a recovered loss rather than a permanent one, though the current record does not establish how the ordeal — the erasure, the reclusiveness, or the recovery — shaped Siopi's later path toward the circumstances of their own death below. See [[Terra Obscura]] for the full account.
 
 ## Death and legacy
 
@@ -106,7 +108,8 @@ No memorial, burial place, surviving equipment, will, divine afterlife, or possi
 - Date, place, and cause of death.
 - Fate of their equipment, remains, soul, and unfinished obligations.
 - The full circumstances of Hastur's spell over Siopi, and exactly what "justice for the gods" against them entailed.
-- Whether the loss of her people and mother at Terra Obscura connects to her later fate, and whether any memorial or record of her lost homeland survives.
+- Whether the recovery of her people and mother from Terra Obscura connects to her later fate, and how their return affected her afterward.
+- The exact mechanism and number of Boons spent to retrieve people from outside time and space, and whether this could be repeated for others.
 
 ## Related pages
 
@@ -124,3 +127,4 @@ No memorial, burial place, surviving equipment, will, divine afterlife, or possi
 - [[Misthold Bloodline Tournament]]
 - [[Terra Obscura]]
 - [[Court of Roses]]
+- [[Boons]]

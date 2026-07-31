@@ -50,6 +50,10 @@ Boons can change a divine bloodline or increase divine status. Adoption by a dei
 
 [[Maarin]] is a confirmed example of Boon-based advancement: she gained demigod strength and was adopted by Persephone through divine rewards.
 
+## Retrieving Siopi's people from outside time and space
+
+The party spent Boons on one of the largest banked favors recorded: retrieving **[[Siopi]]'s** family — including her mother — after magic revealed they had not died when erased by [[Terra Obscura]]'s reality-altering map, but had instead been sent somewhere outside time and space. See [[Terra Obscura]] and [[Siopi]] for the full account. The exact number of Boons spent has not been recorded.
+
 ## Related pages
 
 - [[Campaign Rules]]
@@ -57,3 +61,5 @@ Boons can change a divine bloodline or increase divine status. Adoption by a dei
 - [[Maarin]]
 - [[Gods and Divine Factions]]
 - [[Divine Progression Engine]]
+- [[Siopi]]
+- [[Terra Obscura]]

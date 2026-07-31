@@ -60,10 +60,14 @@ After the closure, **[[Roy]]** revealed to the authorities that Demidius was **t
 
 The party then learned that Terra Obscura, the Ivory Ladder, the [[Maker's Knot|Makers-Knot]], and the Merchant Guild were all **the same organization**. Between Roy's reveal and [[Maarin]] separately naming Demidius in connection with Terra Obscura, the Merchant Guild placed a **250,000 gp bounty** on Demidius's head. See [[Court of Roses]] for the full account.
 
+## Siopi's people, lost and recovered
+
+While the rest of the party dealt with the Black Rose fallout and the Maker's Knot, [[Siopi]] spent the period obsessively studying the mapmaker's ink and grew increasingly reclusive. The party eventually used magic to determine that the map's victims were never actually dead: those it omitted had been sent **somewhere outside time and space**. Spending **[[Boons]]**, the party retrieved Siopi's people — including her mother — and returned them. What had been a devastating, unspoken loss became a recovered one.
+
 ## Why it matters
 
 - Establishes the origin of the **[[Court of Roses]]** party alias, first used during the bar crawl and carried into the Terra Obscura operation.
-- Records a devastating, largely unspoken loss for [[Siopi]]: her own people and her mother were erased from existence by the mapmaker's map, well before her later death. This is likely connected to the personal grief and "screw the gods" tension recorded elsewhere around Siopi in the campaign's later chapters, though that connection has not been directly stated as such.
+- Records a major loss for [[Siopi]] that the party later reversed: her own people and her mother were erased from existence by the mapmaker's map, then recovered from outside time and space using Boons. Whether the ordeal is connected to the personal grief and "screw the gods" tension recorded elsewhere around Siopi in the campaign's later chapters has not been directly stated.
 - Confirms [[Zujuck]]'s alcohol-to-water effect operates at roughly a **10-foot radius** — previously unconfirmed on his page.
 - Adds a rare recorded loss: the party fighting and losing a direct confrontation.
 - Gives Queen Lidda Beaumont a second confirmed instance of decisive, trusted intervention on the party's behalf.
@@ -77,7 +81,7 @@ Sometime after the Crown closed Terra Obscura, an explosion erased the guild and
 - The archmage mapmaker's name.
 - The exact nature and origin of the reality-altering ink, and of the "artifact of overwhelming magic" seen in his pocket.
 - What became of that artifact after the Crown took Terra Obscura — and whether it is the same object later referenced elsewhere as "the key to Tartarus," whose recovery is said to have caused Terra Obscura's later, far more total destruction. This page does not assert that connection; it is only a candidate.
-- The full fate of Siopi's people and homeland, and whether the map's omission can ever be reversed.
+- The exact mechanism and Boon cost of retrieving people from outside time and space, and whether it could be repeated for others.
 - Whether the corrupted-magistrate lead and the Maker's Knot arson lead were ever separately followed up.
 - This event's exact date relative to the rest of the party's time in Tradegulf.
 
@@ -95,3 +99,4 @@ Sometime after the Crown closed Terra Obscura, an explosion erased the guild and
 - [[Tradegulf]]
 - [[Old Nysian Power Vacuum|Old-Nysian-Power-Vacuum]]
 - [[Isles of Berres|Isles-of-Berres]]
+- [[Boons]]
