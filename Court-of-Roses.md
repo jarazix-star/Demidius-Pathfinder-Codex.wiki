@@ -24,14 +24,32 @@ Unbeknownst to the party at the time, the **Ivory Ladder**, the **[[Maker's Knot
 
 ## The bounty
 
-Between Roy's revelation of the Black Rose's identity and **[[Maarin]]** separately revealing Demidius's name in connection with Terra Obscura, the Merchant Guild placed a bounty of **250,000 gp** on Demidius's head.
+Between Roy's revelation of the Black Rose's identity and **[[Maarin]]** separately revealing Demidius's name in connection with Terra Obscura, the Merchant Guild placed a bounty of **250,000 gp** on Demidius's head. A separate bounty of **150,000 gp** was placed on **Roy and all his officers**.
+
+## Isolated: Roy gone, Maarin hostile, the ship cancelled
+
+After implicating Demidius, Roy himself **disappeared for a long while** — his reasons, like his reasons for the original revelation, are unrecorded. At the same time, Maarin — who at that point had, at best, a contentious relationship with Demidius, and had herself previously **threatened to kill him** — had separately named him to the authorities as well (see above). With the party still stuck in Tradegulf waiting on his new ship, Demidius judged he needed protection.
+
+Then the next blow landed: the **Merchant Guild had Tradegulf's shipbuilders cancel Demidius's ship order outright** — the underlying cause of the shipbuilders' earlier full refund to Demidius (see "Reputation and consequences" below; that refund and this cancellation are the same event, now with its motive confirmed).
+
+## Turning to the Maker's Knot
+
+Feeling he had nowhere else to turn, Demidius asked the **[[Maker's Knot|Makers-Knot]]** for protection. The Maker's Knot said they could make the bounty go away, if they chose to fix the situation for him, through one of three approaches:
+
+1. Having Demidius **join the Maker's Knot as a member**.
+2. **Claiming all the credit** (for Terra Obscura's takedown) themselves, redirecting attention away from Demidius.
+3. Simply **offering him protection** directly.
+
+For their help, the Maker's Knot named a price: either **100,000 gp**, or the party completing **a job** for them — or, as a third alternative, being paid in **two Hermes Boons** instead.
+
+**Demidius chose to join the Maker's Knot as a member and perform jobs for them — three in total.** The first: when some Maker's Knot members were preparing to burn down a blacksmith's business — punishment for allegedly stealing tools from his own apprentice — Demidius suggested threatening the blacksmith into stopping instead of burning him out, based on what he'd been told about the theft. The Maker's Knot agreed, on one condition: Demidius himself had to do the talking. He agreed, and delivered the threat as **the Black Rose** rather than as himself. The other two jobs remain unrecorded. The bounty was resolved as a result. Even so, Tradegulf's ordinary merchants and shipbuilders still refused to do business with Demidius afterward, bounty or no. The Maker's Knot became the **only** source Demidius could still get a ship from — a plausible explanation for how his order was ultimately fulfilled despite the Merchant Guild's cancellation, though this page does not assert that the *Dawnrunner* itself was built by the Maker's Knot as directly confirmed.
 
 ## Reputation and consequences
 
 By the time the Terra Obscura operation and other unrecorded actions had run their course, the Court of Roses had built a reputation for **sabotaging guilds and businesses** across Tradegulf:
 
 - The Merchant's Guild placed the **250,000 gp bounty** above on Demidius specifically; the Merchant's Guild and the Ivory Ladder — now known to be the same organization — had already jointly placed bounties on Court of Roses members more broadly.
-- Tradegulf's shipbuilders refunded Demidius in full for his ship order after learning the Court of Roses had been **blacklisted** in the city.
+- Tradegulf's shipbuilders refunded Demidius in full for his ship order after learning the Court of Roses had been **blacklisted** in the city — the Merchant Guild's doing, and a refusal that persisted even after the bounty itself was resolved.
 - The Court of Roses was specifically in trouble over a "liquor into water" incident — Zujuck's curse from the original bar crawl, now confirmed as part of the evidence used to identify Demidius as the Black Rose.
 
 Surviving records also reference **at least two further guild takedowns** attributed to the same operation: one guild that "destroyed towns," and one that sent innocent people to "a shadow realm." Neither has a recorded account yet; nothing about them should be invented or assumed beyond that one-line description until a fuller account is given. Given the reveal above, these may also turn out to be the same organization under another name.
@@ -44,11 +62,17 @@ Roy is the character most closely tied to the Court of Roses name — table disc
 
 ## Open questions
 
-- Why Roy revealed Demidius's identity to the authorities, and why Maarin separately did the same.
+- Why Roy revealed Demidius's identity to the authorities, and why he disappeared afterward.
+- Why Maarin separately revealed Demidius's identity, and the origin and current state of her contentious relationship with him, including her earlier threat to kill him.
+- Whether the blacksmith actually was stealing his apprentice's tools, or whether Demidius was given false information by the Maker's Knot.
+- The outcome of Demidius's threat as the Black Rose against the blacksmith.
+- The other two jobs Demidius performed for the Maker's Knot.
+- The scope and terms of Demidius's ongoing membership in the Maker's Knot.
+- Whether the *[[Dawnrunner]]* was ultimately built or supplied by the Maker's Knot, given Tradegulf's other shipbuilders' continued refusal to deal with Demidius.
 - The full accounts of the "destroyed towns" and "shadow realm" guild takedowns, and whether they too belong to the single unified organization.
 - Whether "Court of Roses" is a name the party chose deliberately or one that was applied to them by others.
 - The exact scope of Roy's Suzerain template and how it extends to the rest of the Court of Roses.
-- Whether the 250,000 gp bounty and the Court of Roses's blacklisting are still active.
+- Whether the 150,000 gp bounty on Roy and his officers is still active.
 
 ## Related pages
 
