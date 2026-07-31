@@ -133,6 +133,8 @@
 - [[The Flesh Broker|Flesh-Broker]]
 - [[The Bone Warden|Bone-Warden]]
 - [[Battle for the Bone Market|Battle-for-the-Bone-Market]]
+- [[Battle of the Feeding Pits|Battle-of-the-Feeding-Pits]]
+- [[Leo]]
 - [[Vorun]]
 - [[Seraphel]]
 - [[Kamryn]]

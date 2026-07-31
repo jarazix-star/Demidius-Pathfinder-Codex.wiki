@@ -16,7 +16,7 @@
 
 ## The raid on the Maker's Knot
 
-Leo assisted in a raid on the [[Makers Knot|Makers-Knot]]. The details of this operation have not yet been recorded and remain an open thread.
+Leo assisted in a raid on the [[Maker's Knot|Makers-Knot]]. This raid is now known to have supplied the bombs Leo's group later used at the opening of the [[Battle of the Feeding Pits|Battle-of-the-Feeding-Pits]] — the full details of the raid itself remain otherwise unrecorded.
 
 ## Bringing Siopi to justice
 
@@ -27,6 +27,8 @@ This was a precipitating event in the chain that eventually led to Siopi's death
 ## The Necropolis Expedition and death
 
 Leo led Hermes's contingent — approximately 250 strong — into the Necropolis Expedition, and led them straight into a trap. Roughly 100 survived, transformed into ghouls; Leo himself died. His soul was locked away in a manner that made him impossible to save, unlike some of the expedition's other dead. See [[Necropolis Expedition]].
+
+At the opening [[Battle of the Feeding Pits|Battle-of-the-Feeding-Pits]], Leo suggested — and followed through on — throwing livestock and a mix of alchemist's fire and Maker's Knot bombs into the pits, killing roughly 1,000 ghouls outright. In the fighting that followed, Leo faced **[[Vorun]], the Ravenous King**, for the second time. Vorun healed from every bite that damaged Leo and, as a barbarian, was immune to Leo's sneak attacks. Overwhelmed by Vorun and his ghasts, Leo was slain and devoured.
 
 ## Opening the Champion of Hermes office
 
@@ -39,14 +41,17 @@ Because Leo's soul could not be recovered, the office of Champion of Hermes stoo
 - The full circumstances of Hastur's spell over Siopi — how it began, what it made them do or become, and how it ended.
 - What "justice for the gods" against Siopi actually consisted of, and how it led toward her eventual death.
 - Who or what locked Leo's soul away, and whether it could ever be undone.
-- The identity of the enemy or trap that killed him at the Necropolis.
+- The first, earlier encounter between Leo and Vorun, which has not been recorded.
 
 ## Related pages
 
 - [[Necropolis Expedition]]
 - [[Hastur]]
 - [[Siopi]]
-- [[Makers Knot|Makers-Knot]]
+- [[Maker's Knot|Makers-Knot]]
+- [[Battle of the Feeding Pits|Battle-of-the-Feeding-Pits]]
+- [[Vorun]]
+- [[Kamryn]]
 - [[Demidius Thorne]]
 - [[Battle Beneath the Champions' Garrison|Battle-Beneath-the-Champions-Garrison]]
 - [[Hermes]]

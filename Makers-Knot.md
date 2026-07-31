@@ -12,6 +12,10 @@ The party's first encounter with the Maker's Knot came long before Vornix's prop
 
 The attitude there was curious: part black market, part almost-militant teamsters' operation, willing to steal from anyone who crossed its workers. At the time this registered only as an odd first impression, not as evidence of the wider corrupt network later exposed by the Silent Court ledgers below.
 
+## Bombs for the Feeding Pits
+
+Leo assisted in a raid on the Maker's Knot that supplied the bombs later thrown, mixed with alchemist's fire and livestock, into the Feeding Pits at the opening of the [[Battle of the Feeding Pits|Battle-of-the-Feeding-Pits]] — killing roughly 1,000 ghouls outright. The raid's own details remain otherwise unrecorded.
+
 ## Rumored arson against abusive employers
 
 While investigating Tradegulf's underbelly as the [[Court of Roses]] (see [[Terra Obscura]]), the party heard stories that the Maker's Knot had burned down places that had mistreated their workers — alongside a separate lead about a corrupted magistrate and the one they ultimately followed, the mapmaker at [[Terra Obscura]]. This arson lead was never separately confirmed or followed up; it fits the Maker's Knot's established militant, teamster-like character but should not be treated as verified fact beyond "rumored."
@@ -67,3 +71,5 @@ Maker's Knot.
 - [[Fatal Flaws]]
 - [[Terra Obscura]]
 - [[Court of Roses]]
+- [[Battle of the Feeding Pits|Battle-of-the-Feeding-Pits]]
+- [[Leo]]

@@ -13,13 +13,15 @@ several named outcomes are established.
 
 [[Kamryn]], leader of Persephone's force here, later revealed that Vorun is a Suzerain and Champion of Pik, the Lord of Hunger and patron god of ghouls — a plausible, unconfirmed connection to why part of Hermes's force below was transformed into ghouls rather than simply killed.
 
+The expedition opened with the **[[Battle of the Feeding Pits|Battle-of-the-Feeding-Pits]]**, where Hermes's and Persephone's forces engaged 5,000 ghouls and ghasts held there — 2,500 of which were killed, at heavy cost to both allied forces, and where Leo died fighting Vorun personally. See that page for the full account.
+
 ## Recorded returns and casualties
 
 | Affiliation | Departed | Returned or remained | Named casualty outcome |
 |---|---:|---:|---|
 | [[Persephone]]'s force | approximately 1,000 | approximately 400 survived | Kamryn died and was resurrected |
 | [[Hades]]'s force | approximately 1,000 | approximately 500 survived | Ezra died and refused resurrection |
-| [[Hermes]]'s force | approximately 250 | approximately 100 remained as ghouls | [[Leo]] led them into a trap, died, and could not be resurrected — his soul was locked away, vacating the Champion of Hermes office [[Demidius Thorne]] later claimed |
+| [[Hermes]]'s force | approximately 250 | approximately 100 remained as ghouls | [[Leo]] led them into a trap at the [[Battle of the Feeding Pits|Battle-of-the-Feeding-Pits]], died fighting [[Vorun]], and could not be resurrected — his soul was locked away, vacating the Champion of Hermes office [[Demidius Thorne]] later claimed |
 | [[Prince Luis|Prince-Luis]]'s force | approximately 500 | approximately 100 survived | Prince Luis died shortly after becoming Culling-eligible; later revived through an expensive ritual performed by [[Demidius Thorne]] |
 | Party-aligned force | approximately 250 | approximately 200 survived | [[Pete]] died but Hermes restored him away from the field; [[Alley]] died and passed her God save |
 
@@ -55,7 +57,7 @@ The following details remain open for later campaign evidence:
 
 - the expedition's original mission and destination within the Necropolis;
 - the full story of the Grave Regent's leadership of the Necropolis and its relationship to this expedition, including how he survived his own apparent defeat (forthcoming from the user);
-- the enemy forces or hazards responsible for the casualties beyond the confirmed [[Silent Council]] membership;
+- the enemy forces or hazards responsible for the casualties elsewhere in the expedition, beyond the confirmed [[Silent Council]] membership and the [[Battle of the Feeding Pits|Battle-of-the-Feeding-Pits]];
 - why part of Hermes's force remained as ghouls, and whether [[Vorun]] or [[Pik]] are connected to that outcome;
 - the identities and current status of the surviving commanders; and
 - the precise relationship between this expedition and other Culling fronts.
@@ -78,3 +80,4 @@ The following details remain open for later campaign evidence:
 - [[Seraphel]]
 - [[Kamryn]]
 - [[Pik]]
+- [[Battle of the Feeding Pits|Battle-of-the-Feeding-Pits]]

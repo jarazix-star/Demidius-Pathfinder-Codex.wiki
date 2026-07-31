@@ -20,6 +20,10 @@
 
 [[Pik]] is recorded elsewhere as a chaotic evil fungus-leshy god among the New Gods; this is the first confirmed record of Pik also carrying the title **Lord of Hunger** and serving as patron god of ghouls specifically. Vorun's role as Pik's Champion, combined with his ghoul nature and barbarian class, marks him as a frontline, physically dangerous member of the Silent Council rather than a spellcaster or strategist like [[Praxius]] or [[Seraphel]].
 
+## Killer of Leo, at the Battle of the Feeding Pits
+
+Vorun personally killed and devoured **[[Leo]]**, then Champion of Hermes, during the [[Battle of the Feeding Pits|Battle-of-the-Feeding-Pits]] — the opening engagement of the Necropolis Expedition. This was the **second** time Leo had come up against Vorun; the first encounter is unrecorded. Vorun healed from every bite that damaged Leo, and as a barbarian was immune to Leo's sneak attacks, a matchup that let Vorun and his ghasts overwhelm Leo's group.
+
 ## Possible connection to the Necropolis Expedition's ghouls
 
 Part of [[Hermes]]'s force was transformed into ghouls during the [[Necropolis Expedition|Necropolis-Expedition]] rather than counted as a clean survival or casualty. Vorun's presence as the Silent Council's ghoul champion makes him a plausible connection to that transformation, though this page does not assert that link as confirmed.
@@ -52,5 +56,7 @@ Recorded from Discord chat logs.
 - [[Seraphel]]
 - [[Hermes]]
 - [[Battle for the Bone Market|Battle-for-the-Bone-Market]]
+- [[Battle of the Feeding Pits|Battle-of-the-Feeding-Pits]]
 - [[Bone Market]]
 - [[Filius]]
+- [[Leo]]

@@ -83,7 +83,10 @@ where he exposed the false Oros, stripped the kobold mortal god of Fel's
 protections, and helped save the party. With Hermes's Champion office vacant
 — [[Leo]], the previous Champion, died at the [[Necropolis Expedition]] with
 his soul locked beyond recovery — Demidius became the god's unique Champion
-and a leader among Hermes's followers.
+and a leader among Hermes's followers. Demidius's own suggestion — throwing
+livestock and bombs into the Feeding Pits — opened the [[Battle of the
+Feeding Pits|Battle-of-the-Feeding-Pits]] that Leo led and ultimately died
+in, fighting [[Vorun]].
 
 He retains the Advanced simple template from the Blessed stage and gains two
 additional godly powers drawn from Hermes's domains. Those powers have not yet
@@ -244,6 +247,7 @@ These are operational constraints requiring prearranged extraction authority, in
 - [[Leo]]
 - [[Prince Luis|Prince-Luis]]
 - [[Necropolis Expedition]]
+- [[Battle of the Feeding Pits|Battle-of-the-Feeding-Pits]]
 
 - [[Demidius — Canonical Art|Demidius-Art]]
 - [[Build Philosophy]]
