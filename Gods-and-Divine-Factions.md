@@ -191,6 +191,10 @@ The campaign has not established whether these two records describe separate
 beings, successive incarnations, or conflicting religious traditions. The
 Ash Prophet's visions are not treated as confirmed prophecy.
 
+## Demigod blood vs. biological parentage
+
+"Demigod of [a god]" is a **blood-strength designation**, not a strict statement of biology. A person is called a god's child when they carry that god's divine blood at demigod strength, regardless of who their biological mother or father actually was. In practice this means a demigod can effectively have **two parents of the same sex**: the biological one who raised or bore them, and the god credited as the source of their divine blood. The two roles can coincide in the same person — [[Demidius Thorne]]'s mother [[Philomela Thorne]] is both his biological mother and his Aphrodite-blood conduit — but they don't have to. Other demigods of the same god can trace that blood through an entirely different, unrelated biological parent. This is why [[Tulip]] and **[[Aurellion|Grave-Regent]]** are both demigods of Aphrodite and Demidius's brothers through her without being Philomela's biological children: they are siblings through the shared divine parent, Aphrodite, not through a shared mortal one.
+
 ## Gods tied directly to the party
 
 ### Hermes

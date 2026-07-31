@@ -22,8 +22,8 @@ magical stasis before awakening.
 | Shipboard role | Head chef and healer |
 | Captain | [[Maarin]] |
 | First mate | [[Amparo Decoris Ignatius]] |
-| Mother | [[Philomela Thorne]] — the parent through whom the Aphrodite bloodline passes |
-| Half-brother | [[Demidius Thorne]]; maternal half-brothers through Philomela, both demigods of Aphrodite |
+| Mother | Not Philomela Thorne; Tulip's biological mother is a separate, unrecorded person — see below |
+| Half-brother | [[Demidius Thorne]]; both demigods of Aphrodite, siblings through the shared divine parent rather than a shared mortal one |
 | Spouse | [[Alley]]; recently married |
 | Defining fear | Deathly afraid of enchanters |
 
@@ -45,13 +45,15 @@ His bloodline powers, spells known, source of the unicorn ancestry, and relation
 
 ## Demigod of Aphrodite
 
-Tulip and [[Demidius Thorne]] are half-brothers and both are demigods of [[Aphrodite]]. Demidius's own Aphrodite lineage runs through his mother, [[Philomela Thorne]] — not through his father [[Smokey Roberts|Council-of-Seven#smokey-roberts]], who is a demigod of Athena instead. Since Tulip shares both the sibling bond and the Aphrodite bloodline, Philomela is the most consistent shared parent, making them maternal half-brothers; this has not been separately stated in so many words and should be reconciled with a direct confirmation if one becomes available.
+Tulip and [[Demidius Thorne]] are half-brothers and both are demigods of [[Aphrodite]]. Demidius's own Aphrodite lineage runs through his mother, [[Philomela Thorne]] — not through his father [[Smokey Roberts|Council-of-Seven#smokey-roberts]], who is a demigod of Athena instead.
+
+**Philomela Thorne is confirmed not to be Tulip's mother.** An earlier version of this page assumed she had to be the shared parent, since she is Demidius's only known Aphrodite connection. That assumption doesn't hold: "demigod of Aphrodite" is a blood-strength designation (see [[Gods and Divine Factions]]), not a strict statement of biology — a demigod can effectively have two parents of the same sex, the biological one and the god credited as the source of their divine blood. Those roles coincide in Demidius (Philomela is both), but they don't have to. A third brother, **[[Aurellion|Grave-Regent]]** (the Grave Regent) — also a demigod of Aphrodite, and human rather than aasimar or gnome — confirms this: Tulip (gnome), Aurellion (human), and Philomela (musetouched aasimar) are three different ancestries, so Demidius, Tulip, and Aurellion are "brothers" through their shared divine parent, Aphrodite herself, not through a shared mortal one. Tulip's actual biological mother remains unrecorded.
 
 **Paradox, by contrast, is not connected to Aphrodite at all.** He and Demidius share only their father, Smokey Roberts (a demigod of Athena), so Paradox's paternal line carries no Aphrodite blood. The same applies to [[Bix]], Paradox's reincarnation, and to [[Aelwyn]], another of Smokey's children.
 
-Their shared divine parentage or lineage connects the command circles of the Dawnrunner and the *Matcha Frappuccino* through family as well as alliance.
+Their shared divine parentage connects the command circles of the Dawnrunner and the *Matcha Frappuccino* through family as well as alliance.
 
-The identity of Tulip's other parent, the details of his childhood, when the brothers learned of one another, and the present state of their relationship remain unrecorded.
+The identity of Tulip's mortal parent, the details of his childhood, when the brothers learned of one another, and the present state of their relationship remain unrecorded.
 
 ## Wedding and marriage to Alley
 
@@ -105,6 +107,7 @@ others held a large cookoff inside a pavilion erected by
 - [[Alley]]
 - [[Nyssa]]
 - [[Demidius Thorne]]
+- [[Grave Regent]]
 - [[Aphrodite]]
 - [[Matcha Frappuccino]]
 - [[Maarin]]

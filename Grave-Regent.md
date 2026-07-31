@@ -2,16 +2,19 @@
 
 > **No art yet.**
 
-**The Grave Regent** is a title borne by a third brother of [[Demidius Thorne]], alongside the confirmed [[Tulip]] and [[Bix]]. He is widely thought dead. In truth, he is being secretly protected by **[[Aphrodite]]**.
+**Aurellion**, called **the Grave Regent**, is a human demigod of [[Aphrodite]] and a third brother of [[Demidius Thorne]], alongside the confirmed [[Tulip]] and [[Bix]]. He is widely thought dead. In truth, he is being secretly protected by **Aphrodite**.
 
 ## Confirmed identity
 
 | Field | Recorded information |
 |---|---|
+| Name | Aurellion |
 | Title | The Grave Regent |
+| Ancestry | Human |
+| Divine status | Demigod of [[Aphrodite]] |
 | Relationship to Demidius | Brother |
 | Public status | Thought dead |
-| Actual status | Alive, protected in secret by [[Aphrodite]] |
+| Actual status | Alive, protected in secret by Aphrodite |
 | Role | Leader of the **[[Necropolis Expedition|Necropolis-Expedition]]** (the Necropolis itself); full story pending |
 | Demidius's knowledge | Not established — see open questions |
 
@@ -20,6 +23,10 @@
 ## Appearance
 
 The Grave Regent resembles Demidius — the family resemblance is close enough to note directly — but is even more invested in his own appearance: effectively a more beautiful Demidius, in keeping with Aphrodite's protection and attention. No further detail (exact features, styling, or how the resemblance is generally received) has been recorded.
+
+## A human demigod, unlike his siblings
+
+Aurellion being fully **human** is notable set against the rest of Demidius's confirmed family: Demidius himself and their mother [[Philomela Thorne]] are both musetouched aasimar. This confirms that Philomela is **not** Aurellion's biological mother, and by the same logic not Tulip's either — sharing both a sibling bond with Demidius and demigod-of-Aphrodite status does not require sharing Philomela as a mortal parent. "Demigod of Aphrodite" is a blood-strength designation, not strict biology (see [[Gods and Divine Factions]]): a demigod can effectively have two parents of the same sex, a biological one and the god credited as the source of their divine blood. Those roles coincide in Philomela for Demidius, but Aurellion and Tulip each have their own separate, unrecorded biological mothers. All three are brothers through their shared divine parent, Aphrodite. See the corrected discussion on [[Tulip]]'s page.
 
 ## Presumed dead, actually protected
 
@@ -37,7 +44,7 @@ Similarly, [[Demidius's Plan to Save Tradegulf|Demidius-Plan-to-Save-Tradegulf]]
 
 ## Open questions
 
-- The Grave Regent's true name, appearance, class, and level.
+- Aurellion's exact appearance beyond the Demidius resemblance, class, and level.
 - Whether he is the same figure as the demiplane's former owner ("Demidius's deceased brother").
 - Whether he is the "other brother" referenced in Demidius's Tradegulf plan, whose memory was removed from Demidius.
 - Why Aphrodite protects him and from whom.

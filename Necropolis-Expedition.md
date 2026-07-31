@@ -9,7 +9,7 @@ operations of [[The Culling]]. Its objective, route, and exact
 calendar date have not yet been recovered, but the surviving force counts and
 several named outcomes are established.
 
-**The Necropolis itself was led by the [[Grave Regent]]** — a third, secret brother of [[Demidius Thorne]], publicly thought dead and covertly protected by [[Aphrodite]]. The full story connecting his leadership to this expedition's casualties and outcome has not yet been written; do not assume the party or any allied force knew whose domain they were entering.
+**The Necropolis itself was led by [[Aurellion|Grave-Regent]], the Grave Regent** — a human demigod of Aphrodite and third, secret brother of [[Demidius Thorne]], publicly thought dead and covertly protected by [[Aphrodite]]. The full story connecting his leadership to this expedition's casualties and outcome has not yet been written; do not assume the party or any allied force knew whose domain they were entering.
 
 ## Recorded returns and casualties
 

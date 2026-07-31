@@ -135,7 +135,7 @@ the Isles. [[Tulip]] is another half-brother and fellow demigod of Aphrodite.
 
 Demidius currently has two confirmed brothers within his own circle: **[[Tulip]]** (a fellow demigod of Aphrodite) and **[[Bix]]** (son of Smokey Roberts). Demidius knows Tulip is his brother. He does **not** know that Bix is [[Paradox]] reincarnated — see [[Bix]] for the character-knowledge boundary.
 
-A third brother has a strong role in the wider campaign: the figure known as the **[[Grave Regent]]**, thought dead and secretly protected by [[Aphrodite]]. Whether the Grave Regent is the same "deceased brother" who formerly owned Demidius's inherited demiplane has not been confirmed; see [[Grave Regent]] for what is currently known.
+A third brother has a strong role in the wider campaign: **[[Aurellion|Grave-Regent]]**, called the **Grave Regent**, a human demigod of Aphrodite thought dead and secretly protected by [[Aphrodite]]. Whether the Grave Regent is the same "deceased brother" who formerly owned Demidius's inherited demiplane has not been confirmed; see [[Grave Regent]] for what is currently known.
 
 Siopi donated half of the money required to open [[Kiss from a Rose]], Demidius's hostel in a suburb of [[Glistria]]. Simulacra of Demidius and [[Aristea]] now operate it in humble clothing.
 

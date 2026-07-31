@@ -46,9 +46,9 @@ Her class, level, specific divine abilities, present location after the rescue,
 full knowledge of the Godclaw project, and current relationship with Smokey
 Roberts remain unrecorded.
 
-## Mother of Tulip
+## Demidius's Aphrodite lineage — not shared by his other Aphrodite-line brothers
 
-Philomela is the shared parent behind Demidius's and [[Tulip]]'s Aphrodite bloodline: both are demigods of Aphrodite and half-brothers, and Demidius's own connection to Aphrodite runs through Philomela rather than his father (a demigod of Athena instead). Philomela is therefore the necessary shared parent for Tulip as well, making the two maternal half-brothers — though this has not been stated in so many words and should be reconciled with direct confirmation if one becomes available. This is separate from Demidius's paternal half-siblings ([[Siopi]], [[Paradox]], [[Aelwyn]]) through Smokey Roberts, none of whom carry Aphrodite blood.
+Demidius's own connection to Aphrodite runs through Philomela rather than his father (a demigod of Athena instead). Demidius has two other confirmed brothers who are also demigods of Aphrodite — [[Tulip]] (gnome) and **[[Aurellion|Grave-Regent]]**, the Grave Regent (human) — but **Philomela is confirmed not to be their mother**; their differing ancestries (gnome, human, versus Philomela's own musetouched aasimar) rule it out. "Demigod of Aphrodite" is a blood-strength designation, not a strict statement of biology (see [[Gods and Divine Factions]]): a demigod can effectively have two parents of the same sex, the biological one and the god credited as the source of their divine blood. Those two roles coincide in Philomela, who is both Demidius's biological mother and his Aphrodite conduit, but Tulip and Aurellion each have their own separate, unrecorded biological mothers. All three are "brothers" through their shared divine parent, Aphrodite, not through Philomela specifically. This is separate from Demidius's paternal half-siblings ([[Siopi]], [[Paradox]], [[Aelwyn]]) through Smokey Roberts, none of whom carry Aphrodite blood.
 
 ## Related pages
 

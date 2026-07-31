@@ -18,9 +18,9 @@ Aphrodite governed desire, beauty, sexuality, and attraction; one famous traditi
 
 ## Campaign family
 
-[[Demidius Thorne]] and [[Tulip]] are half-brothers and both are demigods of Aphrodite. The lineage passes through [[Philomela Thorne]], Demidius's mother — not through his father, a demigod of Athena — making Philomela the most consistent shared parent for Tulip as well. Demidius commands the Dawnrunner, while Tulip serves as head chef and healer aboard the *Matcha Frappuccino*.
+Three of Aphrodite's demigod children are confirmed brothers of one another: [[Demidius Thorne]] (musetouched aasimar, through his mother [[Philomela Thorne]]), [[Tulip]] (gnome), and **[[Aurellion|Grave-Regent]]**, called the Grave Regent (human). Demidius's own lineage runs through Philomela — not through his father, a demigod of Athena — but Philomela is confirmed **not** to be Tulip's or Aurellion's mother; their differing ancestries rule it out. "Demigod of Aphrodite" is a blood-strength designation rather than strict biology (see [[Gods and Divine Factions]]): a demigod can effectively have two parents of the same sex, a biological one and the god credited as the source of their divine blood. All three brothers are siblings through Aphrodite herself, their shared divine parent, rather than through any single mortal mother. Demidius commands the Dawnrunner, while Tulip serves as head chef and healer aboard the *Matcha Frappuccino*.
 
-Aphrodite is also secretly protecting a third brother, the **[[Grave Regent]]**, who is widely believed dead. Why she conceals his survival, and from whom, has not been recorded. He is said to resemble Demidius closely, but with far greater personal investment in his own appearance.
+Aphrodite is also secretly protecting Aurellion, who is widely believed dead. Why she conceals his survival, and from whom, has not been recorded. He is said to resemble Demidius closely, but with far greater personal investment in his own appearance.
 
 > Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
 

@@ -311,7 +311,7 @@ A lawful-good minor god of Law, War, and Community whose favored weapon is the l
 
 ### Demidius's deceased brother
 
-The former owner of the inherited demiplane. **Not Bix** — Bix is confirmed as Paradox's reincarnation instead. The strongest current candidate is the **[[Grave Regent]]**, a third brother thought dead and secretly protected by Aphrodite, though this is not confirmed. His name, history, death, and the circumstances of inheritance are not yet recorded.
+The former owner of the inherited demiplane. **Not Bix** — Bix is confirmed as Paradox's reincarnation instead. The strongest current candidate is **[[Aurellion|Grave-Regent]]**, the Grave Regent, a third brother thought dead and secretly protected by Aphrodite, though this is not confirmed. His name, history, death, and the circumstances of inheritance are not yet recorded.
 
 ## Organizations and vessels
 

@@ -172,9 +172,9 @@ biological children are spread across seven regions. See [[Paradox]] and
 
 Platinum-skinned female paladin, officer aboard Maarin's *Matcha Frappuccino*, child of Smokey Roberts, half-sister of Demidius, and a well-known folk hero in the Sunlit Chain. Aelwyn killed slavers, the Iron Tyrant's heir, and the Iron Tyrant's daughter while opposing a platinum mine on Ironclaw Isle where captives were worked to death. Because the daughter was a quarter-godling of Alexander and heir of one of his demigods, Alexander cursed Aelwyn. The Sunken Enclave has placed bounties on Aelwyn and the party. See [[Aelwyn]].
 
-### The Grave Regent
+### Aurellion, the Grave Regent
 
-A third brother of Demidius, alongside the confirmed [[Tulip]] and [[Bix]]. Thought dead, but secretly protected by [[Aphrodite]]. Described as having a strong role in the wider campaign. Whether he is the same figure as "Demidius's deceased brother" below, and whether he is the "other brother" from [[Demidius's Plan to Save Tradegulf|Demidius-Plan-to-Save-Tradegulf]], are open questions rather than confirmed facts. See [[Grave Regent]].
+A human demigod of Aphrodite and third brother of Demidius, alongside the confirmed [[Tulip]] and [[Bix]]. Thought dead, but secretly protected by [[Aphrodite]]. Led the Necropolis targeted by the [[Necropolis Expedition|Necropolis-Expedition]]. Whether he is the same figure as "Demidius's deceased brother" below, and whether he is the "other brother" from [[Demidius's Plan to Save Tradegulf|Demidius-Plan-to-Save-Tradegulf]], are open questions rather than confirmed facts. See [[Grave Regent]].
 
 ### Demidius's deceased brother
 
