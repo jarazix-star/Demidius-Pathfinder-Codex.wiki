@@ -139,6 +139,10 @@ husband, an unnamed child of Smokey Roberts who looked almost exactly like
 [[Demidius Thorne]]. Nyssa's husband was killed during the exchange and his
 body fell into the sea. Nyssa's present location and status remain unknown.
 
+### The Journey to Nysia: Tradegulf and the new ships
+
+After completing the [[Sunken Temple of Sarpedon|Sunken-Temple-of-Sarpedon]], the party — still sharing the single ship *[[Pumpkin Spice]]* — found that one of the freed petrified people was an archmage, who gated them to the continent of [[Nysia]] at [[Maarin]]'s request. On Nysia the party found the archmage's own tower, sealed behind an unopenable gate for 1,000 years. They then chose [[Tradegulf]], the region's largest port, as their destination, visited its temples (including the [[Maker's Knot|Makers-Knot]], the city's unusual temple of Hermes), and commissioned the *[[Dawnrunner]]* and *[[Matcha Frappuccino]]* from local shipbuilders after selling the *Pumpkin Spice*. See [[The Journey to Nysia|Journey-to-Nysia]] for the full account.
+
 ### Tulip and Alley marry
 
 Immediately before the party departed to recover Odysseus, [[Tulip]] and
@@ -375,7 +379,7 @@ fate remains unknown.
 - Was the Key acquired before or after the demiplane?
 - When did Hermes grant each divine gift?
 - When and why did Beaumont present the glasses?
-- When was the Dawnrunner acquired or commissioned?
+- The Dawnrunner and Matcha Frappuccino were commissioned in Tradegulf after the Journey to Nysia (see that page); the exact date and construction duration are still unrecorded.
 - Who the other Sounon shipwreck survivors were, whether Pete shared their shipwreck and stasis, and what caused the wreck and ten-year suspension.
 - When did the two crews decide to make Sounon their home?
 - When and where did Poseidon's storm kill Maarin's family?

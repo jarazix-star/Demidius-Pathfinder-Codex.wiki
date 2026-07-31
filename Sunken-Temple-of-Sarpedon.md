@@ -44,10 +44,15 @@ Freeing the curse released everyone it had turned to stone, including [[Filius]]
 
 The party made peace with the newly freed people of the temple, who gave them rewards. They did not tell their hosts that the "guardians" and golems outside — killed by Siopi and Maarin before anyone knew the curse's truth — had very likely been temple people as well, petrified rather than monstrous. That silence remains an open thread; the freed temple community has not learned what happened to their own outside the walls.
 
+## An archmage among the freed
+
+One of the temple people freed when the petrification curse ended turned out to be an **archmage**, stone for untold years. Her freedom set off the party's onward journey away from the Isles of Berres: still all aboard the single ship they shared at the time, the *[[Pumpkin Spice]]*, she gated the party across the sea to the continent of [[Nysia]]. See [[The Journey to Nysia|Journey-to-Nysia]] for the full account, including her own sealed tower and the party's arrival in [[Tradegulf]].
+
 ## Why it matters
 
 - Completed the [[Scepter of Keto]]: the connector was the second of its three parts, recovered here alongside the Claw of Keto (Sounon) and the Shaft (Stormspire).
 - Rescued [[Filius]], resolving how he joined the *[[Matcha Frappuccino]]*.
+- Rescued the archmage who gated the party to Nysia, setting up [[The Journey to Nysia|Journey-to-Nysia]] and the founding of Tradegulf's shipyards contract for the *[[Dawnrunner]]* and *[[Matcha Frappuccino]]*.
 - Leaves the party carrying an unconfessed guilt: they likely killed petrified, non-hostile temple people before understanding the curse.
 
 ## Open details
@@ -72,3 +77,5 @@ The party made peace with the newly freed people of the temple, who gave them re
 - [[Okeanikos]]
 - [[Sunlit Chain]]
 - [[The Mother's Lament|The-Mothers-Lament]]
+- [[The Journey to Nysia|Journey-to-Nysia]]
+- [[Pumpkin Spice]]

@@ -6,6 +6,12 @@
 
 The **Maker's Knot** is an organization that [[Vornix Drazgul]] believes could work with Demidius and the *[[Dawnrunner]]* against corrupt businesses and warehouses.
 
+## First contact: Tradegulf's temple of Hermes
+
+The party's first encounter with the Maker's Knot came long before Vornix's proposal, when the group first arrived in [[Tradegulf]] after [[The Journey to Nysia|Journey-to-Nysia]] to commission the *[[Dawnrunner]]* and *[[Matcha Frappuccino]]*. The city's temple of [[Hermes]] called itself the Maker's Knot and did not act much like a temple. Some of the party were skeptical on sight, but [[Demidius Thorne]] — burdened by his Misjudging Intentions Fatal Flaw (see [[Fatal Flaws]] FF-03) — saw no problem with it. He, [[Roy]], [[Lilly]], and [[Zujuck]] were welcomed inside.
+
+The attitude there was curious: part black market, part almost-militant teamsters' operation, willing to steal from anyone who crossed its workers. At the time this registered only as an odd first impression, not as evidence of the wider corrupt network later exposed by the Silent Court ledgers below.
+
 ## Vornix's proposed partnership
 
 Vornix proposes that the Maker's Knot help identify or act against corrupt enterprises, distribute seized goods through merchants at reduced prices, direct all proceeds to charity, support workers displaced by the fall of corrupt employers, and help honest replacement businesses take root.
@@ -49,3 +55,9 @@ Maker's Knot.
 - [[Demidius Thorne]]
 - [[Demidius's Speech to the Crafter's Bow|Demidius-Speech-to-the-Crafters-Bow]]
 - [[Events and Timeline]]
+- [[The Journey to Nysia|Journey-to-Nysia]]
+- [[Tradegulf]]
+- [[Roy]]
+- [[Lilly]]
+- [[Zujuck]]
+- [[Fatal Flaws]]

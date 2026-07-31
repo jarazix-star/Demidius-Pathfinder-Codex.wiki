@@ -8,7 +8,7 @@ The *Matcha Frappuccino* is a galleon and the Dawnrunner's sister ship. [[Maarin
 
 ## From the Pumpkin Spice to the sister galleons
 
-Before the *Matcha Frappuccino* and *Dawnrunner* were built, both allied crews served aboard the *Pumpkin Spice*. [[Maarin]] captained that earlier ship, with [[Aelwyn]] as her bosun. When the crews moved into the two new sister galleons, Aelwyn continued under Maarin as bosun of the *Matcha Frappuccino*.
+Before the *Matcha Frappuccino* and *Dawnrunner* were built, both allied crews served aboard the *[[Pumpkin Spice]]*. [[Maarin]] captained that earlier ship, with [[Aelwyn]] as her bosun. The two crews split into separate ships after arriving in [[Tradegulf]] following [[The Journey to Nysia|Journey-to-Nysia]]: [[Demidius Thorne]] insisted on commanding his own vessel rather than continuing to share one, so Maarin and Demidius each placed an order with Tradegulf's shipbuilders, the party sold the *Pumpkin Spice*, and the crew took jobs with Tradegulf's local guard while the two new galleons were built. When the crews moved into the two new sister galleons, Aelwyn continued under Maarin as bosun of the *Matcha Frappuccino*.
 
 One of the two new galleons' first major operations was
 [[Queen Lidda Beaumont]]'s mission to recover [[Odysseus]] at [[Misthold]].
@@ -157,3 +157,5 @@ The weapon and ammunition ledger consumes **47 cargo spaces**.
 - [[Dawnrunner]]
 - [[Strategic Assets]]
 - [[Campaign Guide]]
+- [[Pumpkin Spice]]
+- [[The Journey to Nysia|Journey-to-Nysia]]

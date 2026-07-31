@@ -39,6 +39,10 @@ The current campaign record places major events in this region, including the
 resulting [[Old Nysian Power Vacuum|Old-Nysian-Power-Vacuum]], and relief work
 undertaken by the heroes.
 
+## The archmage's sealed tower
+
+Somewhere on Nysia stands the great tower of an archmage the party freed from petrification at the [[Sunken Temple of Sarpedon|Sunken-Temple-of-Sarpedon]]. Her tower and its walled grounds — roughly the size of a township — had been sealed behind an unopenable gate for 1,000 years, with her trapped apprentices and staff dying inside over that span; a town grew up outside the walls in the meantime. When she finally walked back in through the gate, it caused a great uproar among the townsfolk. See [[The Journey to Nysia|Journey-to-Nysia]] for the full account. The tower's exact location within Nysia has not been recorded.
+
 ## Government and current era
 
 Nysia rose as a semi-constitutional monarchy. [[Queen Lidda Beaumont]] rules
@@ -78,3 +82,5 @@ and the continent as a whole remain incompletely recorded.
 - [[Queen Lidda Beaumont]]
 - [[Campaign Setting]]
 - [[People and Places]]
+- [[The Journey to Nysia|Journey-to-Nysia]]
+- [[Sunken Temple of Sarpedon|Sunken-Temple-of-Sarpedon]]

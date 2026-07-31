@@ -19,13 +19,17 @@ The crew's best-known song is preserved as
 [[The Ballad of the Dawnrunner]], a shanty celebrating the ship's officers,
 specialists, private jokes, and promise to carry its people home.
 
+## Commissioning
+
+The *Dawnrunner* was ordered from shipbuilders in [[Tradegulf]], after the party arrived there following [[The Journey to Nysia|Journey-to-Nysia]] and sold their previous shared ship, the *[[Pumpkin Spice]]*. [[Demidius Thorne]] insisted on commanding his own vessel rather than continuing to share one with [[Maarin]], who placed a separate order that became the *[[Matcha Frappuccino]]*. The crew took jobs with Tradegulf's local guard while both ships were under construction.
+
 ## Recovered design history
 
 The original order for the *Dawnrunner* included an underwater-access
 smuggling hold intended for trafficking enslaved people. This records the
 builders' intended use, not Demidius's present purpose for the ship. The
 recovered detail is an important part of the vessel's history and of the
-corrupt network the crew later opposed.
+corrupt network the crew later opposed. Tradegulf's shipbuilders — commissioned during the same visit that introduced the party to the [[Maker's Knot|Makers-Knot]] posing as the city's temple of Hermes — are a plausible link to that network, though this has not been confirmed.
 
 When recalculating the ship's cargo capacity, apply percentage changes first
 and subtract occupied cargo space afterward.
@@ -274,3 +278,7 @@ The workbook spells Lilly as “Lily” and Zujuck as “Zujuc.” This wiki ret
 - [[Events and Timeline]]
 - [[Campaign Guide]]
 - [[Matcha Frappuccino]]
+- [[Pumpkin Spice]]
+- [[The Journey to Nysia|Journey-to-Nysia]]
+- [[Tradegulf]]
+- [[Maker's Knot|Makers-Knot]]

@@ -22,6 +22,10 @@ of Weirworth Falls, and west of the Acis River corridor leading toward
 Tradegulf contains **three monoliths**. Its ferry connection to Glistria takes
 approximately **three hours** under the recorded conditions.
 
+## Earlier history: the party's first arrival
+
+Long before the [[Battle for Tradegulf]], the party first arrived in Tradegulf — the region's largest port — after [[The Journey to Nysia|Journey-to-Nysia]], having gated there from the [[Isles of Berres]] aboard the *[[Pumpkin Spice]]*. There they visited the city's temples (including a large temple of [[Persephone]] and the [[Maker's Knot|Makers-Knot]], the city's unusual temple of Hermes), commissioned the *[[Dawnrunner]]* and *[[Matcha Frappuccino]]* from local shipbuilders, sold the *Pumpkin Spice*, and rented a warehouse while the crew took jobs with the local guard during construction.
+
 ## Battle and immediate aftermath
 
 The [[Battle for Tradegulf]] killed Declan, [[Aristea]], and [[Sly]]. Its final
@@ -91,3 +95,6 @@ Nysian authority. Control of the city could influence:
 - [[Grand Artifact Auction]]
 - [[The Culling]]
 - [[Events and Timeline]]
+- [[The Journey to Nysia|Journey-to-Nysia]]
+- [[Pumpkin Spice]]
+- [[Maker's Knot|Makers-Knot]]
