@@ -62,6 +62,10 @@ His bare stone feet, worn surfaces, living growth, and solemn expression combine
 
 ![Filius original visual reference](images/filius-reference.png)
 
+## Scrying on the Bone Market
+
+During the [[Battle for the Bone Market|Battle-for-the-Bone-Market]], which followed the party's defeat of [[Aurellion|Grave-Regent]], Filius scried on the battle and its surroundings — observing a vampire-consuming greatsword, ghouls and ghasts looting into a tunnel toward the Underdark, and [[Vorun]]'s escape through one of the Necropolis's Vaults. See that page for the full account.
+
 ## Card games with the Oreads
 
 During downtime, Filius visits a park and plays cards with a group of three old Oread men, each standing between **7 and 9 feet tall**. All three speak **Ancient Cyclops** and talk very slowly.
@@ -92,3 +96,6 @@ During downtime, Filius visits a park and plays cards with a group of three old 
 - [[Alley]]
 - [[Tulip]]
 - [[Maarin's First Dark Prophecy|Maarins-First-Dark-Prophecy]]
+- [[Battle for the Bone Market|Battle-for-the-Bone-Market]]
+- [[Bone Market]]
+- [[Vorun]]

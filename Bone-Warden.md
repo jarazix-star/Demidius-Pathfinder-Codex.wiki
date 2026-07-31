@@ -1,0 +1,38 @@
+# The Bone Warden
+
+> **No art yet.**
+
+**The Bone Warden** is a **Grim Reaper**, enslaved by **[[Lady Morveth]]** and forced to serve as guardian of the **[[Bone Market]]**. Many believe that whatever artifact was used to enslave the Bone Warden is also what forces it to remain bound to this plane.
+
+## Confirmed identity
+
+| Field | Recorded information |
+|---|---|
+| Title | The Bone Warden |
+| Type | Grim Reaper |
+| Status | Enslaved by [[Lady Morveth]] |
+| Role | Guardian of the [[Bone Market]] |
+| Forces | Commands a "slew" of Minor Reapers |
+| Believed cause of servitude | An unidentified enslaving artifact, also believed to keep it bound to the material plane |
+
+## The real power behind Lady Morveth
+
+The Bone Warden and its Minor Reapers are described as the **main steady force** in the Bone Market — and, notably, as the actual reason a comparatively **weak** undead like [[Lady Morveth]] was able to secure her standing at all. Without the Bone Warden's presence, her position would likely not hold.
+
+## Open questions
+
+- The identity and nature of the artifact that enslaved the Bone Warden and binds it to the material plane.
+- Whether the Bone Warden could be freed, and what would happen to the Bone Market's stability if it were.
+- The Minor Reapers' exact numbers and capabilities.
+- The Bone Warden's history before its enslavement.
+
+## Related pages
+
+- [[Bone Market]]
+- [[Lady Morveth]]
+- [[The Flesh Broker|Flesh-Broker]]
+- [[Silent Court]]
+
+## Source
+
+Recorded from Discord chat logs.

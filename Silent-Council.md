@@ -23,9 +23,13 @@ With the exception of Aurellion himself, most past and recent former Council mem
 
 The Silent Council's domain was the target of the [[Necropolis Expedition|Necropolis-Expedition]], where Persephone's, Hades's, Hermes's, and Prince Luis's forces (plus the party's own) suffered heavy losses. Reaction to the apparent defeat of Aurellion's Lich form was mixed: many of the New Gods were glad to see "a Lich" gone, though this page does not establish whether anyone recognized who that Lich actually was. See [[Grave Regent|Grave-Regent]] for how he came to survive that apparent defeat, hidden and protected by [[Aphrodite]].
 
+## Possible fifth member: Lady Morveth
+
+Source material describes **[[Lady Morveth]]**, the vampire who runs the **[[Bone Market]]**, as "a member of the Silent Court." Whether that means she sits on this Council, holds some other seat tied to the [[Silent Court]] building, or reflects loose/inconsistent terminology in the source material has not been resolved. She is not added to the confirmed membership table above until this is clarified.
+
 ## Open questions
 
-- The full membership beyond the four confirmed names here.
+- The full membership beyond the four confirmed names here, and whether [[Lady Morveth]] should be a fifth.
 - Which specific invading pantheons the dominated members originally served, and when those invasions occurred.
 - Whether any Council members besides Aurellion were removed or killed during the Necropolis Expedition, or whether only he was.
 - The Council's current status and leadership, if any, following the expedition.
@@ -37,6 +41,8 @@ Recorded from Discord chat logs.
 ## Related pages
 
 - [[Silent Court]]
+- [[Bone Market]]
+- [[Lady Morveth]]
 - [[Aurellion|Grave-Regent]]
 - [[Praxius]]
 - [[Vorun]]

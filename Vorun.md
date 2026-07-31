@@ -24,12 +24,17 @@
 
 Part of [[Hermes]]'s force was transformed into ghouls during the [[Necropolis Expedition|Necropolis-Expedition]] rather than counted as a clean survival or casualty. Vorun's presence as the Silent Council's ghoul champion makes him a plausible connection to that transformation, though this page does not assert that link as confirmed.
 
+## Escape through a Vault
+
+During the [[Battle for the Bone Market|Battle-for-the-Bone-Market]], which took place after the party defeated [[Aurellion|Grave-Regent]], [[Filius]] scried on Vorun and found him inserting a key into one of the Necropolis's Vaults. Turning the key opened a gate where the vault door had been; Vorun jumped through it and disappeared. The vault began closing 5 rounds afterward. Whether the party pursued him, and where the gate led, remain unrecorded.
+
 ## Open questions
 
 - Vorun's exact appearance, level, and combat statistics.
 - The "Suzerain" template's exact mechanics as they apply to Vorun (compare [[Roy]]'s and [[Demidius Thorne]]'s own Suzerain-related items and abilities).
 - Whether Vorun caused, participated in, or is otherwise connected to the transformation of Hermes's force into ghouls during the Necropolis Expedition.
-- Vorun's status following the expedition — killed, captured, or still active.
+- Where Vorun's escape gate led, and his status and whereabouts since.
+- How many Vaults exist in the Necropolis, and what the one Vorun used actually was.
 - The full nature of Pik's role as "Lord of Hunger" and patron of ghouls, and how that squares with his separate, sparser record among the New Gods.
 
 ## Source
@@ -46,3 +51,6 @@ Recorded from Discord chat logs.
 - [[Praxius]]
 - [[Seraphel]]
 - [[Hermes]]
+- [[Battle for the Bone Market|Battle-for-the-Bone-Market]]
+- [[Bone Market]]
+- [[Filius]]

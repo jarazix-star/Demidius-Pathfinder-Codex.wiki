@@ -1,0 +1,42 @@
+# Lady Morveth
+
+> **No art yet.**
+
+**Lady Morveth** is a vampire who runs the **[[Bone Market]]**. In the criminal underworld of Nysia, she goes by a second title: **The Keeper**. She is known as an expert administrator, information broker, and bookkeeper. Rumor holds that she is one of the founding members of the **Ivory Ladder** — the same criminal organization [[Praxius]] now leads.
+
+## Confirmed identity
+
+| Field | Recorded information |
+|---|---|
+| Name | Lady Morveth |
+| Underworld alias | The Keeper |
+| Type | Vampire |
+| Role | Runs the [[Bone Market]] |
+| Standing | Described as "a member of the Silent Court" — see open questions |
+| Reputation | Expert administrator, information broker, and bookkeeper |
+| Rumored history | Possible founding member of the Ivory Ladder |
+
+## A weak vampire in a powerful seat
+
+The source material describes Morveth as a comparatively weak undead for her position, and credits **[[The Bone Warden|Bone-Warden]]** — her enslaved Grim Reaper guardian — as the real reason she was able to secure her standing. Without his stabilizing presence, her seat would likely be far less secure.
+
+## Open questions
+
+- Whether her "Silent Court" standing means membership in the [[Silent Council]] under a different name, some other formal seat, or simple influence tied to operating out of the [[Silent Court]] building — this has not been reconciled with the Court/Council distinction already on record.
+- Her true combat capability and vampire abilities, given she's described as comparatively weak.
+- The truth behind the rumor that she founded the Ivory Ladder.
+- Her relationship with [[The Flesh Broker|Flesh-Broker]] and other Bone Market figures.
+
+## Related pages
+
+- [[Bone Market]]
+- [[The Bone Warden|Bone-Warden]]
+- [[The Flesh Broker|Flesh-Broker]]
+- [[Praxius]]
+- [[Silent Council]]
+- [[Silent Court]]
+- [[Aurellion|Grave-Regent]]
+
+## Source
+
+Recorded from Discord chat logs.

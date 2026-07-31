@@ -35,6 +35,8 @@ Ledgers recovered from the Silent Court exposed the network Praxius leads. The e
 
 His identification as the Merchant Guild's silent fourth owner means he had a public-facing legitimate business interest concealing his role atop the Ivory Ladder and the slave network beneath it.
 
+Rumor separately holds that **[[Lady Morveth]]**, the vampire who runs the **[[Bone Market]]**, is one of the Ivory Ladder's founding members — meaning Praxius may now lead an organization she helped establish.
+
 ## Open questions
 
 - Praxius's exact appearance, level, and combat statistics for his Bone Golem Shield Guardian and other "greatest creations."

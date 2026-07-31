@@ -19,6 +19,10 @@ The Silent Court has few actual residents but many servants, housed in the basem
 
 Aurellion keeps a bodyguard in his laboratory on the second floor. Their identity, nature, and capabilities have not been recorded.
 
+## Possible tension: Lady Morveth's "membership"
+
+Source material separately describes **[[Lady Morveth]]**, who runs the **[[Bone Market]]**, as "a member of the Silent Court." That phrasing sits awkwardly against the Court/Council distinction above — Council membership was the confirmed model for Aurellion, Praxius, Vorun, and Seraphel. See [[Silent Council]] for the same tension flagged from the other side.
+
 ## Open questions
 
 - The bodyguard's identity and nature.
@@ -38,4 +42,6 @@ Recorded from Discord chat logs.
 - [[Seraphel]]
 - [[Praxius]]
 - [[Vorun]]
+- [[Bone Market]]
+- [[Lady Morveth]]
 - [[Necropolis Expedition|Necropolis-Expedition]]

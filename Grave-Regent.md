@@ -43,6 +43,8 @@ Aurellion's residence — and the Necropolis's main government building — is t
 
 That expedition was fought against a domain led by Demidius's own secretly-living brother — apparently without anyone on the party's side knowing it. At the time of the raid, Aurellion himself was a **Lich**. The reaction to his apparent defeat was mixed: many of the New Gods were glad to see "a Lich" gone, but this page does not yet establish whether anyone recognized who that Lich actually was. The exact relationship between his leadership, the expedition's events and casualties, and how he survived his own apparent destruction to end up alive and hidden under Aphrodite's protection is the story the user still has to write out in full.
 
+**Confirmed sequence:** the party did defeat Aurellion (full story still to come). Afterward, over Discord between live sessions, the party fought the **[[Battle for the Bone Market|Battle-for-the-Bone-Market]]** against the Necropolis's remaining vampires, wights, and skeletons — the clearest evidence yet that his defeat actually happened, even without the connecting narrative.
+
 ## Possible connection to the inherited demiplane
 
 Demidius inherited a demiplane from a "deceased brother" (see [[Inherited Demiplane]] and the [[Demidius's deceased brother|Notable-Figures#Demidius's-deceased-brother]] entry on [[Notable Figures]]), whose name and history were never recorded. **This page does not assert that the Grave Regent is that brother** — but the parallel (a brother believed dead, tied to unresolved inheritance and unfinished business) is strong enough to flag explicitly as an open question rather than ignore.
@@ -77,6 +79,7 @@ Similarly, [[Demidius's Plan to Save Tradegulf|Demidius-Plan-to-Save-Tradegulf]]
 - [[Notable Figures]]
 - [[Silent Council]]
 - [[Silent Court]]
+- [[Battle for the Bone Market|Battle-for-the-Bone-Market]]
 - [[Praxius]]
 - [[Vorun]]
 - [[Seraphel]]

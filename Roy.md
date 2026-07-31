@@ -47,6 +47,10 @@ Roy's exceptional ability to tell lies is a defining skill. The source of that t
 
 His tavern repertoire includes a well-worn set of morale-boosting bawdy limericks (ten favorites, including Dawnrunner crew-targeted verses); see [[Roy's Ten Favorite Dirty Limericks|Roys-Five-Favorite-Dirty-Limericks]].
 
+## Battle for the Bone Market
+
+During the [[Battle for the Bone Market|Battle-for-the-Bone-Market]], fought after the party defeated [[Aurellion|Grave-Regent]], the party's forces steamrolled the Necropolis's undead army with no unrecoverable losses — though at one point Roy needed a healing potion to stay alive.
+
 ## The Court of Roses
 
 Roy is the character most closely tied to the **[[Court of Roses]]** — the alternate identity the party has used while investigating and sabotaging corrupt institutions in [[Tradegulf]], most notably in bringing down [[Terra Obscura]]'s archmage mapmaker. A fear aura and "suzerain" designation referenced elsewhere in play are tied specifically to Roy and to the Court of Roses as a group, though the exact mechanics have not yet been recorded here.
@@ -113,3 +117,4 @@ The guardian's exact name, control item, spell-absorption limits, and full stati
 - [[Binky]]
 - [[Court of Roses]]
 - [[Terra Obscura]]
+- [[Battle for the Bone Market|Battle-for-the-Bone-Market]]
