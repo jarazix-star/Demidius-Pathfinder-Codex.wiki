@@ -3,21 +3,22 @@
 ![Key of Daedalus](images/artifacts/key-of-daedalus.png)
 
 The **Key of Daedalus** was one of Demidius's most strategically powerful and
-dangerous artifacts. It combined universal access, planar mobility, and
-mastery of mazes with permanent psychological and security costs. Demidius has
-now [[sacrificed it to Persephone|Sacrifice-of-the-Key-of-Daedalus]] and no
+dangerous artifacts. It has the appearance of a normal brass key, but is
+visibly overflowing with magic. It combined universal access, planar
+mobility, and mastery of mazes with permanent psychological and security
+costs. Demidius has now [[sacrificed it to Persephone|Sacrifice-of-the-Key-of-Daedalus]] and no
 longer possesses it.
 
 ## Locks and mazes
 
-- Opens any mundane or magical lock as a full-round action.
-- Godly magical locks require a spell-penetration check.
-- Defeats *maze*.
-- Grants mastery of exits within the Labyrinth.
+- As a full-round action, unlocks any mundane or magical lock.
+- Godly magical locks instead require a spell-penetration check to unlock.
+- Grants immunity to the *maze* spell.
+- Within **the Labyrinth**, the owner may open any door and declare it the exit — the Key makes it so.
 
 ## Planar corridors
 
-Three times per day, the Key creates an extradimensional corridor to a previously visited plane and location. Each corridor lasts one week.
+Up to three times per day, the Key can create an extradimensional corridor between planes — but only to planes and locations the wielder has already visited. Once set up, a corridor stays in place for **one week**.
 
 The corridor is not selective. Anyone or anything can use it, turning every route into a temporary breach that requires observation, access control, and a closure plan.
 

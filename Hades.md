@@ -31,3 +31,5 @@ Hades was the eldest son of Kronos and Rhea and received the Underworld when he 
 - [[Greek Mythology]]
 - [[Gods and Divine Factions]]
 - [[The Mother's Lament|The-Mothers-Lament]]
+- [[Obsidian Crown]]
+- [[Terra Obscura]]

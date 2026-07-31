@@ -150,6 +150,8 @@
 - [[Deck of Many Things]]
 - [[Blood of the Lernaean Hydra]]
 - [[The Mother's Lament|The-Mothers-Lament]]
+- [[Obsidian Crown]]
+- [[Thousand Wick Lantern|Thousand-Wick-Lantern]]
 - [[The Ember Blade|Ember-Blade]]
 - [[Queen Beaumont's Red-Tasseled Longsword|Queen-Beaumonts-Red-Tasseled-Longsword]]
 - [[Inherited Demiplane]]

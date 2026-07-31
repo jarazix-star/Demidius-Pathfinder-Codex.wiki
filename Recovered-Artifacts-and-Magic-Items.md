@@ -64,6 +64,8 @@ of its mechanics to define it safely.
 
 ## [[Obsidian Crown]]
 
+- Head slot; a jagged crown of black and green obsidian, said to have been
+  gifted by [[Hades]] to the first ruler of the Drow.
 - +20 competence bonus on Diplomacy and Intimidate, plus another +1 per caster
   level to Intimidate.
 - Exceeding an Intimidate DC by 20 causes fear rather than merely shaken;
@@ -72,6 +74,18 @@ of its mechanics to define it safely.
 - The wearer can be healed by positive or negative energy.
 - A Hermes-and-Dionysus curse makes the wearer appear as a seven-foot skeleton
   and fuses the crown to the skull.
+
+## [[Thousand Wick Lantern|Thousand-Wick-Lantern]]
+
+- Discerns the true name or a secret of any being the wielder can connect it
+  to — usually by burning a belonging of the target inside the Lantern, or by
+  summoning the target while holding it, funneling the summoning's connection
+  into the Lantern instead.
+- Has been used in the past to summon and control countless fey, demons,
+  elementals, and other outsiders.
+- Rumored to have been created and used by the architect of the Abyssal War
+  to force the demons of [[Tartarus]] to cooperate, and to summon them out of
+  Tartarus to wage war on the material plane.
 
 ## Healing demiplane
 
