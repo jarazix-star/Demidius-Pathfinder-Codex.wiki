@@ -23,7 +23,7 @@ On June 28, 2026, immediately after the Battle for Tradegulf triggered the Culli
 
 Beaumont drew a red-tasseled longsword, addressed Perlot while calling it “our blade,” and decapitated Ares with a single strike. The heavens then proclaimed her Queen of Nysia, Slayer of War, and Minor Goddess of Dueling. Her victory demonstrated publicly that gods could be challenged, killed, replaced, or reconciled during the new divine upheaval.
 
-The exact nature of Beaumont's relationship with Perlot, the shared wording surrounding the sword, and whether she already possessed divine power before the duel remain unrecorded.
+The exact nature of Beaumont's relationship with Perlot is partly resolved: the two are the parents of **[[Prince Luis|Prince-Luis]]**. The shared wording surrounding the sword and whether she already possessed divine power before the duel remain unrecorded.
 
 ## Relationship with Demidius
 
@@ -61,6 +61,7 @@ She carries a tall heater shield decorated with a radiant gold sword or compass-
 - [[Campaign Guide]]
 - [[Ares]]
 - [[Perlot|Notable Figures#Perlot]]
+- [[Prince Luis|Prince-Luis]]
 - [[Demidius Thorne]]
 - [[Artifacts]]
 - [[Queen Beaumont's Red-Tasseled Longsword|Queen-Beaumonts-Red-Tasseled-Longsword]]

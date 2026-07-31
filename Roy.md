@@ -45,6 +45,8 @@ Roy is a bard whose confirmed instrument is the ocarina. His exact archetype, pe
 
 Roy's exceptional ability to tell lies is a defining skill. The source of that talent—skill ranks, feats, magic, class abilities, artifacts, or personal aptitude—has not yet been recorded.
 
+His tavern repertoire includes a well-worn set of morale-boosting bawdy limericks; see [[Roy's Five Favorite Dirty Limericks|Roys-Five-Favorite-Dirty-Limericks]].
+
 ## Magical girl transformation
 
 Roy has gained the ability to use a magical wand to transform into a magical girl. The transformed appearance retains Roy's current black curls with pink and purple dyed sections and replaces his usual performance attire with layered pink-and-lavender regalia built around heart, star, ribbon, and musical motifs.
@@ -94,6 +96,7 @@ The guardian's exact name, control item, spell-absorption limits, and full stati
 
 ## Related pages
 
+- [[Roy's Five Favorite Dirty Limericks|Roys-Five-Favorite-Dirty-Limericks]]
 - [[Roy's Magical Girl Transformation|Roys-Magical-Girl-Transformation]]
 - [[Roy's Artifacts and Signature Items|Roy-Artifacts]]
 - [[Roy's Adamantine Shield Guardian|Roys-Adamantine-Shield-Guardian]]

@@ -69,10 +69,28 @@ exists anywhere in the campaign, whether it survived or followed Hastur's
 crossing at the Arrival, and what it might look like transplanted into
 Zatera's ports and courts remain open story hooks.
 
+## Siopi under Hastur's spell
+
+**[[Siopi]]** came under Hastur's spell — the first confirmed instance of his
+influence reaching into an actual campaign event rather than remaining
+background lore. In response, the gods sent **[[Leo]]**, then Champion of
+Hermes, to bring Siopi to justice on their behalf. That act became a
+precipitating event in the chain that eventually led to Siopi's death,
+though she was not killed by Leo directly, and the exact circumstances of
+her death remain separately unrecorded. See [[Leo]] and [[Siopi]].
+
+This confirms Hastur is not merely dormant background lore: his influence
+has directly shaped at least one major campaign event.
+
 ## Open questions
 
+- The full circumstances, timing, and duration of Siopi's spell — how it
+  began, what it made them do or become, and how (or whether) it ended.
 - Whether Hastur is presently active in Zatera, dormant, or acting only
   through remnants of the Yellow Sign.
+- What "justice for the gods" against Siopi actually required, and whether
+  the gods' judgment was just given that Siopi was under Hastur's influence
+  rather than acting freely.
 - Whether any cult of the Yellow King exists in Zatera, and if so, where.
 - Hastur's relationship to Fel and to the other outsiders who arrived with
   them.
@@ -84,6 +102,9 @@ Zatera's ports and courts remain open story hooks.
 
 ## Related pages
 
+- [[Leo]]
+- [[Siopi]]
+- [[Necropolis Expedition]]
 - [[Fel]]
 - [[Gods and Divine Factions]]
 - [[Campaign Setting]]

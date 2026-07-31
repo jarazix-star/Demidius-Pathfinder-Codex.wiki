@@ -69,7 +69,7 @@ Across all three proposals, individual ancestry, body shape, personal accessorie
 | [[Alley]] | Spymaster; female goblin rogue; worshiper of Hermes; married Tulip immediately before the Odysseus rescue mission |
 | [[Amparo Decoris Ignatius]] | First mate; level 18 undine life oracle and demigod |
 | [[Tulip]] | Head chef and healer; male gnome unicorn-bloodline sorcerer; demigod of Aphrodite; Demidius's half-brother; married Alley immediately before the Odysseus rescue mission; keeps [[Tulip's Top 10 Recipes|Tulips-Top-10-Recipes]] |
-| Valax | Officer; exact office not recorded |
+| [[Valax]] | Pure mortal male fighter; officer, exact office not recorded; carries an artifact bow and four of the eight known pieces of the [[Shard of the Shield of Ajax|Shard-of-the-Shield-of-Ajax]] |
 | [[Aelwyn]] | Bosun; formerly bosun of the *Pumpkin Spice* under Maarin; platinum-skinned female paladin; child of Smokey Roberts and Demidius's paternal half-sister; regional folk hero hunted by the Sunken Enclave and cursed by Alexander |
 | Razin | Officer; exact office not recorded |
 | [[Filius]] | Healer; male Oread, mortal god of the World Tree, and Mystic Theurge |

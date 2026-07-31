@@ -65,6 +65,15 @@ The date, location, cause, killer, and witnesses of Siopi's death remain
 unrecorded. The current account does not establish that a sibling killed them
 or that their power transferred through [[Tenor]]'s bloodline rite.
 
+One precipitating event is now confirmed: at some point Siopi came under the
+spell of **[[Hastur]]**, and in response the gods sent **[[Leo]]**, then
+Champion of Hermes, to bring Siopi "to justice for the gods." This event
+eventually led to Siopi's death — but Siopi was not killed by Leo, and the
+exact cause, date, and location of her death remain separately unrecorded.
+What Siopi did or became while under Hastur's spell, and whether the gods'
+judgment against them was just, has not been resolved. See [[Leo]] and
+[[Hastur]].
+
 Their deciphering of *The Mother's Lament* remains their clearest documented
 contribution to the current campaign: it preserved the trail to the Scepter of
 Keto even after Nyssa stole the book.
@@ -90,9 +99,12 @@ No memorial, burial place, surviving equipment, will, divine afterlife, or possi
 - Circumstances under which they met Demidius.
 - Date, place, and cause of death.
 - Fate of their equipment, remains, soul, and unfinished obligations.
+- The full circumstances of Hastur's spell over Siopi, and exactly what "justice for the gods" against them entailed.
 
 ## Related pages
 
+- [[Leo]]
+- [[Hastur]]
 - [[Demidius Thorne]]
 - [[Paradox]]
 - [[Nyssa]]

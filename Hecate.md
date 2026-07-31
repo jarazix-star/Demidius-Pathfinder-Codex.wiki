@@ -24,7 +24,12 @@ Hecate was a goddess of crossroads, night, torches, spirits, and magic who retai
 - Mythology overview and artwork record: [Hecate](https://en.wikipedia.org/wiki/Hecate) on Wikipedia.
 - Locally cached artwork source: [Wikimedia image](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Relief_triplicate_Hekate_marble%2C_Hadrian_clasicism%2C_Prague_Kinsky%2C_NM-H10_4742%2C_140995.jpg/330px-Relief_triplicate_Hekate_marble%2C_Hadrian_clasicism%2C_Prague_Kinsky%2C_NM-H10_4742%2C_140995.jpg). Licensing and attribution details are available through the linked encyclopedia record.
 
+## Followers
+
+**[[Drowsy Dread|Drowsy-Dread]]** is a level-30 mortal god and Blessed of Hecate, recorded as plotting to put a city to sleep and gate in an invasion force.
+
 ## Related pages
 
+- [[Drowsy Dread|Drowsy-Dread]]
 - [[Greek Mythology]]
 - [[Gods and Divine Factions]]

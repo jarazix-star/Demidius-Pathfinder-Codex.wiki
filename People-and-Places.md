@@ -340,7 +340,7 @@ Demidius's galleon, mobile headquarters, command platform, and center of an expa
 
 ### The Matcha Frappuccino
 
-A galleon and the Dawnrunner's sister ship. Maarin serves as captain and Amparo Decoris Ignatius as first mate. Its named officers also include Okeanikos, [[Alley]], [[Tulip]], Valax, Aelwyn, Razin, and [[Filius]]. Alley is a female goblin rogue, worshiper of Hermes, and Maarin's spymaster who recently married Tulip. Tulip is a male gnome unicorn-bloodline sorcerer, exceptional cook, healer, head chef, demigod of Aphrodite, and Demidius's half-brother. Filius is a very ancient male Oread, mortal god of the World Tree, Mystic Theurge, and current healer who spent millennia petrified. Its supplied stat block records AC 44, 1,250 hull points, saves 22, hardness 10, 160 crew, 30 captain/officer positions, and a large siege battery. See [[Matcha Frappuccino]].
+A galleon and the Dawnrunner's sister ship. Maarin serves as captain and Amparo Decoris Ignatius as first mate. Its named officers also include Okeanikos, [[Alley]], [[Tulip]], [[Valax]], Aelwyn, Razin, and [[Filius]]. Alley is a female goblin rogue, worshiper of Hermes, and Maarin's spymaster who recently married Tulip. Tulip is a male gnome unicorn-bloodline sorcerer, exceptional cook, healer, head chef, demigod of Aphrodite, and Demidius's half-brother. Filius is a very ancient male Oread, mortal god of the World Tree, Mystic Theurge, and current healer who spent millennia petrified. Its supplied stat block records AC 44, 1,250 hull points, saves 22, hardness 10, 160 crew, 30 captain/officer positions, and a large siege battery. See [[Matcha Frappuccino]].
 
 ### Nyssa
 

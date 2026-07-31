@@ -98,8 +98,8 @@ before strict mechanical implementation.
 | [[Hades]]'s Temple | Netherworld Cauldron |
 | [[Filius]] | Artifact ioun stone |
 | [[Pete]] | Gloves associated with toughness |
-| Razen | Autobiography, later a Ring of Mythic Maximize Damage |
-| Valax | Artifact bow |
+| Razin | Autobiography, later a Ring of Mythic Maximize Damage |
+| [[Valax]] | Artifact bow; also holds four of the eight known pieces of the [[Shard of the Shield of Ajax|Shard-of-the-Shield-of-Ajax]] |
 | [[Zujuck]] | Demiplane |
 | [[Alley]] | Spine Blade |
 | [[Aelwyn]] | Demiplane |

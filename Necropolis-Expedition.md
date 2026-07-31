@@ -15,8 +15,8 @@ several named outcomes are established.
 |---|---:|---:|---|
 | [[Persephone]]'s force | approximately 1,000 | approximately 400 survived | Kamryn died and was resurrected |
 | [[Hades]]'s force | approximately 1,000 | approximately 500 survived | Ezra died and refused resurrection |
-| [[Hermes]]'s force | approximately 250 | approximately 100 remained as ghouls | Leo died and could not be resurrected |
-| Prince Luis's force | approximately 500 | approximately 100 survived | Prince Luis died and could not be resurrected |
+| [[Hermes]]'s force | approximately 250 | approximately 100 remained as ghouls | [[Leo]] led them into a trap, died, and could not be resurrected — his soul was locked away, vacating the Champion of Hermes office [[Demidius Thorne]] later claimed |
+| [[Prince Luis|Prince-Luis]]'s force | approximately 500 | approximately 100 survived | Prince Luis died shortly after becoming Culling-eligible; later revived through an expensive ritual performed by [[Demidius Thorne]] |
 | Party-aligned force | approximately 250 | approximately 200 survived | [[Pete]] died but Hermes restored him away from the field; [[Alley]] died and passed her God save |
 
 The other named petty officers present survived.
@@ -33,6 +33,13 @@ Ezra refused resurrection. Hermes's intervention on Pete's behalf also
 occurred away from the battlefield, suggesting that the location or conditions
 of death may matter to divine intervention.
 
+[[Leo]]'s death was the most consequential of the expedition's losses: his
+soul was locked away beyond recovery, vacating the Champion of Hermes office
+that [[Demidius Thorne]] later filled. [[Prince Luis|Prince-Luis]]'s death
+proved reversible, but only through an expensive ritual performed personally
+by Demidius — a third outcome distinct from both ordinary resurrection and
+Leo's permanent loss.
+
 The scale of the losses further advanced the Culling toward its end condition:
 the death of roughly half of the world's powerful mortals.
 
@@ -48,6 +55,8 @@ The following details remain open for later campaign evidence:
 
 ## Related pages
 
+- [[Leo]]
+- [[Prince Luis|Prince-Luis]]
 - [[The Culling]]
 - [[Events and Timeline]]
 - [[Hermes]]

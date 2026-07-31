@@ -170,7 +170,15 @@ God of War slain by Queen Beaumont outside Tradegulf. He refused Beaumont's offe
 
 ## Perlot
 
-Lawful-good minor god of Law, War, and Community. Perlot's favored weapon is the longsword. Queen Beaumont addressed him during her confrontation with Ares; the phrase “our blade” establishes a connection among Perlot, Beaumont, and the red-tasseled sword, but its nature is not recorded.
+Lawful-good minor god of Law, War, and Community. Perlot's favored weapon is the longsword. Queen Beaumont addressed him during her confrontation with Ares; the phrase “our blade” establishes a connection among Perlot, Beaumont, and the red-tasseled sword. That connection is now partly resolved: Perlot and Beaumont are the parents of [[Prince Luis|Prince-Luis]].
+
+## Prince Luis
+
+Child of [[Perlot|Notable Figures#Perlot]] and [[Queen Lidda Beaumont]]. Became Culling-eligible shortly before leading a force of roughly 500 into the [[Necropolis Expedition]], where he died. [[Demidius Thorne]] later revived him through an expensive ritual. He has survived death often enough to be nicknamed "Luis the Roach." See [[Prince Luis|Prince-Luis]].
+
+## Leo
+
+The Champion of Hermes before [[Demidius Thorne]]. Led Hermes's contingent into a trap at the [[Necropolis Expedition]] and died with his soul locked beyond recovery, vacating the office Demidius later claimed. Also brought [[Siopi]] to justice for the gods after Siopi came under [[Hastur]]'s spell — a precipitating event in Siopi's eventual death, though not its direct cause. See [[Leo]].
 
 ## Demidius's deceased brother
 

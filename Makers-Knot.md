@@ -21,7 +21,7 @@ connecting the Maker's Knot to an Underdark city-state, the Silent Council,
 the head of the Merchant Guild, the Ivory Ladder, multiple nobles, roughly
 fifteen senators, and several magistrates.
 
-The records identified **Praxius** as both the hidden fourth owner of the
+The records identified **[[Praxius]]** as both the hidden fourth owner of the
 Merchant Guild and the leader of the Ivory Ladder. They also recorded
 contracts priced at roughly **1,000 gp each**, with buyers supplied +1 weapons,
 armor, and shields.
@@ -43,6 +43,7 @@ Maker's Knot.
 - [[Demidius, Mayor of Tradegulf|Demidius-Mayor-of-Tradegulf]]
 - [[Demidius's Address to the Senate of Tradegulf|Address-to-the-Senate-of-Tradegulf]]
 
+- [[Praxius]]
 - [[Vornix Drazgul]]
 - [[Dawnrunner]]
 - [[Demidius Thorne]]

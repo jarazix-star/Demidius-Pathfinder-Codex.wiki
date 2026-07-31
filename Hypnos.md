@@ -24,7 +24,12 @@ Hypnos personified sleep and dwelt at the edge of the world with his twin brothe
 - Mythology overview and artwork record: [Hypnos](https://en.wikipedia.org/wiki/Hypnos) on Wikipedia.
 - Locally cached artwork source: [Wikimedia image](https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Euphronios_krater_side_A_MET_L.2006.10.jpg/330px-Euphronios_krater_side_A_MET_L.2006.10.jpg). Licensing and attribution details are available through the linked encyclopedia record.
 
+## Associated figures
+
+**[[Drowsy Dread|Drowsy-Dread]]** is a level-30 mortal god associated with Hypnos and Hecate, recorded as plotting to put a city to sleep and gate in an invasion force.
+
 ## Related pages
 
+- [[Drowsy Dread|Drowsy-Dread]]
 - [[Greek Mythology]]
 - [[Gods and Divine Factions]]
