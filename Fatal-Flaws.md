@@ -46,6 +46,10 @@ Source: Key of Daedalus. On a failed save, Demidius must act on paranoia, such a
 
 Source: sleeping in the inherited demiplane. Triggered only in relation to the owner, Demidius. Confirmed for Demidius and Aristea. This is a supernatural bond outside the numbered catalog.
 
+## Flaws recorded for other individuals
+
+Not every recorded Fatal Flaw belongs to Demidius. **[[Aurellion|Grave-Regent]]**, the Grave Regent, carries a flaw that compels him to always give family a chance — the confirmed cause of his offer to spare the party once he recognized Demidius as his brother during [[The Assault on the Silent Court|The-Assault-on-the-Silent-Court]]. It has not been matched to a numbered entry in the [[Fatal Flaw Catalog]].
+
 ## Full selection table
 
 The campaign workbook contains 100 numbered options. See the [[Fatal Flaw Catalog]] for their mechanical effects.

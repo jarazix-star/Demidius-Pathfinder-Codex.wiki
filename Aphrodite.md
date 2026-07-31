@@ -22,6 +22,8 @@ Three of Aphrodite's demigod children are confirmed brothers of one another: [[D
 
 Aphrodite is also secretly protecting Aurellion, who is widely believed dead. Why she conceals his survival, and from whom, has not been recorded. He is said to resemble Demidius closely, but with far greater personal investment in his own appearance.
 
+As the party entered the Necropolis, Aphrodite gave Demidius a quest: kill one of her own demigods, who had "become ugly" through undeath. This page treats Aurellion — who hides his own undeath behind a continuous glamour — as the likely, unconfirmed target of that quest; if correct, Aphrodite unknowingly sent Demidius after his own secretly-protected brother. See [[Grave Regent|Grave-Regent]] and [[The Assault on the Silent Court|The-Assault-on-the-Silent-Court]] for the fuller account.
+
 > Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
 
 ## Artwork and mythology sources
@@ -38,3 +40,4 @@ Aphrodite is also secretly protecting Aurellion, who is widely believed dead. Wh
 - [[Tulip]]
 - [[Grave Regent]]
 - [[Philomela Thorne]]
+- [[The Assault on the Silent Court|The-Assault-on-the-Silent-Court]]

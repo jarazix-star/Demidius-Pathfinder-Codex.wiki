@@ -20,6 +20,8 @@ every visible sign of undeath and present him as he appeared while living.*
 | Actual status | Alive, protected in secret by Aphrodite |
 | Role | Leader of the **[[Necropolis Expedition|Necropolis-Expedition]]** (the Necropolis itself) and head of its **[[Silent Council]]** |
 | Status during the Necropolis raid | A **Lich** |
+| How he became a Lich | An **artifact book**, not the standard ritual |
+| Fatal Flaw | Must always give family a chance |
 | Demidius's knowledge | Not established — see open questions |
 
 > **Full story still pending in places.** The user has now confirmed the major shape of it: Aurellion led the Necropolis and its **[[Silent Council]]** as a **Lich**, and the Necropolis Expedition appears to be the event that "removed" that Lich — the event the wider world (and presumably Demidius) takes as his death. Some detail beyond this remains for the user to write out; treat unconfirmed specifics as open questions below rather than invented narrative.
@@ -46,7 +48,25 @@ Aurellion's residence — and the Necropolis's main government building — is t
 
 That expedition was fought against a domain led by Demidius's own secretly-living brother — apparently without anyone on the party's side knowing it. At the time of the raid, Aurellion himself was a **Lich**. The reaction to his apparent defeat was mixed: many of the New Gods were glad to see "a Lich" gone, but this page does not yet establish whether anyone recognized who that Lich actually was. The exact relationship between his leadership, the expedition's events and casualties, and how he survived his own apparent destruction to end up alive and hidden under Aphrodite's protection is the story the user still has to write out in full.
 
-**Confirmed sequence:** the party did defeat Aurellion (full story still to come). The final push against him is recorded in progress on **[[The Assault on the Silent Court|The-Assault-on-the-Silent-Court]]** — cannon fire that killed Demidius's summoned planetar, a fight at the keep walls against ghouls and a general, and the party's choice to push inside and confront Aurellion's followers directly rather than the general holding the walls. The confrontation with Aurellion himself, and how he survived it, remain untold. Afterward, over Discord between live sessions, the party fought the **[[Battle for the Bone Market|Battle-for-the-Bone-Market]]** against the Necropolis's remaining vampires, wights, and skeletons — the clearest evidence yet that his defeat actually happened, even without the connecting narrative.
+**Confirmed sequence:** the final push against Aurellion is recorded on **[[The Assault on the Silent Court|The-Assault-on-the-Silent-Court]]** — cannon fire that killed Demidius's summoned planetar, a fight at the keep walls against ghouls and a general, and the party's choice to push inside and confront Aurellion's followers directly rather than the general holding the walls. Moving in, the party was caught between the general and Aurellion at once, defeated the general, and pressed on toward Aurellion himself. Fought straight, Aurellion would have won — he continually pulled his punches, especially against Demidius. The party instead beat him by overfilling his soul-tome, which freed every soul it held and threw the Necropolis into chaos as the freed undead turned on those still bound. How Aurellion survived being brought down this way, to end up alive and hidden under Aphrodite's protection, remains untold. Afterward, over Discord between live sessions, the party fought the **[[Battle for the Bone Market|Battle-for-the-Bone-Market]]** against the Necropolis's remaining vampires, wights, and skeletons — the clearest evidence yet that his defeat actually happened, even without the connecting narrative.
+
+## Recognition: he knew his brother
+
+Confronted directly, Aurellion offered to let the party live — and in that moment, recognized **Demidius as his brother**. It is not established whether Demidius recognized Aurellion in return, only that Aurellion recognized him. See [[The Assault on the Silent Court|The-Assault-on-the-Silent-Court]] for the fuller account.
+
+## Fatal Flaw: he must always give family a chance
+
+Aurellion's confirmed Fatal Flaw compels him to give family a chance — the direct cause of his offer to let the party live once he recognized Demidius. See [[Fatal Flaws]] for the system this belongs to; this specific flaw has not been matched to a numbered entry in the [[Fatal Flaw Catalog]].
+
+## Becoming a Lich: an artifact book, not the standard rite
+
+Aurellion fought the party with **powerful enchantment magic**. He did not become a Lich through the standard ritual (which ordinarily requires crafting a phylactery) — instead, an **artifact book** was the source of his lichdom. The book's origin, its current whereabouts, and whether it connects to any other artifact-book recorded elsewhere in the campaign (for instance, the Hastur book tied to Terra Obscura's destruction) are all unrecorded; treat any such connection as speculation until stated directly.
+
+That same book was also his undoing: it functioned as a **soul-tome**, and it was already nearly full when the party fought him. Realizing this, they deliberately overfilled it with more souls, and the overflow was what actually brought him down — not being outdueled in a straight fight, which he could otherwise have won thanks to his own restraint toward Demidius (see Fatal Flaw, above). Overfilling the tome freed every soul held inside it, and those freed undead turned on the Necropolis's still-controlled undead in the chaos that followed. See [[The Assault on the Silent Court|The-Assault-on-the-Silent-Court]] for the fuller account.
+
+## Aphrodite's quest: a possible, unconfirmed connection
+
+Separately, as the party entered the Necropolis, [[Aphrodite]] gave [[Demidius Thorne]] a quest to kill one of her demigods — one who had "become ugly" through undeath. Aurellion's glamour (see Appearance, above) exists specifically to hide the fact that he is undead. The overlap is strong enough to flag: **this page treats Aurellion as the likely, though unconfirmed, target of that quest.** If correct, Aphrodite unknowingly sent Demidius after his own brother. See [[The Assault on the Silent Court|The-Assault-on-the-Silent-Court]] for the fuller discussion.
 
 ## Possible connection to the inherited demiplane
 
@@ -60,12 +80,14 @@ Similarly, [[Demidius's Plan to Save Tradegulf|Demidius-Plan-to-Save-Tradegulf]]
 - Whether he is the same figure as the demiplane's former owner ("Demidius's deceased brother").
 - Whether he is the "other brother" referenced in Demidius's Tradegulf plan, whose memory was removed from Demidius.
 - Why Aphrodite protects him and from whom.
-- Whether Demidius has any memory or awareness of him at all, and if that memory was deliberately removed.
+- Whether Demidius has any memory or awareness of him at all, and if that memory was deliberately removed — and separately, whether Demidius recognized Aurellion as his brother in the moment, or only knows this from Aurellion's own recognition.
 - Why he is called the Grave Regent, and what domain or office that title implies.
-- How and when he became a Lich, and whether that happened before or after he took the Necropolis and dominated the Silent Council.
+- The artifact book's origin, current whereabouts, and whether it connects to any other artifact-book recorded elsewhere in the campaign — and whether it was used before or after he took the Necropolis and dominated the Silent Council.
 - How he survived his own apparent defeat at the Necropolis (a destroyed Lich ordinarily leaves a phylactery to recover from) to end up alive and hidden under Aphrodite's protection.
 - Whether the party or any allied force recognized, during or after the expedition, whose domain — and whose brother — they were fighting.
 - What relationship, if any, his rule over dominated former invaders has to his current "protection" by Aphrodite.
+- Whether Aurellion is confirmed as the target of Aphrodite's "kill my ugly, undead demigod" quest to Demidius, or whether that is a different figure entirely.
+- What became of the freed souls and the freed undead once the immediate post-battle chaos settled.
 
 ## Related pages
 
@@ -88,3 +110,5 @@ Similarly, [[Demidius's Plan to Save Tradegulf|Demidius-Plan-to-Save-Tradegulf]]
 - [[Praxius]]
 - [[Vorun]]
 - [[Seraphel]]
+- [[Fatal Flaws]]
+- [[Fatal Flaw Catalog]]

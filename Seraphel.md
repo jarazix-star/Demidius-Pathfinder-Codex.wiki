@@ -34,7 +34,7 @@ Seraphel is believed to carry the **Shroud of the Last Light**, a minor artifact
 
 During **[[The Party's Assault on the Necropolis|The-Partys-Assault-on-the-Necropolis]]**, an enemy general fought the party's contingent while Demidius's summoned planetar worked to dispel her spells. That general — very likely Seraphel, though not directly confirmed — **escaped** the battle rather than being captured or killed.
 
-She (or another general) reappeared at the keep walls during **[[The Assault on the Silent Court|The-Assault-on-the-Silent-Court]]**, holding a strong defensive position with cover that the party judged too costly to press directly — leading them to go around her and push inside the keep after Aurellion instead. Her fate beyond that point is unrecorded.
+She (or another general) reappeared at the keep walls during **[[The Assault on the Silent Court|The-Assault-on-the-Silent-Court]]**, holding a strong defensive position with cover that the party judged too costly to press directly — leading them to go around her and push inside the keep after Aurellion instead. Once inside, the party found itself caught between that general and Aurellion at once, and **defeated the general** before pressing on toward the Grave Regent himself. This page treats that general as very likely Seraphel, consistent with the earlier identification, though the user's dictation has referred to her only as "the general" throughout and has not named her directly.
 
 ## Possible quarters at the Silent Court
 
@@ -47,8 +47,8 @@ The **[[Silent Court]]** — Aurellion's residence and the Necropolis's main gov
 - The circumstances of her original defeat as a Solar General, and who or what raised her as a Wight.
 - Her exact level, combat statistics, and role (if any) during the Necropolis Expedition.
 - Whether the Shroud of the Last Light has been recovered, destroyed, or remains in her possession.
-- Her current status following the Necropolis Expedition and the apparent defeat of [[Aurellion|Grave-Regent]].
-- Whether she is confirmed as the general who escaped [[The Party's Assault on the Necropolis|The-Partys-Assault-on-the-Necropolis]], and where she went afterward.
+- Her current status following the Necropolis Expedition and the apparent defeat of [[Aurellion|Grave-Regent]] — including whether "defeated" at the keep walls means killed, or something short of that.
+- Whether she is confirmed as the general who escaped [[The Party's Assault on the Necropolis|The-Partys-Assault-on-the-Necropolis]] and was later defeated at the keep walls during [[The Assault on the Silent Court|The-Assault-on-the-Silent-Court]], or a different figure entirely.
 
 ## Source
 
