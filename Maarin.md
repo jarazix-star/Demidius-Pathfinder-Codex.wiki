@@ -228,6 +228,10 @@ underworld mist.
 
 See [[Maarin's Magical Girl Transformation|Maarins-Magical-Girl-Transformation]].
 
+## Naming Demidius in connection with Terra Obscura
+
+After the Crown closed [[Terra Obscura]], Maarin separately revealed Demidius's name in connection with the operation — alongside [[Roy]]'s own revelation of Demidius as [[Court of Roses|the Black Rose]], this contributed to the Merchant Guild placing a 250,000 gp bounty on Demidius's head. Why Maarin made this revelation has not been recorded.
+
 ## Related pages
 
 - [[Maarin's Divine Anchor|Maarins-Divine-Anchor]]
@@ -243,3 +247,5 @@ See [[Maarin's Magical Girl Transformation|Maarins-Magical-Girl-Transformation]]
 - [[Gods and Divine Factions]]
 - [[Demidius Thorne]]
 - [[Maarin's Petition to Nereus|Maarins-Petition-to-Nereus]]
+- [[Court of Roses]]
+- [[Terra Obscura]]

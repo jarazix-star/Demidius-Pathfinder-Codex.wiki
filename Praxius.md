@@ -37,6 +37,8 @@ His identification as the Merchant Guild's silent fourth owner means he had a pu
 
 Rumor separately holds that **[[Lady Morveth]]**, the vampire who runs the **[[Bone Market]]**, is one of the Ivory Ladder's founding members — meaning Praxius may now lead an organization she helped establish.
 
+**Confirmed after [[Terra Obscura]]'s closure:** the Ivory Ladder, the [[Maker's Knot|Makers-Knot]], the Merchant Guild, and Terra Obscura were all **the same organization** — meaning Praxius's Ivory Ladder/Merchant Guild network and Terra Obscura's reality-warping archmage belonged to one and the same conspiracy, unbeknownst to the party until well after the fact. See [[Court of Roses]] for the full reveal.
+
 ## Open questions
 
 - Praxius's exact appearance, level, and combat statistics for his Bone Golem Shield Guardian and other "greatest creations."

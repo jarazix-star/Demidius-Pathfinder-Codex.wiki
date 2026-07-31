@@ -39,7 +39,7 @@ Zujuck's good intentions make him a natural protector of the crew. His poor impu
 
 In Zujuck's proximity, all alcohol becomes water. Zujuck believes Lilly causes this transformation. The phenomenon is centered on his proximity, but its true cause and precise mechanics are not yet documented.
 
-**Confirmed radius:** during a bar crawl the party took through Tradegulf (see [[Court of Roses]] and [[Terra Obscura]]), the effect was observed to reach roughly **10 feet**, repeatedly causing chaos across three or four bars. [[Lilly]] spent the night quietly paying off the affected waitresses.
+**Confirmed radius:** during a bar crawl the party took through Tradegulf (see [[Court of Roses]] and [[Terra Obscura]]), the effect was observed to reach roughly **10 feet**, repeatedly causing chaos across three or four bars. [[Lilly]] spent the night quietly paying off the affected waitresses. This incident later became evidence used to identify [[Demidius Thorne]] as the Black Rose, since Zujuck's presence was tied specifically to Demidius.
 
 Important questions include:
 

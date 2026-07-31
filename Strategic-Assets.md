@@ -131,6 +131,7 @@ The Deck is deliberately excluded from normal procedure. It remains untouched an
 - Secure Declan's Wayfinder and record any powers beyond curse-proof navigation.
 - Determine who now controls the Wayfinder associated with [[Sly]], Declan's deceased second-in-command.
 - Confirm the Scepter of Keto's current custody, activation, range, and ship or fleet capacity now that it is fully assembled.
+- Track the Merchant Guild's 250,000 gp bounty on Demidius (exposed as the Black Rose of the [[Court of Roses]]) and the Court of Roses's blacklisting in Tradegulf — both active threats until confirmed otherwise.
 
 ## Related pages
 
@@ -141,6 +142,8 @@ The Deck is deliberately excluded from normal procedure. It remains untouched an
 - [[Dame Mathilda]]
 - [[Council of Seven]]
 - [[Campaign Setting]]
+- [[Court of Roses]]
+- [[Terra Obscura]]
 - [[Sunlit Chain]]
 - [[Old Nysia]]
 - [[Kiss from a Rose]]

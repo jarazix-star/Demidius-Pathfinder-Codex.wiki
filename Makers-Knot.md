@@ -6,6 +6,8 @@
 
 The **Maker's Knot** is an organization that [[Vornix Drazgul]] believes could work with Demidius and the *[[Dawnrunner]]* against corrupt businesses and warehouses.
 
+**Confirmed after [[Terra Obscura]]'s closure:** the Maker's Knot, the Ivory Ladder, the Merchant Guild, and Terra Obscura were all **the same organization**, unbeknownst to the party until the aftermath of the Terra Obscura operation. See [[Court of Roses]] for the full reveal.
+
 ## First contact: Tradegulf's temple of Hermes
 
 The party's first encounter with the Maker's Knot came long before Vornix's proposal, when the group first arrived in [[Tradegulf]] after [[The Journey to Nysia|Journey-to-Nysia]] to commission the *[[Dawnrunner]]* and *[[Matcha Frappuccino]]*. The city's temple of [[Hermes]] called itself the Maker's Knot and did not act much like a temple. Some of the party were skeptical on sight, but [[Demidius Thorne]] — burdened by his Misjudging Intentions Fatal Flaw (see [[Fatal Flaws]] FF-03) — saw no problem with it. He, [[Roy]], [[Lilly]], and [[Zujuck]] were welcomed inside.

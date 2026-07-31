@@ -54,6 +54,12 @@ Fleeing the scene, the party recognized one of the summoned defenders: **Queen L
 
 She took it seriously. Her forces moved in and took control of Terra Obscura. Neither the archmage nor the overwhelming-magic artifact was ever seen again. **Terra Obscura was closed by the Crown.**
 
+## Aftermath: unmasked, fined, and bountied
+
+After the closure, **[[Roy]]** revealed to the authorities that Demidius was **the Black Rose** — his individual codename within the [[Court of Roses]] — giving them evidence that Demidius had brought [[Zujuck]] along on the operation. Demidius was fined 50,000 gp, talked down to 35,000 gp, on top of restitution [[Lilly]] had already paid Tradegulf's tavern staff.
+
+The party then learned that Terra Obscura, the Ivory Ladder, the [[Maker's Knot|Makers-Knot]], and the Merchant Guild were all **the same organization**. Between Roy's reveal and [[Maarin]] separately naming Demidius in connection with Terra Obscura, the Merchant Guild placed a **250,000 gp bounty** on Demidius's head. See [[Court of Roses]] for the full account.
+
 ## Why it matters
 
 - Establishes the origin of the **[[Court of Roses]]** party alias, first used during the bar crawl and carried into the Terra Obscura operation.

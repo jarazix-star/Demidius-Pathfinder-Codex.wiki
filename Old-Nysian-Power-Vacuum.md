@@ -14,7 +14,7 @@ them.
 
 This collapse was caused primarily by the actions of [[Roy]],
 [[Demidius Thorne]], and [[Siopi]], rather than by [[The Culling]]. The Culling later
-intensified the crisis through panic, looting, and competition for supplies. Roy and Demidius operated under the alias **[[Court of Roses]]** during this campaign; Siopi's part in the same events came through following [[Maarin]]'s lead rather than that identity. The confirmed Court of Roses takedown of **[[Terra Obscura]]** is one recorded incident in this collapse; at least two further guild takedowns are referenced in surviving records but do not yet have full accounts.
+intensified the crisis through panic, looting, and competition for supplies. Roy and Demidius operated under the alias **[[Court of Roses]]** during this campaign; Siopi's part in the same events came through following [[Maarin]]'s lead rather than that identity. The confirmed Court of Roses takedown of **[[Terra Obscura]]** is one recorded incident in this collapse; at least two further guild takedowns are referenced in surviving records but do not yet have full accounts. The Ivory Ladder, the [[Maker's Knot|Makers-Knot]], the Merchant Guild, and Terra Obscura were later confirmed to all be **the same organization** — meaning this "collapse" was really the unraveling of a single conspiracy across several fronts. Demidius was later exposed as the Black Rose and bountied 250,000 gp by the Merchant Guild as a direct consequence.
 
 ## Municipal collapse
 

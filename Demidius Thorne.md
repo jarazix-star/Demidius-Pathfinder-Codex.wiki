@@ -232,6 +232,12 @@ At [[Stormspire]], Demidius erected a huge pavilion for the storm giants and
 performed music with [[Roy]] as part of the diversion that allowed Odysseus to
 steal the final component of the [[Scepter of Keto]].
 
+## Unmasked as the Black Rose
+
+Within the [[Court of Roses]], Demidius's individual codename was **the Black Rose**. After the Crown closed [[Terra Obscura]], [[Roy]] revealed the Black Rose's true identity to the authorities, giving them evidence that Demidius had brought [[Zujuck]] along on the operation. Demidius was fined 50,000 gp, talked down to 35,000 gp, on top of restitution [[Lilly]] had already paid Tradegulf's tavern staff.
+
+The party later learned the Ivory Ladder, the Maker's Knot, the Merchant Guild, and Terra Obscura were all the same organization. Between Roy's reveal and [[Maarin]] separately naming Demidius in connection with Terra Obscura, the Merchant Guild placed a **250,000 gp bounty** on his head. See [[Court of Roses]] for the full account.
+
 ## Divine costs
 
 Demidius's progress is not free. Known Fatal Flaws require daily gambling, make disengaging from battle difficult, impair some judgments of intent, and impose paranoia after use of the Key of Daedalus. The inherited demiplane adds a Loyalty Fatal Flaw to those who receive its sleep blessing.
@@ -248,6 +254,8 @@ These are operational constraints requiring prearranged extraction authority, in
 - [[Prince Luis|Prince-Luis]]
 - [[Necropolis Expedition]]
 - [[Battle of the Feeding Pits|Battle-of-the-Feeding-Pits]]
+- [[Court of Roses]]
+- [[Terra Obscura]]
 
 - [[Demidius — Canonical Art|Demidius-Art]]
 - [[Build Philosophy]]

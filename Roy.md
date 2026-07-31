@@ -55,6 +55,8 @@ During the [[Battle for the Bone Market|Battle-for-the-Bone-Market]], fought aft
 
 Roy is the character most closely tied to the **[[Court of Roses]]** — the alternate identity the party has used while investigating and sabotaging corrupt institutions in [[Tradegulf]], most notably in bringing down [[Terra Obscura]]'s archmage mapmaker. A fear aura and "suzerain" designation referenced elsewhere in play are tied specifically to Roy and to the Court of Roses as a group, though the exact mechanics have not yet been recorded here.
 
+After the Crown closed Terra Obscura, Roy revealed to the authorities that Demidius was **the Black Rose** — Demidius's individual codename within the Court of Roses — giving them the evidence that led to Demidius's fine and, later, a 250,000 gp bounty. Why Roy made this revelation has not been recorded.
+
 ## Magical girl transformation
 
 Roy has gained the ability to use a magical wand to transform into a magical girl. The transformed appearance retains Roy's current black curls with pink and purple dyed sections and replaces his usual performance attire with layered pink-and-lavender regalia built around heart, star, ribbon, and musical motifs.
