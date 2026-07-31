@@ -31,6 +31,8 @@ builders' intended use, not Demidius's present purpose for the ship. The
 recovered detail is an important part of the vessel's history and of the
 corrupt network the crew later opposed. Tradegulf's shipbuilders — commissioned during the same visit that introduced the party to the [[Maker's Knot|Makers-Knot]] posing as the city's temple of Hermes — are a plausible link to that network, though this has not been confirmed.
 
+This compartment's existence was confirmed directly ahead of the [[Raid on the Maker's Knot|Raid-on-the-Makers-Knot]]: Demidius struck a pact with an advanced pixie, nicknamed **Tute-Tute**, to steal the deed to his own ship, and that scheme is how the party learned a secret underwater slave-smuggling compartment had been added to the *Dawnrunner*.
+
 When recalculating the ship's cargo capacity, apply percentage changes first
 and subtract occupied cargo space afterward.
 
@@ -282,3 +284,4 @@ The workbook spells Lilly as “Lily” and Zujuck as “Zujuc.” This wiki ret
 - [[The Journey to Nysia|Journey-to-Nysia]]
 - [[Tradegulf]]
 - [[Maker's Knot|Makers-Knot]]
+- [[Raid on the Maker's Knot|Raid-on-the-Makers-Knot]]

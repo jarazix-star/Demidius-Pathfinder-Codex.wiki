@@ -1,6 +1,10 @@
 # Thousand Wick Lantern
 
-> **No art yet.**
+![The Thousand Wick Lantern](images/artifacts/thousand-wick-lantern.png)
+
+*Canonical artifact portrait: nested tiers of innumerable integrated wicks
+surround the central crucible, while binding rings and connection-smoke express
+the Lantern's true-name divination and outsider-binding functions.*
 
 The **Thousand Wick Lantern** is an artifact capable of divining the true name or a secret of any being it can be connected to — and of summoning and binding what it names.
 

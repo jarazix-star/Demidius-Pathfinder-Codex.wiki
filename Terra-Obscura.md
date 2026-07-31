@@ -1,6 +1,10 @@
 # Terra Obscura
 
-> **No art yet.**
+![Terra Obscura's impossible map rewriting reality](images/locations/terra-obscura.png)
+
+*Canonical guild interior: the impossible map of the Isles of Berres rises
+into physical reality under the mapmaker's ink, while omitted lives dissolve
+into blank parchment.*
 
 **Terra Obscura** was Tradegulf's Cartography Guild, part of the Merchant's Guild — and, in secret, home to an aged archmage mapmaker whose ink did not merely depict reality. It altered it. This page records how the party discovered that, tried and failed to fight him directly, and finally brought him down through infiltration and the direct intervention of [[Queen Lidda Beaumont]]. It records the first use of the **[[Court of Roses]]** alias, which Roy and Demidius operated under; Siopi took part in the investigation itself but followed [[Maarin]]'s lead rather than the Court of Roses.
 

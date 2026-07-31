@@ -122,6 +122,7 @@ The guardian's exact name, control item, spell-absorption limits, and full stati
 - [[Court of Roses]]
 - [[Terra Obscura]]
 - [[Maker's Knot|Makers-Knot]]
+- [[Raid on the Maker's Knot|Raid-on-the-Makers-Knot]]
 - [[Prince Luis|Prince-Luis]]
 - [[Arverdon Palace]]
 - [[Battle for the Bone Market|Battle-for-the-Bone-Market]]

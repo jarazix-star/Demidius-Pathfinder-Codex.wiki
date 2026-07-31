@@ -60,3 +60,4 @@ Because Leo's soul could not be recovered, the office of Champion of Hermes stoo
 - [[Hades]]
 - [[Persephone]]
 - [[Terra Obscura]]
+- [[Raid on the Maker's Knot|Raid-on-the-Makers-Knot]]

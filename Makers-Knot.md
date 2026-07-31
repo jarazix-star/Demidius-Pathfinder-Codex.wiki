@@ -41,6 +41,10 @@ fifteen senators, and several magistrates.
 
 A scouting mission ahead of the [[Necropolis Expedition|Necropolis-Expedition]] later confirmed this directly: the Maker's Knot was running slaves **to the Necropolis itself**, tying its slave-sales network to [[Praxius]]'s forges there.
 
+## Raid and takedown
+
+The Crown-sanctioned **[[Raid on the Maker's Knot|Raid-on-the-Makers-Knot]]** followed the scouting mission, taking down the Tradegulf operation directly and opening the basement route the party then used to reach the Necropolis. See that page for the full account.
+
 The records identified **[[Praxius]]** as both the hidden fourth owner of the
 Merchant Guild and the leader of the Ivory Ladder. They also recorded
 contracts priced at roughly **1,000 gp each**, with buyers supplied +1 weapons,
@@ -105,3 +109,4 @@ The first confirmed job: some Maker's Knot members were preparing to burn down a
 - [[Praxius's Tower|Praxius-Tower]]
 - [[Necropolis Expedition|Necropolis-Expedition]]
 - [[The Culling]]
+- [[Raid on the Maker's Knot|Raid-on-the-Makers-Knot]]

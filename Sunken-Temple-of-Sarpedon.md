@@ -1,6 +1,10 @@
 # The Sunken Temple of Sarpedon
 
-> **No art yet.** This page is text-only until reference art is supplied.
+![The fully submerged Sunken Temple of Sarpedon](images/locations/sunken-temple-of-sarpedon.png)
+
+*Canonical exterior: the temple lies fully submerged beneath Sarpedon's coral
+reef, watched by petrified people and non-hostile coral golems under the active
+petrification curse.*
 
 The **Sunken Temple of Sarpedon** is the Gorgon-guarded temple where the connector, or mounting piece, of the [[Scepter of Keto]] was recovered. It stands on **Sarpedon**, an island that sank about 160 years ago during the Sundering of Lodingen, somewhere under the coral reef south-southwest of [[Dreadtide|Sunlit-Chain]]. See [[Nyssa]] and [[Siopi]] for the map from *[[The Mother's Lament|The-Mothers-Lament]]* that first located it.
 

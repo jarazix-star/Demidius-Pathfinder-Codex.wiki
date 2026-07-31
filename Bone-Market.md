@@ -1,6 +1,10 @@
 # Bone Market
 
-> **No art yet.**
+![An inhabited commercial courtyard in the Bone Market](images/locations/bone-market.png)
+
+*Canonical district vignette: intelligent undead, mostly vampires, conduct
+ordinary and sinister commerce around one crowded courtyard. This establishes
+the depicted courtyard only, not the Bone Market's still-unknown full layout.*
 
 > **Partial record.** The party learned this "with a bunch of assistance" — treat it as what could be pieced together with help, not an exhaustive account.
 

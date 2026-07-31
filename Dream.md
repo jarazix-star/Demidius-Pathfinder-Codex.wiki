@@ -1,6 +1,10 @@
 # Dream
 
-> **No art yet.**
+![The plane of Dream expanding from divine sleep and mortal dreams](images/locations/dream-plane.png)
+
+*Canonical planar vista: sleeping divine cores support a luminous realm that
+grows continuously as mortal dream threads form new islands, paths, and
+memories.*
 
 **Dream** is a plane built around stable cores derived from sleeping godly beings — mostly **[[Hypnos]]**, **[[Morpheus]]**, **[[Vara]]**, **[[Gaia]]**, the Old Ones, and several others. It connects to the **Ethereal Plane**, and every mortal touches and expands it, in some small way, whenever they sleep.
 

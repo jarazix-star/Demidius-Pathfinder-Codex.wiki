@@ -1,6 +1,9 @@
 # The Grave Regent
 
-> **No art yet.**
+![Aurellion, the Grave Regent, concealed by his living glamour](images/people/aurellion-grave-regent.png)
+
+*Canonical portrait: Aurellion is a lich, but his continuous glamours conceal
+every visible sign of undeath and present him as he appeared while living.*
 
 **Aurellion**, called **the Grave Regent**, is a human demigod of [[Aphrodite]] and a third brother of [[Demidius Thorne]], alongside the confirmed [[Tulip]] and [[Bix]]. He is widely thought dead. In truth, he is being secretly protected by **Aphrodite**.
 
@@ -23,7 +26,7 @@
 
 ## Appearance
 
-The Grave Regent resembles Demidius — the family resemblance is close enough to note directly — but is even more invested in his own appearance: effectively a more beautiful Demidius, in keeping with Aphrodite's protection and attention. No further detail (exact features, styling, or how the resemblance is generally received) has been recorded.
+The Grave Regent resembles Demidius — the family resemblance is close enough to note directly — but is even more invested in his own appearance: effectively a more beautiful Demidius, in keeping with Aphrodite's protection and attention. Although Aurellion is a lich, he uses continuous **glamours to appear exactly as he did while living**. His face, skin, eyes, and hands therefore show no visible sign of undeath. The approved canonical portrait above establishes this living-glamour presentation; what he looks like beneath it remains unrecorded.
 
 ## A human demigod, unlike his siblings
 
@@ -53,7 +56,7 @@ Similarly, [[Demidius's Plan to Save Tradegulf|Demidius-Plan-to-Save-Tradegulf]]
 
 ## Open questions
 
-- Aurellion's exact appearance beyond the Demidius resemblance, class, and level.
+- Aurellion's unglamoured lich appearance, class, and level.
 - Whether he is the same figure as the demiplane's former owner ("Demidius's deceased brother").
 - Whether he is the "other brother" referenced in Demidius's Tradegulf plan, whose memory was removed from Demidius.
 - Why Aphrodite protects him and from whom.

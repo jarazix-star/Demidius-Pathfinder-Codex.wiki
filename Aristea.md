@@ -162,6 +162,7 @@ retroactively replaced by her kobold incarnation.
 - [[Inherited Demiplane]]
 - [[Fatal Flaws]]
 - [[Nereus]]
+- [[Raid on the Maker's Knot|Raid-on-the-Makers-Knot]]
 - [[One Spring of My Own|Sacrifice-of-the-Key-of-Daedalus]]
 - [[Animal Lord of the Tides]]
 - [[Kiss from a Rose]]

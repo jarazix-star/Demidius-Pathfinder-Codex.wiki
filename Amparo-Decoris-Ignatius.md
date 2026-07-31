@@ -144,6 +144,7 @@ component of the [[Scepter of Keto]].
 - [[Demidius's Address to the Senate of Tradegulf|Address-to-the-Senate-of-Tradegulf]]
 - [[Divine Anchoring]]
 - [[Siopi]]
+- [[Raid on the Maker's Knot|Raid-on-the-Makers-Knot]]
 - [[Demidius, Mayor of Tradegulf|Demidius-Mayor-of-Tradegulf]]
 
 - [[Amparo's Artifacts and Signature Items|Amparo-Artifacts]]

@@ -1,6 +1,10 @@
 # Nightmare
 
-> **No art yet.**
+![A Nightmare plane formed around collective fear](images/locations/nightmare-plane.png)
+
+*Canonical planar vista: collective nightmare threads feed an ambiguous
+sleeping core inside a predatory enclosed realm, while Nysia's ward remains
+breached by an open but still-empty back door.*
 
 **Nightmare** planes are built the same way [[Dream]] is, but around a different kind of core: a sleeping god of nightmares, a sleeping Old One, or — more troublingly — the **collective nightmares of a large group of mortals**. The latter can be deliberately manufactured: cultists sometimes build "**Nightmare farms**" specifically to generate enough collective nightmare energy to stabilize a Nightmare plane of their own.
 
