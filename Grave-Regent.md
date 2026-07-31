@@ -39,6 +39,8 @@ The Grave Regent led **the Necropolis** — the same Necropolis targeted by the 
 
 Most of the Silent Council besides Aurellion himself began as servants of **rival pantheons that invaded during previous Cullings**. Aurellion defeated and dominated them, then turned them into tools defending **Nysia** rather than attacking it — meaning the Necropolis, whatever else it was, also functioned as a captured line of defense against outside invasion.
 
+Aurellion's residence — and the Necropolis's main government building — is the **[[Silent Court]]**, a separate building from the Council itself: the meeting room, his own office, and the General's office and quarters occupy the main floor, his laboratory (where he keeps a bodyguard) is on the second floor, and his personal residence is on the third. See [[Silent Court]] for the full layout.
+
 That expedition was fought against a domain led by Demidius's own secretly-living brother — apparently without anyone on the party's side knowing it. At the time of the raid, Aurellion himself was a **Lich**. The reaction to his apparent defeat was mixed: many of the New Gods were glad to see "a Lich" gone, but this page does not yet establish whether anyone recognized who that Lich actually was. The exact relationship between his leadership, the expedition's events and casualties, and how he survived his own apparent destruction to end up alive and hidden under Aphrodite's protection is the story the user still has to write out in full.
 
 ## Possible connection to the inherited demiplane
@@ -74,6 +76,7 @@ Similarly, [[Demidius's Plan to Save Tradegulf|Demidius-Plan-to-Save-Tradegulf]]
 - [[Demidius's Plan to Save Tradegulf|Demidius-Plan-to-Save-Tradegulf]]
 - [[Notable Figures]]
 - [[Silent Council]]
+- [[Silent Court]]
 - [[Praxius]]
 - [[Vorun]]
 - [[Seraphel]]

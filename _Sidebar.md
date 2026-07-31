@@ -124,6 +124,7 @@
 - [[Paradox]]
 - [[Grave Regent]]
 - [[Silent Council]]
+- [[Silent Court]]
 - [[Praxius]]
 - [[Vorun]]
 - [[Seraphel]]

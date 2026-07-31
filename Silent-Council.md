@@ -4,7 +4,7 @@
 
 The **Silent Council** was the ruling body of **the Necropolis**, headed by **[[Aurellion|Grave-Regent]]**, the Grave Regent — [[Demidius Thorne]]'s secret third brother, a **Lich** at the time the party raided the Necropolis during the [[Necropolis Expedition|Necropolis-Expedition]].
 
-Ledgers recovered from the **Silent Court** separately exposed a slave-sales network reaching into Old Nysia's Merchant Guild, the Ivory Ladder, nobles, senators, and magistrates (see [[Praxius]] and [[Maker's Knot|Makers-Knot]]). Whether "Silent Court" and "Silent Council" name the same body under two names, or two related-but-distinct institutions, has not been confirmed — both terms come from the same source material and are recorded here without being merged outright.
+**Resolved:** "Silent Court" and "Silent Council" are not the same thing. The **[[Silent Court]]** is a building — Aurellion's residence and the Necropolis's main government building — while the **Silent Council** recorded on this page is the ruling body housed there. Ledgers recovered from the Silent Court separately exposed a slave-sales network reaching into Old Nysia's Merchant Guild, the Ivory Ladder, nobles, senators, and magistrates (see [[Praxius]] and [[Maker's Knot|Makers-Knot]]).
 
 ## Confirmed members
 
@@ -25,7 +25,6 @@ The Silent Council's domain was the target of the [[Necropolis Expedition|Necrop
 
 ## Open questions
 
-- Whether "Silent Court" and "Silent Council" are the same institution under two names.
 - The full membership beyond the four confirmed names here.
 - Which specific invading pantheons the dominated members originally served, and when those invasions occurred.
 - Whether any Council members besides Aurellion were removed or killed during the Necropolis Expedition, or whether only he was.
@@ -33,6 +32,7 @@ The Silent Council's domain was the target of the [[Necropolis Expedition|Necrop
 
 ## Related pages
 
+- [[Silent Court]]
 - [[Aurellion|Grave-Regent]]
 - [[Praxius]]
 - [[Vorun]]

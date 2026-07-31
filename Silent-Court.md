@@ -1,0 +1,37 @@
+# Silent Court
+
+> **No art yet.**
+
+The **Silent Court** is a building in the Necropolis: the residence of **[[Aurellion|Grave-Regent]]**, the Grave Regent, and the Necropolis's main government building. This resolves an earlier open question about whether "Silent Court" and "[[Silent Council]]" name the same thing — they do not. The **Silent Council** is the Necropolis's ruling body; the **Silent Court** is the building where that body and its leader are housed.
+
+## Layout
+
+| Floor | Contents |
+|---|---|
+| Basement | Servants' quarters; also holds many mindless or controlled undead, alongside other small rooms scattered throughout the building |
+| 1st floor (main floor) | The actual meeting room; the General's office (presumably **[[Seraphel]]**, general of the Necropolis's undead army); the Grave Regent's own office; the General's quarters |
+| 2nd floor | The Grave Regent's laboratory, where he keeps a bodyguard close at hand |
+| 3rd floor | The Grave Regent's personal residence |
+
+The Silent Court has few actual residents but many servants, housed in the basement alongside — or near — significant numbers of mindless or controlled undead.
+
+## The Grave Regent's bodyguard
+
+Aurellion keeps a bodyguard in his laboratory on the second floor. Their identity, nature, and capabilities have not been recorded.
+
+## Open questions
+
+- The bodyguard's identity and nature.
+- How many servants and undead the Court actually houses, and whether the undead are guards, experiments, or both.
+- Whether the Silent Council convenes in the first-floor meeting room specifically, or elsewhere in the building.
+- The Silent Court's exterior appearance and its place within the wider Necropolis.
+- Whether ledgers recovered from "the Silent Court" (see [[Praxius]] and [[Maker's Knot|Makers-Knot]]) were taken from this specific building.
+
+## Related pages
+
+- [[Silent Council]]
+- [[Aurellion|Grave-Regent]]
+- [[Seraphel]]
+- [[Praxius]]
+- [[Vorun]]
+- [[Necropolis Expedition|Necropolis-Expedition]]

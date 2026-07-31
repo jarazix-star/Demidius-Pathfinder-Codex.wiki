@@ -30,8 +30,13 @@ Seraphel is believed to carry the **Shroud of the Last Light**, a minor artifact
 - The ability to see souls through all forms of concealment, including effects like *nondetection* and *mindblank*.
 - The ability to cast **Mythic Enervation** as a mass spell, three times per day.
 
+## Possible quarters at the Silent Court
+
+The **[[Silent Court]]** — Aurellion's residence and the Necropolis's main government building — has a General's office and General's quarters on its main floor. Seraphel, as general of the Necropolis's undead army, is the most likely occupant of both, though this page does not assert that identification as directly confirmed.
+
 ## Open questions
 
+- Whether Seraphel is in fact the "General" whose office and quarters occupy the Silent Court's main floor.
 - Seraphel's correct pronouns, to be confirmed directly.
 - The circumstances of her original defeat as a Solar General, and who or what raised her as a Wight.
 - Her exact level, combat statistics, and role (if any) during the Necropolis Expedition.
@@ -41,6 +46,7 @@ Seraphel is believed to carry the **Shroud of the Last Light**, a minor artifact
 ## Related pages
 
 - [[Silent Council]]
+- [[Silent Court]]
 - [[Apollo]]
 - [[Aurellion|Grave-Regent]]
 - [[Praxius]]

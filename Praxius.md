@@ -2,7 +2,7 @@
 
 > **No art yet.**
 
-**Praxius** — also recorded as **Praxus, the Flesh Artisan** — is a **Drow noble wizard** who sits on the Necropolis's **[[Silent Council]]** as head of its forges, and separately, the hidden fourth owner of Old Nysia's **Merchant Guild** and the leader of the **Ivory Ladder**, exposed by ledgers recovered from the Silent Court. He sits at the center of a slave-sales network connecting the [[Maker's Knot|Makers-Knot]] to an Underdark city-state, the [[Silent Council]], the Merchant Guild's other ownership, the Ivory Ladder, multiple nobles, roughly fifteen senators, and several magistrates. His Drow ancestry gives that Underdark connection a direct, personal explanation.
+**Praxius** — also recorded as **Praxus, the Flesh Artisan** — is a **Drow noble wizard** who sits on the Necropolis's **[[Silent Council]]** as head of its forges, and separately, the hidden fourth owner of Old Nysia's **Merchant Guild** and the leader of the **Ivory Ladder**, exposed by ledgers recovered from the **[[Silent Court]]**. He sits at the center of a slave-sales network connecting the [[Maker's Knot|Makers-Knot]] to an Underdark city-state, the [[Silent Council]], the Merchant Guild's other ownership, the Ivory Ladder, multiple nobles, roughly fifteen senators, and several magistrates. His Drow ancestry gives that Underdark connection a direct, personal explanation.
 
 ## Confirmed identity
 
@@ -55,5 +55,6 @@ Recorded in `DISCORD_CAMPAIGN_DUMP_EXTRACTION_2026-07-28.md` (downtime-actions-a
 - [[Vornix Drazgul]]
 - [[Notable Figures]]
 - [[Silent Council]]
+- [[Silent Court]]
 - [[Aurellion|Grave-Regent]]
 - [[Necropolis Expedition|Necropolis-Expedition]]
