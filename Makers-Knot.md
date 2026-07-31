@@ -14,6 +14,8 @@ The party's first encounter with the Maker's Knot came long before Vornix's prop
 
 The attitude there was curious: part black market, part almost-militant teamsters' operation, willing to steal from anyone who crossed its workers. At the time this registered only as an odd first impression, not as evidence of the wider corrupt network later exposed by the Silent Court ledgers below.
 
+[[Maarin]] was openly dismissive of the Maker's Knot's claim to Hermes: "Why? They kind of suck and they don't even know who Fiz is. Fakers." — pointing out that they didn't even recognize [[Fizz]], an actual avatar of Hermes, as reason to doubt their legitimacy.
+
 ## Bombs for the Feeding Pits
 
 Leo assisted in a raid on the Maker's Knot that supplied the bombs later thrown, mixed with alchemist's fire and livestock, into the Feeding Pits at the opening of the [[Battle of the Feeding Pits|Battle-of-the-Feeding-Pits]] — killing roughly 1,000 ghouls outright. The raid's own details remain otherwise unrecorded.
@@ -42,6 +44,12 @@ Merchant Guild and the leader of the Ivory Ladder. They also recorded
 contracts priced at roughly **1,000 gp each**, with buyers supplied +1 weapons,
 armor, and shields.
 
+Among the ledgers was a much larger contract: **1,000 +1 weapons, 1,000 +1
+armor, and 1,000 +1 shields**, sold to arm a militia in Nysia — apparently
+prepared in anticipation of [[The Culling]]. The weapons and armor from this
+contract were being stored in **[[Praxius's Tower|Praxius-Tower]]** when it
+exploded, and were lost.
+
 These ledgers explain why the rank and file of the [[Crafter's Bow]] could
 believe they were resisting corruption while their leadership served the
 Maker's Knot.
@@ -50,7 +58,11 @@ Maker's Knot.
 
 After [[Demidius Thorne]] was exposed as the Black Rose and bountied 250,000 gp by the Merchant Guild, and after the Merchant Guild had his ship order cancelled outright, Demidius — isolated, with [[Roy]] vanished and [[Maarin]] at best contentious with him — turned to the Maker's Knot for protection. They offered to remove the bounty by either taking him on as a member, publicly claiming all the credit themselves, or simply protecting him directly, in exchange for 100,000 gp, a job performed for them, or two Hermes Boons.
 
-**Demidius chose to join the Maker's Knot as a member and perform jobs for them — three in total.** The first: some Maker's Knot members were preparing to burn down a blacksmith's business as punishment for allegedly stealing tools from his own apprentice — the same pattern behind the arson rumor above. Demidius suggested threatening the blacksmith to make him stop, rather than burning his business down, based on what he had been told the blacksmith was doing. The Maker's Knot agreed to this alternative on one condition: **Demidius himself had to do the talking**. He agreed, and delivered the threat as **the Black Rose** rather than as himself. The bounty was resolved as a result. The other two jobs remain unrecorded. Tradegulf's other shipbuilders still refuse to deal with Demidius, leaving the Maker's Knot as his only remaining source for a ship.
+The Maker's Knot also advised Demidius to keep his head down for about a month. If he told them about a job he'd done the day before, the day of, or the day after, they would credit it publicly as "his quest."
+
+**Demidius chose to join the Maker's Knot as a member and perform jobs for them — three in total.** He first tried to argue that the coming **[[Necropolis Expedition|Necropolis-Expedition]]** itself should count as the job, reasoning that Hermes guides the dead to the Underworld and the Necropolis therefore falls within his domain — whether the Maker's Knot accepted this argument is unrecorded, and it does not obviously match the specific job that follows.
+
+The first confirmed job: some Maker's Knot members were preparing to burn down a blacksmith's business as punishment for allegedly stealing tools from his own apprentice — the same pattern behind the arson rumor above. Demidius suggested threatening the blacksmith to make him stop, rather than burning his business down, based on what he had been told the blacksmith was doing. The Maker's Knot agreed to this alternative on one condition: **Demidius himself had to do the talking**. He agreed, and delivered the threat as **the Black Rose** rather than as himself. The bounty was resolved as a result. The other two jobs remain unrecorded. Tradegulf's other shipbuilders still refuse to deal with Demidius, leaving the Maker's Knot as his only remaining source for a ship.
 
 ## Information still needed
 
@@ -62,6 +74,8 @@ After [[Demidius Thorne]] was exposed as the Black Rose and bountied 250,000 gp 
 - Whether the blacksmith actually was stealing his apprentice's tools, or whether Demidius was given false information.
 - Whether the Maker's Knot went along with Demidius's threaten-rather-than-burn suggestion, and the outcome if so.
 - The scope and terms of Demidius's ongoing membership in the Maker's Knot.
+- Whether the Maker's Knot accepted Demidius's argument that the Necropolis Expedition itself should count as his job, and the other two jobs beyond the blacksmith.
+- The cause and date of the explosion at [[Praxius's Tower|Praxius-Tower]] that destroyed the militia arms shipment.
 
 ## Related pages
 
@@ -84,3 +98,8 @@ After [[Demidius Thorne]] was exposed as the Black Rose and bountied 250,000 gp 
 - [[Court of Roses]]
 - [[Battle of the Feeding Pits|Battle-of-the-Feeding-Pits]]
 - [[Leo]]
+- [[Maarin]]
+- [[Fizz]]
+- [[Praxius's Tower|Praxius-Tower]]
+- [[Necropolis Expedition|Necropolis-Expedition]]
+- [[The Culling]]

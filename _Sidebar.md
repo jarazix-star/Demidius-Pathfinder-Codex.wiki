@@ -127,6 +127,7 @@
 - [[Silent Court]]
 - [[Praxius]]
 - [[Praxius's Tower|Praxius-Tower]]
+- [[The White Flask]]
 - [[The Forges]]
 - [[Bone Market]]
 - [[Lady Morveth]]

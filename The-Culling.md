@@ -87,6 +87,10 @@ The titles **Black Beard** and **War Lord Santiago** are retained exactly as rep
 
 The New Gods raided Lodingen during the Culling. **Two of the ten Lords of Order champions in Lodingen were killed.** [[Alexander]] is one confirmed casualty; the identity of the second champion has not yet been recorded.
 
+## A militia armed in anticipation
+
+Ledgers recovered from the [[Maker's Knot|Makers-Knot]]'s network recorded a contract for 1,000 +1 weapons, 1,000 +1 armor, and 1,000 +1 shields, sold to arm a militia in Nysia in apparent anticipation of the Culling. The shipment was lost when [[Praxius's Tower|Praxius-Tower]] exploded. See [[Maker's Knot|Makers-Knot]].
+
 ## Exemption peaches
 
 The prize at the [[Misthold Bloodline Tournament]] included magical peaches
@@ -116,3 +120,5 @@ unrecorded.
 - [[Crystal]]
 - [[Events and Timeline]]
 - [[Silent Council]]
+- [[Maker's Knot|Makers-Knot]]
+- [[Praxius's Tower|Praxius-Tower]]

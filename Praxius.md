@@ -39,6 +39,10 @@ Rumor separately holds that **[[Lady Morveth]]**, the vampire who runs the **[[B
 
 **Confirmed after [[Terra Obscura]]'s closure:** the Ivory Ladder, the [[Maker's Knot|Makers-Knot]], the Merchant Guild, and Terra Obscura were all **the same organization** — meaning Praxius's Ivory Ladder/Merchant Guild network and Terra Obscura's reality-warping archmage belonged to one and the same conspiracy, unbeknownst to the party until well after the fact. See [[Court of Roses]] for the full reveal.
 
+## The ivory pin at the White Flask
+
+A lead at **[[The White Flask]]**, a tavern frequented by Ivory Ladder clerks, scholars, accountants, and assistants wearing painted-metal pins shaped like a white spiraling staircase, pointed to a man found there most afternoons whose pin was made of **actual ivory** rather than painted metal — most likely Praxius himself, though this has not been stated as confirmed outright.
+
 ## Open questions
 
 - Praxius's exact appearance, level, and combat statistics for his Bone Golem Shield Guardian and other "greatest creations."
@@ -64,5 +68,6 @@ Recorded in `DISCORD_CAMPAIGN_DUMP_EXTRACTION_2026-07-28.md` (downtime-actions-a
 - [[Silent Court]]
 - [[Praxius's Tower|Praxius-Tower]]
 - [[The Forges]]
+- [[The White Flask]]
 - [[Aurellion|Grave-Regent]]
 - [[Necropolis Expedition|Necropolis-Expedition]]

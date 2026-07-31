@@ -23,6 +23,10 @@ auction pieces. The method and timing of the substitution, the current location
 of the authentic artifacts, and whether the surviving raiders know they were
 deceived remain unrecorded.
 
+## Corruption investigation
+
+Arverdon Palace was also where Demidius and Roy were brought before **[[Prince Luis|Prince-Luis]]** Beaumont, acting as the Crown's Chief Investigator, over the corruption Roy had uncovered (see [[Court of Roses]]). Demidius claimed ignorance and was released; Roy, having reported the Merchant Guild/Terra Obscura/Ivory Ladder/Maker's Knot slaver conspiracy directly to the Crown, was kept for further questioning.
+
 ## Recorded geography
 
 On the Old Nysia map, Arverdon Palace stands south of Tradegulf and southwest of Glistria. The Acis River runs through the Tradegulf–Glistria corridor to its north and east. Exact distances, modern road conditions, and current territorial control beyond the palace remain unrecorded.

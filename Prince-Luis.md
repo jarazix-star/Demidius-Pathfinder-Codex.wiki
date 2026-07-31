@@ -21,6 +21,10 @@
 
 Prince Luis is not conventionally the biological son of **[[Perlot]]** and **[[Queen Lidda Beaumont]]** — he is **magically created**, but was **blessed by Perlot**. Beaumont treats that blessing as continuing proof of Perlot's love for her, and both are referred to as his parents on that basis. This resolves part of an open question on Beaumont's own page about the nature of her connection to Perlot — beyond the shared "our blade" exchange during her duel with Ares, Perlot's blessing over Luis is a second confirmed bond between them. The circumstances of Luis's magical creation, his upbringing, and his relationship with either parent have not been recorded.
 
+## Chief Investigator at Arverdon Palace
+
+Before the Necropolis Expedition, Prince Luis acted as the Crown's **Chief Investigator**, representing [[Queen Lidda Beaumont]] in the investigation into the corruption Roy had uncovered (see [[Court of Roses]]). He presided over Demidius's and Roy's questioning at [[Arverdon Palace]] — the scene where Demidius reunited with Roy for the first time in weeks. Demidius claimed to know nothing and was released; Roy was kept there longer for further questioning.
+
 ## Culling eligibility and the Necropolis
 
 Prince Luis became Culling-eligible shortly before the Necropolis Expedition — the campaign's Culling rules normally require a capstone-level degree of power for eligibility, so his new eligibility marks him as having recently reached that threshold. He led his own force of roughly 500 into the Necropolis. Only about 100 returned, and Luis himself died in the fighting. See [[Necropolis Expedition]].
@@ -48,3 +52,6 @@ Prince Luis has now survived death enough times that people call him "Luis the R
 - [[Demidius Thorne]]
 - [[The Culling]]
 - [[Notable Figures]]
+- [[Court of Roses]]
+- [[Arverdon Palace]]
+- [[Roy]]

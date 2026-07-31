@@ -16,8 +16,13 @@ Praxius allows no one inside his tower except his own experiments and his shield
 - **Two Chimera guard dogs**.
 - His **Bone Golem/Shield Guardian** bodyguard, which rarely leaves his side.
 
+## Destroyed by explosion
+
+At some point, Praxius's Tower **exploded**. A large militia arms contract — 1,000 +1 weapons, 1,000 +1 armor, and 1,000 +1 shields, sold by the [[Maker's Knot|Makers-Knot]]'s network to arm a militia in Nysia in anticipation of [[The Culling]] — was being stored there at the time and was lost in the blast. The explosion's cause, date, and connection (if any) to the party's own actions have not been recorded.
+
 ## Open questions
 
+- The cause, date, and circumstances of the tower's explosion, and whether the party was involved.
 - What Praxius's tower contains beyond its known residents — his laboratory, materials, and the fleshcrafting work described on his own page.
 - The Drider maids' origin: whether they are among his creations (he is credited with making the first Drider) or independent Drow.
 - The two Chimera guard dogs' exact capabilities.
@@ -35,3 +40,5 @@ Recorded from Discord chat logs.
 - [[Silent Council]]
 - [[The Forges]]
 - [[Aurellion|Grave-Regent]]
+- [[Maker's Knot|Makers-Knot]]
+- [[The Culling]]

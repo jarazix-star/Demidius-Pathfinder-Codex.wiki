@@ -28,7 +28,11 @@ Between Roy's revelation of the Black Rose's identity and **[[Maarin]]** separat
 
 ## Isolated: Roy gone, Maarin hostile, the ship cancelled
 
-After implicating Demidius, Roy himself **disappeared for a long while** — his reasons, like his reasons for the original revelation, are unrecorded. At the same time, Maarin — who at that point had, at best, a contentious relationship with Demidius, and had herself previously **threatened to kill him** — had separately named him to the authorities as well (see above). With the party still stuck in Tradegulf waiting on his new ship, Demidius judged he needed protection.
+After implicating Demidius, Roy himself **disappeared for a long while**. This is now explained: Roy had discovered that the Merchant's Guild, [[Terra Obscura]], the Ivory Ladder, and the [[Maker's Knot|Makers-Knot]] were all one organization, and that they were **slavers**. Rather than telling the party, he gathered his own information and reported it directly to the Crown — which is why he vanished for weeks. At the same time, Maarin — who at that point had, at best, a contentious relationship with Demidius, and had herself previously **threatened to kill him** — had separately named him to the authorities as well (see above). With the party still stuck in Tradegulf waiting on his new ship, Demidius judged he needed protection.
+
+Demidius was eventually summoned before **[[Prince Luis|Prince-Luis]] Beaumont**, acting as the Crown's Chief Investigator, at **[[Arverdon Palace]]** — and reunited with Roy there for the first time in weeks. Demidius claimed to know nothing and was released; Roy was kept there longer for further questioning. A magistrate's investigation there confirmed that Demidius's bounty was jointly funded by the Merchant's Guild and the Ivory Ladder (now known to be the same organization), and that the Court of Roses already had a reputation for sabotaging guilds and businesses in the area.
+
+This is also specifically how Terra Obscura's wider organization came to know of **Demidius**: Roy publicly stated that the Court of Roses was responsible for their closure, which is what tied Demidius to it in their eyes.
 
 Then the next blow landed: the **Merchant Guild had Tradegulf's shipbuilders cancel Demidius's ship order outright** — the underlying cause of the shipbuilders' earlier full refund to Demidius (see "Reputation and consequences" below; that refund and this cancellation are the same event, now with its motive confirmed).
 
@@ -42,7 +46,9 @@ Feeling he had nowhere else to turn, Demidius asked the **[[Maker's Knot|Makers-
 
 For their help, the Maker's Knot named a price: either **100,000 gp**, or the party completing **a job** for them — or, as a third alternative, being paid in **two Hermes Boons** instead.
 
-**Demidius chose to join the Maker's Knot as a member and perform jobs for them — three in total.** The first: when some Maker's Knot members were preparing to burn down a blacksmith's business — punishment for allegedly stealing tools from his own apprentice — Demidius suggested threatening the blacksmith into stopping instead of burning him out, based on what he'd been told about the theft. The Maker's Knot agreed, on one condition: Demidius himself had to do the talking. He agreed, and delivered the threat as **the Black Rose** rather than as himself. The other two jobs remain unrecorded. The bounty was resolved as a result. Even so, Tradegulf's ordinary merchants and shipbuilders still refused to do business with Demidius afterward, bounty or no. The Maker's Knot became the **only** source Demidius could still get a ship from — a plausible explanation for how his order was ultimately fulfilled despite the Merchant Guild's cancellation, though this page does not assert that the *Dawnrunner* itself was built by the Maker's Knot as directly confirmed.
+The Maker's Knot also advised Demidius to keep his head down for about a month; if he told them of a job within a day either side of doing it, they'd publicly credit it as "his quest."
+
+**Demidius chose to join the Maker's Knot as a member and perform jobs for them — three in total.** He first tried to argue that the coming [[Necropolis Expedition|Necropolis-Expedition]] itself should count as the job, reasoning that Hermes guides the dead to the Underworld and so the Necropolis fell within his domain — whether this was accepted is unrecorded. The first confirmed job: when some Maker's Knot members were preparing to burn down a blacksmith's business — punishment for allegedly stealing tools from his own apprentice — Demidius suggested threatening the blacksmith into stopping instead of burning him out, based on what he'd been told about the theft. The Maker's Knot agreed, on one condition: Demidius himself had to do the talking. He agreed, and delivered the threat as **the Black Rose** rather than as himself. The other two jobs remain unrecorded. The bounty was resolved as a result. Even so, Tradegulf's ordinary merchants and shipbuilders still refused to do business with Demidius afterward, bounty or no. The Maker's Knot became the **only** source Demidius could still get a ship from — a plausible explanation for how his order was ultimately fulfilled despite the Merchant Guild's cancellation, though this page does not assert that the *Dawnrunner* itself was built by the Maker's Knot as directly confirmed.
 
 ## Reputation and consequences
 
@@ -60,9 +66,11 @@ This same collapse of Tradegulf's corrupt guild system is already recorded, with
 
 Roy is the character most closely tied to the Court of Roses name — table discussion elsewhere ties a fear aura and a "suzerain" designation specifically to Roy and to the Court of Roses as a collective, though the exact mechanics of that connection have not been recorded on his page yet.
 
+Investigating the organization also led the party to **[[The White Flask]]**, a tavern frequented by Ivory Ladder clerks and accountants, where a man with an ivory pin — most likely [[Praxius]] himself — could reliably be found most afternoons.
+
 ## Open questions
 
-- Why Roy revealed Demidius's identity to the authorities, and why he disappeared afterward.
+- Why Roy revealed Demidius's identity to the authorities in the first place, before his own disappearance.
 - Why Maarin separately revealed Demidius's identity, and the origin and current state of her contentious relationship with him, including her earlier threat to kill him.
 - Whether the blacksmith actually was stealing his apprentice's tools, or whether Demidius was given false information by the Maker's Knot.
 - The outcome of Demidius's threat as the Black Rose against the blacksmith.
@@ -87,3 +95,7 @@ Roy is the character most closely tied to the Court of Roses name — table disc
 - [[Maker's Knot|Makers-Knot]]
 - [[Tradegulf]]
 - [[Queen Lidda Beaumont]]
+- [[Prince Luis|Prince-Luis]]
+- [[Arverdon Palace]]
+- [[The White Flask]]
+- [[Praxius]]

@@ -228,6 +228,10 @@ underworld mist.
 
 See [[Maarin's Magical Girl Transformation|Maarins-Magical-Girl-Transformation]].
 
+## Opinion of the Maker's Knot
+
+Maarin was openly dismissive of the [[Maker's Knot|Makers-Knot]]'s claim to represent Hermes: "Why? They kind of suck and they don't even know who Fiz is. Fakers." — pointing to their failure to recognize [[Fizz]], an actual avatar of Hermes, as proof of their illegitimacy.
+
 ## Naming Demidius in connection with Terra Obscura
 
 After the Crown closed [[Terra Obscura]], Maarin separately revealed Demidius's name in connection with the operation — alongside [[Roy]]'s own revelation of Demidius as [[Court of Roses|the Black Rose]], this contributed to the Merchant Guild placing a 250,000 gp bounty on Demidius's head. At the time, Maarin's relationship with Demidius was, at best, contentious — she had previously threatened to kill him. Why she made this revelation, and the full history behind that contentious relationship and threat, have not been recorded.
@@ -249,3 +253,5 @@ After the Crown closed [[Terra Obscura]], Maarin separately revealed Demidius's 
 - [[Maarin's Petition to Nereus|Maarins-Petition-to-Nereus]]
 - [[Court of Roses]]
 - [[Terra Obscura]]
+- [[Maker's Knot|Makers-Knot]]
+- [[Fizz]]
