@@ -67,7 +67,7 @@ Roy insists the fifth one isn't about him. No one on the crew believes that, and
 > With that kobold-form twist—  
 > The charts needed… *personal* dry.
 
-([[Aristea]] / [[Aristea Enontië]] — navigator, mage, and cohort. Roy claims the rhyme is "purely meteorological.")
+([[Aristea of the Shifting Tides|Aristea]] / [[Aristea Enontië|Aristea-Enontie]] — navigator, mage, and cohort. Roy claims the rhyme is "purely meteorological.")
 
 ## 8. The Bosun's Bill
 
