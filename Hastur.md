@@ -79,15 +79,17 @@ precipitating event in the chain that eventually led to Siopi's death,
 though she was not killed by Leo directly, and the exact circumstances of
 her death remain separately unrecorded. See [[Leo]] and [[Siopi]].
 
+**The mechanism is now confirmed.** Researching ingredients for Terra Obscura's reality-altering ink, Siopi accidentally opened a gate to a [[Nightmare]] realm inside the party's Tradegulf warehouse — breaching a ward that had until then kept [[Nysia]] immune to Nightmare Creatures. Something crossed through the gate and into her mind, fracturing it into multiple personalities. At least one of those personalities became aware of, and came under the spell of, Hastur. This matches [[Dream]]'s general rule that gods and Old Ones can communicate with mortals through dream — and is likely how a Yellow King cult could begin in Zatera, if one ever does.
+
 This confirms Hastur is not merely dormant background lore: his influence
 has directly shaped at least one major campaign event.
 
 ## Open questions
 
-- The full circumstances, timing, and duration of Siopi's spell — how it
-  began, what it made them do or become, and how (or whether) it ended.
+- The full duration of Siopi's spell and how (or whether) it ended, now that the entry point (her Nightmare-gate accident) is confirmed.
 - Whether Hastur is presently active in Zatera, dormant, or acting only
   through remnants of the Yellow Sign.
+- What, specifically, crossed the Nightmare gate into Siopi's mind, and whether it was Hastur directly or some other Old One/agent that merely gave one of her personalities awareness of him.
 - What "justice for the gods" against Siopi actually required, and whether
   the gods' judgment was just given that Siopi was under Hastur's influence
   rather than acting freely.
@@ -105,6 +107,10 @@ has directly shaped at least one major campaign event.
 - [[Leo]]
 - [[Siopi]]
 - [[Necropolis Expedition]]
+- [[Dream]]
+- [[Nightmare]]
+- [[Terra Obscura]]
+- [[Nysia]]
 - [[Fel]]
 - [[Gods and Divine Factions]]
 - [[Campaign Setting]]

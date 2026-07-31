@@ -111,6 +111,9 @@
 - [[Alexander]]
 - [[Fel]]
 - [[Hastur]]
+- [[Dream]]
+- [[Nightmare]]
+- [[Vara]]
 
 ## Demidius
 

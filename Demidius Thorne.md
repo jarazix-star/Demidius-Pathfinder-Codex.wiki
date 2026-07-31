@@ -144,9 +144,9 @@ Siopi donated half of the money required to open [[Kiss from a Rose]], Demidius'
 
 ### Siopi's betrayal
 
-After the recovery of her erased family (see [[Terra Obscura]]), Siopi became obsessed with the mapmaker's ink and kept studying it despite Demidius's and [[Maarin]]'s warnings to stop. A breakthrough she made left her psyche shattered — and forced her to choose someone to magically age near death, from a set of choices that included a stranger she had only just met. **Siopi chose Demidius instead, and very nearly killed him.**
+Long before Tradegulf, during a side quest recovering a **Seed of the World Tree** (later used by the New Gods to form their own realm), Siopi was forced to choose someone to magically age near death, with the choices including a stranger she had only just met. **She chose Demidius instead, and very nearly killed him.**
 
-Demidius considered this a betrayal. Afterward, he did not push hard to make Siopi stop, unlike Maarin, who remained desperate to help her. Whether this incident contributed to Siopi's later vulnerability to [[Hastur]]'s spell has not been confirmed. See [[Siopi]] for the full account.
+Demidius considered this a betrayal, and it colored his response much later, after Terra Obscura, when Siopi grew obsessed with the mapmaker's ink and Demidius and [[Maarin]] both urged her to stop: he did not push hard, not because of that new situation, but because of this older one. Maarin, who did not carry that history, remained desperate to help Siopi regardless. See [[Siopi]] for the full account of both incidents.
 
 Demidius's deceased brother, whose demiplane he inherited and whose possible reincarnation as [[Bix]] remains uncertain, is a separate sibling. Other siblings remain unidentified and are the object of Demidius's continuing search.
 

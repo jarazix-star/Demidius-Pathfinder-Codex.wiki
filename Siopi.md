@@ -55,6 +55,12 @@ stasis. Confirmed fellow survivors included [[Maarin]], [[Kaelen Thorne]],
 stasis and the exact chain of events connecting the kraken attack to Sounon
 remain unknown.
 
+## The Seed of the World Tree: an old betrayal
+
+Long before Tradegulf, during a side quest in which the party recovered a **Seed of the World Tree** (later used by the New Gods to form their own realm — see [[Filius]], whose own divine domain is the World Tree, for a possible but unconfirmed connection), Siopi was forced to choose someone to magically age near death, with the available choices including someone she had only just met. **She chose her own brother, Demidius, instead — and very nearly killed him.**
+
+Demidius considered this a betrayal. It predates and is separate from the Terra Obscura and ink-research events below, but its effect on their relationship carried forward: it is the reason Demidius did not push hard to stop Siopi's later, separate obsession with the mapmaker's ink (see "Obsession, a breakthrough, and a shattered mind" below) — not because of that later incident itself, but because of this earlier one.
+
 ## Terra Obscura: her people lost, then recovered
 
 Before Siopi's death, they took part in the investigation of **[[Terra Obscura]]**, Tradegulf's Cartography Guild — not as part of the [[Court of Roses]] alias that Roy and Demidius used, since Siopi generally followed [[Maarin]]'s lead rather than theirs, but alongside the operation all the same. Its archmage mapmaker used ink that made whatever it drew real — and made whatever a map left out cease to exist. When the party confirmed this by testing the ink themselves, they also confirmed its cost: the mapmaker's "impossible" map of the Isles of Berres had already erased **Siopi's own people and her mother** from existence simply by omitting them.
@@ -63,15 +69,17 @@ While the rest of the party dealt with the Maker's Knot and the Black Rose fallo
 
 This makes Terra Obscura's cost to Siopi a recovered loss rather than a permanent one, though the current record does not establish how the ordeal — the erasure, the reclusiveness, or the recovery — shaped Siopi's later path toward the circumstances of their own death below. See [[Terra Obscura]] for the full account.
 
-## Obsession, a breakthrough, and a shattered psyche
+## Obsession, a breakthrough, and a shattered mind
 
-Even after her family's recovery, Siopi did not stop studying the mapmaker's ink. She became **obsessed**, continuing to explore it on her own, and eventually made a **breakthrough** — at the cost of **severe mental damage**.
+Even after her family's recovery, Siopi did not stop studying the mapmaker's ink. She discovered that part of its ingredients came from **[[Dream]]** — and during an experiment researching this, she accidentally **opened a gate to a Nightmare Realm within the party's Tradegulf warehouse**. See [[Nightmare]] for the plane's nature.
 
-Both [[Demidius Thorne]] and [[Maarin]] advised Siopi to stop. Whatever the breakthrough required, it forced Siopi to choose someone to magically age to near death, with the available choices including someone she had only just met. **Siopi chose her own brother, Demidius, instead — and very nearly killed him.**
+Something crossed through the gate and into Siopi's mind. She emerged afflicted with **multiple personalities** — and at least one of those personalities became **aware of [[Hastur]]**. This is the confirmed mechanism behind "Siopi under Hastur's spell" (see [[Hastur]] and "Death and legacy" below): not a direct confrontation with Hastur, but a mind fractured open by something that came through her own Nightmare-realm accident.
 
-Demidius considered this a betrayal, and afterward did not push hard to make Siopi stop. Maarin, by contrast, remained desperate to help her. Despite her shattered psyche, Siopi pressed forward regardless.
+Both [[Demidius Thorne]] and [[Maarin]] advised Siopi to stop this research. Demidius did not push hard — not because of this incident, but because of the older betrayal described above. Maarin, by contrast, remained desperate to help her regardless.
 
-This episode is a strong, though unconfirmed, candidate explanation for how Siopi later became vulnerable to **[[Hastur]]**'s spell (see below): a mind already broken by the map's breakthrough may have been easier to seize.
+**Siopi's own view of the risk:** she has already died twice, in ways she couldn't control. She held herself together afterward. She saved her own family from the map, but could not save everyone else still trapped by it, and that guilt weighs on her — so she throws herself at whatever dangerous work might help, reasoning that if it kills her, at least she has some control over how. Ruling out failed approaches, however costly, still counts to her as progress.
+
+For a stretch of downtime, Siopi holed up almost entirely with her crafting equipment, trying and failing to replicate the power of **a compass** — most likely a reference to the Wayfinders that bypass Poseidon's navigation curse (see [[Strategic Assets]]), though this is not stated outright. She does not need to sleep, but also did not take the time to meditate and recover her own resources; her research included examining every inch of the map of the Isles of Berres alongside countless alchemical and magical experiments. Isolating herself this way left her Will save at only **+15**.
 
 ## Death and legacy
 
@@ -83,7 +91,7 @@ The date, location, cause, killer, and witnesses of Siopi's death remain
 unrecorded. The current account does not establish that a sibling killed them
 or that their power transferred through [[Tenor]]'s bloodline rite.
 
-One precipitating event is now confirmed: at some point Siopi came under the
+One precipitating event is now confirmed: after her mind was fractured into multiple personalities by whatever crossed the Nightmare gate she opened (see above), at least one of those personalities came under the
 spell of **[[Hastur]]**, and in response the gods sent **[[Leo]]**, then
 Champion of Hermes, to bring Siopi "to justice for the gods." This event
 eventually led to Siopi's death — but Siopi was not killed by Leo, and the
@@ -117,13 +125,13 @@ No memorial, burial place, surviving equipment, will, divine afterlife, or possi
 - Circumstances under which they met Demidius.
 - Date, place, and cause of death.
 - Fate of their equipment, remains, soul, and unfinished obligations.
-- The full circumstances of Hastur's spell over Siopi, and exactly what "justice for the gods" against them entailed.
+- The full circumstances of Hastur's spell over Siopi's afflicted personality, and exactly what "justice for the gods" against them entailed.
 - Whether the recovery of her people and mother from Terra Obscura connects to her later fate, and how their return affected her afterward.
 - The exact mechanism and number of Boons spent to retrieve people from outside time and space, and whether this could be repeated for others.
-- What the "breakthrough" Siopi made with the map's ink actually was, and why it required aging a chosen person near death.
-- Why Siopi chose Demidius over a stranger she had just met, and whether it was deliberate or a symptom of her deteriorating mind.
+- The full details of the Seed of the World Tree side quest, and why Siopi was forced to choose someone to age near death during it.
 - Whether Demidius and Siopi's relationship recovered at all before her death, given his belief that she betrayed him.
-- Whether the shattered psyche from this breakthrough directly enabled Hastur's later spell over her.
+- What, specifically, crossed the Nightmare gate into Siopi's mind, and whether her other personalities besides the one aware of Hastur have been identified.
+- Whether "the compass" Siopi tried to replicate refers to a Wayfinder specifically or something else entirely.
 
 ## Related pages
 
@@ -142,3 +150,7 @@ No memorial, burial place, surviving equipment, will, divine afterlife, or possi
 - [[Terra Obscura]]
 - [[Court of Roses]]
 - [[Boons]]
+- [[Dream]]
+- [[Nightmare]]
+- [[Filius]]
+- [[Strategic Assets]]

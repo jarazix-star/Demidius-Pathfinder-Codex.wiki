@@ -40,6 +40,8 @@ Filius is a mortal god associated with the World Tree. The tree-and-root emblems
 
 The campaign record has not yet defined the World Tree itself, Filius's route to godhood, his divine domains, his worshipers, or whether he serves the tree as guardian, avatar, descendant, priest, or another kind of divine representative.
 
+A pre-Tradegulf side quest saw the party recover a **Seed of the World Tree**, which the New Gods used to form their own realm. Whether this connects to Filius's own status as the World Tree's mortal god has not been confirmed, but the parallel is strong enough to flag. See [[Siopi]] for the side quest itself, recorded there because of an unrelated, darker event that also occurred during it.
+
 ## Maarin's first Dark Prophecy
 
 [[Maarin]] found Filius because her first vision from the Dark Prophecy Fatal Flaw showed a stone-covered man wielding a staff that appeared to be made from a branch of Yggdrasil. A cloaked figure with a golden scythe killed the man, triggering Gaia's awakening, a primordial war against every pantheon, the collapse of the Material Plane, and the erasure and recreation of the cosmos by an unidentified observer outside reality.
@@ -99,3 +101,4 @@ During downtime, Filius visits a park and plays cards with a group of three old 
 - [[Battle for the Bone Market|Battle-for-the-Bone-Market]]
 - [[Bone Market]]
 - [[Vorun]]
+- [[Siopi]]

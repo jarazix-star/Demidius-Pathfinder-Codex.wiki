@@ -43,6 +43,10 @@ undertaken by the heroes.
 
 Somewhere on Nysia stands the great tower of an archmage the party freed from petrification at the [[Sunken Temple of Sarpedon|Sunken-Temple-of-Sarpedon]]. Her tower and its walled grounds — roughly the size of a township — had been sealed behind an unopenable gate for 1,000 years, with her trapped apprentices and staff dying inside over that span; a town grew up outside the walls in the meantime. When she finally walked back in through the gate, it caused a great uproar among the townsfolk. See [[The Journey to Nysia|Journey-to-Nysia]] for the full account. The tower's exact location within Nysia has not been recorded.
 
+## A broken ward against Nightmare Creatures
+
+Nysia was formerly warded against **Nightmare Creatures** entirely, thanks to a ward set by **[[Vara]]** while she was still mortal. That ward has now been breached: [[Siopi]], researching ink ingredients drawn from [[Dream]], accidentally opened a gate to a [[Nightmare]] realm inside the party's Tradegulf warehouse, giving Nightmare creatures a back door into Nysia. As of the last report, nothing has yet come through to actively harm anyone — but the door stands open. See [[Nightmare]] and [[Terra Obscura]].
+
 ## Government and current era
 
 Nysia rose as a semi-constitutional monarchy. [[Queen Lidda Beaumont]] rules
@@ -71,6 +75,7 @@ and the continent as a whole remain incompletely recorded.
 - Which historical settlements remain inhabited in 150 P.A.
 - The present political authority governing Glistria and Tradegulf beneath or
   alongside the Crown.
+- Whether anything has yet come through the Nightmare gate in Tradegulf, and whether the ward can be repaired.
 
 ## Related pages
 
@@ -79,6 +84,10 @@ and the continent as a whole remain incompletely recorded.
 - [[Glistria]]
 - [[Tradegulf]]
 - [[Arverdon Palace]]
+- [[Nightmare]]
+- [[Dream]]
+- [[Vara]]
+- [[Siopi]]
 - [[Queen Lidda Beaumont]]
 - [[Campaign Setting]]
 - [[People and Places]]

@@ -26,6 +26,8 @@ approximately **three hours** under the recorded conditions.
 
 Long before the [[Battle for Tradegulf]], the party first arrived in Tradegulf — the region's largest port — after [[The Journey to Nysia|Journey-to-Nysia]], having gated there from the [[Isles of Berres]] aboard the *[[Pumpkin Spice]]*. There they visited the city's temples (including a large temple of [[Persephone]] and the [[Maker's Knot|Makers-Knot]], the city's unusual temple of Hermes), commissioned the *[[Dawnrunner]]* and *[[Matcha Frappuccino]]* from local shipbuilders, sold the *Pumpkin Spice*, and rented a warehouse while the crew took jobs with the local guard during construction.
 
+That same warehouse later became the site of [[Siopi]]'s accident: researching ink ingredients drawn from [[Dream]], she opened a gate to a [[Nightmare]] realm inside it, breaching the ward that had kept [[Nysia]] immune to Nightmare Creatures. See [[Nightmare]] for the ongoing consequences.
+
 ## Battle and immediate aftermath
 
 The [[Battle for Tradegulf]] killed Declan, [[Aristea]], and [[Sly]]. Its final
@@ -100,3 +102,6 @@ Nysian authority. Control of the city could influence:
 - [[The Journey to Nysia|Journey-to-Nysia]]
 - [[Pumpkin Spice]]
 - [[Maker's Knot|Makers-Knot]]
+- [[Nightmare]]
+- [[Dream]]
+- [[Siopi]]

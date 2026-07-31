@@ -132,6 +132,7 @@ The Deck is deliberately excluded from normal procedure. It remains untouched an
 - Determine who now controls the Wayfinder associated with [[Sly]], Declan's deceased second-in-command.
 - Confirm the Scepter of Keto's current custody, activation, range, and ship or fleet capacity now that it is fully assembled.
 - Track the Merchant Guild's 250,000 gp bounty on Demidius (exposed as the Black Rose of the [[Court of Roses]]) and the Court of Roses's blacklisting in Tradegulf — both active threats until confirmed otherwise.
+- Monitor the open [[Nightmare]] gate in Tradegulf's warehouse: Nysia's ward against Nightmare Creatures is breached, and nothing is currently known to have come through, but the door remains open.
 
 ## Related pages
 
@@ -144,6 +145,8 @@ The Deck is deliberately excluded from normal procedure. It remains untouched an
 - [[Campaign Setting]]
 - [[Court of Roses]]
 - [[Terra Obscura]]
+- [[Nightmare]]
+- [[Dream]]
 - [[Sunlit Chain]]
 - [[Old Nysia]]
 - [[Kiss from a Rose]]
