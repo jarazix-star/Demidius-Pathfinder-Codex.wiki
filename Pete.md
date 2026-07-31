@@ -58,10 +58,15 @@ Pete's partner, Fizz, is a gnome avatar of Hermes. Fizz's pronouns, powers, duti
 
 The reference sheet preserves Pete's confirmed identity as a male gnome, artificer, merchant, Dawnrunner shopkeeper, Glistria shop owner, and seller of surprise boxes. His precise face, hair, mustache, goggles, clothing, tools, shop interior, box designs, and portal-device details remain interpretive unless confirmed separately.
 
+## Charity founded in Tradegulf
+
+During a downtime action, Pete teamed up with [[Tulip]], [[Alley]], [[Valax]], and [[Fizz]] to found a charity in [[Tradegulf]] giving away free food, hot meals, tents, and bedrolls to anyone who needs them.
+
 ## Related pages
 
 - [[Dawnrunner]]
 - [[Matcha Frappuccino]]
+- [[Tradegulf]]
 - [[Glistria]]
 - [[Fizz]]
 - [[Hermes]]

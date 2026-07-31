@@ -58,9 +58,11 @@ exchange for protection payments that many residents presently regard as
 reasonable.
 
 The supplied campaign art also depicts members of the two allied crews helping
-the hungry and constructing shelters after Aristea's return. This establishes
-the relief effort as part of the campaign's visual record, but the organizers,
-funding, scale, and duration of that work have not yet been recorded.
+the hungry and constructing shelters after Aristea's return. The organizers
+are now confirmed: [[Tulip]], [[Alley]], [[Valax]], and [[Pete]] teamed up
+with [[Fizz]] during a downtime action to found a charity giving away free
+food, hot meals, tents, and bedrolls to anyone who needs them. Its funding,
+scale, and duration beyond that founding act have not yet been recorded.
 
 ## Strategic importance
 

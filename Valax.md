@@ -37,11 +37,16 @@ Valax personally holds four of the eight — half of every piece currently accou
 - Whether his four pieces are related to the shard sold at the Grand Artifact Auction.
 - His personality, history, and relationship to Maarin and the rest of the *Matcha Frappuccino*'s crew.
 
+## Charity founded in Tradegulf
+
+During a downtime action, Valax teamed up with [[Tulip]], [[Alley]], [[Pete]], and [[Fizz]] to found a charity in [[Tradegulf]] giving away free food, hot meals, tents, and bedrolls to anyone who needs them.
+
 ## Related pages
 
 - [[Shard of the Shield of Ajax|Shard-of-the-Shield-of-Ajax]]
 - [[Matcha Frappuccino]]
 - [[Maarin]]
+- [[Tradegulf]]
 - [[Roy]]
 - [[Echidna]]
 - [[Party Roster]]

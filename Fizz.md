@@ -27,9 +27,14 @@ Fizz has thick, vivid purple hair and a neatly groomed, medium-length orange bea
 
 The portrait establishes Fizz as a distinctly gnomish separate person associated with Hermes and preserves his purple hair and orange beard. The workshop, clothing, equipment, portal views, and precise facial proportions remain interpretive unless confirmed separately.
 
+## Charity founded in Tradegulf
+
+During a downtime action, Fizz teamed up with [[Tulip]], [[Alley]], [[Valax]], and [[Pete]] to found a charity in [[Tradegulf]] giving away free food, hot meals, tents, and bedrolls to anyone who needs them.
+
 ## Related pages
 
 - [[Pete]]
 - [[Hermes]]
 - [[Dawnrunner]]
+- [[Tradegulf]]
 - [[Glistria]]

@@ -40,13 +40,23 @@ Beaumont's visual reference depicts a short, youthful-looking queen with warm br
 
 She carries a tall heater shield decorated with a radiant gold sword or compass-like emblem and the full-length longsword described in the account of Ares's death. Its red hilt wrapping and multiple prominent red tassels make the battle weapon unmistakable. The white, gold, lavender, and crimson palette combines royal, sacred, and martial imagery. Her crown, shield, armor, and gemstones have no recorded magical properties.
 
+## Age, ancestry, and Perlot
+
+Beaumont is over **200 years old** and appears to be a **halfling** — in truth, she is a **halfling-shaped aasimar**. Despite her age and status, she remains unmarried. By all appearances she is still waiting for **[[Perlot]]** to propose to her.
+
+Her son, **[[Prince Luis|Prince-Luis]]**, was not conventionally conceived — he is **magically created**, but was **blessed by Perlot**. In Beaumont's own view, that blessing only reinforces how much Perlot loves her, rather than raising any doubt about their relationship.
+
+## Four Cullings
+
+The coming Culling will be the **fourth** on record, and the fourth that Beaumont has personally been forced to participate in. It will also be the **first** Culling for which **Prince Luis** is eligible.
+
 ## Closing Terra Obscura
 
 Beaumont personally responded when her forces were summoned by the alarms the party triggered while trying to steal the reality-altering artifact from [[Terra Obscura]]'s archmage mapmaker. Rather than flee past her, the party — operating as the [[Court of Roses]] — chose to tell her directly what they'd learned and hand over their research. She took the danger seriously: her forces took over Terra Obscura, the mapmaker and his artifact were never seen again, and she personally closed the guild. See [[Terra Obscura]] for the full account.
 
 ## Information still needed
 
-- Ancestry, class, level, alignment, and abilities before and after ascension.
+- Class, level, and abilities before and after ascension (ancestry now confirmed: halfling-shaped aasimar).
 - Nysia's geography, government, military, culture, and divine institutions.
 - Beaumont's history before the Culling and the basis of her claim to rule.
 - The nature of her relationship with Perlot and their red-tasseled blade.

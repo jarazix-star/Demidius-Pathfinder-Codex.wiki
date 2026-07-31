@@ -91,6 +91,7 @@
 - [[Demidius's Speech to the Crafter's Bow|Demidius-Speech-to-the-Crafters-Bow]]
 - [[Cobras]]
 - [[Grand Artifact Auction]]
+- [[Auction Houses]]
 - [[Auction Artifact Catalog]]
 - [[Rescue of Philomela Thorne]]
 - [[Sly]]

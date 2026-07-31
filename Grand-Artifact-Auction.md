@@ -46,6 +46,18 @@ Every lot has a dedicated illustrated entry in the
 [[Auction Artifact Catalog]]. Images for artifacts without a confirmed
 appearance are interpretive visualizations rather than new canon.
 
+## Commercial rules
+
+The Arverdon Palace auction is held **once a year**, and is considered the **premier auction in the world**, drawing many powerful individuals from across the world each time it runs. As of [[Aristea]]'s inquiry, the next running is **two months out**.
+
+- Sellers must submit their item at least **one month** before the auction, though the house prefers earlier submissions to help drum up interest.
+- On submission, the house evaluates the item and pays the seller the amount it sets as the **minimum bid** up front.
+- After the item sells, the house takes a **30% commission** and pays the seller the difference.
+- If the item is stolen for any reason, the house **doubles** the minimum-bid payment already given (e.g., a 100,000 gp minimum-bid payment becomes another 100,000 gp on top).
+- Every item auctioned here must have a **minimum market value of 100,000 gp**.
+
+See [[Auction Houses]] for the other three auction houses [[Aristea]] identified operating in the area, and how their rules compare.
+
 ## Immediate aftermath
 
 Just after the auction, [[Demidius Thorne]] gave an impassioned
@@ -95,7 +107,7 @@ campaign concerns.
 
 ## Information still needed
 
-- The auction's host, auctioneer, rules, currency, and bidding procedures.
+- The auctioneer's identity and exact bidding procedures and currency (commercial terms are otherwise now recorded above).
 - The invited bidders, divine factions, nations, and Pirate Lords represented.
 - The buyers, sellers, and present owners of the recorded lots.
 - The mechanics of every lot other than Heartthorn Ward.
@@ -117,3 +129,5 @@ campaign concerns.
 - [[Artifacts]]
 - [[Strategic Assets]]
 - [[Events and Timeline]]
+- [[Auction Houses]]
+- [[Aristea]]

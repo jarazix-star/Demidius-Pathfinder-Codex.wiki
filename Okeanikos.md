@@ -107,6 +107,14 @@ children. The record does not establish that the shields were related or that
 either remained in the temple when the egg was recovered. See [[Nereus]] and
 [[Shard of the Shield of Ajax]].
 
+## Nereids of the Glittering Sea, and Galatea
+
+During downtime, Okeanikos spends time getting to know the local Nereids of the Glittering Sea. His favorite is **Galatea**, whom he calls really beautiful — a reaction [[Aelwyn]] seems annoyed by. Maarin joined the conversation; Galatea, excited to talk with Maarin about how terrible Poseidon and all of Poseidon's children are, thanked both Maarin and Okeanikos afterward and blessed them, granting an untyped **+5 bonus to swim checks**.
+
+Afterward, Okeanikos left Galatea and waited for [[Demidius Thorne]] to return, hoping Demidius could explain to him what love feels like — not understanding that Demidius has no closing game of his own.
+
+Separately, Razin joined Okeanikos and Maarin at the docks fishing with a new friend Okeanikos had made: a crotchety old man (not [[Filius]]) whose knees act up whenever a storm is brewing.
+
 ## Sorcerer and Dragon Disciple
 
 Okeanikos is a sorcerer and Dragon Disciple. His exact bloodline, spell selection, Dragon Disciple level, draconic heritage, breath weapon, natural attacks, defenses, and transformation features have not yet been recorded.
@@ -144,3 +152,5 @@ the kobold fled. He received **2 Boons** when the party completed the trial.
 - [[Godling Bloodlines]]
 - [[Gods and Divine Factions]]
 - [[Maarin's Petition to Nereus|Maarins-Petition-to-Nereus]]
+- [[Aelwyn]]
+- [[Filius]]

@@ -69,9 +69,14 @@ She wears layered black and dark-brown leather, cloth, straps, buckles, and piec
 - Story of her courtship and wedding with Tulip.
 - Working relationships with Amparo and the other officers.
 
+## Charity founded in Tradegulf
+
+During a downtime action, Alley teamed up with [[Tulip]], [[Valax]], [[Pete]], and [[Fizz]] to found a charity in [[Tradegulf]] giving away free food, hot meals, tents, and bedrolls to anyone who needs them.
+
 ## Related pages
 
 - [[Tulip]]
+- [[Tradegulf]]
 - [[Matcha Frappuccino]]
 - [[Maarin]]
 - [[Hermes]]

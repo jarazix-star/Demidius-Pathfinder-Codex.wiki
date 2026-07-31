@@ -62,6 +62,10 @@ His bare stone feet, worn surfaces, living growth, and solemn expression combine
 
 ![Filius original visual reference](images/filius-reference.png)
 
+## Card games with the Oreads
+
+During downtime, Filius visits a park and plays cards with a group of three old Oread men, each standing between **7 and 9 feet tall**. All three speak **Ancient Cyclops** and talk very slowly.
+
 ## Information still needed
 
 - Exact age and his history before petrification.

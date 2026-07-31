@@ -9,17 +9,17 @@
 | Field | Recorded information |
 |---|---|
 | Name | Prince Luis |
-| Father | [[Perlot]] |
+| Father | [[Perlot]] (not biological — magically created, then blessed by Perlot) |
 | Mother | [[Queen Lidda Beaumont]] |
 | Title | Prince |
-| Culling eligibility | Became eligible shortly before the [[Necropolis Expedition]] |
+| Culling eligibility | Became eligible shortly before the [[Necropolis Expedition]] — his first Culling |
 | Necropolis Expedition | Led a force of approximately 500; approximately 100 survived; Luis died |
 | Current status | Alive — resurrected through an expensive ritual performed by [[Demidius Thorne]] |
 | Epithet | "Luis the Roach," for surviving death so many times |
 
 ## Parentage
 
-Prince Luis's parents are Perlot, a lawful-good minor god of Law, War, and Community, and Queen Lidda Beaumont, the ruler of Nysia and Minor Goddess of Dueling. This resolves part of an open question on Beaumont's own page about the nature of her connection to Perlot — beyond the shared "our blade" exchange during her duel with Ares, the two are parents of at least one child. The circumstances of Luis's birth, upbringing, and relationship with either parent have not been recorded.
+Prince Luis is not conventionally the biological son of **[[Perlot]]** and **[[Queen Lidda Beaumont]]** — he is **magically created**, but was **blessed by Perlot**. Beaumont treats that blessing as continuing proof of Perlot's love for her, and both are referred to as his parents on that basis. This resolves part of an open question on Beaumont's own page about the nature of her connection to Perlot — beyond the shared "our blade" exchange during her duel with Ares, Perlot's blessing over Luis is a second confirmed bond between them. The circumstances of Luis's magical creation, his upbringing, and his relationship with either parent have not been recorded.
 
 ## Culling eligibility and the Necropolis
 

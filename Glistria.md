@@ -17,9 +17,7 @@ defensive works, parks, taverns, workshops, and ruins.
 
 The supplied map is cropped along portions of the southern and western edges. It establishes mapped names and relative positions but does not prove that every depicted site survives or retains the same function in 150 P.A. The map has been preserved without generative alteration so that its labels and spatial relationships remain authoritative.
 
-The destruction of Glistria's cartography guild killed approximately **500
-people**. This loss damaged both the city and a body of navigational expertise
-that was unusually valuable in the cursed waters of the Isles of Berres.
+> **Correction:** an earlier pass of this page attributed a cartography guild's destruction (~500 dead) to Glistria. That guild was **[[Terra Obscura]]**, in **[[Tradegulf]]**, not Glistria — see that page for the full account. This line is corrected rather than repeated.
 
 ## Geographic setting
 
@@ -49,7 +47,7 @@ that was unusually valuable in the cursed waters of the Isles of Berres.
 - **The Keep** — the dominant central fortified complex.
 - **Courthouse** — north of the Keep in North Knightskeep Borough.
 - **Hell's Gate** — a southeastern gate or fortified entrance.
-- **Gatekeeper's Key** — a named complex near Hell's Gate.
+- **Gatekeeper's Key** — a named complex near Hell's Gate; one of five known Monoliths in Glistria (see below), destroyed three days before rumors of the wider set of five began circulating.
 - **Shattered Tower** — a ruined or damaged tower south of the central districts.
 - **Stone of Emvolos** — a monumental site in Highdale.
 - **Stormspire** — a named eastern landmark near the cliffs; its relationship to the floating city ruled by [[The Storm King]] is not established.
@@ -73,6 +71,16 @@ Prominent named establishments include the Merchant's Guild, Thilymneus' Masonry
 
 The map also marks **Lover's Park** and **the Rose Pavilion** as public or landscaped spaces. These labels suggest a highly specialized urban economy, but no current proprietors, prices, services, or factional affiliations have been recorded.
 
+## The five Monoliths
+
+Rumor after **[[Queen Lidda Beaumont]]**'s closure of [[Terra Obscura]] holds that the **Gatekeeper's Key** was not a one-of-a-kind landmark: there are actually **five Monoliths** in Glistria in total. Their origin is disputed —
+
+- some claim a lost society created them;
+- others dismiss them as fancy rocks with a fine polish;
+- a few claim they are actually **prisons**.
+
+The Gatekeeper's Key itself was destroyed three days before these rumors began circulating. Several people claim to have seen someone rooting through the rubble before fleeing into the night; that person's identity is unrecorded.
+
 ## Campaign relevance
 
 Glistria lies on the road and river corridor east of Tradegulf and near [[Arverdon Palace]], making it potentially important to any future Nysian operation. Its Keep, gates, markets, guilds, shrines, and coastal position could make it a major political, logistical, or military center. Those roles remain possibilities until current campaign information confirms them.
@@ -87,6 +95,8 @@ Glistria lies on the road and river corridor east of Tradegulf and near [[Arverd
 - Whether Glistria has a harbor or navigable access from the Acis River.
 - Whether the local Stormspire has any connection to [[Stormspire]], the Storm King's floating city.
 - Sites beyond the cropped southern and western edges of the supplied map.
+- The other four Monoliths' locations, and whether any theory about their origin (lost society, ordinary stone, or prisons) is correct.
+- Who was seen in the Gatekeeper's Key's rubble, and what they were looking for.
 
 ## Related pages
 
@@ -103,3 +113,4 @@ Glistria lies on the road and river corridor east of Tradegulf and near [[Arverd
 - [[People and Places]]
 - [[Kiss from a Rose]]
 - [[Events and Timeline]]
+- [[Terra Obscura]]

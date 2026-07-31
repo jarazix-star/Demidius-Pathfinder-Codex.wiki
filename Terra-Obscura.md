@@ -62,6 +62,10 @@ She took it seriously. Her forces moved in and took control of Terra Obscura. Ne
 - Adds a rare recorded loss: the party fighting and losing a direct confrontation.
 - Gives Queen Lidda Beaumont a second confirmed instance of decisive, trusted intervention on the party's behalf.
 
+## A later, much larger destruction
+
+Sometime after the Crown closed Terra Obscura, an explosion erased the guild and most of the surrounding district entirely, killing roughly 500 people. The stated reason: someone had left "the key to Tartarus" behind at Terra Obscura, and [[Hades]] personally destroyed the site to retrieve it rather than risk anyone else finding it. Reaction among the party and onlookers was confusion — the guildmaster had already been dealt with, so the explosion seemed to come from nowhere. Whether the "artifact of overwhelming magic" seen in the archmage's pocket during the original takedown is the same object as this later "key to Tartarus" has not been confirmed. See [[Tartarus]].
+
 ## Open questions
 
 - The archmage mapmaker's name.

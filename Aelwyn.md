@@ -22,6 +22,10 @@ The Sunken Enclave has placed a bounty on Aelwyn's head because of the killings 
 
 Aelwyn remains bosun of the *Matcha Frappuccino*, continuing the shipboard office she held under Maarin aboard the earlier *Pumpkin Spice*. Following Declan's death, Maarin proposed Aelwyn as Dame Mathilda's second because Aelwyn's regional reputation could lend local credibility to Mathilda's succession as Lord of the Sunlit Chain. Mathilda accepted the larger succession proposal, but Aelwyn's appointment has not yet been confirmed or enacted.
 
+## Reaction to Okeanikos and Galatea
+
+When [[Okeanikos]] called the Nereid Galatea beautiful during a downtime conversation, Aelwyn was visibly annoyed — the record does not establish why, but it is the first hint of any personal feeling between Aelwyn and Okeanikos.
+
 ## Unresolved matters
 
 - The amount, terms, and reach of Aelwyn's bounty.
@@ -39,3 +43,4 @@ Aelwyn remains bosun of the *Matcha Frappuccino*, continuing the shipboard offic
 - [[Dame Mathilda]]
 - [[Demidius Thorne]]
 - [[Smokey Roberts|Council-of-Seven#smokey-roberts]]
+- [[Okeanikos]]

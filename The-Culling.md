@@ -15,6 +15,8 @@ months** is the usual span. It ends when roughly **half of the world's powerful
 mortals have died**. Ordinarily, only people who possess a capstone power are
 Culling-eligible.
 
+The current Culling is the **fourth** on record, and the fourth that [[Queen Lidda Beaumont]] has personally been forced to participate in. It is also the first Culling for which [[Prince Luis|Prince-Luis]] is eligible.
+
 ## The witnessed onset
 
 The Culling did not begin as an abstract announcement. Its arrival was witnessed through a world-scale rupture immediately after Declan's death:

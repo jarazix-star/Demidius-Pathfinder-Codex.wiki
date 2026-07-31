@@ -102,6 +102,10 @@ others held a large cookoff inside a pavilion erected by
 [[Demidius Thorne]]. The festivities helped distract the storm giants while
 [[Odysseus]] stole the final component of the [[Scepter of Keto]].
 
+## Charity founded in Tradegulf
+
+During a downtime action, Tulip teamed up with [[Alley]], [[Valax]], [[Pete]], and [[Fizz]] to found a charity in [[Tradegulf]] giving away free food, hot meals, tents, and bedrolls to anyone who needs them.
+
 ## Related pages
 
 - [[Alley]]
@@ -113,5 +117,6 @@ others held a large cookoff inside a pavilion erected by
 - [[Maarin]]
 - [[Filius]]
 - [[Amparo Decoris Ignatius]]
+- [[Tradegulf]]
 - [[Tulip's Top 10 Recipes|Tulips-Top-10-Recipes]]
 - [[Wedding of Tulip and Alley]]
