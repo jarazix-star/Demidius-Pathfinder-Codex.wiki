@@ -10,6 +10,8 @@ These three are the ones most often repeated when someone asks whether fate is a
 
 ## 1. The Twin Lanterns of Hestia and Hermes *(ends happy)*
 
+![The Twin Lanterns: Hestia's daughter and Hermes's son marry in a doorway, each holding a lantern](images/scenes/fated-lovers-twin-lanterns-hestia-hermes.jpg)
+
 In the first decades after the Arrival, when the pantheon's fractures still smoked, a daughter of **Hestia** and a son of **Hermes** were fostered in neighboring port-houses—one raised to tend hearth-wards and refugee kitchens, the other trained as a courier who never kept a promise he hadn't already broken twice for a better joke.
 
 They met over a stolen loaf and a shared lie: each claimed the bread was for "the orphans," and both were telling half the truth. What began as rivalry became a circuit. Wherever the courier's routes ran cold, her lantern-houses appeared. Wherever her kitchens needed news of a safe road, his lies opened doors that honesty would have sealed.
@@ -25,6 +27,8 @@ Demidius likes this story. He does not say why.
 ---
 
 ## 2. The Pearl and the Storm-Crown *(ends sad)*
+
+![The Pearl and the Storm-Crown: the sea-born lover adrift as the Ares scion reaches too late from the quay](images/scenes/fated-lovers-pearl-and-storm-crown.jpg)
 
 Before the Culling became a word children learn too young, a sea-born daughter of **Nereus** (or of a lesser tide-spirit; the tellings disagree) fell in love with a war-scion of **Ares**—a boy raised on duel-law and the certainty that love is a distraction from the only honest contest.
 
@@ -45,6 +49,8 @@ Roy tells this one softer than the others. Even he does not joke at the end.
 ---
 
 ## 3. The Coin That Landed on Edge *(ends bittersweet—then kind)*
+
+![The Coin on Edge: Athena-blood and Aphrodite-blood reunite years later on a quiet quay](images/scenes/fated-lovers-coin-on-edge-reunion.jpg)
 
 A child of **Athena** (strategy, not cruelty) and a child of **Aphrodite** (desire as politics) were matched by a council that thought itself wise: "Logic and love will stabilize the bloodline." The two met as enemies of convenience—each sent to sabotage the other's first independent command.
 

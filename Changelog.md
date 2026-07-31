@@ -8,7 +8,8 @@ Reverse-chronological record of substantive changes to this wiki: new pages, cam
 
 ## 2026-07-31
 
-- Added `Tales-of-Fated-Divine-Lovers.md`: three original flavor legends of children of the gods as fated or star-crossed lovers (happy twin-lantern ending; tragic pearl-and-storm-crown; bittersweet second-choice ending). Linked from `Demidius Thorne.md` Related pages. Marked non-canon-as-event / lore-only.
+- Added lead art for each tale on `Tales-of-Fated-Divine-Lovers.md` (Cloud Imagine, house-style pass: dark romantic baroque, not storybook/pastel). Images under `images/scenes/fated-lovers-*.jpg`.
+- Added `Tales-of-Fated-Divine-Lovers.md`: three original flavor legends of children of the gods as fated or star-crossed lovers (happy twin-lantern ending; tragic pearl-and-storm-crown; bittersweet second-choice ending). Linked from `Demidius Thorne.md` Related pages and Romantic history. Marked non-canon-as-event / lore-only.
 - Expanded `Roys-Five-Favorite-Dirty-Limericks.md` from five to **ten** limericks: kept the original port standards (1–5) and added five Dawnrunner-crew verses (Demidius, Aristea, Lilly, Zujuck, Pete). Title on-page is now “Ten Favorite”; wiki slug unchanged for link stability. Updated `Roy.md` repertoire pointer.
 
 ## 2026-07-30
