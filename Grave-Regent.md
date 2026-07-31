@@ -46,7 +46,7 @@ Aurellion's residence — and the Necropolis's main government building — is t
 
 That expedition was fought against a domain led by Demidius's own secretly-living brother — apparently without anyone on the party's side knowing it. At the time of the raid, Aurellion himself was a **Lich**. The reaction to his apparent defeat was mixed: many of the New Gods were glad to see "a Lich" gone, but this page does not yet establish whether anyone recognized who that Lich actually was. The exact relationship between his leadership, the expedition's events and casualties, and how he survived his own apparent destruction to end up alive and hidden under Aphrodite's protection is the story the user still has to write out in full.
 
-**Confirmed sequence:** the party did defeat Aurellion (full story still to come). Afterward, over Discord between live sessions, the party fought the **[[Battle for the Bone Market|Battle-for-the-Bone-Market]]** against the Necropolis's remaining vampires, wights, and skeletons — the clearest evidence yet that his defeat actually happened, even without the connecting narrative.
+**Confirmed sequence:** the party did defeat Aurellion (full story still to come). The final push against him is recorded in progress on **[[The Assault on the Silent Court|The-Assault-on-the-Silent-Court]]** — cannon fire that killed Demidius's summoned planetar, a fight at the keep walls against ghouls and a general, and the party's choice to push inside and confront Aurellion's followers directly rather than the general holding the walls. The confrontation with Aurellion himself, and how he survived it, remain untold. Afterward, over Discord between live sessions, the party fought the **[[Battle for the Bone Market|Battle-for-the-Bone-Market]]** against the Necropolis's remaining vampires, wights, and skeletons — the clearest evidence yet that his defeat actually happened, even without the connecting narrative.
 
 ## Possible connection to the inherited demiplane
 
@@ -82,6 +82,8 @@ Similarly, [[Demidius's Plan to Save Tradegulf|Demidius-Plan-to-Save-Tradegulf]]
 - [[Notable Figures]]
 - [[Silent Council]]
 - [[Silent Court]]
+- [[The Assault on the Silent Court|The-Assault-on-the-Silent-Court]]
+- [[The Party's Assault on the Necropolis|The-Partys-Assault-on-the-Necropolis]]
 - [[Battle for the Bone Market|Battle-for-the-Bone-Market]]
 - [[Praxius]]
 - [[Vorun]]

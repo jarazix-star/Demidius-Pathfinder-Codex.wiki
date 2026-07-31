@@ -30,9 +30,11 @@ Seraphel is believed to carry the **Shroud of the Last Light**, a minor artifact
 - The ability to see souls through all forms of concealment, including effects like *nondetection* and *mindblank*.
 - The ability to cast **Mythic Enervation** as a mass spell, three times per day.
 
-## Role in the expedition: escaped
+## Role in the expedition: escaped, then held the keep walls
 
-During **[[The Party's Assault on the Necropolis|The-Partys-Assault-on-the-Necropolis]]**, an enemy general fought the party's contingent while Demidius's summoned planetar worked to dispel her spells. That general — very likely Seraphel, though not directly confirmed — **escaped** the battle rather than being captured or killed. Her whereabouts since are unrecorded.
+During **[[The Party's Assault on the Necropolis|The-Partys-Assault-on-the-Necropolis]]**, an enemy general fought the party's contingent while Demidius's summoned planetar worked to dispel her spells. That general — very likely Seraphel, though not directly confirmed — **escaped** the battle rather than being captured or killed.
+
+She (or another general) reappeared at the keep walls during **[[The Assault on the Silent Court|The-Assault-on-the-Silent-Court]]**, holding a strong defensive position with cover that the party judged too costly to press directly — leading them to go around her and push inside the keep after Aurellion instead. Her fate beyond that point is unrecorded.
 
 ## Possible quarters at the Silent Court
 
@@ -63,3 +65,4 @@ Recorded from Discord chat logs.
 - [[Necropolis Expedition|Necropolis-Expedition]]
 - [[Artifacts]]
 - [[The Party's Assault on the Necropolis|The-Partys-Assault-on-the-Necropolis]]
+- [[The Assault on the Silent Court|The-Assault-on-the-Silent-Court]]

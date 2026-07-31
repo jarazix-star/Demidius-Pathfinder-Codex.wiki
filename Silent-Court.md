@@ -15,6 +15,10 @@ The **Silent Court** is a building in the Necropolis: the residence of **[[Aurel
 
 The Silent Court has few actual residents but many servants, housed in the basement alongside — or near — significant numbers of mindless or controlled undead.
 
+## Under assault
+
+The Silent Court was the site of **[[The Assault on the Silent Court|The-Assault-on-the-Silent-Court]]**, the party's final push against Aurellion during the [[Necropolis Expedition|Necropolis-Expedition]] — opening with long-range cannon fire that killed Demidius's summoned planetar almost instantly, followed by a fight at the keep walls and a push inside to confront Aurellion's followers directly.
+
 ## The Grave Regent's bodyguard
 
 Aurellion keeps a bodyguard in his laboratory on the second floor. Their identity, nature, and capabilities have not been recorded.
@@ -45,3 +49,5 @@ Recorded from Discord chat logs.
 - [[Bone Market]]
 - [[Lady Morveth]]
 - [[Necropolis Expedition|Necropolis-Expedition]]
+- [[The Assault on the Silent Court|The-Assault-on-the-Silent-Court]]
+- [[The Party's Assault on the Necropolis|The-Partys-Assault-on-the-Necropolis]]

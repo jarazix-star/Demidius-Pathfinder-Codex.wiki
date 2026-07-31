@@ -19,6 +19,8 @@ The party fought hard and took losses. It was only afterward that they learned t
 
 The enemy general the planetar was countering — almost certainly **[[Seraphel]]**, the Fallen General, an Oracle of Bones and general of the Necropolis's undead army — **escaped**. The party's own spell resources were **severely depleted** by the end of the engagement.
 
+The party then pushed on toward Aurellion's seat of power — see **[[The Assault on the Silent Court|The-Assault-on-the-Silent-Court]]** for what followed, including the planetar's death.
+
 ## Why it matters
 
 - Gives the story behind the "party-aligned force" casualty numbers already recorded on [[Necropolis Expedition|Necropolis-Expedition]] ([[Pete]] died but was restored by Hermes away from the field; [[Alley]] died and passed her God save).
@@ -28,9 +30,8 @@ The enemy general the planetar was countering — almost certainly **[[Seraphel]
 ## Open questions
 
 - Whether the escaping general was confirmed to be Seraphel, or another Necropolis leader.
-- The planetar's identity, name, and whether it remains available to Demidius after this casting.
+- The planetar's identity and name (it did not survive much longer — see [[The Assault on the Silent Court|The-Assault-on-the-Silent-Court]]).
 - The full casualty account for the party's own contingent beyond Pete and Alley.
-- Where Seraphel went after escaping, and whether she has been encountered since.
 
 ## Related pages
 
@@ -41,6 +42,9 @@ The enemy general the planetar was countering — almost certainly **[[Seraphel]
 - [[Seraphel]]
 - [[Pete]]
 - [[Alley]]
+- [[The Assault on the Silent Court|The-Assault-on-the-Silent-Court]]
+- [[Aurellion|Grave-Regent]]
+- [[Silent Court]]
 
 ## Source
 

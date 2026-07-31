@@ -142,6 +142,7 @@
 - [[Battle for the Bone Market|Battle-for-the-Bone-Market]]
 - [[Battle of the Feeding Pits|Battle-of-the-Feeding-Pits]]
 - [[The Party's Assault on the Necropolis|The-Partys-Assault-on-the-Necropolis]]
+- [[The Assault on the Silent Court|The-Assault-on-the-Silent-Court]]
 - [[The Attack on the Warehouse|The-Attack-on-the-Warehouse]]
 - [[Leo]]
 - [[Vorun]]
