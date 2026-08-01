@@ -1,6 +1,11 @@
 # The Assault on the Silent Court
 
-> **No art yet.**
+![Demidius and Aurellion as the overfilled soul-tome ruptures](images/events/assault-on-the-silent-court.png)
+
+*Canonical event artwork: Demidius confronts Aurellion inside the Silent Court
+as the overfilled artifact soul-tome releases every imprisoned soul. Aurellion
+remains visibly alive beneath his continuous glamour; his hidden lich nature
+appears only in the obsidian floor's reflection.*
 
 **The Assault on the Silent Court** was the party's final push against **[Aurellion](Grave-Regent)**, the Grave Regent, following directly from **[The Party's Assault on the Necropolis](The-Partys-Assault-on-the-Necropolis)**. This is part of the still-unfinished "full story" of Aurellion's defeat that the user has said they will write out in full — treat this page as an in-progress account, not a completed one.
 
