@@ -8,6 +8,8 @@ Reverse-chronological record of substantive changes to this wiki: new pages, cam
 
 ## 2026-08-01
 
+- **Demidius's Plan to Save Tradegulf canonical artwork.** Added the approved strategic vision of Demidius overlooking the city's still-damaged harbor while a restrained magical projection shows the possible future he is planning: repaired docks, relief and supply work, civic rebuilding, returning commerce, and representative government. The separation between the ruined real city and the luminous projection preserves the page's status as a proposed plan rather than completed campaign history. Added `images/events/demidius-plan-to-save-tradegulf.png`.
+
 - **Court of Roses canonical artwork.** Added the approved lively Tradegulf tavern scene where the alternate identity first emerged. Demidius and Roy turn the bar-crawl joke into a conspiratorial collective name while Zujuck watches his wine become clear water and Lilly discreetly compensates the exasperated staff; a black rose and faint guild-tower shadows foreshadow the reputation and bounties to come. Siopi is deliberately absent because she was not part of the Court of Roses identity. Added `images/factions/court-of-roses.png`.
 
 - **Maarin's Fourth Dark Prophecy canonical artwork.** Added the approved fractured-mirror vision of the road not taken: Maarin sees the unopposed Necropolis spreading beyond its borders, a fallen Prince Luis concealed beneath a cloak and broken royal standard, his battered soldiers rallying, and four completely unreadable undead-leader silhouettes escaping toward the horizon. Symbolic signs of Hermes and Persephone frame the divine demand for penance without depicting the gods physically. Added `images/events/maarins-fourth-dark-prophecy.png`.

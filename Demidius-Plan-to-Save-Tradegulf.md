@@ -1,6 +1,11 @@
 # Demidius's Plan to Save Tradegulf
 
-> **No art yet.**
+![Demidius plans a possible restored future for Tradegulf](images/events/demidius-plan-to-save-tradegulf.png)
+
+*Canonical strategy artwork: Demidius studies the still-ruined harbor while a
+restrained magical projection visualizes the civic institutions, relief,
+reconstruction, and commerce he hopes to leave behind. The luminous city is a
+plan, not a record of completed events.*
 
 > **Status: Proposed plan, not yet executed.** This page records [Demidius Thorne](Demidius-Thorne)'s own strategic plan for [Tradegulf](Tradegulf) following his appointment as [Demidius, Mayor of Tradegulf](Demidius-Mayor-of-Tradegulf). It is a stated intention, not a confirmed sequence of campaign events; individual steps should be moved to past tense in this record only once actually played out.
 
