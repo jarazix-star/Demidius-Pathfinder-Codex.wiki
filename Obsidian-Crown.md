@@ -19,19 +19,27 @@ wearer's skull and makes the wearer appear as a seven-foot skeleton.
 
 The crown is said to have been a gift from [Hades](Hades) to the first ruler of the Drow. How it passed from that ruler into the campaign's recovered-artifact record, and how a gift from Hades came to carry a curse associated with Hermes and Dionysus instead, have not been recorded.
 
-## Donated to Hades's church
+## A separate item from the Obsidian Bracelet
 
-[Demidius Thorne](Demidius-Thorne) donated the Obsidian Crown to **[Hades](Hades)'s church**, which helped restore standing with that church after it held him in contempt for letting **[Aurellion](Grave-Regent)** walk free (see [Aurellion's Resurrection](Aurellions-Resurrection)). The user referred to the donated item as "the obsidian bracelet"; this page treats that as very likely referring to this Crown, given the matching material and Hades connection, though the naming discrepancy (crown vs. bracelet) has not been directly resolved.
+**Confirmed: the Obsidian Crown and the [Obsidian Bracelet](Obsidian-Bracelet) are separate items**, not the same artifact under two names. Both are Drow artifacts of Hades, and both carry a curse laid by another god rather than by Hades himself — the Crown's curse is tied to Hermes and Dionysus. Whether the two belong to the same set has not been established.
+
+## Sold to Hades's church
+
+[Hades](Hades)'s church **bought the Crown from [Demidius Thorne](Demidius-Thorne)** — a sale, not a gift. This is distinct from the Bracelet, which Demidius gave to the same church as an outright donation (see [Obsidian Bracelet](Obsidian-Bracelet)). The Crown is currently in the church's possession. Amount paid, and how Demidius came to hold the Crown before selling it, are unrecorded.
 
 ## Open questions
 
 - The first Drow ruler's name and the circumstances of Hades's gift.
-- How the crown left Drow possession and reached its present custody.
+- How the crown left Drow possession and reached Demidius's hands before the sale.
 - Why its curse is tied to Hermes and Dionysus rather than to Hades.
-- Whether Demidius ever wore the crown given its curse fuses it to the wearer's skull, and if so how it was safely removed and donated to Hades's church.
+- Whether the Crown and the Obsidian Bracelet belong to the same set, and if so what completing that set would mean.
+- The sale price, and whether it factors into Tradegulf's funding problem (see [Rebuilding Tradegulf](Rebuilding-Tradegulf)).
+- Whether anyone has actually worn the Crown, given its curse fuses it to the wearer's skull.
 
 ## Related pages
 
+- [Obsidian Bracelet](Obsidian-Bracelet)
+- [Rebuilding Tradegulf](Rebuilding-Tradegulf)
 - [Artifacts](Artifacts)
 - [Recovered Artifacts and Magic Items](Recovered-Artifacts-and-Magic-Items)
 - [Demidius Thorne](Demidius-Thorne)

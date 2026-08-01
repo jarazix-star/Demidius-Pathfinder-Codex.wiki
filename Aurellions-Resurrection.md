@@ -54,14 +54,14 @@ It later came out that Aurellion had **repeatedly defeated enemies of [Queen Lid
 
 Despite Aphrodite's satisfaction, **Persephone's and Hades's churches hated Demidius** over this outcome at first — an undead enemy leader was allowed to walk away alive rather than being destroyed for good. Notably, and **ironically**, neither church held any ill will toward **those who actually performed the resurrection** (Maarin and Okeanikos) — the blame fell on Demidius specifically, for letting Aurellion go free afterward rather than finishing him off.
 
-Both grudges have since eased. **Persephone's church** softened in light of Demidius's earlier sacrifice of the **[Key of Daedalus](Key-of-Daedalus)** to her (see [Persephone](Persephone)). **Hades's church** has fully **forgiven** him after he donated the **[Obsidian Crown](Obsidian-Crown)** — called "the obsidian bracelet" by the user, treated here as very likely the same recorded item rather than a distinct one — to their church (see [Hades](Hades) and [Obsidian Crown](Obsidian-Crown)).
+Both grudges have since eased. **Persephone's church** softened in light of Demidius's earlier sacrifice of the **[Key of Daedalus](Key-of-Daedalus)** to her (see [Persephone](Persephone)). **Hades's church** has fully **forgiven** him after he gave them the **[Obsidian Bracelet](Obsidian-Bracelet)** outright — a Drow artifact of Hades, confirmed separate from the similarly-named [Obsidian Crown](Obsidian-Crown), which the same church separately **bought** from Demidius (see [Hades](Hades)).
 
 ## Why it matters
 
 - Resolves the long-open question of how Aurellion survived to end up "alive and hidden" — he wasn't hidden by Aphrodite directly at this point; he was accidentally resurrected by Maarin's ritual and then deliberately let go by Demidius.
 - Effectively confirms Aurellion as the target of Aphrodite's quest to Demidius.
 - Introduces two new unresolved assets: the secret to Aurellion's vault, and the spells he tore from his own library.
-- Creates a lasting rift between Demidius and Maarin, and new enmity from Persephone's and Hades's churches — since eased through the Key of Daedalus sacrifice and the Obsidian Crown donation, respectively — while Aphrodite is pleased throughout.
+- Creates a lasting rift between Demidius and Maarin, and new enmity from Persephone's and Hades's churches — since eased through the Key of Daedalus sacrifice and the Obsidian Bracelet gift, respectively — while Aphrodite is pleased throughout.
 - States a fundamental divine rule (hospitality; never kill kin) as campaign canon, while explicitly flagging the user's own caveat that self-preservation may have been the real deciding factor.
 
 ## Open questions
@@ -71,7 +71,7 @@ Both grudges have since eased. **Persephone's church** softened in light of Demi
 - Which spells Aurellion tore from his library and gave or kept for himself.
 - Whether Maarin's sense of betrayal has been addressed, or remains a standing rift with Demidius.
 - Whether any residual tension remains with Persephone's or Hades's churches beyond the eased grudges recorded here.
-- Whether "the obsidian bracelet" is genuinely the same item as the recorded Obsidian Crown, or a distinct artifact.
+- The sale price Hades's church paid for the Obsidian Crown, and how Demidius came to hold it before the sale.
 - Whether Aurellion and Demidius remain in any kind of contact after parting.
 - Whether the Haunt is fully gone now that Aurellion is alive again, or whether some part of that manifestation persists.
 

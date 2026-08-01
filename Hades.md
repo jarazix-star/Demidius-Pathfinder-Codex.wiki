@@ -24,7 +24,7 @@ Hades was the eldest son of Kronos and Rhea and received the Underworld when he 
 
 Hades's church held [Demidius Thorne](Demidius-Thorne) in contempt for letting **[Aurellion](Grave-Regent)** — the Grave Regent, accidentally resurrected rather than destroyed — walk free after the [Necropolis Expedition](Necropolis-Expedition), rather than finishing him off. Notably, the church held no ill will toward [Maarin](Maarin) or [Okeanikos](Okeanikos), who actually performed the resurrection ritual; the blame was specifically for Demidius's choice to let him leave. See [Aurellion's Resurrection](Aurellions-Resurrection) for the full event.
 
-The church has since **forgiven** Demidius, after he donated the **[Obsidian Crown](Obsidian-Crown)** to them. The user referred to this item as "the obsidian bracelet"; this page treats that as very likely the same previously-recorded Obsidian Crown — a head-slot artifact, not a bracelet — rather than a distinct item, but flags the naming discrepancy rather than silently resolving it.
+The church has since **forgiven** Demidius, after he gave them the **[Obsidian Bracelet](Obsidian-Bracelet)** outright — a Drow artifact of Hades, confirmed as a separate item from the similarly-named [Obsidian Crown](Obsidian-Crown), which the church separately **bought** from Demidius rather than received as a gift.
 
 ## Artwork and mythology sources
 
@@ -38,6 +38,7 @@ The church has since **forgiven** Demidius, after he donated the **[Obsidian Cro
 - [Gods and Divine Factions](Gods-and-Divine-Factions)
 - [The Mother's Lament](The-Mothers-Lament)
 - [Obsidian Crown](Obsidian-Crown)
+- [Obsidian Bracelet](Obsidian-Bracelet)
 - [Terra Obscura](Terra-Obscura)
 - [The Attack on the Warehouse](The-Attack-on-the-Warehouse)
 - [Siopi](Siopi)
