@@ -148,7 +148,7 @@ This appendix is the canonical source for rulings used throughout **The Arrival*
 ### CR-19 — Inherited demiplane access and time
 
 - **Status:** Verified Campaign Rule
-- **Origin:** Formerly owned by Demidius's deceased brother.
+- **Origin:** Formerly owned by [[Aurellion|Grave-Regent]], Demidius's brother.
 - **Time:** May run three times faster or three times slower than outside time.
 - **Gate:** A stone circle with a 10-foot radius; the key is required to open it.
 - **Dionysian nexus:** Produces one bottle of watered-down Dionysian wine each month because the demiplane is partly built around a bottle of full-strength Dionysian wine.

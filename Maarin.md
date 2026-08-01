@@ -46,6 +46,7 @@ magical stasis before awakening.
 | Signature equipment | An intelligent sword that wants to kill lightning creatures, especially weather gods |
 | Cohort | [[Okeanikos]], a child of Echidna rescued by the party before his birth |
 | Relationship to Okeanikos | Rescuer, leader, object of worship, and chosen sister |
+| Sense Motive | Preternatural — strong enough that ordinary deception can't reliably fool her |
 
 ## Appearance
 
@@ -250,7 +251,13 @@ After the Grave Regent died and became a Haunt (see [[Grave Regent|Grave-Regent]
 
 On the third attempt, Demidius was simply away playing chess with Aurellion — not a deliberate distraction, just where the two of them happened to be — and this was the only attempt Aurellion didn't personally disrupt. The ritual botched supremely: instead of destroying the Haunt, it **accidentally brought Aurellion back to life**. Demidius chose to let his resurrected brother leave rather than kill him or hand him over. See [[Aurellion's Resurrection|Aurellions-Resurrection]] for the full account.
 
-Maarin learned what happened only afterward, and **took it as a great betrayal** — after two failed rituals and real effort spent trying to destroy the threat, Demidius let their enemy walk free with supplies and a secret in hand. Whether this rift with Demidius has been addressed is unrecorded.
+Maarin learned what happened only afterward, and **took it as a great betrayal** — after two failed rituals and real effort spent trying to destroy the threat, Demidius let their enemy walk free with supplies and a secret in hand.
+
+## After the Necropolis fell: a second hunt
+
+Maarin did not let it end there. After the Necropolis Expedition concluded, she **hunted Aurellion down herself and believed she had killed him this time.** He had not actually died: [[Aphrodite]] again showed Demidius the truth, that Aurellion had survived Maarin's hunt and remained under her protection. Demidius then deliberately had his own memory of that knowledge removed and stored in gems (see [[Grave Regent|Grave-Regent]]).
+
+**Confirmed: Maarin does not know.** She still believes she killed Aurellion. The memory removal specifically exists to keep it that way — Maarin's **Sense Motive operates at preternatural levels**, strong enough that ordinary deception or force of will would not reliably keep the truth from her. Demidius genuinely not knowing was the only dependable way to protect the secret. This is a newly confirmed character trait for Maarin, distinct from anything previously recorded about her combat abilities or divine powers.
 
 ## Naming Demidius in connection with Terra Obscura
 

@@ -47,7 +47,7 @@ High-value positions include a dedicated navigator, a ship's officer or Thorne K
 
 ![The inherited demiplane, stone gate, and Dionysian nexus](images/inherited-demiplane.png)
 
-Formerly owned by Demidius's deceased brother, the demiplane is a sanctuary, recovery site, and time-management asset. Time can run three times faster or three times slower than outside. A ten-foot-radius stone circle serves as its locked gate. The plane appears partly built around a bottle of Dionysus's full-strength wine and produces one watered-down bottle each month.
+Formerly owned by [[Aurellion|Grave-Regent]], Demidius's brother, the demiplane is a sanctuary, recovery site, and time-management asset. Time can run three times faster or three times slower than outside. A ten-foot-radius stone circle serves as its locked gate. The plane appears partly built around a bottle of Dionysus's full-strength wine and produces one watered-down bottle each month.
 
 Sleep there fully heals a creature. The first sleep also grants +50 maximum hit points permanently but imposes permanent Loyalty toward the owner. Demidius and Aristea are the only confirmed recipients. Because benefit and cost are inseparable, access is an ethical and security decision rather than routine hospitality.
 

@@ -23,6 +23,7 @@ every visible sign of undeath and present him as he appeared while living.*
 | How he became a Lich | An **artifact book**, not the standard ritual |
 | Fatal Flaw | Must always give family a chance |
 | Secret role | Repeatedly defeated the queen's enemies and saved her during the Culling; possibly funded the Nysian government |
+| Former demiplane | Original owner of [[Demidius Thorne]]'s [[Inherited Demiplane]] |
 | Demidius's knowledge | Not established — see open questions |
 
 > **Full arc now resolved.** Aurellion led the Necropolis and its **[[Silent Council]]** as a **Lich**; the [[Necropolis Expedition|Necropolis-Expedition]] defeated him, and a botched ritual meant to destroy his Haunt accidentally resurrected him instead. Demidius let him leave alive rather than kill him. See Death, a warning about the queen, and a Haunt (below) and **[[Aurellion's Resurrection|Aurellions-Resurrection]]** for the connecting story. What remains open is narrower now: where he went afterward, and the exact extent of Aphrodite's ongoing protection — see open questions below.
@@ -37,7 +38,19 @@ Aurellion being fully **human** is notable set against the rest of Demidius's co
 
 ## Presumed dead, actually protected
 
-The wider world — and possibly Demidius himself — believes the Grave Regent is dead. In fact, [[Aphrodite]] is protecting him, presumably in secret. Why she conceals his survival, from whom, and what "protection" specifically entails have not been recorded.
+The wider world — and, separately from anything recorded below, possibly Demidius himself at various points — has long believed the Grave Regent dead. In fact, [[Aphrodite]] has been protecting him. The origin of that original "presumed dead" status and the exact circumstances behind Demidius inheriting the [[Inherited Demiplane]] as a "deceased brother's" plane remain unrecorded and predate the events below.
+
+## After the Necropolis fell: Maarin's second hunt, and Demidius's hidden memory
+
+After the [[Necropolis Expedition|Necropolis-Expedition]] concluded — Aurellion resurrected by Maarin's own botched ritual and then deliberately let go by Demidius rather than killed (see [[Aurellion's Resurrection|Aurellions-Resurrection]]) — **Maarin hunted him down herself and believed she had killed him this time.** He had not actually died: **[[Aphrodite]] again showed Demidius the truth**, that Aurellion had survived Maarin's hunt and remained under her protection.
+
+Knowing his brother was alive, **Demidius deliberately extracted his own memory of that knowledge and placed it in gems** — a self-imposed removal specifically so that he **could not reveal, even under compulsion, that Aurellion was alive**. This resolves the long-standing question of whether Demidius's memory of his brother was deliberately removed, and by whom: by Demidius himself, as an information-security measure, and specifically concerning this second survival rather than any earlier one. The gems' current whereabouts, exact mechanism, and whether Demidius could restore the memory are unrecorded.
+
+**Confirmed: Maarin does not know her second hunt failed.** She believes Aurellion is dead. The memory removal specifically targets her: Maarin's **Sense Motive is at preternatural levels**, strong enough that ordinary deception or willpower would not reliably hide the truth from her — genuinely not knowing was the only dependable way for Demidius to keep the secret. See [[Maarin]] for this confirmed trait.
+
+This same caution shapes two other recorded details. Demidius wishes his brother could attend his wedding but does not want anyone to know Aurellion is alive — hence the **masquerade mask** he plans to give Aphrodite (see [[Demidius's Plan to Save Tradegulf|Demidius-Plan-to-Save-Tradegulf]]): if Aphrodite brings Aurellion to the wedding, the mask lets him attend in disguise. Demidius also **avoids saying Aurellion's name aloud** even in his own private planning, in case something is listening — which is why that plan refers to him only as "my other brother."
+
+Whether Maarin has processed that her second hunt also failed, and whether she and Demidius have ever spoken about any of this directly, has not been recorded.
 
 ## Leader of the Necropolis and the Silent Council
 
@@ -85,19 +98,20 @@ Troubled by the warning, Demidius cast **Speak with Dead** to question him furth
 
 This exchange had not concluded as of the last account received; this page does not assert how, or whether, it resolves. How a Haunt manifesting at the site of Aurellion's death squares with his separately established status as alive and hidden under Aphrodite's protection is not resolved either — the two could coexist (a Haunt as a residual echo of a traumatic death, distinct from a soul preserved elsewhere by a goddess), but this page treats that reconciliation as plausible, not confirmed. See [[The Assault on the Silent Court|The-Assault-on-the-Silent-Court]] for the fuller account, and [[Silent Court]] for the location's apparent spell-empowering property.
 
-## Possible connection to the inherited demiplane
+## Owner of the inherited demiplane
 
-Demidius inherited a demiplane from a "deceased brother" (see [[Inherited Demiplane]] and the [[Demidius's deceased brother|Notable-Figures#Demidius's-deceased-brother]] entry on [[Notable Figures]]), whose name and history were never recorded. **This page does not assert that the Grave Regent is that brother** — but the parallel (a brother believed dead, tied to unresolved inheritance and unfinished business) is strong enough to flag explicitly as an open question rather than ignore.
+**Confirmed directly by the user: the [[Inherited Demiplane]] is Aurellion's.** Demidius inherited it believing its owner — his "deceased brother" — dead, not knowing Aurellion was alive the whole time under Aphrodite's protection. This resolves what had been a long-standing open identification question rather than a directly stated fact.
 
-Similarly, [[Demidius's Plan to Save Tradegulf|Demidius-Plan-to-Save-Tradegulf]] records Demidius intending to ask Aphrodite about "my other brother," whose memory was specifically removed from Demidius, not knowing whether that brother still lives. The Grave Regent — alive, hidden, and protected by the same goddess Demidius intends to ask — is the strongest current candidate for that "other brother," though this page treats the identification as likely rather than confirmed until stated directly. Confirmed detail: the masquerade mask Demidius plans to give Aphrodite during that visit is specifically tied to this thread of concealment.
+Similarly, [[Demidius's Plan to Save Tradegulf|Demidius-Plan-to-Save-Tradegulf]] records Demidius intending to ask Aphrodite about "my other brother," whose memory was specifically removed from Demidius, not knowing whether that brother still lives. **Confirmed directly by the user: that "other brother" is also Aurellion** — the user simply hadn't recalled his name at the time of the original dictation. The masquerade mask Demidius plans to give Aphrodite during that visit is specifically tied to this same thread of concealment.
 
 ## Open questions
 
 - Aurellion's unglamoured lich appearance, class, and level.
-- Whether he is the same figure as the demiplane's former owner ("Demidius's deceased brother").
-- Whether he is the "other brother" referenced in Demidius's Tradegulf plan, whose memory was removed from Demidius.
 - Why Aphrodite protects him and from whom.
-- Whether Demidius has any memory or awareness of him at all, and if that memory was deliberately removed — and separately, whether Demidius recognized Aurellion as his brother in the moment, or only knows this from Aurellion's own recognition.
+- Whether Demidius recognized Aurellion as his brother in the moment of their reunion, or only knows this from Aurellion's own recognition, given his memory of Aurellion being alive was deliberately stored away in gems rather than actively held.
+- The original, older cause of Aurellion's "presumed dead" status and the circumstances of Demidius's demiplane inheritance, which predate the Necropolis Expedition and are separate from Maarin's post-Necropolis hunt.
+- Whether Demidius and Maarin have ever discussed her second hunt directly, given she still believes it succeeded.
+- The gems holding Demidius's extracted memory of Aurellion's survival: their current location, exact mechanism, and whether the memory could be restored.
 - Why he is called the Grave Regent, and what domain or office that title implies.
 - The artifact book's origin, current whereabouts, and whether it connects to any other artifact-book recorded elsewhere in the campaign — and whether it was used before or after he took the Necropolis and dominated the Silent Council.
 - Whether the soul-tome/artifact book that made him a Lich also functioned as a phylactery, or whether Maarin's botched ritual resurrected him through some other means entirely — a destroyed Lich ordinarily needs a phylactery to recover, and this page does not establish whether one was involved.
@@ -137,3 +151,6 @@ Similarly, [[Demidius's Plan to Save Tradegulf|Demidius-Plan-to-Save-Tradegulf]]
 - [[Fatal Flaw Catalog]]
 - [[Queen Lidda Beaumont]]
 - [[Strategic Assets]]
+- [[Maarin]]
+- [[Aurellion's Resurrection|Aurellions-Resurrection]]
+- [[Demidius and Aristea's Engagement|Demidius-and-Aristeas-Engagement]]

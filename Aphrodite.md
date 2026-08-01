@@ -24,6 +24,8 @@ Aphrodite is also secretly protecting Aurellion, who is widely believed dead. Wh
 
 As the party entered the Necropolis, Aphrodite gave Demidius a quest: kill one of her own demigods, who had "become ugly" through undeath. Aurellion — who hides his own undeath behind a continuous glamour — was that demigod. Rather than being killed, he was accidentally resurrected to life during the aftermath of his own defeat (see [[Aurellion's Resurrection|Aurellions-Resurrection]]), and **Aphrodite was satisfied with that outcome** — her actual goal appears to have been undoing his undeath, not his death specifically. Demidius felt the quest complete. See [[Grave Regent|Grave-Regent]] and [[The Assault on the Silent Court|The-Assault-on-the-Silent-Court]] for the fuller account.
 
+After the Necropolis Expedition concluded, **[[Maarin]] hunted Aurellion down again and believed she had killed him this time.** He survived once more, and **Aphrodite personally showed Demidius the truth** of it. Demidius then had his own memory of that knowledge deliberately removed and stored in gems — necessary specifically because Maarin's Sense Motive operates at preternatural levels, meaning genuine ignorance was the only reliable way to keep the secret from her. Maarin still believes she killed Aurellion. See [[Grave Regent|Grave-Regent]] for the fuller account, including why Demidius avoids saying Aurellion's name aloud even in private and what the masquerade mask he intends to give Aphrodite is really for.
+
 > Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
 
 ## Artwork and mythology sources
@@ -42,3 +44,4 @@ As the party entered the Necropolis, Aphrodite gave Demidius a quest: kill one o
 - [[Philomela Thorne]]
 - [[The Assault on the Silent Court|The-Assault-on-the-Silent-Court]]
 - [[Aurellion's Resurrection|Aurellions-Resurrection]]
+- [[Maarin]]

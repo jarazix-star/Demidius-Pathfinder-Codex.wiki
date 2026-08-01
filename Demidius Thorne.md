@@ -138,7 +138,7 @@ the Isles. [[Tulip]] is another half-brother and fellow demigod of Aphrodite.
 
 Demidius currently has two confirmed brothers within his own circle: **[[Tulip]]** (a fellow demigod of Aphrodite) and **[[Bix]]** (son of Smokey Roberts). Demidius knows Tulip is his brother. He does **not** know that Bix is [[Paradox]] reincarnated — see [[Bix]] for the character-knowledge boundary.
 
-A third brother has a strong role in the wider campaign: **[[Aurellion|Grave-Regent]]**, called the **Grave Regent**, a human demigod of Aphrodite thought dead and secretly protected by [[Aphrodite]]. Whether the Grave Regent is the same "deceased brother" who formerly owned Demidius's inherited demiplane has not been confirmed; see [[Grave Regent]] for what is currently known.
+A third brother has a strong role in the wider campaign: **[[Aurellion|Grave-Regent]]**, called the **Grave Regent**, a human demigod of Aphrodite publicly thought dead and secretly protected by [[Aphrodite]]. **Confirmed: he is the same "deceased brother" who formerly owned Demidius's [[Inherited Demiplane]]**, and the same "other brother" Demidius planned to ask Aphrodite about in [[Demidius's Plan to Save Tradegulf|Demidius-Plan-to-Save-Tradegulf]] — both were always the same person. Demidius has since met him in person; see [[Grave Regent]] and [[Aurellion's Resurrection|Aurellions-Resurrection]] for what happened.
 
 ### Aphrodite's quest, completed
 
@@ -154,7 +154,7 @@ Long before Tradegulf, during a side quest recovering a **Seed of the World Tree
 
 Demidius considered this a betrayal, and it colored his response much later, after Terra Obscura, when Siopi grew obsessed with the mapmaker's ink and Demidius and [[Maarin]] both urged her to stop: he did not push hard, not because of that new situation, but because of this older one. Maarin, who did not carry that history, remained desperate to help Siopi regardless. See [[Siopi]] for the full account of both incidents.
 
-Demidius's deceased brother, whose demiplane he inherited and whose possible reincarnation as [[Bix]] remains uncertain, is a separate sibling. Other siblings remain unidentified and are the object of Demidius's continuing search.
+Demidius's "deceased" brother, whose demiplane he inherited, is confirmed as [[Aurellion|Grave-Regent]] (see Two brothers he knows, and one he doesn't, above) — not Bix, who is separately confirmed as [[Paradox]] reincarnated. Other siblings remain unidentified and are the object of Demidius's continuing search.
 
 That search is now shadowed by [[Tenor]]'s bloodline rite. At the
 [[Misthold Bloodline Tournament]], one unnamed male child of Smokey Roberts

@@ -1,6 +1,11 @@
 # Silent Council
 
-> **No art yet.**
+![The four confirmed members of the Silent Council](images/factions/silent-council.png)
+
+*Canonical faction tableau: Aurellion, Praxius, Seraphel, and Vorun convene
+around the Silent Court's black council table as spectral chains evoke
+conquered invaders turned into Nysia's defenders. Only the four confirmed
+members are shown; the Council's full membership remains unresolved.*
 
 The **Silent Council** was the ruling body of **the Necropolis**, headed by **[[Aurellion|Grave-Regent]]**, the Grave Regent — [[Demidius Thorne]]'s secret third brother, a **Lich** at the time the party raided the Necropolis during the [[Necropolis Expedition|Necropolis-Expedition]].
 

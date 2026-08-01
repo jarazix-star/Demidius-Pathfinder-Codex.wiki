@@ -309,9 +309,9 @@ A female sea elf petty officer and siege engineer hired by Demidius. Zephyra pro
 
 A lawful-good minor god of Law, War, and Community whose favored weapon is the longsword. Queen Beaumont addressed Perlot during her duel with Ares and called the red-tasseled longsword “our blade.” The exact relationship among Perlot, Beaumont, and the sword remains unrecorded.
 
-### Demidius's deceased brother
+### Demidius's "deceased" brother
 
-The former owner of the inherited demiplane. **Not Bix** — Bix is confirmed as Paradox's reincarnation instead. The strongest current candidate is **[[Aurellion|Grave-Regent]]**, the Grave Regent, a third brother thought dead and secretly protected by Aphrodite, though this is not confirmed. His name, history, death, and the circumstances of inheritance are not yet recorded.
+The former owner of the inherited demiplane. **Not Bix** — Bix is confirmed as Paradox's reincarnation instead. **Confirmed: [[Aurellion|Grave-Regent]]**, the Grave Regent, a third brother publicly thought dead and secretly protected by Aphrodite — and, per the Necropolis Expedition's aftermath, alive and now met in person. See [[Aurellion's Resurrection|Aurellions-Resurrection]].
 
 ## Organizations and vessels
 
