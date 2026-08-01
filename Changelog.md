@@ -1,4 +1,4 @@
-﻿# Changelog
+# Changelog
 
 Reverse-chronological record of substantive changes to this wiki: new pages, campaign updates, artwork, corrections, and structural fixes. Entries are grouped by date and summarize that day's commits.
 
@@ -7,6 +7,8 @@ Reverse-chronological record of substantive changes to this wiki: new pages, cam
 ---
 
 ## 2026-07-31
+
+- **Demidius Thorne canonical reference sheet replaced.** New full character sheet (front/side/back, portrait, eye and earring detail, palette, heraldry, alternate looks) is now the hero image on `Demidius Thorne.md` as `images/demidius-reference-sheet.png` (legacy `demidius-reference-sheet-divine-growth.png` path updated to the same art).
 
 - **Obsidian Crown and Obsidian Bracelet resolved as separate items.** Confirmed directly by the user: both are Drow artifacts of Hades, both cursed by another god, confirmed as two distinct items rather than a naming mix-up (unknown if part of a matched set). Also confirmed: the Crown reached Hades's church through a **sale** — the church bought it from Demidius — while the Bracelet reached them as an outright **gift** from Demidius, which is what actually eased the church's earlier contempt over the Aurellion affair. Rewrote `Obsidian-Bracelet.md` (previously a thin auction stub) with the gift, the Drow/Hades/curse lore, and the confirmed-separate status. Updated `Obsidian-Crown.md` to record the sale instead of the previously-assumed donation. Updated `Hades.md`, `Demidius Thorne.md`, and `Aurellions-Resurrection.md` to distinguish "sold the Crown" from "gave the Bracelet" and drop the now-resolved naming-ambiguity language.
 

@@ -1,10 +1,10 @@
 # Demidius Thorne
 
-![Demidius Thorne with his gold tattoos, artifact piercing, and emerging Aphroditean eyes](images/demidius-reference-sheet-divine-growth.png)
+![Demidius Thorne character reference sheet — Captain of the Dawnrunner, Oracle and Mythic Controller](images/demidius-reference-sheet.png)
 
-See the dedicated [Demidius — Canonical Art](Demidius-Art) page for the
-current identity reference, including close views of Hermes' earrings and the
-glowing purple eyebrow piercing.
+See the dedicated [Demidius — Canonical Art](Demidius-Art) page for additional
+identity plates, including close views of Hermes' earrings and the glowing
+purple eyebrow piercing.
 
 Demidius Thorne is an 18th-level Charisma-centered oracle, mythic controller, captain of the Dawnrunner, party face, Suzerain, demigod of Aphrodite, and Champion of Hermes. His build is designed around **certainty and leverage**. Where another character may end an encounter through damage, Demidius makes sure that character gets the opportunity to do so.
 
