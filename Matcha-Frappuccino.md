@@ -69,9 +69,9 @@ Across all three proposals, individual ancestry, body shape, personal accessorie
 | [Alley](Alley) | Spymaster; female goblin rogue; worshiper of Hermes; married Tulip immediately before the Odysseus rescue mission |
 | [Amparo Decoris Ignatius](Amparo-Decoris-Ignatius) | First mate; level 18 undine life oracle and demigod |
 | [Tulip](Tulip) | Head chef and healer; male gnome unicorn-bloodline sorcerer; demigod of Aphrodite; Demidius's half-brother; married Alley immediately before the Odysseus rescue mission; keeps [Tulip's Top 10 Recipes](Tulips-Top-10-Recipes) |
-| [Valax](Valax) | Pure mortal male fighter; officer, exact office not recorded; carries an artifact bow and four of the eight known pieces of the [Shard of the Shield of Ajax](Shard-of-the-Shield-of-Ajax) |
+| [Valax](Valax) | Pure mortal female hobgoblin fighter; former slave pit fighter for hobgoblins; officer, exact office not recorded; carries an artifact bow at sea (falcata and shield on land) and five of the eight known pieces of the [Shard of the Shield of Ajax](Shard-of-the-Shield-of-Ajax) |
 | [Aelwyn](Aelwyn) | Bosun; formerly bosun of the *Pumpkin Spice* under Maarin; platinum-skinned female paladin; child of Smokey Roberts and Demidius's paternal half-sister; regional folk hero hunted by the Sunken Enclave and cursed by Alexander |
-| Razin | Officer; exact office not recorded |
+| [Razin](Razin) | Officer; exact office not recorded; ifrit caster considered so gorgeous he lives in a bubble |
 | [Filius](Filius) | Healer; male Oread, mortal god of the World Tree, and Mystic Theurge |
 
 The supplied list establishes officer status but does not assign departments or command order beyond Maarin as captain, Amparo as first mate, and Aelwyn as bosun.
@@ -159,3 +159,5 @@ The weapon and ammunition ledger consumes **47 cargo spaces**.
 - [Campaign Guide](Campaign-Guide)
 - [Pumpkin Spice](Pumpkin-Spice)
 - [The Journey to Nysia](Journey-to-Nysia)
+- [Valax](Valax)
+- [Razin](Razin)

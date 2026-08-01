@@ -120,7 +120,7 @@ before strict mechanical implementation.
 | [Filius](Filius) | Artifact ioun stone |
 | [Pete](Pete) | Gloves associated with toughness |
 | Razin | Autobiography, later a Ring of Mythic Maximize Damage |
-| [Valax](Valax) | Artifact bow; also holds four of the eight known pieces of the [Shard of the Shield of Ajax](Shard-of-the-Shield-of-Ajax) |
+| [Valax](Valax) | Artifact bow (falcata and shield on land); also holds five of the eight known pieces of the [Shard of the Shield of Ajax](Shard-of-the-Shield-of-Ajax) |
 | [Zujuck](Zujuck) | Demiplane |
 | [Alley](Alley) | Spine Blade |
 | [Aelwyn](Aelwyn) | Demiplane |

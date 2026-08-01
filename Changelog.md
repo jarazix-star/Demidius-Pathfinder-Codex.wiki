@@ -8,6 +8,8 @@ Reverse-chronological record of substantive changes to this wiki: new pages, cam
 
 ## 2026-07-31
 
+- **Valax and Razin corrected/added.** Confirmed by the user: Valax is a **pure mortal female hobgoblin fighter**, a former slave pit fighter forced to fight for hobgoblins (not male, ancestry previously unrecorded) — corrected throughout the wiki. She now holds **five of the eight** known pieces of the Shard of the Shield of Ajax (previously recorded as four), and fights with her artifact bow at sea but a **falcata and shield** on land. Also added `Razin.md`: an ifrit caster and *Matcha Frappuccino* officer previously named only in crew lists, considered so gorgeous he lives in a bubble. Updated `Valax.md` (substantially rewritten), `Shard-of-the-Shield-of-Ajax.md`, `Matcha-Frappuccino.md`, `Recovered-Artifacts-and-Magic-Items.md`, `Maarin.md`, `People-and-Places.md`, `Strategic-Assets.md`, and `_Sidebar.md`.
+
 - **The Journey to Nysia canonical artwork.** Added the approved event panorama of the unnamed freed archmage gating the entire *Pumpkin Spice* from the storm-dark Isles of Berres into sunlit Nysia. The archmage and party remain small or backlit so their unrecorded details are not falsely established. Added `images/events/journey-to-nysia.png`.
 
 - **Perlot canonical artwork.** Added the approved guardian portrait for the lawful-good god of Law, War, and Community. Perlot stands before a rebuilding community with his own unnamed longsword, while Queen Beaumont's red-tasseled “our blade” appears only as a secondary divine vision so its unexplained bond is preserved without placing her artifact physically in his hands. Added `images/deities/perlot.png`.

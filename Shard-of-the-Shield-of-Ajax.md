@@ -19,11 +19,11 @@ The auction record confirms that an object presented as a shard sold for
 200,000 gp. It does not identify which of the eight pieces it was, prove its
 authenticity, describe its powers, or name its buyer or current owner.
 
-## Four pieces held by Valax
+## Five pieces held by Valax
 
 **[Valax](Valax)**, an officer of the *[Matcha Frappuccino](Matcha-Frappuccino)*, personally holds
-**four of the eight** known pieces — half of every fragment currently
-accounted for. How he acquired them, whether they include or relate to the
+**five of the eight** known pieces — more than half of every fragment currently
+accounted for. How she acquired them, whether they include or relate to the
 piece sold at the Grand Artifact Auction, and what effect combining multiple
 pieces has, have not been recorded.
 
