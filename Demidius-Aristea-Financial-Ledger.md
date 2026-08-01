@@ -1,5 +1,12 @@
 # Demidius & Aristea Financial Ledger
 
+![Demidius and Aristea's shared financial ledger and artifact obligations](images/scenes/demidius-aristea-financial-ledger.png)
+
+*Canonical accounting artwork: Demidius's rose-and-thorn column and Aristea's
+silver-blue scaled column meet around their shared purchases, while the Horn
+of Resnik remains cordoned off as outstanding credit tracked separately from
+current holdings. Exact figures remain in the tables below.*
+
 A tracked accounting of shared and personal finances between [Demidius Thorne](Demidius-Thorne) and [Aristea Enontië](Aristea-Enontie), including the outstanding debt on the [Horn of Resnik](Horn-of-Resnik) and the two shared purchases of the [Rivenheart Crown](Rivenheart-Crown) and the [Obsidian Bracelet](Obsidian-Bracelet). This is a confirmed campaign record, not an estimate.
 
 **Confirmed timing note:** the Obsidian Bracelet's later gift to Hades's church (see [Obsidian Bracelet](Obsidian-Bracelet) and [Aurellion's Resurrection](Aurellions-Resurrection)) happened **well before** the other financial events tracked in this ledger — the ledger's own "Obsidian Bracelet" line only records its acquisition cost, not the timeline of what Demidius did with it afterward.
