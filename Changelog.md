@@ -8,6 +8,8 @@ Reverse-chronological record of substantive changes to this wiki: new pages, cam
 
 ## 2026-08-01
 
+- **Cleomenes canonical artwork.** Added the approved visual canon for the chaotic-good minor god: a rugged, intelligent draconic wilderness guardian whose clawed natural attacks, controlled living fire, protected hunters, and new growth through volcanic ash express his confirmed Scalykind, Fire, and Survival domains. Added `images/deities/cleomenes.png`.
+
 - **Demidius & Aristea Financial Ledger canonical artwork.** Added the approved artifact-centered accounting still life. The blank illuminated ledger divides Demidius's rose-and-thorn motif from Aristea's silver-blue scaled motif; the Rivenheart Crown and Obsidian Bracelet appear as shared purchases, while the Horn of Resnik is visibly cordoned off to preserve the page's treatment of its debt as tracked separately from current holdings. Exact figures remain in the page tables rather than the image. Added `images/scenes/demidius-aristea-financial-ledger.png`.
 
 - **Aetherion canonical artwork.** Added the user-supplied blue-skinned, white-haired arcane deity portrait as Aetherion's canonical appearance at `images/deities/aetherion.png`. The artwork itself spells the name “Atherion” and carries additional honorifics, while the supplied divine roster and existing page use “Aetherion”; the page records that discrepancy and leaves the embedded titles unconfirmed rather than silently changing campaign lore.
