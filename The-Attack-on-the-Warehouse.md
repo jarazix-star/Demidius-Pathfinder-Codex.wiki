@@ -1,6 +1,10 @@
 # The Attack on the Warehouse
 
-> **No art yet.**
+![Leo pursues Siopi during the divine strike on the warehouse](images/events/attack-on-the-warehouse.png)
+
+*Canonical event artwork: Leo runs on empty air toward the fleeing Siopi as
+the combined divine strike force enters the Tradegulf warehouse and
+Yellow-Sign-corrupted crew turn on their allies.*
 
 **The Attack on the Warehouse** is the event in which **[Siopi](Siopi)** died, and the campaign's fullest confirmed account of "justice for the gods" against her. It followed directly from Siopi's cartography job at [Terra Obscura](Terra-Obscura), her book on [Hastur](Hastur), and the spread of the Yellow Sign through Tradegulf (see [Terra Obscura](Terra-Obscura) and [Hastur](Hastur)).
 
