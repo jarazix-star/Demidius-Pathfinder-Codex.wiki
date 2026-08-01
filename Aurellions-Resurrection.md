@@ -1,6 +1,10 @@
 # Aurellion's Resurrection
 
-> **No art yet.**
+![Demidius and the newly resurrected Aurellion finish their chess game](images/events/aurellions-resurrection.png)
+
+*Canonical event artwork: in the Silent Court's private library, Demidius and
+his newly living brother finish their chess game in stunned silence while the
+last remnant of Aurellion's Haunt dissolves into the botched ritual's light.*
 
 **Aurellion's Resurrection** is the direct continuation of **[The Assault on the Silent Court](The-Assault-on-the-Silent-Court)**: what happened after the Grave Regent died and became a Haunt. [Maarin](Maarin)'s attempt to destroy the Haunt went wrong in the most consequential way possible — it brought **[Aurellion](Grave-Regent)** back to life instead, and Demidius chose to let his brother walk free.
 

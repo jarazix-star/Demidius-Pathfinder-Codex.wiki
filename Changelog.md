@@ -8,6 +8,8 @@ Reverse-chronological record of substantive changes to this wiki: new pages, cam
 
 ## 2026-08-01
 
+- **Aurellion's Resurrection canonical artwork.** Added the approved quiet aftermath of the third ritual's catastrophic success: Demidius and his newly living brother finish their chess game in stunned silence inside Aurellion's private library while the last translucent remnant of the Haunt dissolves into green-white ritual light. Demidius was fully regenerated from his canonical reference after rejecting an anatomically flawed suspended-chess-piece pose; the final composition gives him two natural resting hands and preserves Aurellion's first breath and shocked recognition. Added `images/events/aurellions-resurrection.png`.
+
 - **The Assault on the Silent Court canonical artwork.** Added the approved interior climax of Demidius confronting his brother Aurellion across the overfilled artifact soul-tome as its chains break and every imprisoned soul erupts free. Aurellion appears fully alive under his continuous glamour, with his concealed lich nature visible only in the obsidian floor's reflection; his revised expression emphasizes recognition, anguish, and the restraint that let the party survive. Added `images/events/assault-on-the-silent-court.png`.
 
 - **The Party's Assault on the Necropolis canonical artwork.** Added the approved wide battle panorama showing Maarin sealing the Necropolis walkways with living growth and storm spirits while Demidius summons an anonymous planetar to dispel the distant general's bone-and-soul magic. The fleeing general remains small and identity-obscured because the page considers Seraphel likely but not confirmed. Added `images/events/partys-assault-on-necropolis.png`.
