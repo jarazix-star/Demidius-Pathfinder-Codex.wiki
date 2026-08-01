@@ -96,4 +96,4 @@ Whether any of the three pairs were "real" in the strict campaign sense is besid
 - [[The Arrival|Home]]
 - [[The Culling]]
 - [[Misthold Bloodline Tournament]]
-- [[Roy's Ten Favorite Dirty Limericks|Roys-Five-Favorite-Dirty-Limericks]]
+- [[Roy's Favorite Dirty Limericks|Roys-Five-Favorite-Dirty-Limericks]]

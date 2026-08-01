@@ -1,11 +1,11 @@
-# Roy's Ten Favorite Dirty Limericks
+# Roy's Favorite Dirty Limericks
 
 > **No art yet.** In-character flavor content, not a campaign event or mechanical record.  
-> **Page slug retained** as `Roys-Five-Favorite-Dirty-Limericks` for link stability; the set is now **ten**.
+> **Page slug retained** as `Roys-Five-Favorite-Dirty-Limericks` for link stability; the set is now **eleven** (and growing).
 
 Roy keeps a well-worn repertoire of tavern limericks for exactly the moments a ship's morale needs a shove: after a bad storm, before a boarding action, or any evening the crew has gone quiet. As the Dawnrunner's first mate, self-proclaimed "gayest bard ever," and a bard whose talent for lying is a matter of record, he tells them all with the straight face of a man who has never once told the truth and never once needs to.
 
-The first five are general port-and-brothel standards. The next five are aimed at **Dawnrunner** company—officers, specialists, and shipboard legends—delivered only when the named parties are just far enough away to pretend not to hear.
+The first five are general port-and-brothel standards. Numbers six through ten are aimed at **Dawnrunner** company—officers, specialists, and shipboard legends—delivered only when the named parties are just far enough away to pretend not to hear. Number eleven returns to the general tavern stock.
 
 ## 1. The Rogue's Blade
 
@@ -98,6 +98,16 @@ Roy insists the fifth one isn't about him. No one on the crew believes that, and
 > And wouldn't show shipmates the key.
 
 ([[Pete]] — gnome shopkeeper, mystery-box merchant, and best friend to anyone with coin and curiosity. Demidius remains his best customer; Roy does not ask why.)
+
+## 11. Fritz the Oysterman
+
+> An epileptic oysterman named Fritz  
+> Shucking his catch between fits  
+> While his wife wasn't looking  
+> He ate them without cooking  
+> Now they fuck between shits
+
+Roy delivers the last line only after checking who is still eating. He claims it is "a public health ballad." No one has ever asked him for a second verse.
 
 Roy will swear on Hestia's hearth that numbers six through ten are affectionate. The crew will swear on the same hearth that Roy has never once been asked to stop.
 

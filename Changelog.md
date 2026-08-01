@@ -8,6 +8,8 @@ Reverse-chronological record of substantive changes to this wiki: new pages, cam
 
 ## 2026-07-31
 
+- **Roy limericks: #11 Fritz the Oysterman.** Added the user-supplied tavern verse to `Roys-Five-Favorite-Dirty-Limericks.md` (set now **eleven** and growing; on-page title generalized to “Favorite Dirty Limericks”; slug unchanged). Updated pointers on `Roy.md` and `Tales-of-Fated-Divine-Lovers.md`.
+
 - **Wiki-wide staleness pass: Demidius's plan to ask Aphrodite about "his other brother."** `Demidius-Plan-to-Save-Tradegulf.md`'s Step 10 was written when Aurellion's survival, and any hidden resources he might have left behind, were purely hypothetical. Both are now real: Demidius met and spoke with Aurellion directly, and Aurellion gave him the secret to his own vault before leaving — exactly the kind of resource Step 10 speculated about asking Aphrodite for. Added an "Overtaken by events, in part" note rather than rewriting the historical plan, since Demidius may still want the Aphrodite conversation for its own sake or for other unknown siblings. Also refreshed the Aurellion entry on `Notable-Figures.md` to reflect his resurrection and the secret-patriot reveal rather than leaving it describing only his Lich-era defeat. Updated `Demidius-Plan-to-Save-Tradegulf.md` and `Notable-Figures.md`.
 
 - **Vorun canonical artwork.** Added the approved unique portrait to `Vorun.md`, establishing the Ravenous King as a hulking, intelligent ghoul barbarian in scavenged black iron and dark hide, crowned in black iron and bone and marked by Pik's fungal favor. He carries the confirmed Vault key at the closing gate; the destination remains unreadable, and the unnamed ghast's vampire-consuming greatsword is deliberately absent. Added `images/people/vorun.png`.
