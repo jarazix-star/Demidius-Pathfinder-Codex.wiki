@@ -1,6 +1,10 @@
 # Maarin's Second Dark Prophecy
 
-> **No art yet.**
+![Maarin sees Okeanikos's egg in her second Dark Prophecy](images/events/maarins-second-dark-prophecy.png)
+
+*Canonical prophecy artwork: Maarin sees Okeanikos's sealed egg within the
+hidden volcanic temple at Lavawyn Point while indistinct rival claimants reach
+to shape the unborn child.*
 
 **Maarin's Second Dark Prophecy** foretold the birth of **[Okeanikos](Okeanikos)**, a child of Echidna. It came from her **Dark Prophecy** Fatal Flaw — the same source as her [Maarin's Third Dark Prophecy](Maarins-First-Dark-Prophecy) and [Maarin's Fourth Dark Prophecy](Maarins-Fourth-Dark-Prophecy). This resolves an old open question about whether this vision came from the same Fatal Flaw as the others: it did.
 

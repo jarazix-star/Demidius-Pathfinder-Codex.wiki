@@ -8,6 +8,8 @@ Reverse-chronological record of substantive changes to this wiki: new pages, cam
 
 ## 2026-08-01
 
+- **Maarin's Second Dark Prophecy canonical artwork.** Added the approved supernatural vision of Maarin seeing Okeanikos's single ornate prophetic egg sealed within the volcanic temple at Lavawyn Point. Her aqua mist and living vines reach protectively toward the egg while several faceless shadow claimants close in, preserving the page's unresolved question of who else sought it and how they meant to shape the unborn child. Added `images/events/maarins-second-dark-prophecy.png`.
+
 - **The Attack on the Warehouse canonical artwork.** Added the approved rain-dark warehouse raid at the instant before Leo intercepts the fleeing Siopi. Leo appears as the established fully helmeted, light-armored rogue Champion of Hermes, running across empty air on radiant winged boots with dual weapons; Siopi remains alive and clutches the Hastur-tainted book while anonymous Yellow-Sign-corrupted crew turn on their allies and the combined forces of Hades, Hermes, and Persephone enter behind them. Added `images/events/attack-on-the-warehouse.png`.
 
 - **Aurellion's Resurrection canonical artwork.** Added the approved quiet aftermath of the third ritual's catastrophic success: Demidius and his newly living brother finish their chess game in stunned silence inside Aurellion's private library while the last translucent remnant of the Haunt dissolves into green-white ritual light. Demidius was fully regenerated from his canonical reference after rejecting an anatomically flawed suspended-chess-piece pose; the final composition gives him two natural resting hands and preserves Aurellion's first breath and shocked recognition. Added `images/events/aurellions-resurrection.png`.
