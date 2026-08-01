@@ -52,6 +52,7 @@ Rebuild Tradegulf without a tax base, restore its docks and markets, establish a
 
 ## Related pages
 
+- [Rebuilding Tradegulf](Rebuilding-Tradegulf)
 - [Demidius's Plan to Save Tradegulf](Demidius-Plan-to-Save-Tradegulf)
 - [Demidius Thorne](Demidius-Thorne)
 - [Tradegulf](Tradegulf)

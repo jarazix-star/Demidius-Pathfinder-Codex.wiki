@@ -77,6 +77,7 @@ I am ready when you are.
 
 ## Related Pages
 
+- [Rebuilding Tradegulf](Rebuilding-Tradegulf)
 - [Demidius Thorne](Demidius-Thorne)
 - [Demidius, Mayor of Tradegulf](Demidius-Mayor-of-Tradegulf)
 - [Tradegulf](Tradegulf)

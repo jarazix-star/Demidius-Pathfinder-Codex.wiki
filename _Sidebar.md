@@ -99,6 +99,7 @@
 - [Tradegulf](Tradegulf)
 - [Demidius's Address to the Senate of Tradegulf](Address-to-the-Senate-of-Tradegulf)
 - [Demidius, Mayor of Tradegulf](Demidius-Mayor-of-Tradegulf)
+- [Rebuilding Tradegulf](Rebuilding-Tradegulf)
 - [Demidius and Aristea's Engagement](Demidius-and-Aristeas-Engagement)
 - [Old Nysian Power Vacuum](Old-Nysian-Power-Vacuum)
 - [Court of Roses](Court-of-Roses)

@@ -1,6 +1,10 @@
 # Leo
 
-> **No art yet.**
+![Leo's soul locked beyond the road of resurrection](images/people/leo.png)
+
+*Canonical memorial: the light-armored rogue Champion runs on empty air with
+dual weapons and radiant winged boots, but even his Hermes-granted speed cannot
+escape the impossible soul-lock or reach the broken road of resurrection.*
 
 **Leo** was the **Champion of Hermes** before [Demidius Thorne](Demidius-Thorne). He led [Hermes](Hermes)'s contingent into a trap during the [Necropolis Expedition](Necropolis-Expedition), and his soul was locked away in a way that made him unrecoverable — vacating the Champion of Hermes office that Demidius later claimed after the [Battle Beneath the Champions' Garrison](Battle-Beneath-the-Champions-Garrison).
 
@@ -10,9 +14,18 @@
 |---|---|
 | Name | Leo |
 | Divine office | Champion of Hermes (predecessor to Demidius Thorne) |
+| Class | Rogue |
+| Combat style | Light armor and dual weapons |
+| Godly power | Winged boots that allowed him to run on air |
 | Death | At the [Necropolis Expedition](Necropolis-Expedition), leading Hermes's contingent |
 | Cause of unrecoverability | His soul was locked away, preventing resurrection |
 | Consequence | Vacated the Champion of Hermes office, later claimed by [Demidius Thorne](Demidius-Thorne) |
+
+## Combat style and godly power
+
+Leo was a **rogue** who fought in **light armor** with **two weapons**. His
+godly power as Champion of Hermes manifested through **winged boots** that let
+him **run on air**.
 
 ## The raid on the Maker's Knot
 
@@ -36,7 +49,7 @@ Because Leo's soul could not be recovered, the office of Champion of Hermes stoo
 
 ## Open questions
 
-- Leo's ancestry, class, level, and full combat history as Champion of Hermes.
+- Leo's ancestry, level, exact weapons, and full combat history as Champion of Hermes.
 - The details of the Maker's Knot raid he assisted in.
 - The full circumstances of Hastur's spell over Siopi — how it began and what it made her do or become.
 - Whether the gods' judgment against Siopi was just, given she was acting under Hastur's influence rather than freely.

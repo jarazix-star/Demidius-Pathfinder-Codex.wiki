@@ -130,6 +130,7 @@ The Tradegulf Civic Corps remains with the city, handed to its permanent mayor. 
 
 ## Related pages
 
+- [Rebuilding Tradegulf](Rebuilding-Tradegulf)
 - [Demidius, Mayor of Tradegulf](Demidius-Mayor-of-Tradegulf)
 - [Demidius's Address to the Senate of Tradegulf](Address-to-the-Senate-of-Tradegulf)
 - [Tradegulf](Tradegulf)
