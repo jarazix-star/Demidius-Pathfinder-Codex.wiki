@@ -1,6 +1,11 @@
 # Auction Houses
 
-> **No art yet.**
+![Three symbolic visions of the smaller auction houses](images/locations/auction-houses.png)
+
+*Canonical comparison artwork: the orderly arcane trade of the Epinsel
+Institute, the Royal Academy's luminous bardic and artistic lots, and the
+shadowed anonymity of the Jester's Chalice. The triptych is symbolic and does
+not establish that the three venues share a building or these exact interiors.*
 
 [Aristea](Aristea) identified four auction houses operating in the area: the **[Grand Artifact Auction](Grand-Artifact-Auction)** at [Arverdon Palace](Arverdon-Palace) (recorded on its own dedicated page), and three others recorded here — the **Epinsel Institute of Magic**, the **Royal Academy of Music & Arts**, and the **Jester's Chalice**.
 
