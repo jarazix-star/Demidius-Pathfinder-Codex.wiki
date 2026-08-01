@@ -8,6 +8,8 @@ Reverse-chronological record of substantive changes to this wiki: new pages, cam
 
 ## 2026-08-01
 
+- **Aetherion canonical artwork.** Added the user-supplied blue-skinned, white-haired arcane deity portrait as Aetherion's canonical appearance at `images/deities/aetherion.png`. The artwork itself spells the name “Atherion” and carries additional honorifics, while the supplied divine roster and existing page use “Aetherion”; the page records that discrepancy and leaves the embedded titles unconfirmed rather than silently changing campaign lore.
+
 - **Auction Houses canonical artwork.** Added the approved mask-free symbolic triptych distinguishing the three smaller houses from the separate Grand Artifact Auction: the Epinsel Institute appears orderly, arcane, and professional; the Royal Academy of Music & Arts is warm, theatrical, and filled with bardic treasures; and the Jester's Chalice uses deep hood shadows rather than masks to preserve its patrons' anonymity. The composition is explicitly comparative rather than a literal claim that the venues share one building or these exact interiors. Added `images/locations/auction-houses.png`.
 
 - **Demidius's Plan to Save Tradegulf canonical artwork.** Added the approved strategic vision of Demidius overlooking the city's still-damaged harbor while a restrained magical projection shows the possible future he is planning: repaired docks, relief and supply work, civic rebuilding, returning commerce, and representative government. The separation between the ruined real city and the luminous projection preserves the page's status as a proposed plan rather than completed campaign history. Added `images/events/demidius-plan-to-save-tradegulf.png`.
