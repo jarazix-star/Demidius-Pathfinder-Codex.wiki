@@ -390,3 +390,11 @@ fate remains unknown.
 - What date did the Battle for Tradegulf occur, and what forces fought there?
 - Exact date of the Court of Roses' Terra Obscura operation, and whether it came before or after the other guild takedowns credited to the same alias.
 - When will the party formally transfer its claim and Declan's Wayfinder to Dame Mathilda, and when will she be installed?
+
+## Related pages
+
+- [Events and Timeline](Events-and-Timeline)
+- [Campaign Guide](Campaign-Guide)
+- [Notable Figures](Notable-Figures)
+- [People and Places](People-and-Places)
+- [Demidius Thorne](Demidius-Thorne)

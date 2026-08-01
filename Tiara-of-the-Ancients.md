@@ -9,4 +9,9 @@ immunity to mind-affecting effects and additional powers not yet revealed.
 [Maarin](Maarin) claimed the tiara. Its complete mechanics and catchphrase remain
 unrecorded.
 
-See also [Artifacts](Artifacts) and [Recovered Artifacts and Magic Items](Recovered-Artifacts-and-Magic-Items).
+## Related pages
+
+- [Artifacts](Artifacts)
+- [Recovered Artifacts and Magic Items](Recovered-Artifacts-and-Magic-Items)
+- [Maarin](Maarin)
+- [Maarin's Magical Girl Transformation](Maarins-Magical-Girl-Transformation)

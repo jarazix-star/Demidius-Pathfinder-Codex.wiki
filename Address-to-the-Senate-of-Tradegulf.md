@@ -75,7 +75,7 @@ I have already admitted the error of my earlier judgment. I will not compound it
 
 I am ready when you are.
 
-## Related Pages
+## Related pages
 
 - [Rebuilding Tradegulf](Rebuilding-Tradegulf)
 - [Demidius Thorne](Demidius-Thorne)

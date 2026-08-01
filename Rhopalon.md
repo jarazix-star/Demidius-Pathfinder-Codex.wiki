@@ -8,4 +8,7 @@ skull. It was retained for auction.
 Its complete mechanics, provenance, sale price, and current owner remain
 unresolved.
 
-See also [Artifacts](Artifacts) and [Recovered Artifacts and Magic Items](Recovered-Artifacts-and-Magic-Items).
+## Related pages
+
+- [Artifacts](Artifacts)
+- [Recovered Artifacts and Magic Items](Recovered-Artifacts-and-Magic-Items)

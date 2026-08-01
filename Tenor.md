@@ -1,10 +1,10 @@
 # Tenor
 
-![Tenor performing the bloodline rite](images/events/tenors-bloodline-rite.png)
+![Tenor appraises magically gifted recruits](images/people/tenor.png)
 
-*Interpretive scene: Tenor's canonical appearance is unknown, so the deceased
-gunslinger is shown from behind while the ritual's structure takes visual
-priority.*
+*Interpretive portrait: Tenor's canonical appearance remains unrecorded. This
+approved design presents the depleted, one-eyed gunslinger using his remaining
+eye to perceive the magical and divine potential within prospective recruits.*
 
 **Tenor** was a level 15 gunslinger, the **Left Hand** of
 [Smokey Roberts](Council-of-Seven#smokey-roberts), and the now-deceased fixer

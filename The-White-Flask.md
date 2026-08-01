@@ -1,6 +1,11 @@
 # The White Flask
 
-> **No art yet.**
+![Ivory Ladder members gathering at the White Flask](images/locations/the-white-flask.png)
+
+*Interpretive interior: clerks, scholars, accountants, and assistants gather
+beneath the tavern's white-flask display, their repeated staircase pins
+revealing a hidden affiliation. The senior ivory-pinned patron remains
+deliberately unidentified.*
 
 **The White Flask** is a tavern in [Old Nysia](Old-Nysia) frequented by clerks, scholars, accountants, and assistants — many of them, at least a dozen observed, wearing pins shaped like a **white spiraling staircase**. This matches the naming of the **Ivory Ladder**, the criminal organization later confirmed to be one and the same as the [Maker's Knot](Makers-Knot), the Merchant Guild, and [Terra Obscura](Terra-Obscura) (see [Court of Roses](Court-of-Roses)).
 

@@ -30,7 +30,7 @@ The exact Divine Source chosen by each hero should remain unspecified until conf
 
 Do not describe Divine Anchoring as a settled, one-time event from the Champions' Garrison arc. Treat it as a standing operational requirement: any battlefield where a demigod-tier party member's blood is spilled is a live realm-magic exposure until the appropriate protective ritual is performed.
 
-## Related Pages
+## Related pages
 
 - [Battle Beneath the Champions' Garrison](Battle-Beneath-the-Champions-Garrison)
 - [Events and Timeline](Events-and-Timeline)

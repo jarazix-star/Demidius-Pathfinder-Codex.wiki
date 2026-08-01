@@ -30,4 +30,10 @@ The crown is said to have been a gift from [Hades](Hades) to the first ruler of 
 - Why its curse is tied to Hermes and Dionysus rather than to Hades.
 - Whether Demidius ever wore the crown given its curse fuses it to the wearer's skull, and if so how it was safely removed and donated to Hades's church.
 
-See also [Artifacts](Artifacts), [Recovered Artifacts and Magic Items](Recovered-Artifacts-and-Magic-Items), [Demidius Thorne](Demidius-Thorne), and [Aurellion's Resurrection](Aurellions-Resurrection).
+## Related pages
+
+- [Artifacts](Artifacts)
+- [Recovered Artifacts and Magic Items](Recovered-Artifacts-and-Magic-Items)
+- [Demidius Thorne](Demidius-Thorne)
+- [Aurellion's Resurrection](Aurellions-Resurrection)
+- [Hades](Hades)

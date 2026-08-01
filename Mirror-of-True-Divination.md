@@ -9,4 +9,7 @@ have not yet been recovered.
 This is an unresolved research record, not confirmation that the artifact is
 identified or mechanically available.
 
-See also [Artifacts](Artifacts) and [Recovered Artifacts and Magic Items](Recovered-Artifacts-and-Magic-Items).
+## Related pages
+
+- [Artifacts](Artifacts)
+- [Recovered Artifacts and Magic Items](Recovered-Artifacts-and-Magic-Items)
