@@ -1,18 +1,21 @@
 # Ena
 
-> **No art yet.**
+![Ena](images/deities/ena.png)
 
-**Ena** is a chaotic-good minor goddess of **Healing, Phoenix, Industry, Home, Cooperation, and Liberation**, favoring the crossbow and the statistics of Intelligence and Dexterity. She is [Amparo Decoris Ignatius](Amparo-Decoris-Ignatius)'s half-sister through their shared father, and the patron who blessed [Binky](Binky).
+**Ena** is a chaotic-good half-orc minor goddess and assassin associated with **Healing, Phoenix, Industry, Home, Cooperation, and Liberation**. She relies on magic rather than technology and fought almost exclusively with *scorching ray*. Although the divine portfolio record lists the crossbow as her favored weapon, it was not her characteristic weapon in action. She favors the statistics of Intelligence and Dexterity. Ena is [Amparo Decoris Ignatius](Amparo-Decoris-Ignatius)'s half-sister through their shared father, and the patron who blessed [Binky](Binky).
 
 ## Confirmed identity
 
 | Field | Recorded information |
 |---|---|
 | Name | Ena |
+| Ancestry | Half-orc |
 | Alignment | Chaotic good |
 | Domains | Healing, Phoenix, Industry, Home, Cooperation, Liberation |
 | Favored weapon | Crossbow |
 | Favored statistics | Intelligence, Dexterity |
+| Combat role | Assassin |
+| Primary methods | Magic rather than technology; almost exclusively *scorching ray* |
 | Post-Arrival faction | Minor gods |
 | Family | Half-sister of [Amparo Decoris Ignatius](Amparo-Decoris-Ignatius) through their shared father |
 | Blessed follower | [Binky](Binky) |

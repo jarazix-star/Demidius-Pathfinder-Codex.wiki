@@ -8,6 +8,10 @@ Reverse-chronological record of substantive changes to this wiki: new pages, cam
 
 ## 2026-07-31
 
+- **Obsidian Bracelet gift timing clarified.** Confirmed by the user: the Bracelet's gift to Hades's church happened well before the events tracked on the newly-added Financial Ledger, resolving why that ledger's "Obsidian Bracelet" line (recording only its 100,000g acquisition cost) doesn't mention the later church gift. The two records simply cover different points in time; no contradiction. Updated `Obsidian-Bracelet.md` and `Demidius-Aristea-Financial-Ledger.md`.
+
+- **Ena identity, combat canon, and canonical artwork.** Confirmed directly by the user that Ena is a half-orc assassin who uses magic rather than technology and fought almost exclusively with *scorching ray*. The approved rooftop artwork shows her launching three precise rays while phoenix fire curls behind her; it contains no crossbow or technological equipment. The crossbow remains listed only as divine portfolio data, not her characteristic combat weapon. Updated `Ena.md` and added `images/deities/ena.png`.
+
 - **Demidius & Aristea Financial Ledger added.** New page recording their tracked shared and personal finances: a 66/33 partnership split, starting capital, shared income and purchases (including the Obsidian Bracelet's 100,000g acquisition cost, separate from Demidius later gifting it to Hades's church), the outstanding Horn of Resnik debt tracked apart from current holdings, and personal income/expenses reconciling to current gold totals of 309,800g (Demidius) and 300,900g (Aristea). Added `Demidius-Aristea-Financial-Ledger.md`. Cross-linked from and to `Demidius Thorne.md`, `Aristea-Enontie.md`, and `_Sidebar.md`.
 
 - **Valax canonical artwork.** Added the approved portrait of the *Matcha Frappuccino* officer drawing his artifact bow at sea. Rhos Aias is represented as one complete shield whose four joined sections are distinguished by glowing welded seams, preserving the user's correction that the pieces should read as a unified shield rather than loose fragments or multiple overlapping shields. Added `images/people/valax.png`.
