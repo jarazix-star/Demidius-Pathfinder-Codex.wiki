@@ -1,6 +1,10 @@
 # Prince Luis
 
-> **No art yet.**
+![Prince Luis rises through Demidius's costly resurrection ritual](images/people/prince-luis.png)
+
+*Canonical event artwork: Luis returns amid the spent wealth of an extraordinary
+ritual, but resurrection light and funerary wrappings preserve the unresolved
+details of his face, ancestry, class, body type, and equipment.*
 
 **Prince Luis** is the child of **[Perlot](Perlot)** and **[Queen Lidda Beaumont](Queen-Lidda-Beaumont)**. He led a force of roughly 500 into the [Necropolis Expedition](Necropolis-Expedition) shortly after becoming Culling-eligible, and died there — but unlike most of the expedition's dead, he did not stay dead. He has survived death often enough that people have taken to calling him **Luis the Roach**.
 

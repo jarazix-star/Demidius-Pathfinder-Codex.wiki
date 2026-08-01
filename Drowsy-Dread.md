@@ -1,6 +1,11 @@
 # Drowsy Dread
 
-> **No art yet.**
+![Drowsy Dread's plan descends over an unidentified sleeping city](images/events/drowsy-dread.png)
+
+*Canonical threat artwork: an identity-obscured Drowsy Dread covers an unnamed
+city in supernatural sleep while an unidentified invasion force waits beyond
+a forming gate. The image deliberately leaves the figure, city, and invaders
+unidentified.*
 
 **Drowsy Dread** is a level-30 mortal god associated with [Hypnos](Hypnos) and [Hecate](Hecate), and a **Blessed of Hecate**. The name is a title or epithet rather than a birth name; no other name has been recorded.
 

@@ -1,6 +1,12 @@
 # Roy's Favorite Dirty Limericks
 
-> **No art yet.** In-character flavor content, not a campaign event or mechanical record.  
+![Roy performs his favorite bawdy limericks after a hard voyage](images/scenes/roys-favorite-dirty-limericks.png)
+
+*Canonical flavor artwork: Roy restores tavern morale with his straight-faced
+delivery, signature ocarina, and twelve non-textual visual jokes while an
+anonymous adult audience laughs, blushes, and groans.*
+
+> **In-character flavor content, not a campaign event or mechanical record.**  
 > **Page slug retained** as `Roys-Five-Favorite-Dirty-Limericks` for link stability; the set is now **twelve** (and growing).
 
 Roy keeps a well-worn repertoire of tavern limericks for exactly the moments a ship's morale needs a shove: after a bad storm, before a boarding action, or any evening the crew has gone quiet. As the Dawnrunner's first mate, self-proclaimed "gayest bard ever," and a bard whose talent for lying is a matter of record, he tells them all with the straight face of a man who has never once told the truth and never once needs to.
