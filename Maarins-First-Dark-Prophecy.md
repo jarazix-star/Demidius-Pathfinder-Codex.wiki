@@ -1,8 +1,11 @@
 # Maarin's Third Dark Prophecy
 
-![Maarin, Okeanikos, Filius, and Amparo discussing the golden-scythe prophecy aboard the Matcha Frappuccino](images/scenes/filius-prophecy-council.png)
+![Maarin kneels before her vision of Filius's fall, Gaia's awakening, and the end of creation](images/events/maarins-third-dark-prophecy.png)
 
-*Interpretive scene: the Matcha Frappuccino officers consider the warned future after Filius has been found.*
+*Canonical prophecy artwork: matching her second and fourth Dark Prophecies,
+Maarin kneels before the vision as Filius falls beneath a golden scythe, Gaia
+awakens in grief, serpentine giants rise, and a galaxy-eyed observer waits
+beyond the breaking Material Plane.*
 
 > **Renumbered.** This page's file name and some older cross-links still say "First," but the user has confirmed this is actually Maarin's **third** confirmed **Dark Prophecy** vision — after the one concerning [Okeanikos](Okeanikos) ([Maarin's Second Dark Prophecy](Maarins-Second-Dark-Prophecy)), and before the one concerning the [Necropolis Expedition](Necropolis-Expedition) ([Maarin's Fourth Dark Prophecy](Maarins-Fourth-Dark-Prophecy)). Maarin's actual first Dark Prophecy has not yet been recorded. The file itself keeps its original name for link stability.
 
