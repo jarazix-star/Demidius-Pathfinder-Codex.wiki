@@ -1,6 +1,11 @@
 # Praxius's Tower
 
-> **No art yet.**
+![The confirmed explosion of Praxius's Tower](images/locations/praxius-tower.png)
+
+*Canonical event view: Praxius's smoke-obscured private tower erupts from
+within, destroying the stored militia shipment. The cause, occupants' fates,
+hidden interior, and exact exterior architecture remain deliberately
+unresolved.*
 
 **Praxius's Tower** is the private tower of **[[Praxius]]**, the Flesh Artisan, within the Necropolis's forge district. It is a separate structure from **[[Silent Court]]** — the Grave Regent's own residence and seat of government.
 
