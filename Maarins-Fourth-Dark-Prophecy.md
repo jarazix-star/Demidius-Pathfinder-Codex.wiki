@@ -1,6 +1,10 @@
 # Maarin's Fourth Dark Prophecy
 
-> **No art yet.**
+![Maarin witnesses the future without the Necropolis Expedition](images/events/maarins-fourth-dark-prophecy.png)
+
+*Canonical prophecy artwork: Maarin sees the Necropolis spreading unchecked,
+an identity-obscured Prince Luis fallen beneath a broken royal standard, his
+soldiers rallying, and several unreadable undead leaders escaping.*
 
 **Maarin's Fourth Dark Prophecy** is the vision that established why the [Necropolis Expedition](Necropolis-Expedition) happened at all — long an open question on that page. It came from her **Dark Prophecy** Fatal Flaw, the same source as her [Maarin's Second Dark Prophecy](Maarins-Second-Dark-Prophecy) and [Maarin's Third Dark Prophecy](Maarins-First-Dark-Prophecy).
 
