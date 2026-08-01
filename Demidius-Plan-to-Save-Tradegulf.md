@@ -100,6 +100,8 @@ Demidius also intends to tell Aphrodite that if she brings someone to his weddin
 
 **Update:** the "other brother" described here — alive or dead uncertain, with the *memory of him specifically removed* — is very likely **[[Aurellion|Grave-Regent]]**, the Grave Regent, a third brother thought dead and secretly protected by Aphrodite (the masquerade-mask gift speaks to that same concealment). This is treated as the strongest candidate rather than a directly stated identification. Whether he is also the same figure as [[Demidius's deceased brother|Notable-Figures#Demidius's-deceased-brother]] (former owner of the inherited demiplane) remains a separate open question; he is not the unnamed mortal god from the [[Misthold Bloodline Tournament]], who is a known active threat rather than someone Aphrodite is protecting.
 
+**Overtaken by events, in part:** since this plan was recorded, Demidius has directly met and spoken with Aurellion in person during the aftermath of the [[Necropolis Expedition|Necropolis-Expedition]] — he is **confirmed alive**, not merely a hoped-for possibility, and the brothers parted on decent terms (a game of chess, mutual recognition, no violence). Aurellion also gave Demidius **the secret to unlock his own vault** before leaving — a real-world instance of exactly the "caches of gold or resources... to help bankroll Tradegulf's — or the country's — survival" this step speculated about asking Aphrodite for. See [[Aurellion's Resurrection|Aurellions-Resurrection]] for the full account. This does not necessarily make the planned Aphrodite conversation pointless — Demidius may still want it for its own sake, or to learn about other, still-unknown siblings — but the specific "does my brother live, and does he have hidden resources" questions this step was built around now have more direct answers than an appeal to Aphrodite would provide.
+
 ## Step 11. Transfer Power to the Permanent Mayor
 
 Once Tradegulf is stable, Demidius intends a formal transition from provisional rule to permanent civilian government, wanting first: a trustworthy mayor selected, the Council of Restoration's support, functioning courts, dependable revenue, a clear Civic Corps chain of command, working harbor and supply systems, reconstruction able to continue without him, corruption safeguards in the permanent government, and a trustworthy protector (Gideon or otherwise) able to answer military threats.
@@ -143,3 +145,6 @@ The Tradegulf Civic Corps remains with the city, handed to its permanent mayor. 
 - [[Wedding of Tulip and Alley|Wedding-of-Tulip-and-Alley]]
 - [[Misthold Bloodline Tournament]]
 - [[Notable Figures]]
+- [[Grave Regent]]
+- [[Aurellion's Resurrection|Aurellions-Resurrection]]
+- [[Strategic Assets]]

@@ -1,6 +1,10 @@
 # Vorun
 
-> **No art yet.**
+![Vorun, the Ravenous King, at the closing Vault gate](images/people/vorun.png)
+
+*Canonical portrait: Pik's hulking ghoul Champion grips the confirmed Vault
+key as the gate closes behind him, marked by fungal hunger and bite-fed
+regeneration. The gate's destination remains deliberately unreadable.*
 
 **Vorun, the Ravenous King**, is a barbarian ghoul and a member of the Necropolis's **[[Silent Council]]**. [[Kamryn]] — leader of [[Persephone]]'s force during the [[Necropolis Expedition|Necropolis-Expedition]] — revealed to the party that Vorun is a **Suzerain** and the **Champion of [[Pik]]**, the Lord of Hunger, patron god of ghouls.
 

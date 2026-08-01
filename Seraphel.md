@@ -1,6 +1,10 @@
 # Seraphel
 
-> **No art yet.**
+![Seraphel, the Fallen General, wearing the Shroud of the Last Light](images/people/seraphel.png)
+
+*Canonical portrait: the former Solar General stands as a Wight Oracle of
+Bones in ruined celestial armor, wrapped in her cursed funeral shroud and
+seeing concealed souls across the army below.*
 
 **Seraphel, the Fallen General**, is a **Wight** and a member of the Necropolis's **[[Silent Council]]**, identified through past scrying. Centuries ago, Seraphel served as a **Solar General** under [[Apollo]] before being defeated in battle and later raised as undead.
 
