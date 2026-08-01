@@ -1,6 +1,11 @@
 # Silent Court
 
-> **No art yet.**
+![A sectional glimpse through the Silent Court's four levels](images/locations/silent-court.png)
+
+*Canonical interior vignette: the Court's confirmed basement, government
+floor, laboratory, and private residence are shown as a cinematic vertical
+glimpse rather than a navigable plan. Its exterior, exact room arrangement,
+bodyguard identity, and spell-empowering mechanism remain unresolved.*
 
 The **Silent Court** is a building in the Necropolis: the residence of **[[Aurellion|Grave-Regent]]**, the Grave Regent, and the Necropolis's main government building. This resolves an earlier open question about whether "Silent Court" and "[[Silent Council]]" name the same thing — they do not. The **Silent Council** is the Necropolis's ruling body; the **Silent Court** is the building where that body and its leader are housed.
 

@@ -21,7 +21,7 @@ With the exception of Aurellion himself, most past and recent former Council mem
 
 ## The Necropolis Expedition
 
-The Silent Council's domain was the target of the [[Necropolis Expedition|Necropolis-Expedition]], where Persephone's, Hades's, Hermes's, and Prince Luis's forces (plus the party's own) suffered heavy losses. Reaction to the apparent defeat of Aurellion's Lich form was mixed: many of the New Gods were glad to see "a Lich" gone, though this page does not establish whether anyone recognized who that Lich actually was. See [[Grave Regent|Grave-Regent]] for how he came to survive that apparent defeat, hidden and protected by [[Aphrodite]].
+The Silent Council's domain was the target of the [[Necropolis Expedition|Necropolis-Expedition]], where Persephone's, Hades's, Hermes's, and Prince Luis's forces (plus the party's own) suffered heavy losses. Reaction to the apparent defeat of Aurellion's Lich form was mixed: many of the New Gods were glad to see "a Lich" gone, though this page does not establish whether anyone recognized who that Lich actually was. Aurellion did not stay dead — a ritual meant to destroy the Haunt he left behind instead accidentally resurrected him, and Demidius chose to let him leave alive. See [[Grave Regent|Grave-Regent]] and [[Aurellion's Resurrection|Aurellions-Resurrection]] for the full account.
 
 ## Possible fifth member: Lady Morveth
 
@@ -31,8 +31,8 @@ Source material describes **[[Lady Morveth]]**, the vampire who runs the **[[Bon
 
 - The full membership beyond the four confirmed names here, and whether [[Lady Morveth]] should be a fifth.
 - Which specific invading pantheons the dominated members originally served, and when those invasions occurred.
-- Whether any Council members besides Aurellion were removed or killed during the Necropolis Expedition, or whether only he was.
-- The Council's current status and leadership, if any, following the expedition.
+- Whether any Council members besides Aurellion were removed or killed during the Necropolis Expedition, or whether only he was — Praxius's fate during the expedition is unrecorded, and Seraphel was defeated at the Silent Court keep walls but her ultimate fate (killed vs. driven off) is unconfirmed.
+- The Council's current status and leadership, if any, now that Aurellion has left the Necropolis alive rather than ruling it.
 
 ## Source
 
@@ -52,3 +52,4 @@ Recorded from Discord chat logs.
 - [[The Culling]]
 - [[Maker's Knot|Makers-Knot]]
 - [[Demidius Thorne]]
+- [[Aurellion's Resurrection|Aurellions-Resurrection]]

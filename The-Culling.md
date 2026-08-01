@@ -65,7 +65,7 @@ This ledger records the major Culling losses currently confirmed by the campaign
 
 ## Necropolis expedition
 
-See [[Necropolis Expedition]] for the dedicated event record. The Necropolis itself was led by **[[Aurellion|Grave-Regent]]**, the Grave Regent — a secret third brother of [[Demidius Thorne]], and a **Lich** at the time of the raid, ruling through the Necropolis's **[[Silent Council]]** — the full story connecting his leadership to this expedition's casualties is still forthcoming from the user.
+See [[Necropolis Expedition]] for the dedicated event record. The Necropolis itself was led by **[[Aurellion|Grave-Regent]]**, the Grave Regent — a secret third brother of [[Demidius Thorne]], and a **Lich** at the time of the raid, ruling through the Necropolis's **[[Silent Council]]**. The full story of his leadership, defeat, and resurrection is now told across [[The Assault on the Silent Court|The-Assault-on-the-Silent-Court]] and [[Aurellion's Resurrection|Aurellions-Resurrection]].
 
 The Necropolis expedition produced another confirmed concentration of losses:
 

@@ -7,7 +7,7 @@ gaseous essence of fleeing vampires while looters stream toward the presumed
 Underdark tunnel and a distant Vault gate closes. The vision deliberately
 avoids establishing any named character's exact appearance.*
 
-The **Battle for the Bone Market** took place after the party defeated **[[Aurellion|Grave-Regent]]**, the Grave Regent, by overfilling his soul-tome and freeing every soul it held (see [[The Assault on the Silent Court|The-Assault-on-the-Silent-Court]]) — how he survived that defeat to end up alive and hidden under Aphrodite's protection is still to come from the user. This event happened over Discord between live sessions, as is the party's pattern for downtime and follow-up developments. The freed-vs-controlled undead chaos that followed Aurellion's fall is a plausible, unconfirmed contributor to the state of the undead army Filius scries on below.
+The **Battle for the Bone Market** took place after the party defeated **[[Aurellion|Grave-Regent]]**, the Grave Regent, by overfilling his soul-tome and freeing every soul it held (see [[The Assault on the Silent Court|The-Assault-on-the-Silent-Court]]). How he came to be alive again afterward is now told on [[Aurellion's Resurrection|Aurellions-Resurrection]] — Maarin's botched ritual to destroy his Haunt instead resurrected him, and Demidius chose to let him go. This event happened over Discord between live sessions, as is the party's pattern for downtime and follow-up developments. The freed-vs-controlled undead chaos that followed Aurellion's fall is a plausible, unconfirmed contributor to the state of the undead army Filius scries on below.
 
 ## Filius's scrying
 
@@ -43,7 +43,7 @@ The party's own forces **steamrolled** the Necropolis's undead army. There were 
 - Where Vorun's gate led, and whether he was pursued.
 - How many Vaults exist in the Necropolis, what each contains or connects to, and what happened to the one Vorun used.
 - The destination of the tunnel the ghouls and ghasts fled into, and whether it truly connects to the Underdark.
-- How Aurellion survived being brought down by his overfilled soul-tome, to end up alive and hidden under Aphrodite's protection (forthcoming from the user).
+- Whether this battle happened before or after Maarin's ritual resurrected Aurellion (see [[Aurellion's Resurrection|Aurellions-Resurrection]]), and whether that timing affects the state of the undead army encountered here.
 - Whether the freed-vs-controlled undead chaos from Aurellion's fall is actually connected to the state of the undead army encountered here.
 
 ## Related pages
