@@ -8,6 +8,8 @@ Reverse-chronological record of substantive changes to this wiki: new pages, cam
 
 ## 2026-08-01
 
+- **Three missing god pages added.** The user supplied the full divine roster spreadsheet (Major/Minor Gods across New Gods, Lords of Order, Neutral Immortal Alliance, Titans, Dogs of War, and Primordials/Undecided) and asked for a page for every god without one. Cross-checked all ~75 named deities against existing pages — only three had none: **Cleomenes** (chaotic good New God, Scalykind/Fire/Survival), **Aetherion** (New God, no mechanical data recorded beyond the name), and **Harmonia** (lawful neutral Neutral Immortal Alliance minor goddess, Law/Honor). Added `Cleomenes.md`, `Aetherion.md`, and `Harmonia.md`, matching the existing minor-deity "Divine profile" table format. Linked all three from `Gods-and-Divine-Factions.md`'s Minor Gods and Neutral Immortal Alliance tables and from `_Sidebar.md`.
+
 - **Valax replacement canonical artwork.** Replaced the incorrect male archer portrait with the approved corrected land-combat depiction: Valax is a female hobgoblin, former enslaved pit fighter, and *Matcha Frappuccino* officer wielding her falcata and one intact shield formed from five visibly welded sections. Her artifact bow remains her separate at-sea loadout and is absent from this scene. Updated `images/people/valax.png`.
 
 ## 2026-07-31

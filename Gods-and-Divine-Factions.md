@@ -88,6 +88,7 @@ The remaining members listed below belong to the Lords of Order but are not amon
 | [Amphitrite](Amphitrite) | CG | Water, Nobility, Animal |
 | [Hephaestus](Hephaestus) | CG | Artifice, Fire, Rune, Solitude, Good |
 | [Aphrodite](Aphrodite) | CN | Charm, Chaos, Flotsam, Glory |
+| [Harmonia](Harmonia) | LN | Law, Honor |
 
 The workbook does not identify this alliance as hostile or allied to the Dawnrunner group.
 
@@ -171,10 +172,10 @@ The updated workbook lists these minor gods separately without assigning them to
 | [Muses](Muses) | N | Artifice, Knowledge, Luck, Charm |
 | [Harpocrates](Harpocrates) | LG | Solitude, Purity, Knowledge |
 | [The Furies](The-Furies) | LN | Family, Judgment, Ferocity, Blood |
-| Cleomenes | CG | Scalykind, Fire, Survival |
+| [Cleomenes](Cleomenes) | CG | Scalykind, Fire, Survival |
 | [Galatea](Galatea) | N | Water, Captivation, Love |
 | [Peitho](Peitho) | N | Charm |
-| Aetherion | Not recorded | Not yet recorded |
+| [Aetherion](Aetherion) | Not recorded | Not yet recorded |
 
 ### Two records of Ena
 
