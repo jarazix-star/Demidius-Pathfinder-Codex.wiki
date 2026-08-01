@@ -112,6 +112,7 @@ rays. She helped complete the trial and received **2 Boons**.
 
 ## Related pages
 
+- [Demidius & Aristea Financial Ledger](Demidius-Aristea-Financial-Ledger)
 - [Demidius and Aristea's Engagement](Demidius-and-Aristeas-Engagement)
 - [Demidius, Mayor of Tradegulf](Demidius-Mayor-of-Tradegulf)
 

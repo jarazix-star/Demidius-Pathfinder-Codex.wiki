@@ -213,6 +213,7 @@
 ## Demidius
 
 - [Demidius Thorne](Demidius-Thorne)
+- [Demidius & Aristea Financial Ledger](Demidius-Aristea-Financial-Ledger)
 - [Demidius — Canonical Art](Demidius-Art)
 - [Demidius Thorne: Romantic History](Demidius-Romantic-History)
 - [Philomela Thorne](Philomela-Thorne)

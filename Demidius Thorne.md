@@ -268,6 +268,7 @@ These are operational constraints requiring prearranged extraction authority, in
 
 ## Related pages
 
+- [Demidius & Aristea Financial Ledger](Demidius-Aristea-Financial-Ledger)
 - [Demidius's Address to the Senate of Tradegulf](Address-to-the-Senate-of-Tradegulf)
 - [Demidius, Mayor of Tradegulf](Demidius-Mayor-of-Tradegulf)
 - [Demidius's Plan to Save Tradegulf](Demidius-Plan-to-Save-Tradegulf)

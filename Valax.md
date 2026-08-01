@@ -1,6 +1,6 @@
 # Valax
 
-> **No art yet.**
+![Valax](images/people/valax.png)
 
 **Valax** is a pure mortal male fighter and one of the nine named officers of the *[Matcha Frappuccino](Matcha-Frappuccino)*, serving under [Maarin](Maarin). He carries an artifact bow and personally holds **four of the eight pieces** of **Rhos Aias, the Shield of Ajax** — half of all known surviving fragments of the shattered artifact.
 
