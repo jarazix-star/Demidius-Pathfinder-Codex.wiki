@@ -8,6 +8,8 @@ Reverse-chronological record of substantive changes to this wiki: new pages, cam
 
 ## 2026-08-01
 
+- **Court of Roses canonical artwork.** Added the approved lively Tradegulf tavern scene where the alternate identity first emerged. Demidius and Roy turn the bar-crawl joke into a conspiratorial collective name while Zujuck watches his wine become clear water and Lilly discreetly compensates the exasperated staff; a black rose and faint guild-tower shadows foreshadow the reputation and bounties to come. Siopi is deliberately absent because she was not part of the Court of Roses identity. Added `images/factions/court-of-roses.png`.
+
 - **Maarin's Fourth Dark Prophecy canonical artwork.** Added the approved fractured-mirror vision of the road not taken: Maarin sees the unopposed Necropolis spreading beyond its borders, a fallen Prince Luis concealed beneath a cloak and broken royal standard, his battered soldiers rallying, and four completely unreadable undead-leader silhouettes escaping toward the horizon. Symbolic signs of Hermes and Persephone frame the divine demand for penance without depicting the gods physically. Added `images/events/maarins-fourth-dark-prophecy.png`.
 
 - **Maarin's Second Dark Prophecy canonical artwork.** Added the approved supernatural vision of Maarin seeing Okeanikos's single ornate prophetic egg sealed within the volcanic temple at Lavawyn Point. Her aqua mist and living vines reach protectively toward the egg while several faceless shadow claimants close in, preserving the page's unresolved question of who else sought it and how they meant to shape the unborn child. Added `images/events/maarins-second-dark-prophecy.png`.

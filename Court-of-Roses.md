@@ -1,6 +1,10 @@
 # Court of Roses
 
-> **No art yet.**
+![The Court of Roses identity begins during a Tradegulf bar crawl](images/factions/court-of-roses.png)
+
+*Canonical faction artwork: Demidius, Roy, Lilly, and Zujuck share the chaotic
+bar-crawl evening where the Court of Roses identity first emerged, as
+Zujuck's curse turns the drinks to water and Lilly compensates the staff.*
 
 The **Court of Roses** is the alternate, collective identity the party has operated under while working against corrupt institutions in [Tradegulf](Tradegulf). It began casually, as cover for a night out, and grew into a name with its own reputation, bounties, and consequences.
 
