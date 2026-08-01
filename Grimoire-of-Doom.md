@@ -3,7 +3,7 @@
 ![Grimoire of Doom](images/artifacts/auction/grimoire-of-doom.png)
 
 The **Grimoire of Doom** sold for **275,000 gp** at the
-[[Grand Artifact Auction]].
+[Grand Artifact Auction](Grand-Artifact-Auction).
 
 Its contents, powers, restrictions, author, seller, buyer, and current owner
 remain unknown.
@@ -14,6 +14,6 @@ mechanic.
 
 ## Related pages
 
-- [[Auction Artifact Catalog]]
-- [[Grand Artifact Auction]]
-- [[Artifacts]]
+- [Auction Artifact Catalog](Auction-Artifact-Catalog)
+- [Grand Artifact Auction](Grand-Artifact-Auction)
+- [Artifacts](Artifacts)

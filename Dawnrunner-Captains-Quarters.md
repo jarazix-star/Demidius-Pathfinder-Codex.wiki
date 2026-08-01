@@ -2,10 +2,10 @@
 
 ![Grand command room in the Dawnrunner captain's quarters](images/dawnrunner/captains-quarters/dawnrunner-captains-quarters-grand-command-room.png)
 
-The captain's quarters aboard the *[[Dawnrunner]]* are a large stern command
+The captain's quarters aboard the *[Dawnrunner](Dawnrunner)* are a large stern command
 suite built for navigation, administration, private counsel, and rest. The
 rooms combine the scale of the galleon's towering rear galleries with the
-practical needs of [[Demidius Thorne]] and his officers.
+practical needs of [Demidius Thorne](Demidius-Thorne) and his officers.
 
 Dark walnut and raven-black woodwork dominate the suite. Deep-crimson
 upholstery and curtains, antique-gold fittings, engraved silver ornament, red
@@ -81,8 +81,8 @@ Future scenes set here should preserve:
 
 ## Related pages
 
-- [[Dawnrunner Ship Design|Dawnrunner-Ship-Design]]
-- [[Dawnrunner]]
-- [[Demidius Thorne]]
-- [[Dawnrunner Flag and Heraldry|Dawnrunner-Ship-Design#flag-and-ships-colors]]
+- [Dawnrunner Ship Design](Dawnrunner-Ship-Design)
+- [Dawnrunner](Dawnrunner)
+- [Demidius Thorne](Demidius-Thorne)
+- [Dawnrunner Flag and Heraldry](Dawnrunner-Ship-Design#flag-and-ships-colors)
 

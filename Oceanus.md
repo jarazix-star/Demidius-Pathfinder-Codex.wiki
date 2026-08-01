@@ -26,5 +26,5 @@ Oceanus personified the immense freshwater river believed to encircle the inhabi
 
 ## Related pages
 
-- [[Greek Mythology]]
-- [[Gods and Divine Factions]]
+- [Greek Mythology](Greek-Mythology)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)

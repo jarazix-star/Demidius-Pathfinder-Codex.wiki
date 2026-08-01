@@ -3,7 +3,7 @@
 ![Ichor of Chaos](images/artifacts/auction/ichor-of-chaos.png)
 
 The **Ichor of Chaos** sold for **6,500,000 gp**, the highest recorded sale
-price at the [[Grand Artifact Auction]].
+price at the [Grand Artifact Auction](Grand-Artifact-Auction).
 
 Its source, quantity, powers, risks, seller, buyer, and current owner remain
 unknown.
@@ -14,6 +14,6 @@ reality-altering mechanic.
 
 ## Related pages
 
-- [[Auction Artifact Catalog]]
-- [[Grand Artifact Auction]]
-- [[Artifacts]]
+- [Auction Artifact Catalog](Auction-Artifact-Catalog)
+- [Grand Artifact Auction](Grand-Artifact-Auction)
+- [Artifacts](Artifacts)

@@ -26,5 +26,5 @@ Leto, daughter of the Titans Coeus and Phoebe, bore Apollo and Artemis to Zeus. 
 
 ## Related pages
 
-- [[Greek Mythology]]
-- [[Gods and Divine Factions]]
+- [Greek Mythology](Greek-Mythology)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)

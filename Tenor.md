@@ -7,7 +7,7 @@ gunslinger is shown from behind while the ritual's structure takes visual
 priority.*
 
 **Tenor** was a level 15 gunslinger, the **Left Hand** of
-[[Smokey Roberts|Council-of-Seven#smokey-roberts]], and the now-deceased fixer
+[Smokey Roberts](Council-of-Seven#smokey-roberts), and the now-deceased fixer
 of Smokey's organization. He appeared shockingly weak for someone holding such
 a high position because he had deliberately sacrificed much of his personal
 power in two rituals intended to make him a more effective servant and
@@ -40,9 +40,9 @@ Smokey's children rather than cultivate or recruit them.
 His most consequential known act was creating a ritual connection among
 Smokey Roberts's many children.
 
-Tenor later joined Smokey's agent [[Nyssa]] and Nyssa's husband in an attack
+Tenor later joined Smokey's agent [Nyssa](Nyssa) and Nyssa's husband in an attack
 on the party. The husband was an unnamed child of Smokey Roberts who looked
-almost exactly like [[Demidius Thorne]]. He was killed during the exchange and
+almost exactly like [Demidius Thorne](Demidius-Thorne). He was killed during the exchange and
 his body fell into the sea. The record does not establish that Tenor died in
 this encounter.
 
@@ -65,17 +65,17 @@ The record does not yet establish:
 
 ## Killing Siopi
 
-**Tenor personally killed [[Siopi]], off-camera**, around the time she had already left the party (following [[Amparo Decoris Ignatius]]'s arrival in her place). Siopi cannot be resurrected. Because Tenor killed her directly rather than one of Smokey Roberts's other children doing so, it is not established that his own bloodline rite below — which transfers power specifically between siblings — applies to her death.
+**Tenor personally killed [Siopi](Siopi), off-camera**, around the time she had already left the party (following [Amparo Decoris Ignatius](Amparo-Decoris-Ignatius)'s arrival in her place). Siopi cannot be resurrected. Because Tenor killed her directly rather than one of Smokey Roberts's other children doing so, it is not established that his own bloodline rite below — which transfers power specifically between siblings — applies to her death.
 
 ## The Misthold consequence
 
-After [[Siopi]], the eldest of Smokey Roberts's children, died, a
-[[Misthold Bloodline Tournament]] was held. During that event, one unnamed male
+After [Siopi](Siopi), the eldest of Smokey Roberts's children, died, a
+[Misthold Bloodline Tournament](Misthold-Bloodline-Tournament) was held. During that event, one unnamed male
 child of Smokey killed more than fifty of his siblings. Tenor's rite allowed
 him to accumulate enough stolen power to become a **mortal god**.
 
-That sibling has sworn to kill [[Demidius Thorne]], making Tenor's ritual an
-immediate personal and strategic threat to the captain of the *[[Dawnrunner]]*.
+That sibling has sworn to kill [Demidius Thorne](Demidius-Thorne), making Tenor's ritual an
+immediate personal and strategic threat to the captain of the *[Dawnrunner](Dawnrunner)*.
 
 ## Status and appearance
 
@@ -85,13 +85,13 @@ the precise limits of his magic-perceiving eye remain unknown.
 
 ## Related pages
 
-- [[Misthold Bloodline Tournament]]
-- [[Siopi]]
-- [[Demidius Thorne]]
-- [[The Culling]]
-- [[Council of Seven]]
-- [[Nyssa]]
-- [[Tenor's Bloodline Rite|Tenors-Bloodline-Rite]]
-- [[Events and Timeline]]
-- [[Amparo Decoris Ignatius]]
-- [[Kiss from a Rose]]
+- [Misthold Bloodline Tournament](Misthold-Bloodline-Tournament)
+- [Siopi](Siopi)
+- [Demidius Thorne](Demidius-Thorne)
+- [The Culling](The-Culling)
+- [Council of Seven](Council-of-Seven)
+- [Nyssa](Nyssa)
+- [Tenor's Bloodline Rite](Tenors-Bloodline-Rite)
+- [Events and Timeline](Events-and-Timeline)
+- [Amparo Decoris Ignatius](Amparo-Decoris-Ignatius)
+- [Kiss from a Rose](Kiss-from-a-Rose)

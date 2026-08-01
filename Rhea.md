@@ -26,5 +26,5 @@ Rhea, daughter of Gaia and Uranus, was the mother of the first Olympian generati
 
 ## Related pages
 
-- [[Greek Mythology]]
-- [[Gods and Divine Factions]]
+- [Greek Mythology](Greek-Mythology)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)

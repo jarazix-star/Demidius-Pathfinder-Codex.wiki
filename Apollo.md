@@ -21,7 +21,7 @@ Apollo, a son of Zeus and Leto and twin of Artemis, became the god of prophecy, 
 
 ## Death-plague
 
-Apollo is temporarily dead during [[The Culling]]. Upon his death, he inflicted a plague on Smokey Roberts's territory on the Berres mainland. Approximately **90% of the population there died**. The cause of Apollo's death, the intended target and purpose of the plague, its duration, and the conditions of Apollo's expected return remain unrecorded.
+Apollo is temporarily dead during [The Culling](The-Culling). Upon his death, he inflicted a plague on Smokey Roberts's territory on the Berres mainland. Approximately **90% of the population there died**. The cause of Apollo's death, the intended target and purpose of the plague, its duration, and the conditions of Apollo's expected return remain unrecorded.
 
 ## Artwork and mythology sources
 
@@ -31,5 +31,5 @@ Apollo is temporarily dead during [[The Culling]]. Upon his death, he inflicted 
 
 ## Related pages
 
-- [[Greek Mythology]]
-- [[Gods and Divine Factions]]
+- [Greek Mythology](Greek-Mythology)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)

@@ -16,7 +16,7 @@ foe's vulnerable points.
 | Slot | Hands |
 | School | Divination |
 | Price | Unknown |
-| Current bearer | [[Aristea Enontië|Aristea-Enontie]] |
+| Current bearer | [Aristea Enontië](Aristea-Enontie) |
 
 ## Power
 
@@ -41,6 +41,6 @@ confirmed sneak-attack enhancement have not been recorded.
 
 ## Related pages
 
-- [[Aristea's Artifacts and Signature Items|Aristea-Artifacts]]
-- [[Aristea Enontië|Aristea-Enontie]]
-- [[Artifacts]]
+- [Aristea's Artifacts and Signature Items](Aristea-Artifacts)
+- [Aristea Enontië](Aristea-Enontie)
+- [Artifacts](Artifacts)

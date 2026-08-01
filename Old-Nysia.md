@@ -3,12 +3,12 @@
 ![Map of Old Nysia](images/locations/old-nysia-map.jpg)
 
 **Old Nysia** is the historical region shown on the supplied map within the
-larger continent of [[Nysia]]. It contains
-[[Tradegulf|People and Places#Tradegulf]], the city connected to Queen Lidda
+larger continent of [Nysia](Nysia). It contains
+[Tradegulf](People-and-Places#Tradegulf), the city connected to Queen Lidda
 Beaumont's defeat of Ares and the later battle in which Maarin killed Declan
 and Aristea died.
 
-The map establishes names and relative geography. Queen Lidda Beaumont rules from [[Arverdon Palace]], confirming that site as her seat of government in 150 P.A. The map does not establish which other settlements survive, the current borders of Nysia, whether Arverdon Palace is also the formal capital, or which other sites remain under Beaumont's authority.
+The map establishes names and relative geography. Queen Lidda Beaumont rules from [Arverdon Palace](Arverdon-Palace), confirming that site as her seat of government in 150 P.A. The map does not establish which other settlements survive, the current borders of Nysia, whether Arverdon Palace is also the formal capital, or which other sites remain under Beaumont's authority.
 
 ## Campaign significance
 
@@ -38,14 +38,14 @@ The map depicts roads joining Tradegulf to Greyridge, Glistria, Arverdon Palace,
 | **Kettleton** | Settlement near the Alden Lakes |
 | **Hapborough** | Southwestern settlement on the Alden Lakes |
 | **Certair** | Southern complex with a prominent fountain or plaza |
-| **[[Glistria]]** | Large fortified eastern coastal city with a central Keep and numerous named districts |
+| **[Glistria](Glistria)** | Large fortified eastern coastal city with a central Keep and numerous named districts |
 | **Tradegulf** | North-central city associated with multiple major campaign battles |
 
 ## Towers, palaces, and monumental sites
 
 - **Syrens Tower** — a tall isolated tower north of Tradegulf.
 - **Emvolos Tower** — a matching or related tower on the eastern coast beyond Glistria.
-- **[[Arverdon Palace]]** — a major fortified palace southwest of Glistria and Queen Lidda Beaumont's confirmed seat of rule.
+- **[Arverdon Palace](Arverdon-Palace)** — a major fortified palace southwest of Glistria and Queen Lidda Beaumont's confirmed seat of rule.
 - **Glistria** — the map's largest urban or monumental concentration, though its governmental status is not identified.
 
 The visual similarities between Syrens Tower and Emvolos Tower may indicate a shared purpose or origin, but that relationship is not confirmed.
@@ -63,7 +63,7 @@ The visual similarities between Syrens Tower and Emvolos Tower may indicate a sh
 
 ## Glistria detail
 
-The detailed [[Glistria]] map identifies the Keep, ten named districts or quarters, shrines, guild facilities, gates, markets, parks, workshops, and ruins. It greatly expands the city's cartographic record without establishing its current government or condition.
+The detailed [Glistria](Glistria) map identifies the Keep, ten named districts or quarters, shrines, guild facilities, gates, markets, parks, workshops, and ruins. It greatly expands the city's cartographic record without establishing its current government or condition.
 
 ## Strategic questions
 
@@ -89,14 +89,14 @@ Any future Nysian campaign needs more than the historical map. The party still n
 
 ## Related pages
 
-- [[Nysia]]
-- [[Zatera]]
-- [[Campaign Setting]]
-- [[Campaign Timeline]]
-- [[People and Places]]
-- [[Queen Lidda Beaumont]]
-- [[Dame Mathilda]]
-- [[Sunlit Chain]]
-- [[Strategic Assets]]
-- [[Key of Daedalus]]
-- [[Glistria]]
+- [Nysia](Nysia)
+- [Zatera](Zatera)
+- [Campaign Setting](Campaign-Setting)
+- [Campaign Timeline](Campaign-Timeline)
+- [People and Places](People-and-Places)
+- [Queen Lidda Beaumont](Queen-Lidda-Beaumont)
+- [Dame Mathilda](Dame-Mathilda)
+- [Sunlit Chain](Sunlit-Chain)
+- [Strategic Assets](Strategic-Assets)
+- [Key of Daedalus](Key-of-Daedalus)
+- [Glistria](Glistria)

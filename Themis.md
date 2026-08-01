@@ -26,5 +26,5 @@ Themis personified divine law, custom, and the proper order of gods and mortals.
 
 ## Related pages
 
-- [[Greek Mythology]]
-- [[Gods and Divine Factions]]
+- [Greek Mythology](Greek-Mythology)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)

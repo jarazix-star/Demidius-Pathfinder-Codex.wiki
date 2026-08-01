@@ -26,5 +26,5 @@ Anteros embodied returned or requited love and sometimes punished those who scor
 
 ## Related pages
 
-- [[Greek Mythology]]
-- [[Gods and Divine Factions]]
+- [Greek Mythology](Greek-Mythology)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)

@@ -2,9 +2,9 @@
 
 ![Alley visual reference](images/alley-reference.png)
 
-Alley is a female goblin rogue, worshiper of Hermes, and spymaster serving [[Maarin]] aboard the *Matcha Frappuccino*. She recently married the love of her life, [[Tulip]].
+Alley is a female goblin rogue, worshiper of Hermes, and spymaster serving [Maarin](Maarin) aboard the *Matcha Frappuccino*. She recently married the love of her life, [Tulip](Tulip).
 
-Alley was among the confirmed characters shipwrecked on [[Sounon]] at the
+Alley was among the confirmed characters shipwrecked on [Sounon](Sounon) at the
 campaign's beginning. The entire shipwrecked group had spent ten years in
 magical stasis before awakening.
 
@@ -16,12 +16,12 @@ magical stasis before awakening.
 | Gender | Female |
 | Ancestry | Goblin |
 | Class | Rogue; archetype and level not recorded |
-| Deity | [[Hermes]] |
-| Ship | [[Matcha Frappuccino]] |
+| Deity | [Hermes](Hermes) |
+| Ship | [Matcha Frappuccino](Matcha-Frappuccino) |
 | Shipboard role | Spymaster for Maarin |
-| Captain | [[Maarin]] |
-| First mate | [[Amparo Decoris Ignatius]] |
-| Spouse | [[Tulip]]; recently married |
+| Captain | [Maarin](Maarin) |
+| First mate | [Amparo Decoris Ignatius](Amparo-Decoris-Ignatius) |
+| Spouse | [Tulip](Tulip); recently married |
 
 ## Spymaster for Maarin
 
@@ -31,16 +31,16 @@ The campaign record does not yet identify her spy network, agents, covers, infor
 
 ## Worshiper of Hermes
 
-Alley worships [[Hermes]], the New God of Trickery, Travel, Community, Liberation, and Luck. Her work as a rogue and spymaster aligns naturally with Hermes's associations with cleverness, movement, deception, and crossing boundaries.
+Alley worships [Hermes](Hermes), the New God of Trickery, Travel, Community, Liberation, and Luck. Her work as a rogue and spymaster aligns naturally with Hermes's associations with cleverness, movement, deception, and crossing boundaries.
 
 Her specific religious practices, divine gifts, obligations, and relationships with other followers of Hermes have not yet been recorded.
 
 ## Wedding and marriage to Tulip
 
-Alley married [[Tulip]], the love of her life, a male gnome
+Alley married [Tulip](Tulip), the love of her life, a male gnome
 unicorn-bloodline sorcerer and the *Matcha Frappuccino*'s head chef and
-healer, immediately before the party departed to rescue [[Odysseus]]. See
-[[Wedding of Tulip and Alley]] for the illustrated event. The details of their
+healer, immediately before the party departed to rescue [Odysseus](Odysseus). See
+[Wedding of Tulip and Alley](Wedding-of-Tulip-and-Alley) for the illustrated event. The details of their
 courtship, vows, officiant, complete guest list, and shared quarters have not
 yet been documented.
 
@@ -71,17 +71,17 @@ She wears layered black and dark-brown leather, cloth, straps, buckles, and piec
 
 ## Charity founded in Tradegulf
 
-During a downtime action, Alley teamed up with [[Tulip]], [[Valax]], [[Pete]], and [[Fizz]] to found a charity in [[Tradegulf]] giving away free food, hot meals, tents, and bedrolls to anyone who needs them.
+During a downtime action, Alley teamed up with [Tulip](Tulip), [Valax](Valax), [Pete](Pete), and [Fizz](Fizz) to found a charity in [Tradegulf](Tradegulf) giving away free food, hot meals, tents, and bedrolls to anyone who needs them.
 
 ## Related pages
 
-- [[Tulip]]
-- [[Tradegulf]]
-- [[Matcha Frappuccino]]
-- [[Maarin]]
-- [[Hermes]]
-- [[Amparo Decoris Ignatius]]
-- [[Okeanikos]]
-- [[Filius]]
-- [[Wedding of Tulip and Alley]]
-- [[Tulip's Top 10 Recipes|Tulips-Top-10-Recipes]]
+- [Tulip](Tulip)
+- [Tradegulf](Tradegulf)
+- [Matcha Frappuccino](Matcha-Frappuccino)
+- [Maarin](Maarin)
+- [Hermes](Hermes)
+- [Amparo Decoris Ignatius](Amparo-Decoris-Ignatius)
+- [Okeanikos](Okeanikos)
+- [Filius](Filius)
+- [Wedding of Tulip and Alley](Wedding-of-Tulip-and-Alley)
+- [Tulip's Top 10 Recipes](Tulips-Top-10-Recipes)

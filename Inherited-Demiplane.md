@@ -2,7 +2,7 @@
 
 ![The inherited demiplane, stone gate, and Dionysian nexus](images/inherited-demiplane.png)
 
-The inherited demiplane is a strategic sanctuary with powerful restorative magic and a permanent ethical cost. **Confirmed: it formerly belonged to [[Aurellion|Grave-Regent]]**, the Grave Regent — Demidius's brother, believed dead (including by Demidius himself, evidently, since he inherited it as a "deceased brother's" demiplane) while actually alive and secretly protected by Aphrodite. Demidius has since met Aurellion in person and confirmed him alive; see [[Aurellion's Resurrection|Aurellions-Resurrection]]. This resolves what was long an open identification question — see [[Demidius's Plan to Save Tradegulf|Demidius-Plan-to-Save-Tradegulf]] and [[Notable Figures]] for the history of that question.
+The inherited demiplane is a strategic sanctuary with powerful restorative magic and a permanent ethical cost. **Confirmed: it formerly belonged to [Aurellion](Grave-Regent)**, the Grave Regent — Demidius's brother, believed dead (including by Demidius himself, evidently, since he inherited it as a "deceased brother's" demiplane) while actually alive and secretly protected by Aphrodite. Demidius has since met Aurellion in person and confirmed him alive; see [Aurellion's Resurrection](Aurellions-Resurrection). This resolves what was long an open identification question — see [Demidius's Plan to Save Tradegulf](Demidius-Plan-to-Save-Tradegulf) and [Notable Figures](Notable-Figures) for the history of that question.
 
 ## Time control
 
@@ -53,11 +53,11 @@ Because the benefit and Loyalty effect are inseparable, allowing someone to slee
 
 ## Related pages
 
-- [[Grave Regent]]
-- [[Aurellion's Resurrection|Aurellions-Resurrection]]
-- [[Campaign Guide]]
-- [[Strategic Assets]]
-- [[Fatal Flaws]]
-- [[Campaign Rules]]
-- [[Demidius's Plan to Save Tradegulf|Demidius-Plan-to-Save-Tradegulf]]
-- [[Notable Figures]]
+- [Grave Regent](Grave-Regent)
+- [Aurellion's Resurrection](Aurellions-Resurrection)
+- [Campaign Guide](Campaign-Guide)
+- [Strategic Assets](Strategic-Assets)
+- [Fatal Flaws](Fatal-Flaws)
+- [Campaign Rules](Campaign-Rules)
+- [Demidius's Plan to Save Tradegulf](Demidius-Plan-to-Save-Tradegulf)
+- [Notable Figures](Notable-Figures)

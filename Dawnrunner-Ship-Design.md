@@ -2,13 +2,13 @@
 
 ![Canonical four-view turnaround of the Dawnrunner](images/dawnrunner/ship-design/dawnrunner-ship-turnaround.png)
 
-This page records the canonical physical design of the *[[Dawnrunner]]*
+This page records the canonical physical design of the *[Dawnrunner](Dawnrunner)*
 itself. Crew organization, officers, statistics, upgrades, and service history
 remain on the main ship page.
 
 The *Dawnrunner* is a three-masted fantasy galleon with a broad, heavily armed
 hull, pronounced beakhead, dense square rig, and towering multi-gallery stern.
-It serves as [[Demidius Thorne]]'s mobile headquarters and command ship rather
+It serves as [Demidius Thorne](Demidius-Thorne)'s mobile headquarters and command ship rather
 than representing a historical reconstruction.
 
 Its locked visual identity is warm dark-brown lower hull planking, red-brown
@@ -16,7 +16,7 @@ upperworks, restrained antique-gold baroque carving, black/ivory/crimson sails,
 silver thorn-vine trim, winged fleur-de-lis heraldry, crimson roses, crossed
 thorns, and a gilded Aphrodite figurehead. Matcha green, tea cups, leaves,
 waves, crossed oars, and anchor-based heraldry belong to the
-*[[Matcha Frappuccino]]* and do not appear here.
+*[Matcha Frappuccino](Matcha-Frappuccino)* and do not appear here.
 
 ## Exterior turnaround
 
@@ -37,7 +37,7 @@ rounded galleon transom.
 
 ![Canonical Aphrodite figurehead](images/dawnrunner/ship-design/dawnrunner-figurehead-reference.png)
 
-The figurehead is [[Aphrodite]] rendered as a full-length gilded classical
+The figurehead is [Aphrodite](Aphrodite) rendered as a full-length gilded classical
 woman. She has a serene upward-looking face, long flowing hair, a one-shoulder
 draped gown, rose ornaments, relaxed open hands, and bare feet. Her vertical
 mounting is formed from symmetrical acanthus-and-rose scrollwork.
@@ -75,7 +75,7 @@ The captain's quarters occupy the curved rear galleries beneath the
 multi-tiered stern windows. They form a luxurious but functional command suite
 rather than a ceremonial palace. The four approved individual views and a
 full description of the suite are collected on
-[[Dawnrunner — Captain's Quarters|Dawnrunner-Captains-Quarters]].
+[Dawnrunner — Captain's Quarters](Dawnrunner-Captains-Quarters).
 
 Its fixed elements are:
 
@@ -101,7 +101,7 @@ is balanced by candles and protected lanterns, while the black-walnut,
 crimson, silver, and antique-gold architecture preserves the *Dawnrunner*'s
 established identity.
 
-See [[Dawnrunner — Arcane Workshop|Dawnrunner-Arcane-Workshop]] for the full
+See [Dawnrunner — Arcane Workshop](Dawnrunner-Arcane-Workshop) for the full
 visual description and reference-pack rules.
 
 ## Cargo hold
@@ -115,7 +115,7 @@ structural ribs. Warm protected lanterns illuminate restrained winged
 fleur-de-lis, rose, and thorn ornament without turning the room into a
 ceremonial space.
 
-See [[Dawnrunner Cargo Hold|Dawnrunner-Cargo-Hold]] for both canonical views,
+See [Dawnrunner Cargo Hold](Dawnrunner-Cargo-Hold) for both canonical views,
 the complete visual rules, and the cargo reference pack.
 
 ## Crew quarters
@@ -128,7 +128,7 @@ protected lanterns and round hull ports illuminate dark walnut framing,
 deep-crimson bedding, restrained antique-gold carving, and silver winged
 fleur-de-lis emblems.
 
-See [[Dawnrunner Crew Quarters|Dawnrunner-Crew-Quarters]] for the full visual
+See [Dawnrunner Crew Quarters](Dawnrunner-Crew-Quarters) for the full visual
 description and canonical interior rules.
 
 ## Officer and guest quarters
@@ -141,7 +141,7 @@ lanterns, and a round hull port. The rooms use the ship's dark walnut,
 raven-black, crimson, silver, and restrained antique-gold palette without the
 scale or ceremony of the captain's command suite.
 
-See [[Dawnrunner Officer and Guest Quarters|Dawnrunner-Officer-and-Guest-Quarters]]
+See [Dawnrunner Officer and Guest Quarters](Dawnrunner-Officer-and-Guest-Quarters)
 for the complete visual description.
 
 ## Canonical reference packs
@@ -164,12 +164,12 @@ can be locked without forcing unrelated details into a scene:
 
 ## Related pages
 
-- [[Dawnrunner]]
-- [[Dawnrunner — Captain's Quarters|Dawnrunner-Captains-Quarters]]
-- [[Dawnrunner — Arcane Workshop|Dawnrunner-Arcane-Workshop]]
-- [[Dawnrunner Cargo Hold|Dawnrunner-Cargo-Hold]]
-- [[Dawnrunner Crew Quarters|Dawnrunner-Crew-Quarters]]
-- [[Dawnrunner Officer and Guest Quarters|Dawnrunner-Officer-and-Guest-Quarters]]
-- [[Demidius Thorne]]
-- [[Matcha Frappuccino Ship Design|Matcha-Frappuccino-Ship-Design]]
-- [[Strategic Assets]]
+- [Dawnrunner](Dawnrunner)
+- [Dawnrunner — Captain's Quarters](Dawnrunner-Captains-Quarters)
+- [Dawnrunner — Arcane Workshop](Dawnrunner-Arcane-Workshop)
+- [Dawnrunner Cargo Hold](Dawnrunner-Cargo-Hold)
+- [Dawnrunner Crew Quarters](Dawnrunner-Crew-Quarters)
+- [Dawnrunner Officer and Guest Quarters](Dawnrunner-Officer-and-Guest-Quarters)
+- [Demidius Thorne](Demidius-Thorne)
+- [Matcha Frappuccino Ship Design](Matcha-Frappuccino-Ship-Design)
+- [Strategic Assets](Strategic-Assets)

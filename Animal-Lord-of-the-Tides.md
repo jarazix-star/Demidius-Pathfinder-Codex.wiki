@@ -3,8 +3,8 @@
 ![Aristea receiving the sacred narwhal mantle while Demidius witnesses her trial](images/scenes/aristea-demidius-tidal-mantle.png)
 
 > **Type:** Sacred template and divine mantle  
-> **Bearer:** [[Aristea]]  
-> **Source:** Boons from [[Nereus]]
+> **Bearer:** [Aristea](Aristea)  
+> **Source:** Boons from [Nereus](Nereus)
 
 The Animal Lord of the Tides is the sacred template Nereus bestowed on Aristea after pilgrimages and accumulated divine boons. Its divine trial required her to navigate the crushing depths of a submerged ruin without magic, relying only on faith and breath.
 
@@ -14,6 +14,6 @@ The narwhal symbolizes patience beneath frozen seas, strength hidden beneath ser
 
 ## Related pages
 
-- [[Aristea]]
-- [[Nereus]]
-- [[Boons]]
+- [Aristea](Aristea)
+- [Nereus](Nereus)
+- [Boons](Boons)

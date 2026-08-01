@@ -6,7 +6,7 @@
 monumental guardian with its Minor Reapers in disciplined formation; the
 unknown binding artifact remains deliberately unseen.*
 
-**The Bone Warden** is a **Grim Reaper**, enslaved by **[[Lady Morveth]]** and forced to serve as guardian of the **[[Bone Market]]**. Many believe that whatever artifact was used to enslave the Bone Warden is also what forces it to remain bound to this plane.
+**The Bone Warden** is a **Grim Reaper**, enslaved by **[Lady Morveth](Lady-Morveth)** and forced to serve as guardian of the **[Bone Market](Bone-Market)**. Many believe that whatever artifact was used to enslave the Bone Warden is also what forces it to remain bound to this plane.
 
 ## Confirmed identity
 
@@ -14,14 +14,14 @@ unknown binding artifact remains deliberately unseen.*
 |---|---|
 | Title | The Bone Warden |
 | Type | Grim Reaper |
-| Status | Enslaved by [[Lady Morveth]] |
-| Role | Guardian of the [[Bone Market]] |
+| Status | Enslaved by [Lady Morveth](Lady-Morveth) |
+| Role | Guardian of the [Bone Market](Bone-Market) |
 | Forces | Commands a "slew" of Minor Reapers |
 | Believed cause of servitude | An unidentified enslaving artifact, also believed to keep it bound to the material plane |
 
 ## The real power behind Lady Morveth
 
-The Bone Warden and its Minor Reapers are described as the **main steady force** in the Bone Market — and, notably, as the actual reason a comparatively **weak** undead like [[Lady Morveth]] was able to secure her standing at all. Without the Bone Warden's presence, her position would likely not hold.
+The Bone Warden and its Minor Reapers are described as the **main steady force** in the Bone Market — and, notably, as the actual reason a comparatively **weak** undead like [Lady Morveth](Lady-Morveth) was able to secure her standing at all. Without the Bone Warden's presence, her position would likely not hold.
 
 ## Open questions
 
@@ -32,10 +32,10 @@ The Bone Warden and its Minor Reapers are described as the **main steady force**
 
 ## Related pages
 
-- [[Bone Market]]
-- [[Lady Morveth]]
-- [[The Flesh Broker|Flesh-Broker]]
-- [[Silent Court]]
+- [Bone Market](Bone-Market)
+- [Lady Morveth](Lady-Morveth)
+- [The Flesh Broker](Flesh-Broker)
+- [Silent Court](Silent-Court)
 
 ## Source
 

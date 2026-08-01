@@ -4,13 +4,13 @@
 
 *The Dawnrunner and Matcha Frappuccino navigate the island labyrinth as the heavens fracture, the divine order changes, and Tartarus waits beneath the sea.*
 
-**The Arrival** takes place in **150 P.A. (Post-Arrival)**, approximately one hundred years after the previous campaign. The calendar's Arrival is the coming of [[Fel]] from the Outer Realms, alongside other outsider entities including [[Hastur]], also known as the Yellow King. The campaign combines Pathfinder 1e, mythic rules, compatible third-party material, custom divine progression, and advancement beyond level 20. Its present shape is defined by a transformed political world, divine upheaval, planar rescue, and Demidius's growth from adventuring captain into a campaign-scale power. See [[Campaign Setting]] and [[Zatera]].
+**The Arrival** takes place in **150 P.A. (Post-Arrival)**, approximately one hundred years after the previous campaign. The calendar's Arrival is the coming of [Fel](Fel) from the Outer Realms, alongside other outsider entities including [Hastur](Hastur), also known as the Yellow King. The campaign combines Pathfinder 1e, mythic rules, compatible third-party material, custom divine progression, and advancement beyond level 20. Its present shape is defined by a transformed political world, divine upheaval, planar rescue, and Demidius's growth from adventuring captain into a campaign-scale power. See [Campaign Setting](Campaign-Setting) and [Zatera](Zatera).
 
 ## Present situation
 
 - **The Culling has begun.** Gods may be challenged, killed, replaced, or reconciled with the New Gods. Queen Beaumont's defeat of Ares proves that the divine order is changing in public and permanent ways.
 - **The old pantheon has fractured.** Kronos's escape from the Underworld, in the same span as the Arrival, triggered a major division. The group fights for the New Gods and has already fought the Lords of Order and the Dogs of War.
-- **Aristea has returned in a new body.** Persephone accepted the Key of Daedalus and returned her as [[Aristea Enontië|Aristea-Enontie]], a permanently enlarged kobold. Her deceased elven incarnation remains recorded under [[Aristea of the Shifting Tides|Aristea]].
+- **Aristea has returned in a new body.** Persephone accepted the Key of Daedalus and returned her as [Aristea Enontië](Aristea-Enontie), a permanently enlarged kobold. Her deceased elven incarnation remains recorded under [Aristea of the Shifting Tides](Aristea).
 - **Demidius's reach is outgrowing one adventuring party.** The Dawnrunner, Epic Leadership, divine alliances, and inherited demiplane all require officers, procedures, and security. The Key of Daedalus is no longer an available asset.
 - **Sounon is becoming the crews' shared home.** The campaign began there after Siopi, Maarin, Paradox, Kaelen, Alley, Tulip, and other survivors were shipwrecked and held in ten years of magical stasis. The island held many kuo-toa and an enslaved grippli population that included Bix. It will support both Demidius's and Maarin's crews, although its government, facilities, defenses, and exact anchorage arrangements remain undeveloped in the record.
 - **Travel through Berres is controlled.** Poseidon's curse disables ordinary navigation in the Shipbreaker Sea. The Council's fourteen Wayfinders make navigation, succession, and maritime access parts of the same political problem.
@@ -21,7 +21,7 @@ The first dated event in the record occurred outside Tradegulf on 2026-06-28. Ar
 
 The heavens proclaimed her **Queen of Nysia, Slayer of War, and Minor Goddess of Dueling (War Subdomain)**. Her later gift of the Glasses of Beaumont places Demidius in a direct relationship with one of the newly ascended powers.
 
-See [[Gods and Divine Factions]] for the post-Arrival faction map.
+See [Gods and Divine Factions](Gods-and-Divine-Factions) for the post-Arrival faction map.
 
 ## The Aristea objective — achieved
 
@@ -39,7 +39,7 @@ open corridors remain security concerns until their expiry or a GM ruling.
 
 ## The Dawnrunner
 
-The Dawnrunner is a galleon and the center of an expanding organization. It serves as mobile headquarters, command platform, and visible expression of Demidius's influence. Its sister ship, the *Matcha Frappuccino*, is also a galleon with its own developed officer corps, magical upgrades, and siege battery. Their crews will share [[Sounon]]—the island where the campaign began—as their home. The Dawnrunner workbook confirms a substantial officer and specialist layer rather than requiring Demidius to provide every function personally; see [[Dawnrunner]] for the consolidated roster and [[Matcha Frappuccino]] for the sister ship.
+The Dawnrunner is a galleon and the center of an expanding organization. It serves as mobile headquarters, command platform, and visible expression of Demidius's influence. Its sister ship, the *Matcha Frappuccino*, is also a galleon with its own developed officer corps, magical upgrades, and siege battery. Their crews will share [Sounon](Sounon)—the island where the campaign began—as their home. The Dawnrunner workbook confirms a substantial officer and specialist layer rather than requiring Demidius to provide every function personally; see [Dawnrunner](Dawnrunner) for the consolidated roster and [Matcha Frappuccino](Matcha-Frappuccino) for the sister ship.
 
 High-value positions include a dedicated navigator, a ship's officer or Thorne Knight commander, a quartermaster or production specialist, and secondary leadership able to preserve operations when Demidius is absent or incapacitated.
 
@@ -47,7 +47,7 @@ High-value positions include a dedicated navigator, a ship's officer or Thorne K
 
 ![The inherited demiplane, stone gate, and Dionysian nexus](images/inherited-demiplane.png)
 
-Formerly owned by [[Aurellion|Grave-Regent]], Demidius's brother, the demiplane is a sanctuary, recovery site, and time-management asset. Time can run three times faster or three times slower than outside. A ten-foot-radius stone circle serves as its locked gate. The plane appears partly built around a bottle of Dionysus's full-strength wine and produces one watered-down bottle each month.
+Formerly owned by [Aurellion](Grave-Regent), Demidius's brother, the demiplane is a sanctuary, recovery site, and time-management asset. Time can run three times faster or three times slower than outside. A ten-foot-radius stone circle serves as its locked gate. The plane appears partly built around a bottle of Dionysus's full-strength wine and produces one watered-down bottle each month.
 
 Sleep there fully heals a creature. The first sleep also grants +50 maximum hit points permanently but imposes permanent Loyalty toward the owner. Demidius and Aristea are the only confirmed recipients. Because benefit and cost are inseparable, access is an ethical and security decision rather than routine hospitality.
 
@@ -63,8 +63,8 @@ Sleep there fully heals a creature. The first sleep also grants +50 maximum hit 
 
 ## Related pages
 
-- [[Campaign Timeline]]
-- [[Notable Figures]]
-- [[Strategic Assets]]
-- [[Inherited Demiplane]]
-- [[Campaign Rules]]
+- [Campaign Timeline](Campaign-Timeline)
+- [Notable Figures](Notable-Figures)
+- [Strategic Assets](Strategic-Assets)
+- [Inherited Demiplane](Inherited-Demiplane)
+- [Campaign Rules](Campaign-Rules)

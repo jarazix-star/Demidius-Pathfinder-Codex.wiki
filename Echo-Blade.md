@@ -3,7 +3,7 @@
 ![Echo Blade](images/artifacts/auction/echo-blade.png)
 
 The **Echo Blade** sold for **200,000 gp** at the
-[[Grand Artifact Auction]].
+[Grand Artifact Auction](Grand-Artifact-Auction).
 
 The blade is called an “echo” because it preserves echoes of the souls and
 memories of its past wielders. More than thirty distinct personalities reside
@@ -27,7 +27,7 @@ sonic, duplication, or time-based effect.
 
 ## Related pages
 
-- [[Auction Artifact Catalog]]
-- [[Grand Artifact Auction]]
-- [[Artifacts]]
-- [[Recovered Artifacts and Magic Items]]
+- [Auction Artifact Catalog](Auction-Artifact-Catalog)
+- [Grand Artifact Auction](Grand-Artifact-Auction)
+- [Artifacts](Artifacts)
+- [Recovered Artifacts and Magic Items](Recovered-Artifacts-and-Magic-Items)

@@ -26,5 +26,5 @@ Asclepius, son of Apollo and the mortal Coronis, became a healer so skilled that
 
 ## Related pages
 
-- [[Greek Mythology]]
-- [[Gods and Divine Factions]]
+- [Greek Mythology](Greek-Mythology)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)

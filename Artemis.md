@@ -21,7 +21,7 @@ Artemis, daughter of Zeus and Leto and twin of Apollo, was the virgin goddess of
 
 ## Death during the Culling
 
-Artemis is temporarily dead during [[The Culling]]. The manner of her death, the expected duration of her absence, the conditions of her return, and the effect on her followers and divine offices remain unrecorded.
+Artemis is temporarily dead during [The Culling](The-Culling). The manner of her death, the expected duration of her absence, the conditions of her return, and the effect on her followers and divine offices remain unrecorded.
 
 ## Artwork and mythology sources
 
@@ -31,5 +31,5 @@ Artemis is temporarily dead during [[The Culling]]. The manner of her death, the
 
 ## Related pages
 
-- [[Greek Mythology]]
-- [[Gods and Divine Factions]]
+- [Greek Mythology](Greek-Mythology)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)

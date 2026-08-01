@@ -113,7 +113,7 @@ This catalog summarizes the 100-option campaign table in `Godling Campaign Homeb
 
 ### Recorded Dark Prophecy manifestation
 
-Maarin rolled entry 55, Dark Prophecy, and received her third confirmed vision shortly after returning from Yuletown (her second vision concerned Okeanikos; a later, fourth vision concerned the Necropolis — see [[Maarin]]). The vision led the party to Filius and warned that his future death could lead to Gaia's awakening, destruction of the pantheons, collapse of the Material Plane, and a cosmic reset. See [[Maarin's Third Dark Prophecy|Maarins-First-Dark-Prophecy]]. The record does not state whether Maarin failed the associated Fortitude save or was stunned for 1d6 rounds.
+Maarin rolled entry 55, Dark Prophecy, and received her third confirmed vision shortly after returning from Yuletown (her second vision concerned Okeanikos; a later, fourth vision concerned the Necropolis — see [Maarin](Maarin)). The vision led the party to Filius and warned that his future death could lead to Gaia's awakening, destruction of the pantheons, collapse of the Material Plane, and a cosmic reset. See [Maarin's Third Dark Prophecy](Maarins-First-Dark-Prophecy). The record does not state whether Maarin failed the associated Fortitude save or was stunned for 1d6 rounds.
 
 - The catalog mixes permanent penalties, compulsions, phobias, and triggered behaviors.
 - Entries that say only “Will save” need the general bloodline DC or a character-specific DC ruling.
@@ -122,7 +122,7 @@ Maarin rolled entry 55, Dark Prophecy, and received her third confirmed vision s
 
 ## Related pages
 
-- [[Fatal Flaws]]
-- [[Godling Bloodlines]]
-- [[Campaign Rules]]
-- [[Risk Management Engine]]
+- [Fatal Flaws](Fatal-Flaws)
+- [Godling Bloodlines](Godling-Bloodlines)
+- [Campaign Rules](Campaign-Rules)
+- [Risk Management Engine](Risk-Management-Engine)

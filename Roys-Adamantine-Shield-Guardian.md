@@ -13,14 +13,14 @@ Roy's shield guardian is a towering adamantine construct and a major feature of 
 | Signature attack | Vorpal punch |
 | Magical defense | Can steal or absorb spells |
 | Visual identity | Adamantine armor, purple arcane light, and floral decoration |
-| Associated character | [[Roy]] |
+| Associated character | [Roy](Roy) |
 | Current importance | Major ongoing companion and character feature |
 
 The guardian's exact name, control item, statistics, limits on spell stealing and absorption, and the precise rules for its vorpal punch have not yet been recorded.
 
 ## Acquisition
 
-During the [[Battle Beneath the Champions' Garrison|Battle-Beneath-the-Champions-Garrison]], Roy took control of an enemy shield guardian and ordered it to attack the clone or abomination of [[Fel]]. That quick thinking helped create the decisive opening in the battle. Whether the adamantine guardian now accompanying Roy is that same construct after repair and improvement, or a separate guardian acquired afterward, remains to be confirmed.
+During the [Battle Beneath the Champions' Garrison](Battle-Beneath-the-Champions-Garrison), Roy took control of an enemy shield guardian and ordered it to attack the clone or abomination of [Fel](Fel). That quick thinking helped create the decisive opening in the battle. Whether the adamantine guardian now accompanying Roy is that same construct after repair and improvement, or a separate guardian acquired afterward, remains to be confirmed.
 
 ## Current visual canon
 
@@ -33,7 +33,7 @@ When Roy and the guardian appear together in future artwork:
 
 ## Related pages
 
-- [[Roy]]
-- [[Roy's Artifacts and Signature Items|Roy-Artifacts]]
-- [[Battle Beneath the Champions' Garrison|Battle-Beneath-the-Champions-Garrison]]
-- [[Dawnrunner]]
+- [Roy](Roy)
+- [Roy's Artifacts and Signature Items](Roy-Artifacts)
+- [Battle Beneath the Champions' Garrison](Battle-Beneath-the-Champions-Garrison)
+- [Dawnrunner](Dawnrunner)

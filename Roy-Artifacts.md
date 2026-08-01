@@ -2,7 +2,7 @@
 
 ![Roy character reference](images/roy-reference-sheet.png)
 
-This is [[Roy]]'s dedicated artifact and signature-equipment collection.
+This is [Roy](Roy)'s dedicated artifact and signature-equipment collection.
 
 ## Signature instrument
 
@@ -21,7 +21,7 @@ party-held relics to him by inference.
 
 ## Construct companion
 
-Roy's [[Adamantine Shield Guardian|Roys-Adamantine-Shield-Guardian]] is not a
+Roy's [Adamantine Shield Guardian](Roys-Adamantine-Shield-Guardian) is not a
 worn artifact, but it is now one of his most important supernatural assets.
 The flower-decorated construct is made from adamantine, can absorb spells, and
 strikes with a vorpal punch. It should be treated as a major independent
@@ -29,8 +29,8 @@ companion rather than as an item carried in Roy's inventory.
 
 ## Related pages
 
-- [[Artifacts]]
-- [[Roy]]
-- [[Roy's Adamantine Shield Guardian|Roys-Adamantine-Shield-Guardian]]
-- [[Dawnrunner]]
-- [[Hestia]]
+- [Artifacts](Artifacts)
+- [Roy](Roy)
+- [Roy's Adamantine Shield Guardian](Roys-Adamantine-Shield-Guardian)
+- [Dawnrunner](Dawnrunner)
+- [Hestia](Hestia)

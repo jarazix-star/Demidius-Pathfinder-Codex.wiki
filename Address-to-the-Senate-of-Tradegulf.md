@@ -4,9 +4,9 @@
 
 > "A city does not starve only for lack of grain. It starves when no one believes the road is safe, the market is honest, or the roof will still be there next month."
 
-In the aftermath of the [[Battle for Tradegulf]], the city faced a second crisis. The old guild system had collapsed, guards were leaving unpaid posts, gangs were filling the civic vacuum, and merchants were beginning to abandon the city. Demidius had already appealed directly to [[The Crafter's Bow|Crafter's-Bow]] and joined [[Amparo Decoris Ignatius]], the temples, and local volunteers in feeding the hungry, housing the displaced, and preventing the frightened population from becoming an unruly mob.
+In the aftermath of the [Battle for Tradegulf](Battle-for-Tradegulf), the city faced a second crisis. The old guild system had collapsed, guards were leaving unpaid posts, gangs were filling the civic vacuum, and merchants were beginning to abandon the city. Demidius had already appealed directly to [The Crafter's Bow](Crafter's-Bow) and joined [Amparo Decoris Ignatius](Amparo-Decoris-Ignatius), the temples, and local volunteers in feeding the hungry, housing the displaced, and preventing the frightened population from becoming an unruly mob.
 
-Demidius then brought the same appeal before the Senate of [[Tradegulf]]. He acknowledged his earlier association with the Maker's Knot, accepted the damage that mistake had done to his reputation, and asked to be judged by his actions since discovering the truth.
+Demidius then brought the same appeal before the Senate of [Tradegulf](Tradegulf). He acknowledged his earlier association with the Maker's Knot, accepted the damage that mistake had done to his reputation, and asked to be judged by his actions since discovering the truth.
 
 ## The Offer
 
@@ -77,13 +77,13 @@ I am ready when you are.
 
 ## Related Pages
 
-- [[Demidius Thorne]]
-- [[Demidius, Mayor of Tradegulf|Demidius-Mayor-of-Tradegulf]]
-- [[Tradegulf]]
-- [[Battle for Tradegulf]]
-- [[The Crafter's Bow|Crafter's-Bow]]
-- [[Demidius's Speech to the Crafter's Bow|Demidius-Speech-to-the-Crafters-Bow]]
-- [[Amparo Decoris Ignatius]]
-- [[Hermes]]
-- [[Events and Timeline]]
+- [Demidius Thorne](Demidius-Thorne)
+- [Demidius, Mayor of Tradegulf](Demidius-Mayor-of-Tradegulf)
+- [Tradegulf](Tradegulf)
+- [Battle for Tradegulf](Battle-for-Tradegulf)
+- [The Crafter's Bow](Crafter's-Bow)
+- [Demidius's Speech to the Crafter's Bow](Demidius-Speech-to-the-Crafters-Bow)
+- [Amparo Decoris Ignatius](Amparo-Decoris-Ignatius)
+- [Hermes](Hermes)
+- [Events and Timeline](Events-and-Timeline)
 

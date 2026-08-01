@@ -1,26 +1,26 @@
 # Battle Beneath the Champions' Garrison
 
-> **Lasting consequence:** Following this battle, the party undertook the [[Divine Anchoring|Divine-Anchoring]], tying themselves to Divine Sources for protection against Realm Magic.
+> **Lasting consequence:** Following this battle, the party undertook the [Divine Anchoring](Divine-Anchoring), tying themselves to Divine Sources for protection against Realm Magic.
 
 ![The false Oros revealed as a kobold mortal god of Fel](images/events/false-oros-revealed.png)
 
-A few days after [[Demidius's Speech to the Crafter's Bow|Demidius-Speech-to-the-Crafters-Bow]], [[Maarin]] asked [[Demidius Thorne]] to accompany her to meet [[Oros of the Blossom and the Champions|Champions]]. Several companions intended to go, so the full party came with them.
+A few days after [Demidius's Speech to the Crafter's Bow](Demidius-Speech-to-the-Crafters-Bow), [Maarin](Maarin) asked [Demidius Thorne](Demidius-Thorne) to accompany her to meet [Oros of the Blossom and the Champions](Champions). Several companions intended to go, so the full party came with them.
 
-The meeting became a battle against a hidden agent of the [[Lords of Order|Gods-and-Divine-Factions#Lords-of-Order]], ending with the defeat of a mortal god of [[Fel]] and the elevation of Demidius and [[Amparo Decoris Ignatius]] as divine Champions.
+The meeting became a battle against a hidden agent of the [Lords of Order](Gods-and-Divine-Factions#Lords-of-Order), ending with the defeat of a mortal god of [Fel](Fel) and the elevation of Demidius and [Amparo Decoris Ignatius](Amparo-Decoris-Ignatius) as divine Champions.
 
 ## The warning
 
-The party found many Champions of minor New Gods gathered under the apparent leadership of Oros of the Blossom, formerly a Champion of [[Persephone]]. The first sign that something was wrong came when they saw members of the faction savagely beating a thief.
+The party found many Champions of minor New Gods gathered under the apparent leadership of Oros of the Blossom, formerly a Champion of [Persephone](Persephone). The first sign that something was wrong came when they saw members of the faction savagely beating a thief.
 
 Oros defended the punishment by arguing that the beating prevented more harm than it inflicted.
 
-Demidius concealed his use of a magical artifact that unerringly reveals alignment. The figure before them was not Good, but **Lawful Evil**. For an instant, Demidius also thought he saw a kobold beneath Oros's appearance. He warned Maarin telepathically that he believed the [[Lords of Order|Gods-and-Divine-Factions#Lords-of-Order]] were involved.
+Demidius concealed his use of a magical artifact that unerringly reveals alignment. The figure before them was not Good, but **Lawful Evil**. For an instant, Demidius also thought he saw a kobold beneath Oros's appearance. He warned Maarin telepathically that he believed the [Lords of Order](Gods-and-Divine-Factions#Lords-of-Order) were involved.
 
 Maarin revealed that the party knew.
 
 ## The false Oros
 
-The apparent Oros abandoned the pretense and attempted to dominate the reincarnated kobold [[Aristea Enontië|Aristea-Enontie]]. The attempt failed.
+The apparent Oros abandoned the pretense and attempted to dominate the reincarnated kobold [Aristea Enontië](Aristea-Enontie). The attempt failed.
 
 The party seized the initiative:
 
@@ -31,7 +31,7 @@ The party seized the initiative:
 
 A prepared contingency then activated. The kobold focused his power on Demidius, but Demidius had assumed an incorporeal form and the attacks passed through him.
 
-The kobold fled while Maarin and [[Okeanikos]] made short work of his remaining henchmen. Demidius called on the assembled Champions to side with the party, but the appeal met with mixed success.
+The kobold fled while Maarin and [Okeanikos](Okeanikos) made short work of his remaining henchmen. Demidius called on the assembled Champions to side with the party, but the appeal met with mixed success.
 
 ## The battle below
 
@@ -51,16 +51,16 @@ The party defeated the kobold and completed the trial.
 
 | Hero | Reward |
 |---|---|
-| [[Roy]] | 3 Boons |
-| [[Maarin]] | 3 Boons |
-| [[Aristea Enontië|Aristea-Enontie]] | 2 Boons |
-| [[Okeanikos]] | 2 Boons |
-| [[Demidius Thorne]] | Completed his third Hermes trial and became the unique **Champion of Hermes** |
-| [[Amparo Decoris Ignatius]] | Completed their third Hestia trial and became the unique **Champion of Hestia** |
+| [Roy](Roy) | 3 Boons |
+| [Maarin](Maarin) | 3 Boons |
+| [Aristea Enontië](Aristea-Enontie) | 2 Boons |
+| [Okeanikos](Okeanikos) | 2 Boons |
+| [Demidius Thorne](Demidius-Thorne) | Completed his third Hermes trial and became the unique **Champion of Hermes** |
+| [Amparo Decoris Ignatius](Amparo-Decoris-Ignatius) | Completed their third Hestia trial and became the unique **Champion of Hestia** |
 
-Under the campaign's [[Divine Progression Engine]], Demidius and Amparo retain the Advanced simple template gained as Blessed and each receives two additional godly powers within the domains of their Champion deity. Their new powers have not yet been identified.
+Under the campaign's [Divine Progression Engine](Divine-Progression-Engine), Demidius and Amparo retain the Advanced simple template gained as Blessed and each receives two additional godly powers within the domains of their Champion deity. Their new powers have not yet been identified.
 
-These **Boons** are the campaign reward currency described on [[Boons]], not obedience-tier boons.
+These **Boons** are the campaign reward currency described on [Boons](Boons), not obedience-tier boons.
 
 ## Unresolved questions
 
@@ -73,21 +73,21 @@ These **Boons** are the campaign reward currency described on [[Boons]], not obe
 
 ## Related pages
 
-- [[Divine Anchoring]]
-- [[Maarin's Divine Anchor|Maarins-Divine-Anchor]]
-- [[Demidius and Aristea's Engagement|Demidius-and-Aristeas-Engagement]]
+- [Divine Anchoring](Divine-Anchoring)
+- [Maarin's Divine Anchor](Maarins-Divine-Anchor)
+- [Demidius and Aristea's Engagement](Demidius-and-Aristeas-Engagement)
 
-- [[Events and Timeline]]
-- [[Campaign Timeline]]
-- [[Champions]]
-- [[Lords of Order|Gods-and-Divine-Factions#Lords-of-Order]]
-- [[Fel]]
-- [[Demidius Thorne]]
-- [[Amparo Decoris Ignatius]]
-- [[Maarin]]
-- [[Aristea Enontië|Aristea-Enontie]]
-- [[Roy]]
-- [[Okeanikos]]
+- [Events and Timeline](Events-and-Timeline)
+- [Campaign Timeline](Campaign-Timeline)
+- [Champions](Champions)
+- [Lords of Order](Gods-and-Divine-Factions#Lords-of-Order)
+- [Fel](Fel)
+- [Demidius Thorne](Demidius-Thorne)
+- [Amparo Decoris Ignatius](Amparo-Decoris-Ignatius)
+- [Maarin](Maarin)
+- [Aristea Enontië](Aristea-Enontie)
+- [Roy](Roy)
+- [Okeanikos](Okeanikos)
 
 ## Personal aftermath
 

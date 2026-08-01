@@ -1,334 +1,334 @@
 ## The Arrival
 
-- [[Home]]
-- [[Campaign Guide]]
-- [[Campaign Setting]]
-- [[Zatera]]
-- [[Nysia]]
-- [[Isles of Berres]]
-- [[Events and Timeline]]
-- [[Divine Anchoring]]
-- [[Maarin's Divine Anchor|Maarins-Divine-Anchor]]
-- [[Campaign Timeline]]
-- [[Awakening on Sounon]]
-- [[The Sunken Temple of Sarpedon|Sunken-Temple-of-Sarpedon]]
-- [[The Journey to Nysia|Journey-to-Nysia]]
-- [[Maarin's Petition to Nereus|Maarins-Petition-to-Nereus]]
-- [[The Culling]]
-- [[Misthold Bloodline Tournament]]
-- [[Wedding of Tulip and Alley]]
-- [[Quest to Rescue Odysseus]]
-- [[Rescue of the Champions and Blessed|Rescue-of-the-Champions-and-Blessed]]
-- [[Escape from Misthold]]
-- [[Gideon's Sunshot|Gideons-Sunshot]]
-- [[Stormspire Festival Diversion|Stormspire-Festival-Diversion]]
-- [[Nyssa's Betrayal|Nyssas-Betrayal]]
-- [[Tenor's Bloodline Rite|Tenors-Bloodline-Rite]]
-- [[Succession of the Sunlit Chain]]
-- [[Tenor]]
-- [[The Ash Prophet|Ash-Prophet]]
-- [[Battle Beneath the Champions' Garrison|Battle-Beneath-the-Champions-Garrison]]
-- [[Party Roster]]
-- [[Kaelen Thorne|Kaelen-Thorne]]
-- [[Dawnrunner]]
-- [[Dawnrunner — Ship Design|Dawnrunner-Ship-Design]]
-- [[Dawnrunner's Arcane Workshop|Dawnrunner-Arcane-Workshop]]
-- [[Dawnrunner's Captain's Quarters|Dawnrunner-Captains-Quarters]]
-- [[Dawnrunner's Cargo Hold|Dawnrunner-Cargo-Hold]]
-- [[Dawnrunner's Crew Quarters|Dawnrunner-Crew-Quarters]]
-- [[Dawnrunner's Officer and Guest Quarters|Dawnrunner-Officer-and-Guest-Quarters]]
-- [[The Ballad of the Dawnrunner]]
-- [[Pumpkin Spice]]
-- [[Roy]]
-- [[Roy's Favorite Dirty Limericks|Roys-Five-Favorite-Dirty-Limericks]]
-- [[Roy's Magical Girl Transformation|Roys-Magical-Girl-Transformation]]
-- [[Roy's Adamantine Shield Guardian|Roys-Adamantine-Shield-Guardian]]
-- [[Amparo Decoris Ignatius]]
-- [[Matcha Frappuccino]]
-- [[Matcha Frappuccino — Ship Design|Matcha-Frappuccino-Ship-Design]]
-- [[Zujuck]]
-- [[Lilly]]
-- [[Binky]]
-- [[Bix]]
-- [[Pete]]
-- [[Ulaa]]
-- [[Fizz]]
-- [[Crystal]]
-- [[Gideon]]
-- [[Vornix Drazgul]]
-- [[Maker's Knot|Makers-Knot]]
-- [[Raid on the Maker's Knot|Raid-on-the-Makers-Knot]]
-- [[Qarvel Drah'kar]]
-- [[Zephyra Coralshade]]
-- [[Rickard]]
-- [[Aristea Enontië|Aristea-Enontie]]
-- [[Aristea of the Shifting Tides|Aristea]]
-- [[Aristea’s Reincarnation|Aristeas-Reincarnation]]
-- [[Animal Lord of the Tides]]
-- [[Alecia]]
-- [[Unni]]
-- [[Erika]]
-- [[Shas]]
-- [[Zel]]
-- [[Matthias]]
-- [[Rurd]]
-- [[Jenqa the Green Revenger]]
-- [[Maarin]]
-- [[Maarin's Magical Girl Transformation|Maarins-Magical-Girl-Transformation]]
-- [[Okeanikos]]
-- [[Galatea]]
-- [[Filius]]
-- [[Maarin's Second Dark Prophecy|Maarins-Second-Dark-Prophecy]]
-- [[Maarin's Third Dark Prophecy|Maarins-First-Dark-Prophecy]]
-- [[Maarin's Fourth Dark Prophecy|Maarins-Fourth-Dark-Prophecy]]
-- [[Aelwyn]]
-- [[Alley]]
-- [[Valax]]
-- [[Tulip]]
-- [[Tulip's Top 10 Recipes|Tulips-Top-10-Recipes]]
-- [[Nyssa]]
-- [[People and Places]]
-- [[Notable Figures]]
-- [[Queen Lidda Beaumont]]
-- [[Arverdon Palace]]
-- [[Dame Mathilda]]
-- [[Council of Seven]]
-- [[Smokey Roberts]]
-- [[Achilles]]
-- [[Battle for Tradegulf]]
-- [[Tradegulf]]
-- [[Demidius's Address to the Senate of Tradegulf|Address-to-the-Senate-of-Tradegulf]]
-- [[Demidius, Mayor of Tradegulf|Demidius-Mayor-of-Tradegulf]]
-- [[Demidius and Aristea's Engagement|Demidius-and-Aristeas-Engagement]]
-- [[Old Nysian Power Vacuum|Old-Nysian-Power-Vacuum]]
-- [[Court of Roses]]
-- [[Terra Obscura]]
-- [[Champions]]
-- [[The Crafter's Bow|Crafter's-Bow]]
-- [[Demidius's Speech to the Crafter's Bow|Demidius-Speech-to-the-Crafters-Bow]]
-- [[Cobras]]
-- [[Grand Artifact Auction]]
-- [[Auction Houses]]
-- [[Auction Artifact Catalog]]
-- [[Rescue of Philomela Thorne]]
-- [[Sly]]
-- [[Pat]]
-- [[Sounon]]
-- [[Sunlit Chain]]
-- [[Old Nysia]]
-- [[Glistria]]
-- [[Kiss from a Rose]]
-- [[Misthold]]
-- [[Stormspire]]
-- [[The Storm King]]
-- [[Odysseus]]
-- [[Strategic Assets]]
-- [[Alexander]]
-- [[Fel]]
-- [[Hastur]]
-- [[Dream]]
-- [[Nightmare]]
-- [[Vara]]
-- [[Tales of Fated Divine Lovers|Tales-of-Fated-Divine-Lovers]]
+- [Home](Home)
+- [Campaign Guide](Campaign-Guide)
+- [Campaign Setting](Campaign-Setting)
+- [Zatera](Zatera)
+- [Nysia](Nysia)
+- [Isles of Berres](Isles-of-Berres)
+- [Events and Timeline](Events-and-Timeline)
+- [Divine Anchoring](Divine-Anchoring)
+- [Maarin's Divine Anchor](Maarins-Divine-Anchor)
+- [Campaign Timeline](Campaign-Timeline)
+- [Awakening on Sounon](Awakening-on-Sounon)
+- [The Sunken Temple of Sarpedon](Sunken-Temple-of-Sarpedon)
+- [The Journey to Nysia](Journey-to-Nysia)
+- [Maarin's Petition to Nereus](Maarins-Petition-to-Nereus)
+- [The Culling](The-Culling)
+- [Misthold Bloodline Tournament](Misthold-Bloodline-Tournament)
+- [Wedding of Tulip and Alley](Wedding-of-Tulip-and-Alley)
+- [Quest to Rescue Odysseus](Quest-to-Rescue-Odysseus)
+- [Rescue of the Champions and Blessed](Rescue-of-the-Champions-and-Blessed)
+- [Escape from Misthold](Escape-from-Misthold)
+- [Gideon's Sunshot](Gideons-Sunshot)
+- [Stormspire Festival Diversion](Stormspire-Festival-Diversion)
+- [Nyssa's Betrayal](Nyssas-Betrayal)
+- [Tenor's Bloodline Rite](Tenors-Bloodline-Rite)
+- [Succession of the Sunlit Chain](Succession-of-the-Sunlit-Chain)
+- [Tenor](Tenor)
+- [The Ash Prophet](Ash-Prophet)
+- [Battle Beneath the Champions' Garrison](Battle-Beneath-the-Champions-Garrison)
+- [Party Roster](Party-Roster)
+- [Kaelen Thorne](Kaelen-Thorne)
+- [Dawnrunner](Dawnrunner)
+- [Dawnrunner — Ship Design](Dawnrunner-Ship-Design)
+- [Dawnrunner's Arcane Workshop](Dawnrunner-Arcane-Workshop)
+- [Dawnrunner's Captain's Quarters](Dawnrunner-Captains-Quarters)
+- [Dawnrunner's Cargo Hold](Dawnrunner-Cargo-Hold)
+- [Dawnrunner's Crew Quarters](Dawnrunner-Crew-Quarters)
+- [Dawnrunner's Officer and Guest Quarters](Dawnrunner-Officer-and-Guest-Quarters)
+- [The Ballad of the Dawnrunner](The-Ballad-of-the-Dawnrunner)
+- [Pumpkin Spice](Pumpkin-Spice)
+- [Roy](Roy)
+- [Roy's Favorite Dirty Limericks](Roys-Five-Favorite-Dirty-Limericks)
+- [Roy's Magical Girl Transformation](Roys-Magical-Girl-Transformation)
+- [Roy's Adamantine Shield Guardian](Roys-Adamantine-Shield-Guardian)
+- [Amparo Decoris Ignatius](Amparo-Decoris-Ignatius)
+- [Matcha Frappuccino](Matcha-Frappuccino)
+- [Matcha Frappuccino — Ship Design](Matcha-Frappuccino-Ship-Design)
+- [Zujuck](Zujuck)
+- [Lilly](Lilly)
+- [Binky](Binky)
+- [Bix](Bix)
+- [Pete](Pete)
+- [Ulaa](Ulaa)
+- [Fizz](Fizz)
+- [Crystal](Crystal)
+- [Gideon](Gideon)
+- [Vornix Drazgul](Vornix-Drazgul)
+- [Maker's Knot](Makers-Knot)
+- [Raid on the Maker's Knot](Raid-on-the-Makers-Knot)
+- [Qarvel Drah'kar](Qarvel-Drahkar)
+- [Zephyra Coralshade](Zephyra-Coralshade)
+- [Rickard](Rickard)
+- [Aristea Enontië](Aristea-Enontie)
+- [Aristea of the Shifting Tides](Aristea)
+- [Aristea’s Reincarnation](Aristeas-Reincarnation)
+- [Animal Lord of the Tides](Animal-Lord-of-the-Tides)
+- [Alecia](Alecia)
+- [Unni](Unni)
+- [Erika](Erika)
+- [Shas](Shas)
+- [Zel](Zel)
+- [Matthias](Matthias)
+- [Rurd](Rurd)
+- [Jenqa the Green Revenger](Jenqa-the-Green-Revenger)
+- [Maarin](Maarin)
+- [Maarin's Magical Girl Transformation](Maarins-Magical-Girl-Transformation)
+- [Okeanikos](Okeanikos)
+- [Galatea](Galatea)
+- [Filius](Filius)
+- [Maarin's Second Dark Prophecy](Maarins-Second-Dark-Prophecy)
+- [Maarin's Third Dark Prophecy](Maarins-First-Dark-Prophecy)
+- [Maarin's Fourth Dark Prophecy](Maarins-Fourth-Dark-Prophecy)
+- [Aelwyn](Aelwyn)
+- [Alley](Alley)
+- [Valax](Valax)
+- [Tulip](Tulip)
+- [Tulip's Top 10 Recipes](Tulips-Top-10-Recipes)
+- [Nyssa](Nyssa)
+- [People and Places](People-and-Places)
+- [Notable Figures](Notable-Figures)
+- [Queen Lidda Beaumont](Queen-Lidda-Beaumont)
+- [Arverdon Palace](Arverdon-Palace)
+- [Dame Mathilda](Dame-Mathilda)
+- [Council of Seven](Council-of-Seven)
+- [Smokey Roberts](Smokey-Roberts)
+- [Achilles](Achilles)
+- [Battle for Tradegulf](Battle-for-Tradegulf)
+- [Tradegulf](Tradegulf)
+- [Demidius's Address to the Senate of Tradegulf](Address-to-the-Senate-of-Tradegulf)
+- [Demidius, Mayor of Tradegulf](Demidius-Mayor-of-Tradegulf)
+- [Demidius and Aristea's Engagement](Demidius-and-Aristeas-Engagement)
+- [Old Nysian Power Vacuum](Old-Nysian-Power-Vacuum)
+- [Court of Roses](Court-of-Roses)
+- [Terra Obscura](Terra-Obscura)
+- [Champions](Champions)
+- [The Crafter's Bow](Crafter's-Bow)
+- [Demidius's Speech to the Crafter's Bow](Demidius-Speech-to-the-Crafters-Bow)
+- [Cobras](Cobras)
+- [Grand Artifact Auction](Grand-Artifact-Auction)
+- [Auction Houses](Auction-Houses)
+- [Auction Artifact Catalog](Auction-Artifact-Catalog)
+- [Rescue of Philomela Thorne](Rescue-of-Philomela-Thorne)
+- [Sly](Sly)
+- [Pat](Pat)
+- [Sounon](Sounon)
+- [Sunlit Chain](Sunlit-Chain)
+- [Old Nysia](Old-Nysia)
+- [Glistria](Glistria)
+- [Kiss from a Rose](Kiss-from-a-Rose)
+- [Misthold](Misthold)
+- [Stormspire](Stormspire)
+- [The Storm King](The-Storm-King)
+- [Odysseus](Odysseus)
+- [Strategic Assets](Strategic-Assets)
+- [Alexander](Alexander)
+- [Fel](Fel)
+- [Hastur](Hastur)
+- [Dream](Dream)
+- [Nightmare](Nightmare)
+- [Vara](Vara)
+- [Tales of Fated Divine Lovers](Tales-of-Fated-Divine-Lovers)
 
 ## Gods and Pantheon
 
-- [[Gods and Divine Factions]]
-- [[Greek Mythology]]
-- [[Aether]]
-- [[Aite]]
-- [[Amphitrite]]
-- [[Ananke]]
-- [[Anteros]]
-- [[Aphrodite]]
-- [[Apollo]]
-- [[Ares]]
-- [[Artemis]]
-- [[Asclepius]]
-- [[Asteria]]
-- [[Athena]]
-- [[Atlas]]
-- [[Calypso]]
-- [[Chronos]]
-- [[Deimos]]
-- [[Demeter]]
-- [[Dionysus]]
-- [[Echidna]]
-- [[Eleos]]
-- [[Ena]]
-- [[Enyo]]
-- [[Eos]]
-- [[Erebus]]
-- [[Eris]]
-- [[Eros]]
-- [[Eros (Primordial)|Eros-Primordial]]
-- [[Gaia]]
-- [[Hades]]
-- [[Harpocrates]]
-- [[Hecate]]
-- [[Hemera]]
-- [[Hephaestus]]
-- [[Hera]]
-- [[Hermes]]
-- [[Hestia]]
-- [[Hydros]]
-- [[Hypnos]]
-- [[Iapetus]]
-- [[Keto]]
-- [[Kronos]]
-- [[Leto]]
-- [[Mnemosyne]]
-- [[Morpheus]]
-- [[Muses]]
-- [[Nereus]]
-- [[Nike]]
-- [[Nyx]]
-- [[Oceanus]]
-- [[Ouranos]]
-- [[Peitho]]
-- [[Perlot]]
-- [[Persephone]]
-- [[Phobos]]
-- [[Phusis]]
-- [[Pik]]
-- [[Polemos]]
-- [[Pontus]]
-- [[Poseidon]]
-- [[Temple of Poseidon|Temple-of-Poseidon]]
-- [[Prometheus]]
-- [[Rhea]]
-- [[Styx]]
-- [[Tartarus]]
-- [[Tethys]]
-- [[Thanatos]]
-- [[The Fates|The-Fates]]
-- [[The Furies|The-Furies]]
-- [[Themis]]
-- [[The Silent Sister|The-Silent-Sister]]
-- [[Triton]]
-- [[Typhon]]
-- [[Zeus]]
+- [Gods and Divine Factions](Gods-and-Divine-Factions)
+- [Greek Mythology](Greek-Mythology)
+- [Aether](Aether)
+- [Aite](Aite)
+- [Amphitrite](Amphitrite)
+- [Ananke](Ananke)
+- [Anteros](Anteros)
+- [Aphrodite](Aphrodite)
+- [Apollo](Apollo)
+- [Ares](Ares)
+- [Artemis](Artemis)
+- [Asclepius](Asclepius)
+- [Asteria](Asteria)
+- [Athena](Athena)
+- [Atlas](Atlas)
+- [Calypso](Calypso)
+- [Chronos](Chronos)
+- [Deimos](Deimos)
+- [Demeter](Demeter)
+- [Dionysus](Dionysus)
+- [Echidna](Echidna)
+- [Eleos](Eleos)
+- [Ena](Ena)
+- [Enyo](Enyo)
+- [Eos](Eos)
+- [Erebus](Erebus)
+- [Eris](Eris)
+- [Eros](Eros)
+- [Eros (Primordial)](Eros-Primordial)
+- [Gaia](Gaia)
+- [Hades](Hades)
+- [Harpocrates](Harpocrates)
+- [Hecate](Hecate)
+- [Hemera](Hemera)
+- [Hephaestus](Hephaestus)
+- [Hera](Hera)
+- [Hermes](Hermes)
+- [Hestia](Hestia)
+- [Hydros](Hydros)
+- [Hypnos](Hypnos)
+- [Iapetus](Iapetus)
+- [Keto](Keto)
+- [Kronos](Kronos)
+- [Leto](Leto)
+- [Mnemosyne](Mnemosyne)
+- [Morpheus](Morpheus)
+- [Muses](Muses)
+- [Nereus](Nereus)
+- [Nike](Nike)
+- [Nyx](Nyx)
+- [Oceanus](Oceanus)
+- [Ouranos](Ouranos)
+- [Peitho](Peitho)
+- [Perlot](Perlot)
+- [Persephone](Persephone)
+- [Phobos](Phobos)
+- [Phusis](Phusis)
+- [Pik](Pik)
+- [Polemos](Polemos)
+- [Pontus](Pontus)
+- [Poseidon](Poseidon)
+- [Temple of Poseidon](Temple-of-Poseidon)
+- [Prometheus](Prometheus)
+- [Rhea](Rhea)
+- [Styx](Styx)
+- [Tartarus](Tartarus)
+- [Tethys](Tethys)
+- [Thanatos](Thanatos)
+- [The Fates](The-Fates)
+- [The Furies](The-Furies)
+- [Themis](Themis)
+- [The Silent Sister](The-Silent-Sister)
+- [Triton](Triton)
+- [Typhon](Typhon)
+- [Zeus](Zeus)
 
 ## Demidius
 
-- [[Demidius Thorne]]
-- [[Demidius — Canonical Art|Demidius-Art]]
-- [[Demidius Thorne: Romantic History|Demidius Romantic History]]
-- [[Philomela Thorne]]
-- [[Motu Leilani]]
-- [[Tagata Fetu]]
-- [[Fetu’mana|Fetumana]]
-- [[Siopi]]
-- [[Paradox]]
-- [[Necropolis Expedition|Necropolis-Expedition]]
-- [[Grave Regent]]
-- [[Silent Council]]
-- [[Silent Court]]
-- [[Praxius]]
-- [[Praxius's Tower|Praxius-Tower]]
-- [[The White Flask]]
-- [[The Forges]]
-- [[Bone Market]]
-- [[Lady Morveth]]
-- [[The Flesh Broker|Flesh-Broker]]
-- [[The Bone Warden|Bone-Warden]]
-- [[Battle for the Bone Market|Battle-for-the-Bone-Market]]
-- [[Battle of the Feeding Pits|Battle-of-the-Feeding-Pits]]
-- [[The Party's Assault on the Necropolis|The-Partys-Assault-on-the-Necropolis]]
-- [[The Assault on the Silent Court|The-Assault-on-the-Silent-Court]]
-- [[Aurellion's Resurrection|Aurellions-Resurrection]]
-- [[The Attack on the Warehouse|The-Attack-on-the-Warehouse]]
-- [[Leo]]
-- [[Vorun]]
-- [[Seraphel]]
-- [[Kamryn]]
-- [[Prince Luis|Prince-Luis]]
-- [[Hellknight Order of the Godclaw]]
-- [[Demidius's Plan to Save Tradegulf|Demidius-Plan-to-Save-Tradegulf]]
-- [[Demidius Optimization]]
-- [[Demidius Optimization Update|Demidius-Optimization-Update]]
-- [[Pillars of Demidius]]
-- [[Build Philosophy]]
-- [[Mythic Spell Research]]
-- [[Demidius's Artifacts and Magic Items|Demidius-Magic-Items]]
-- [[Maarin's Artifacts and Signature Items|Maarin-Artifacts]]
-- [[Amparo's Artifacts and Signature Items|Amparo-Artifacts]]
-- [[Roy's Artifacts and Signature Items|Roy-Artifacts]]
-- [[Aristea's Artifacts and Signature Items|Aristea-Artifacts]]
-- [[Okeanikos's Artifacts and Signature Items|Okeanikos-Artifacts]]
-- [[Gloves of Sense Vitals]]
-- [[Ring of the Suzerain]]
-- [[Hermes’ Earrings of Arcane Refrain|Hermes-Earrings-of-Arcane-Refrain]]
-- [[Captain's Hat of the Dawnrunner|Captains-Hat-of-the-Dawnrunner]]
-- [[Artifacts]]
-- [[Recovered Artifacts and Magic Items|Recovered-Artifacts-and-Magic-Items]]
-- [[Divine Abilities]]
-- [[Seven-Pipped Gem]]
-- [[Eyebrow Piercing of Confidence]]
-- [[Hermes's Boots of Speed]]
-- [[Key of Daedalus]]
-- [[One Spring of My Own|Sacrifice-of-the-Key-of-Daedalus]]
-- [[Scepter of Keto]]
-- [[Glasses of Beaumont]]
-- [[Deck of Many Things]]
-- [[Blood of the Lernaean Hydra]]
-- [[The Mother's Lament|The-Mothers-Lament]]
-- [[Obsidian Crown]]
-- [[Obsidian Bracelet]]
-- [[Thousand Wick Lantern|Thousand-Wick-Lantern]]
-- [[The Ember Blade|Ember-Blade]]
-- [[Echo Blade|Echo-Blade]]
-- [[Queen Beaumont's Red-Tasseled Longsword|Queen-Beaumonts-Red-Tasseled-Longsword]]
-- [[Aethereal Crown|Aethereal-Crown]]
-- [[Arch of Persecution|Arch-of-Persecution]]
-- [[Bawery Slab|Bawery-Slab]]
-- [[Claw of Keto|Claw-of-Keto]]
-- [[Drowsy Dread|Drowsy-Dread]]
-- [[Fate's Sword|Fates-Sword]]
-- [[Gauntlet of Sentience|Gauntlet-of-Sentience]]
-- [[Gorgon Artifact Set|Gorgon-Artifact-Set]]
-- [[Grimoire of Doom|Grimoire-of-Doom]]
-- [[Grimoire of Honesty|Grimoire-of-Honesty]]
-- [[Halfhead's Halfblade|Halfheads-Halfblade]]
-- [[Heartthorn Ward|Heartthorn-Ward]]
-- [[Horn of Resnik|Horn-of-Resnik]]
-- [[Ichor of Chaos|Ichor-of-Chaos]]
-- [[Ichor of Virility|Ichor-of-Virility]]
-- [[Lifeblood Tome|Lifeblood-Tome]]
-- [[Mirror of True Divination|Mirror-of-True-Divination]]
-- [[Rhopalon]]
-- [[Ring of Embers|Ring-of-Embers]]
-- [[Rivenheart Crown|Rivenheart-Crown]]
-- [[Rod of Mending|Rod-of-Mending]]
-- [[Shard of the Shield of Ajax|Shard-of-the-Shield-of-Ajax]]
-- [[The Shard of First Light|The-Shard-of-First-Light]]
-- [[Tiara of Decay|Tiara-of-Decay]]
-- [[Tiara of the Ancients|Tiara-of-the-Ancients]]
-- [[Inherited Demiplane]]
-- [[Fatal Flaws]]
-- [[Fatal Flaw Catalog]]
-- [[Godling Bloodlines]]
+- [Demidius Thorne](Demidius-Thorne)
+- [Demidius — Canonical Art](Demidius-Art)
+- [Demidius Thorne: Romantic History](Demidius-Romantic-History)
+- [Philomela Thorne](Philomela-Thorne)
+- [Motu Leilani](Motu-Leilani)
+- [Tagata Fetu](Tagata-Fetu)
+- [Fetu’mana](Fetumana)
+- [Siopi](Siopi)
+- [Paradox](Paradox)
+- [Necropolis Expedition](Necropolis-Expedition)
+- [Grave Regent](Grave-Regent)
+- [Silent Council](Silent-Council)
+- [Silent Court](Silent-Court)
+- [Praxius](Praxius)
+- [Praxius's Tower](Praxius-Tower)
+- [The White Flask](The-White-Flask)
+- [The Forges](The-Forges)
+- [Bone Market](Bone-Market)
+- [Lady Morveth](Lady-Morveth)
+- [The Flesh Broker](Flesh-Broker)
+- [The Bone Warden](Bone-Warden)
+- [Battle for the Bone Market](Battle-for-the-Bone-Market)
+- [Battle of the Feeding Pits](Battle-of-the-Feeding-Pits)
+- [The Party's Assault on the Necropolis](The-Partys-Assault-on-the-Necropolis)
+- [The Assault on the Silent Court](The-Assault-on-the-Silent-Court)
+- [Aurellion's Resurrection](Aurellions-Resurrection)
+- [The Attack on the Warehouse](The-Attack-on-the-Warehouse)
+- [Leo](Leo)
+- [Vorun](Vorun)
+- [Seraphel](Seraphel)
+- [Kamryn](Kamryn)
+- [Prince Luis](Prince-Luis)
+- [Hellknight Order of the Godclaw](Hellknight-Order-of-the-Godclaw)
+- [Demidius's Plan to Save Tradegulf](Demidius-Plan-to-Save-Tradegulf)
+- [Demidius Optimization](Demidius-Optimization)
+- [Demidius Optimization Update](Demidius-Optimization-Update)
+- [Pillars of Demidius](Pillars-of-Demidius)
+- [Build Philosophy](Build-Philosophy)
+- [Mythic Spell Research](Mythic-Spell-Research)
+- [Demidius's Artifacts and Magic Items](Demidius-Magic-Items)
+- [Maarin's Artifacts and Signature Items](Maarin-Artifacts)
+- [Amparo's Artifacts and Signature Items](Amparo-Artifacts)
+- [Roy's Artifacts and Signature Items](Roy-Artifacts)
+- [Aristea's Artifacts and Signature Items](Aristea-Artifacts)
+- [Okeanikos's Artifacts and Signature Items](Okeanikos-Artifacts)
+- [Gloves of Sense Vitals](Gloves-of-Sense-Vitals)
+- [Ring of the Suzerain](Ring-of-the-Suzerain)
+- [Hermes’ Earrings of Arcane Refrain](Hermes-Earrings-of-Arcane-Refrain)
+- [Captain's Hat of the Dawnrunner](Captains-Hat-of-the-Dawnrunner)
+- [Artifacts](Artifacts)
+- [Recovered Artifacts and Magic Items](Recovered-Artifacts-and-Magic-Items)
+- [Divine Abilities](Divine-Abilities)
+- [Seven-Pipped Gem](Seven-Pipped-Gem)
+- [Eyebrow Piercing of Confidence](Eyebrow-Piercing-of-Confidence)
+- [Hermes's Boots of Speed](Hermess-Boots-of-Speed)
+- [Key of Daedalus](Key-of-Daedalus)
+- [One Spring of My Own](Sacrifice-of-the-Key-of-Daedalus)
+- [Scepter of Keto](Scepter-of-Keto)
+- [Glasses of Beaumont](Glasses-of-Beaumont)
+- [Deck of Many Things](Deck-of-Many-Things)
+- [Blood of the Lernaean Hydra](Blood-of-the-Lernaean-Hydra)
+- [The Mother's Lament](The-Mothers-Lament)
+- [Obsidian Crown](Obsidian-Crown)
+- [Obsidian Bracelet](Obsidian-Bracelet)
+- [Thousand Wick Lantern](Thousand-Wick-Lantern)
+- [The Ember Blade](Ember-Blade)
+- [Echo Blade](Echo-Blade)
+- [Queen Beaumont's Red-Tasseled Longsword](Queen-Beaumonts-Red-Tasseled-Longsword)
+- [Aethereal Crown](Aethereal-Crown)
+- [Arch of Persecution](Arch-of-Persecution)
+- [Bawery Slab](Bawery-Slab)
+- [Claw of Keto](Claw-of-Keto)
+- [Drowsy Dread](Drowsy-Dread)
+- [Fate's Sword](Fates-Sword)
+- [Gauntlet of Sentience](Gauntlet-of-Sentience)
+- [Gorgon Artifact Set](Gorgon-Artifact-Set)
+- [Grimoire of Doom](Grimoire-of-Doom)
+- [Grimoire of Honesty](Grimoire-of-Honesty)
+- [Halfhead's Halfblade](Halfheads-Halfblade)
+- [Heartthorn Ward](Heartthorn-Ward)
+- [Horn of Resnik](Horn-of-Resnik)
+- [Ichor of Chaos](Ichor-of-Chaos)
+- [Ichor of Virility](Ichor-of-Virility)
+- [Lifeblood Tome](Lifeblood-Tome)
+- [Mirror of True Divination](Mirror-of-True-Divination)
+- [Rhopalon](Rhopalon)
+- [Ring of Embers](Ring-of-Embers)
+- [Rivenheart Crown](Rivenheart-Crown)
+- [Rod of Mending](Rod-of-Mending)
+- [Shard of the Shield of Ajax](Shard-of-the-Shield-of-Ajax)
+- [The Shard of First Light](The-Shard-of-First-Light)
+- [Tiara of Decay](Tiara-of-Decay)
+- [Tiara of the Ancients](Tiara-of-the-Ancients)
+- [Inherited Demiplane](Inherited-Demiplane)
+- [Fatal Flaws](Fatal-Flaws)
+- [Fatal Flaw Catalog](Fatal-Flaw-Catalog)
+- [Godling Bloodlines](Godling-Bloodlines)
 
 ## Engines
 
-- [[Probability Engine]]
-- [[Magical Supremacy Engine]]
-- [[Influence Engine]]
-- [[Infrastructure Engine]]
-- [[Divine Progression Engine]]
-- [[Action Economy Engine]]
-- [[Charisma Engine]]
-- [[Charisma Dependency Map]]
-- [[Risk Management Engine]]
+- [Probability Engine](Probability-Engine)
+- [Magical Supremacy Engine](Magical-Supremacy-Engine)
+- [Influence Engine](Influence-Engine)
+- [Infrastructure Engine](Infrastructure-Engine)
+- [Divine Progression Engine](Divine-Progression-Engine)
+- [Action Economy Engine](Action-Economy-Engine)
+- [Charisma Engine](Charisma-Engine)
+- [Charisma Dependency Map](Charisma-Dependency-Map)
+- [Risk Management Engine](Risk-Management-Engine)
 
 ## Reference
 
-- [[Rules]]
-- [[Campaign Rules]]
-- [[Boons]]
-- [[Campaign Assumptions]]
-- [[Epic Spells]]
-- [[Option Index]]
-- [[Getting Started]]
-- [[Editorial Standards]]
-- [[Changelog]]
+- [Rules](Rules)
+- [Campaign Rules](Campaign-Rules)
+- [Boons](Boons)
+- [Campaign Assumptions](Campaign-Assumptions)
+- [Epic Spells](Epic-Spells)
+- [Option Index](Option-Index)
+- [Getting Started](Getting-Started)
+- [Editorial Standards](Editorial-Standards)
+- [Changelog](Changelog)

@@ -2,7 +2,7 @@
 
 ![Keto, primordial sea goddess and Mother of Sea Monsters](images/deities/keto-arrival-v2.png)
 
-**Keto** is one of the three Mothers of Monsters honored and defended by the banned artifact *[[The Mother's Lament|The-Mothers-Lament]]*.
+**Keto** is one of the three Mothers of Monsters honored and defended by the banned artifact *[The Mother's Lament](The-Mothers-Lament)*.
 
 ## The Mother's Lament
 
@@ -12,14 +12,14 @@ These are claims within the banned book. Keto's own account, present faction, do
 
 ## Campaign connections
 
-- The [[Scepter of Keto]] can bypass Poseidon's navigation spell over the Isles of Berres.
-- [[Echidna]] is identified by *The Mother's Lament* as Keto's daughter.
+- The [Scepter of Keto](Scepter-of-Keto) can bypass Poseidon's navigation spell over the Isles of Berres.
+- [Echidna](Echidna) is identified by *The Mother's Lament* as Keto's daughter.
 - The Olympian Council feared the book would increase worship of Keto, Echidna, and Gaia.
 
 ## Related pages
 
-- [[The Mother's Lament|The-Mothers-Lament]]
-- [[Echidna]]
-- [[Gaia]]
-- [[Poseidon]]
-- [[Scepter of Keto]]
+- [The Mother's Lament](The-Mothers-Lament)
+- [Echidna](Echidna)
+- [Gaia](Gaia)
+- [Poseidon](Poseidon)
+- [Scepter of Keto](Scepter-of-Keto)

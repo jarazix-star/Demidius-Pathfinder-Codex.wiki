@@ -26,5 +26,5 @@ Aether personified the bright upper air breathed by the gods, distinct from the 
 
 ## Related pages
 
-- [[Greek Mythology]]
-- [[Gods and Divine Factions]]
+- [Greek Mythology](Greek-Mythology)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)

@@ -6,7 +6,7 @@ The **Key of Daedalus** was one of Demidius's most strategically powerful and
 dangerous artifacts. It has the appearance of a normal brass key, but is
 visibly overflowing with magic. It combined universal access, planar
 mobility, and mastery of mazes with permanent psychological and security
-costs. Demidius has now [[sacrificed it to Persephone|Sacrifice-of-the-Key-of-Daedalus]] and no
+costs. Demidius has now [sacrificed it to Persephone](Sacrifice-of-the-Key-of-Daedalus) and no
 longer possesses it.
 
 ## Locks and mazes
@@ -24,22 +24,22 @@ The corridor is not selective. Anyone or anything can use it, turning every rout
 
 ## Misthold prison break
 
-During [[Queen Lidda Beaumont]]'s mission to recover [[Odysseus]], Demidius
-used the Key to break into the prison at [[Misthold]] and open the cells
+During [Queen Lidda Beaumont](Queen-Lidda-Beaumont)'s mission to recover [Odysseus](Odysseus), Demidius
+used the Key to break into the prison at [Misthold](Misthold) and open the cells
 holding Odysseus and divine heroes intended for the games. Those freed included
-[[Gideon]], [[Crystal]], [[Binky]], [[Rickard]], an unnamed Blessed of
-[[Hades]], and other captives not yet identified.
+[Gideon](Gideon), [Crystal](Crystal), [Binky](Binky), [Rickard](Rickard), an unnamed Blessed of
+[Hades](Hades), and other captives not yet identified.
 
-The party used the Key again to travel from the prison to the *[[Dawnrunner]]*
-and *[[Matcha Frappuccino|Matcha-Frappuccino]]*, which waited outside
+The party used the Key again to travel from the prison to the *[Dawnrunner](Dawnrunner)*
+and *[Matcha Frappuccino](Matcha-Frappuccino)*, which waited outside
 Misthold's docks. Whether either use relied on the Key's planar corridors or
 another property remains unrecorded.
 
 ## Rescue of Philomela
 
-After the [[Battle for Tradegulf]], Demidius teleported to a remote island and
-used the Key to [[retrieve his mother|Rescue-of-Philomela-Thorne]],
-[[Philomela Thorne]]. Philomela probably did not face an actual threat. The
+After the [Battle for Tradegulf](Battle-for-Tradegulf), Demidius teleported to a remote island and
+used the Key to [retrieve his mother](Rescue-of-Philomela-Thorne),
+[Philomela Thorne](Philomela-Thorne). Philomela probably did not face an actual threat. The
 Key's permanent Paranoia Fatal Flaw likely convinced Demidius that she required
 immediate rescue, making this incident the clearest recorded example of the
 artifact's power enabling conduct prompted by its own curse. The record does
@@ -52,24 +52,24 @@ The Key's first use permanently gave Demidius the **Paranoia** Fatal Flaw. Its p
 
 ## Sacrifice to Persephone
 
-After [[Eris]] killed [[Aristea]] and imprisoned her soul in Tartarus,
-Demidius found a field of narcissus and offered the Key to [[Persephone]]. He
+After [Eris](Eris) killed [Aristea](Aristea) and imprisoned her soul in Tartarus,
+Demidius found a field of narcissus and offered the Key to [Persephone](Persephone). He
 asked the Queen of the Underworld to return Aristea to the living, pressed the
 Key into the earth, and walked away without looking back.
 
-This [[willing sacrifice|Sacrifice-of-the-Key-of-Daedalus]] removed the Key
+This [willing sacrifice](Sacrifice-of-the-Key-of-Daedalus) removed the Key
 from Demidius's available equipment and strategic options. Persephone accepted
-the offering and returned Aristea as [[Aristea Enontië|Aristea-Enontie]], a
+the offering and returned Aristea as [Aristea Enontië](Aristea-Enontie), a
 reincarnated kobold. The Key's current ownership and condition remain unknown.
 The Paranoia Fatal Flaw already created by the Key is not known to have ended.
 
 ## Related pages
 
-- [[Demidius and Aristea's Engagement|Demidius-and-Aristeas-Engagement]]
+- [Demidius and Aristea's Engagement](Demidius-and-Aristeas-Engagement)
 
-- [[Artifacts]]
-- [[Strategic Assets]]
-- [[Fatal Flaws]]
-- [[Risk Management Engine]]
-- [[Rescue of Philomela Thorne]]
-- [[One Spring of My Own|Sacrifice-of-the-Key-of-Daedalus]]
+- [Artifacts](Artifacts)
+- [Strategic Assets](Strategic-Assets)
+- [Fatal Flaws](Fatal-Flaws)
+- [Risk Management Engine](Risk-Management-Engine)
+- [Rescue of Philomela Thorne](Rescue-of-Philomela-Thorne)
+- [One Spring of My Own](Sacrifice-of-the-Key-of-Daedalus)

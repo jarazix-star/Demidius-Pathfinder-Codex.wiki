@@ -4,7 +4,7 @@
 
 *During a celebration aboard the Dawnrunner, Nyssa firmly but calmly rejects Demidius's romantic advances.*
 
-Nyssa was once [[Demidius's|Demidius Thorne]] cohort and a trusted associate of the party. Demidius pursued a romance with her, but she rejected his advances. She later betrayed the crew, disappeared with two crew members, and stole [[The Mother's Lament|The-Mothers-Lament]].
+Nyssa was once [Demidius's](Demidius-Thorne) cohort and a trusted associate of the party. Demidius pursued a romance with her, but she rejected his advances. She later betrayed the crew, disappeared with two crew members, and stole [The Mother's Lament](The-Mothers-Lament).
 
 ## Confirmed information
 
@@ -12,13 +12,13 @@ Nyssa was once [[Demidius's|Demidius Thorne]] cohort and a trusted associate of 
 |---|---|
 | Name | Nyssa |
 | Gender and appearance | Female; human-looking, with brown hair worn back, practical leather armor, and a ragged dark cloak |
-| Former role | Cohort of [[Demidius Thorne]] |
+| Former role | Cohort of [Demidius Thorne](Demidius-Thorne) |
 | Romantic history | Demidius pursued her; Nyssa rejected his advances during a crew celebration |
-| Distinctive item | An unidentified artifact glove carrying or channeling power from [[Zeus]] |
-| Known victim | [[Tulip]] |
-| Allegiance | Agent of [[Smokey Roberts|Council-of-Seven#smokey-roberts]] |
-| Confirmed acts | Controlled Tulip; helped [[Siopi]] decipher the map in *The Mother's Lament*; stole the book and vanished with two crew members; later attacked the party beside [[Tenor]] and her husband |
-| Husband | An unnamed child of Smokey Roberts who looked almost exactly like [[Demidius Thorne]]; killed during the last encounter and fell into the sea |
+| Distinctive item | An unidentified artifact glove carrying or channeling power from [Zeus](Zeus) |
+| Known victim | [Tulip](Tulip) |
+| Allegiance | Agent of [Smokey Roberts](Council-of-Seven#smokey-roberts) |
+| Confirmed acts | Controlled Tulip; helped [Siopi](Siopi) decipher the map in *The Mother's Lament*; stole the book and vanished with two crew members; later attacked the party beside [Tenor](Tenor) and her husband |
+| Husband | An unnamed child of Smokey Roberts who looked almost exactly like [Demidius Thorne](Demidius-Thorne); killed during the last encounter and fell into the sea |
 | Current status | Unknown; last seen during the attack with Tenor and her husband |
 
 ## The rejected courtship
@@ -29,31 +29,31 @@ The rejection predates her later betrayal and should not be treated as its confi
 
 ## The artifact glove and Tulip
 
-Nyssa possesses a silver-white artifact glove associated with [[Zeus]]. Its name, origin, complete abilities, and the precise nature of Zeus's power within it remain unknown.
+Nyssa possesses a silver-white artifact glove associated with [Zeus](Zeus). Its name, origin, complete abilities, and the precise nature of Zeus's power within it remain unknown.
 
-Nyssa used the glove to control [[Tulip]] for a period of time. The experience left Tulip deathly afraid of enchanters and coercive magic. His fear extends even to his half-brother Demidius because enchantment is part of Demidius's magical repertoire. The record does not yet establish the exact effect used, what Tulip was forced to do, how long the control lasted, or how he was freed.
+Nyssa used the glove to control [Tulip](Tulip) for a period of time. The experience left Tulip deathly afraid of enchanters and coercive magic. His fear extends even to his half-brother Demidius because enchantment is part of Demidius's magical repertoire. The record does not yet establish the exact effect used, what Tulip was forced to do, how long the control lasted, or how he was freed.
 
 ## The map in The Mother's Lament
 
-With Nyssa's assistance, [[Siopi]] deciphered a map hidden in [[The Mother's Lament|The-Mothers-Lament]]. The translation revealed that the [[Scepter of Keto]] had been broken into three pieces and entrusted to three different guardians.
+With Nyssa's assistance, [Siopi](Siopi) deciphered a map hidden in [The Mother's Lament](The-Mothers-Lament). The translation revealed that the [Scepter of Keto](Scepter-of-Keto) had been broken into three pieces and entrusted to three different guardians.
 
-The immortal Gorgon sisters guarded the connector or mounting piece in a grand temple on their home island of Sarpedon. Sarpedon sank about 160 years ago during the Sundering of Lodingen, part of [[The Arrival|Campaign-Setting]]. Old sea charts placed the island south-southwest of Dreadtide, raising the possibility that the coral reef south of Dreadtide grew over the drowned island and temple.
+The immortal Gorgon sisters guarded the connector or mounting piece in a grand temple on their home island of Sarpedon. Sarpedon sank about 160 years ago during the Sundering of Lodingen, part of [The Arrival](Campaign-Setting). Old sea charts placed the island south-southwest of Dreadtide, raising the possibility that the coral reef south of Dreadtide grew over the drowned island and temple.
 
-The party later recovered the connector from that sunken temple and rescued [[Filius]] there in the same expedition. Full account: [[The Sunken Temple of Sarpedon|Sunken-Temple-of-Sarpedon]].
+The party later recovered the connector from that sunken temple and rescued [Filius](Filius) there in the same expedition. Full account: [The Sunken Temple of Sarpedon](Sunken-Temple-of-Sarpedon).
 
 ## Disappearance and theft
 
 After three days at sea, the party encountered a strange glowing city off the coast of Ironclaw Isle. The following morning, Nyssa and two crew members were missing, and *The Mother's Lament* had been stolen.
 
-At the same time, an ominous smoke cloud that had followed the ship overtook it. Falling ash accumulated inches deep on the deck and stained the surrounding ocean grey. With the daytime sky completely obscured, celestial navigation became impossible. Because ordinary navigational instruments do not function reliably within the [[Isles of Berres|Campaign-Setting]], the ship faced the choice of waiting beneath the ashfall or attempting to navigate nearly blind.
+At the same time, an ominous smoke cloud that had followed the ship overtook it. Falling ash accumulated inches deep on the deck and stained the surrounding ocean grey. With the daytime sky completely obscured, celestial navigation became impossible. Because ordinary navigational instruments do not function reliably within the [Isles of Berres](Campaign-Setting), the ship faced the choice of waiting beneath the ashfall or attempting to navigate nearly blind.
 
 It remains unknown whether Nyssa created, arranged, exploited, or was merely coincidentally connected to the smoke and ash.
 
 ## Agent of Smokey Roberts
 
-The party later learned that Nyssa was an agent of [[Smokey Roberts|Council-of-Seven#smokey-roberts]]. In the last encounter in which the crew saw her, Nyssa attacked the party alongside [[Tenor]] and her husband.
+The party later learned that Nyssa was an agent of [Smokey Roberts](Council-of-Seven#smokey-roberts). In the last encounter in which the crew saw her, Nyssa attacked the party alongside [Tenor](Tenor) and her husband.
 
-Nyssa's husband was an unnamed child of Smokey Roberts who looked almost exactly like [[Demidius Thorne]]. He was killed during the exchange, and his body fell into the sea. The record does not establish whether his body was recovered.
+Nyssa's husband was an unnamed child of Smokey Roberts who looked almost exactly like [Demidius Thorne](Demidius-Thorne). He was killed during the exchange, and his body fell into the sea. The record does not establish whether his body was recovered.
 
 This battle was the crew's last confirmed sighting of Nyssa. Her present location and status remain unknown.
 
@@ -72,14 +72,14 @@ This battle was the crew's last confirmed sighting of Nyssa. Her present locatio
 
 ## Related pages
 
-- [[Demidius Thorne]]
-- [[Tulip]]
-- [[Siopi]]
-- [[Zeus]]
-- [[Tenor]]
-- [[Council of Seven]]
-- [[The Mother's Lament|The-Mothers-Lament]]
-- [[Scepter of Keto]]
-- [[The Arrival and the Isles of Berres|Campaign-Setting]]
-- [[Nyssa's Betrayal|Nyssas-Betrayal]]
-- [[Events and Timeline]]
+- [Demidius Thorne](Demidius-Thorne)
+- [Tulip](Tulip)
+- [Siopi](Siopi)
+- [Zeus](Zeus)
+- [Tenor](Tenor)
+- [Council of Seven](Council-of-Seven)
+- [The Mother's Lament](The-Mothers-Lament)
+- [Scepter of Keto](Scepter-of-Keto)
+- [The Arrival and the Isles of Berres](Campaign-Setting)
+- [Nyssa's Betrayal](Nyssas-Betrayal)
+- [Events and Timeline](Events-and-Timeline)

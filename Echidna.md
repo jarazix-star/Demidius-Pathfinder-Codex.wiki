@@ -11,24 +11,24 @@ Echidna was a deathless woman-serpent who dwelt apart from gods and mortals. Wit
 ## Campaign record
 
 The current post-Arrival faction table does not provide Echidna's alignment,
-domains, or faction. She is the mother of [[Okeanikos]], whose egg the party
-recovered after [[Maarin]] received a dark prophecy about his coming birth.
+domains, or faction. She is the mother of [Okeanikos](Okeanikos), whose egg the party
+recovered after [Maarin](Maarin) received a dark prophecy about his coming birth.
 Echidna's role in the prophecy remains unknown.
 
 ## The Lavawyn sanctuary and Echidna's death
 
 One history says the sanctuary at
-[[Lavawyn Point|Sunlit-Chain#lavawyn-point-and-the-hidden-temple]] began as
+[Lavawyn Point](Sunlit-Chain#lavawyn-point-and-the-hidden-temple) began as
 Echidna's temple in Lodingen, was cleared and rededicated to the Olympians by
 demigods, and became a testing ground for divine champions. The
-[[Sundering of Ena's Revenge|Zatera]] stranded it in the Isles of Berres.
+[Sundering of Ena's Revenge](Zatera) stranded it in the Isles of Berres.
 Echidna later reclaimed it after the Dogs of War raised
-[[Polemosland|Polemos]] and occupied the original Isle of Monsters. For roughly
+[Polemosland](Polemos) and occupied the original Isle of Monsters. For roughly
 a century, pilgrims traveled to Lavawyn Point and believed Echidna sometimes
 appeared in person to bless them.
 
 Thirty-eight years ago,
-[[Sea Serpent Declan|Council-of-Seven#sea-serpent-declan]] attacked the
+[Sea Serpent Declan](Council-of-Seven#sea-serpent-declan) attacked the
 sanctuary. Pilgrims reported that Echidna was sweating and physically weak
 before the battle. She repeatedly rushed to block Declan's people from entering
 the temple, creating openings he used against her. Before she died, she cast a
@@ -50,11 +50,11 @@ do you approach the mother's lair?”** The answer expected by the guardian and
 the relationship between this test, Echidna's seal, and Okeanikos's unborn
 state remain unknown.
 
-Another strong historical inquiry identified [[Nereus]] as the temple's
+Another strong historical inquiry identified [Nereus](Nereus) as the temple's
 original dedicatee. The contradiction is unresolved and both traditions remain
 part of the campaign record.
 
-The banned artifact *[[The Mother's Lament|The-Mothers-Lament]]* identifies Echidna as [[Keto]]'s daughter and portrays Hercules's Labors as the systematic killing, abuse, and enslavement of her children, including the Nemean Lion, the Hydra, Orthros, Ladon, and Cerberus. The Olympian Council feared the book would increase her worship. These statements are confirmed contents of the book; whether every detail is uncontested history remains unknown.
+The banned artifact *[The Mother's Lament](The-Mothers-Lament)* identifies Echidna as [Keto](Keto)'s daughter and portrays Hercules's Labors as the systematic killing, abuse, and enslavement of her children, including the Nemean Lion, the Hydra, Orthros, Ladon, and Cerberus. The Olympian Council feared the book would increase her worship. These statements are confirmed contents of the book; whether every detail is uncontested history remains unknown.
 
 ## Births, independence, and the monster myth
 
@@ -79,24 +79,24 @@ different:
 Echidna's own pattern was to give birth and then leave each child to live an
 independent life. She did not actively raise them, although she became enraged
 when others exploited, weaponized, tortured, or killed them. This distinction
-is central to understanding *[[The Mother's Lament|The-Mothers-Lament]]* and
+is central to understanding *[The Mother's Lament](The-Mothers-Lament)* and
 the reputation imposed upon the Mother of Monsters and her children.
 
 ## The intended Lavawyn tri-birth
 
-Maarin's vision of [[Okeanikos]]'s coming birth appears to show an intended
+Maarin's vision of [Okeanikos](Okeanikos)'s coming birth appears to show an intended
 **tri-birth** rather than the hatching of a solitary child. Echidna's death
 probably delayed the birth and weakened the unborn children or their eggs.
 Two of the three eggs may have died prematurely, but their fate has not been
 confirmed. Okeanikos is the only known surviving child from that birth.
 
 The possible loss of the other two eggs may explain why later observers,
-including [[The Ash Prophet|Ash-Prophet]], interpreted visions of the event as
+including [The Ash Prophet](Ash-Prophet), interpreted visions of the event as
 the birth of one singular successor. That interpretation remains uncertain.
 
 ## The Lodingen Ena tradition
 
-[[The Ash Prophet|Ash-Prophet]], a former citizen of Lodingen, worshiped a
+[The Ash Prophet](Ash-Prophet), a former citizen of Lodingen, worshiped a
 Lodingen form or interpretation of Ena as **Echidna, the Ravager and Mother of
 Monsters**. In his theology she was chaotic evil, held the domains of Freedom,
 Destruction, Fire, and Chaos, and was destined to burn away the corrupted
@@ -123,12 +123,12 @@ choose among those possibilities.
 
 ## Related pages
 
-- [[Greek Mythology]]
-- [[Gods and Divine Factions]]
-- [[Okeanikos]]
-- [[Maarin]]
-- [[Keto]]
-- [[The Ash Prophet|Ash-Prophet]]
-- [[Lavawyn Point|Sunlit-Chain#lavawyn-point-and-the-hidden-temple]]
-- [[Sea Serpent Declan|Council-of-Seven#sea-serpent-declan]]
-- [[The Mother's Lament|The-Mothers-Lament]]
+- [Greek Mythology](Greek-Mythology)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)
+- [Okeanikos](Okeanikos)
+- [Maarin](Maarin)
+- [Keto](Keto)
+- [The Ash Prophet](Ash-Prophet)
+- [Lavawyn Point](Sunlit-Chain#lavawyn-point-and-the-hidden-temple)
+- [Sea Serpent Declan](Council-of-Seven#sea-serpent-declan)
+- [The Mother's Lament](The-Mothers-Lament)

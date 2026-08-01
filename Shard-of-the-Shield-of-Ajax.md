@@ -3,15 +3,15 @@
 ![Shard of the Shield of Ajax](images/artifacts/auction/shard-of-shield-of-ajax.png)
 
 The **Shard of the Shield of Ajax** sold for **200,000 gp** at the
-[[Grand Artifact Auction]].
+[Grand Artifact Auction](Grand-Artifact-Auction).
 
 Campaign tradition identifies Ajax's shield as **Rhos Aias**, the Shield of
 Ajax the Great. The shield was reportedly broken into **eight separate
-pieces**. Those pieces became part of [[Echidna]]'s lost hoard and were
+pieces**. Those pieces became part of [Echidna](Echidna)'s lost hoard and were
 entrusted to Echidna and her many children to guard.
 
 The party recalled this tradition while investigating the former temple of
-[[Nereus]] on [[Volcaris|Sunlit-Chain]], where [[Okeanikos]]'s egg was found.
+[Nereus](Nereus) on [Volcaris](Sunlit-Chain), where [Okeanikos](Okeanikos)'s egg was found.
 The temple later belonged to Echidna, but no surviving account confirms that
 one of the eight shards remained there.
 
@@ -21,7 +21,7 @@ authenticity, describe its powers, or name its buyer or current owner.
 
 ## Four pieces held by Valax
 
-**[[Valax]]**, an officer of the *[[Matcha Frappuccino]]*, personally holds
+**[Valax](Valax)**, an officer of the *[Matcha Frappuccino](Matcha-Frappuccino)*, personally holds
 **four of the eight** known pieces — half of every fragment currently
 accounted for. How he acquired them, whether they include or relate to the
 piece sold at the Grand Artifact Auction, and what effect combining multiple
@@ -32,11 +32,11 @@ the shard's material, decoration, size, or powers.
 
 ## Related pages
 
-- [[Valax]]
-- [[Matcha Frappuccino]]
-- [[Auction Artifact Catalog]]
-- [[Grand Artifact Auction]]
-- [[Artifacts]]
-- [[Nereus]]
-- [[Okeanikos]]
-- [[Echidna]]
+- [Valax](Valax)
+- [Matcha Frappuccino](Matcha-Frappuccino)
+- [Auction Artifact Catalog](Auction-Artifact-Catalog)
+- [Grand Artifact Auction](Grand-Artifact-Auction)
+- [Artifacts](Artifacts)
+- [Nereus](Nereus)
+- [Okeanikos](Okeanikos)
+- [Echidna](Echidna)

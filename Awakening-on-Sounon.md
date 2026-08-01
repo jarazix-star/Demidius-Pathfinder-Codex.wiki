@@ -4,20 +4,20 @@
 
 *Interpretive art. The island, stasis, shipwreck, kuo-toa, grippli, Temple of Poseidon, and Claw of Keto are campaign facts; faces and exact staging are illustrative.*
 
-The campaign began on [[Sounon]] when shipwrecked travelers started to **wake** and find one another among other survivors. The group had been held in **magical stasis for ten years**. Some companions remained **asleep and could not be woken, harmed, or even moved**.
+The campaign began on [Sounon](Sounon) when shipwrecked travelers started to **wake** and find one another among other survivors. The group had been held in **magical stasis for ten years**. Some companions remained **asleep and could not be woken, harmed, or even moved**.
 
 ## Known party and companions
 
 The active party during this arc centered on:
 
-- [[Maarin]]
-- [[Alear “Paradox” Vorex|Paradox]]
-- [[Siopi]]
-- [[Kaelen Thorne]] (recorded in some accounts as Kalen)
+- [Maarin](Maarin)
+- [Alear “Paradox” Vorex](Paradox)
+- [Siopi](Siopi)
+- [Kaelen Thorne](Kaelen-Thorne) (recorded in some accounts as Kalen)
 
-At times the group also included [[Tulip]], [[Alley]], and an unnamed **bounty hunter / mercenary**.
+At times the group also included [Tulip](Tulip), [Alley](Alley), and an unnamed **bounty hunter / mercenary**.
 
-Confirmed shipwrecked survivors also include Tulip (the wrecked ship's cook) and Alley (a deck hand). [[Pete]], a gnomish tradesman, was already on the island; whether he shared the shipwreck remains open. Other survivors were present but are not yet fully identified.
+Confirmed shipwrecked survivors also include Tulip (the wrecked ship's cook) and Alley (a deck hand). [Pete](Pete), a gnomish tradesman, was already on the island; whether he shared the shipwreck remains open. Other survivors were present but are not yet fully identified.
 
 ### Provisional casualty: “Josh”
 
@@ -33,7 +33,7 @@ The kuo-toa did not kill them. Instead they imposed a **weekly food quota**: gat
 
 ![Grippli Hermes-worshippers, Pete the gnome tradesman, and the cursed Hermes statue](images/events/sounon-hermes-grippli-statue-v1.jpg)
 
-In the search the party found a **native tribe of grippli** who worshiped [[Hermes]], and the gnome merchant [[Pete]]. The grippli kept a **statue of Hermes**; anyone who attempted to take it was **turned into a tree**.
+In the search the party found a **native tribe of grippli** who worshiped [Hermes](Hermes), and the gnome merchant [Pete](Pete). The grippli kept a **statue of Hermes**; anyone who attempted to take it was **turned into a tree**.
 
 Along the way the survivors also reconnected with **Tulip**, **Alley**, a **bounty hunter**, and the wrecked ship's **captain**.
 
@@ -43,11 +43,11 @@ The party realized the captain had been **mind-controlling** them with an **arti
 
 ### Paradox and the bounty hunter
 
-[[Paradox]] was nervous because the mercenary appeared to have been **sent by one of his wives** to find him. That wife had a **child about ten years old**, consistent with the decade lost to stasis. Paradox used magic to **hide his distinctive eyes and hair** so he would not be recognized.
+[Paradox](Paradox) was nervous because the mercenary appeared to have been **sent by one of his wives** to find him. That wife had a **child about ten years old**, consistent with the decade lost to stasis. Paradox used magic to **hide his distinctive eyes and hair** so he would not be recognized.
 
 ## Vision of the Claw of Keto
 
-Through a **vision of Maarin** (as currently remembered), the party learned of an artifact on the island inside the ancient **[[Temple of Poseidon]]**: the **[[Claw of Keto]]**, one of **three parts** of the **[[Scepter of Keto]]**.
+Through a **vision of Maarin** (as currently remembered), the party learned of an artifact on the island inside the ancient **[Temple of Poseidon](Temple-of-Poseidon)**: the **[Claw of Keto](Claw-of-Keto)**, one of **three parts** of the **[Scepter of Keto](Scepter-of-Keto)**.
 
 ## The Temple of Poseidon
 
@@ -75,14 +75,14 @@ They also **solved the olive-tree tile mural** and received a **boon from the go
 
 ### Paradox overrun
 
-At a critical moment **ghouls overran the party**. The survivors **fled while the undead consumed Paradox**. This is the best current account of how [[Paradox]] was lost on Sounon; whether later resurrection or other events alter the final death record remains open if other sources conflict.
+At a critical moment **ghouls overran the party**. The survivors **fled while the undead consumed Paradox**. This is the best current account of how [Paradox](Paradox) was lost on Sounon; whether later resurrection or other events alter the final death record remains open if other sources conflict.
 
 ## Why it matters
 
 - Establishes the **ten-year stasis**, the **kuo-toa food quota**, and the first bonds among Maarin, Siopi, Paradox, Kaelen, Tulip, Alley, Pete, and the grippli.
 - Introduces the **Temple of Poseidon** and the **Claw of Keto** as the campaign's first piece of the **Scepter of Keto**.
 - Explains early **false-artifact** danger, undead outbreak risk, and Paradox's secrecy around his family.
-- Sounon later becomes the shared home of the [[Dawnrunner]] and *[[Matcha Frappuccino]]* crews.
+- Sounon later becomes the shared home of the [Dawnrunner](Dawnrunner) and *[Matcha Frappuccino](Matcha-Frappuccino)* crews.
 
 ## Open details
 
@@ -96,17 +96,17 @@ At a critical moment **ghouls overran the party**. The survivors **fled while th
 
 ## Related pages
 
-- [[Sounon]]
-- [[Temple of Poseidon]]
-- [[Claw of Keto]]
-- [[Scepter of Keto]]
-- [[Campaign Timeline]]
-- [[Events and Timeline]]
-- [[Party Roster]]
-- [[Paradox]]
-- [[Maarin]]
-- [[Siopi]]
-- [[Kaelen Thorne]]
-- [[Pete]]
-- [[Ulaa]]
-- [[The Arrival|Home]]
+- [Sounon](Sounon)
+- [Temple of Poseidon](Temple-of-Poseidon)
+- [Claw of Keto](Claw-of-Keto)
+- [Scepter of Keto](Scepter-of-Keto)
+- [Campaign Timeline](Campaign-Timeline)
+- [Events and Timeline](Events-and-Timeline)
+- [Party Roster](Party-Roster)
+- [Paradox](Paradox)
+- [Maarin](Maarin)
+- [Siopi](Siopi)
+- [Kaelen Thorne](Kaelen-Thorne)
+- [Pete](Pete)
+- [Ulaa](Ulaa)
+- [The Arrival](Home)

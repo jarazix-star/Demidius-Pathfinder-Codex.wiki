@@ -18,11 +18,11 @@ Eris personified strife and discord. Excluded from a divine wedding, she cast th
 
 ## Battle for Tradegulf
 
-The Dungeon Master's account states that the Apple of Discord having been eaten and a sword having been given to [[Sly]] allowed Eris to participate on both sides of the [[Battle for Tradegulf]] without breaking any rules. Eris used *death knell* to kill both Sly and [[Aristea]]. She made Aristea appear alive but unconscious, then pulled Aristea's soul into [[Tartarus]].
+The Dungeon Master's account states that the Apple of Discord having been eaten and a sword having been given to [Sly](Sly) allowed Eris to participate on both sides of the [Battle for Tradegulf](Battle-for-Tradegulf) without breaking any rules. Eris used *death knell* to kill both Sly and [Aristea](Aristea). She made Aristea appear alive but unconscious, then pulled Aristea's soul into [Tartarus](Tartarus).
 
-Eris also spread discord among the auction participants. Although the Dungeon Master states that the true death limit was 40, Eris told the attendees that [[Odysseus]] had lied and circulated a limit of 100. Participants used the apparent allowance to settle old debts, contributing to a final kill count of 55.
+Eris also spread discord among the auction participants. Although the Dungeon Master states that the true death limit was 40, Eris told the attendees that [Odysseus](Odysseus) had lied and circulated a limit of 100. Participants used the apparent allowance to settle old debts, contributing to a final kill count of 55.
 
-Immediately after Declan fell, Eris revealed that she had been appearing through the identity or form of [[Pat]]. Pat stood upright, appeared as a six-foot-tall woman, and addressed [[Amparo Decoris Ignatius]] as her future champion. Eris called the battle Amparo's first trial, vanished in a blinding flash, and privately whispered that Amparo would see her again.
+Immediately after Declan fell, Eris revealed that she had been appearing through the identity or form of [Pat](Pat). Pat stood upright, appeared as a six-foot-tall woman, and addressed [Amparo Decoris Ignatius](Amparo-Decoris-Ignatius) as her future champion. Eris called the battle Amparo's first trial, vanished in a blinding flash, and privately whispered that Amparo would see her again.
 
 The Dungeon Master's summary states that Amparo helped sow discord into the world and completed their first trial toward becoming a champion of Eris. The full terms of that path, Amparo's awareness or consent, and the requirements of later trials remain unknown.
 
@@ -36,8 +36,8 @@ The Dungeon Master's summary states that Amparo helped sow discord into the worl
 
 ## Related pages
 
-- [[Greek Mythology]]
-- [[Battle for Tradegulf]]
-- [[Amparo Decoris Ignatius]]
-- [[Pat]]
-- [[Gods and Divine Factions]]
+- [Greek Mythology](Greek-Mythology)
+- [Battle for Tradegulf](Battle-for-Tradegulf)
+- [Amparo Decoris Ignatius](Amparo-Decoris-Ignatius)
+- [Pat](Pat)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)

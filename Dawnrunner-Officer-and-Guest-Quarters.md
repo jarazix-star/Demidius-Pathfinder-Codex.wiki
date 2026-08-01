@@ -2,7 +2,7 @@
 
 ![Canonical officer and guest cabin aboard the Dawnrunner](images/dawnrunner/officer-guest-quarters/dawnrunner-officer-guest-quarters-canonical.jpg)
 
-The *[[Dawnrunner]]* provides compact private cabins for its officers and
+The *[Dawnrunner](Dawnrunner)* provides compact private cabins for its officers and
 important guests. Each room is designed to serve as sleeping quarters, a
 private workspace, and secure personal storage without consuming more of the
 galleon's interior than necessary.
@@ -30,15 +30,15 @@ of a particular occupant. Future depictions should preserve:
 An assigned officer or visiting dignitary may add personal objects, religious
 symbols, weapons, or clothing, but the cabin's architecture and shipwide colors
 remain consistent. These rooms are intentionally more private than the
-[[Dawnrunner Crew Quarters|Dawnrunner-Crew-Quarters]] and far less elaborate
-than [[Demidius Thorne]]'s
-[[captain's command suite|Dawnrunner-Captains-Quarters]].
+[Dawnrunner Crew Quarters](Dawnrunner-Crew-Quarters) and far less elaborate
+than [Demidius Thorne](Demidius-Thorne)'s
+[captain's command suite](Dawnrunner-Captains-Quarters).
 
 ## Related pages
 
-- [[Dawnrunner]]
-- [[Dawnrunner Ship Design|Dawnrunner-Ship-Design]]
-- [[Dawnrunner Crew Quarters|Dawnrunner-Crew-Quarters]]
-- [[Dawnrunner — Captain's Quarters|Dawnrunner-Captains-Quarters]]
-- [[Dawnrunner crew|Dawnrunner#command]]
+- [Dawnrunner](Dawnrunner)
+- [Dawnrunner Ship Design](Dawnrunner-Ship-Design)
+- [Dawnrunner Crew Quarters](Dawnrunner-Crew-Quarters)
+- [Dawnrunner — Captain's Quarters](Dawnrunner-Captains-Quarters)
+- [Dawnrunner crew](Dawnrunner#command)
 

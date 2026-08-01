@@ -10,7 +10,7 @@ The d20PFSRD content-level review produced three spell decisions that strengthen
 
 | Option | Rating | Decision |
 |---|---:|---|
-| *Wandering weather* | S | Acquire as soon as possible. It can keep its *control weather* effect centered on a moving caster, making it the official mobile-weather choice for the [[Dawnrunner]]. A numerical ship-speed benefit still requires a campaign ruling. |
+| *Wandering weather* | S | Acquire as soon as possible. It can keep its *control weather* effect centered on a moving caster, making it the official mobile-weather choice for the [Dawnrunner](Dawnrunner). A numerical ship-speed benefit still requires a campaign ruling. |
 | *Billow the sail* | S, conditional | Request GM approval because it is Frog God Games material. If approved, it gives one sailing ship continual favorable wind and an explicit 25% speed increase for 1 hour per caster level. |
 | *Calculated luck* | A, conditional | Use before a planned sequence of caster-level checks. A favorable result should become +4 under the campaign luck rules, but the result is random and the spell imposes an energy vulnerability. |
 
@@ -32,9 +32,9 @@ The d20PFSRD “Storm Pilot” trait is not a ship-speed solution. Its official 
 
 ## Related pages
 
-- [[Demidius Thorne]]
-- [[Dawnrunner]]
-- [[Probability Engine]]
-- [[Magical Supremacy Engine]]
-- [[Infrastructure Engine]]
-- [[Strategic Assets]]
+- [Demidius Thorne](Demidius-Thorne)
+- [Dawnrunner](Dawnrunner)
+- [Probability Engine](Probability-Engine)
+- [Magical Supremacy Engine](Magical-Supremacy-Engine)
+- [Infrastructure Engine](Infrastructure-Engine)
+- [Strategic Assets](Strategic-Assets)

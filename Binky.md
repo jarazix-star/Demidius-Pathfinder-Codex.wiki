@@ -49,16 +49,16 @@ Because Binky is paid in cannon parts, compensation directly advances both her p
 
 ## Blessing of Ena
 
-Binky is blessed by [[Ena]], a minor goddess who is the half-sister of [[Amparo Decoris Ignatius]] through their shared father. The source, terms, benefits, obligations, and visible signs of Binky's blessing remain to be documented.
+Binky is blessed by [Ena](Ena), a minor goddess who is the half-sister of [Amparo Decoris Ignatius](Amparo-Decoris-Ignatius) through their shared father. The source, terms, benefits, obligations, and visible signs of Binky's blessing remain to be documented.
 
 ## Rescue at Misthold
 
-Binky was among the divine heroes imprisoned at [[Misthold]] to fight in
-Rosalind Galeheart's games. During [[Queen Lidda Beaumont]]'s mission to
-recover [[Odysseus]], the party infiltrated the event and
-[[Demidius Thorne]] used the [[Key of Daedalus]] to free Binky and the other
-captives. She escaped with the party to the *[[Dawnrunner]]* and
-*[[Matcha Frappuccino|Matcha-Frappuccino]]* outside Misthold's docks.
+Binky was among the divine heroes imprisoned at [Misthold](Misthold) to fight in
+Rosalind Galeheart's games. During [Queen Lidda Beaumont](Queen-Lidda-Beaumont)'s mission to
+recover [Odysseus](Odysseus), the party infiltrated the event and
+[Demidius Thorne](Demidius-Thorne) used the [Key of Daedalus](Key-of-Daedalus) to free Binky and the other
+captives. She escaped with the party to the *[Dawnrunner](Dawnrunner)* and
+*[Matcha Frappuccino](Matcha-Frappuccino)* outside Misthold's docks.
 
 ## Open character details
 
@@ -73,8 +73,8 @@ captives. She escaped with the party to the *[[Dawnrunner]]* and
 
 ## Related pages
 
-- [[Rescue of the Champions and Blessed|Rescue-of-the-Champions-and-Blessed]]
-- [[Party Roster]]
-- [[Strategic Assets]]
-- [[Amparo Decoris Ignatius]]
-- [[People and Places]]
+- [Rescue of the Champions and Blessed](Rescue-of-the-Champions-and-Blessed)
+- [Party Roster](Party-Roster)
+- [Strategic Assets](Strategic-Assets)
+- [Amparo Decoris Ignatius](Amparo-Decoris-Ignatius)
+- [People and Places](People-and-Places)

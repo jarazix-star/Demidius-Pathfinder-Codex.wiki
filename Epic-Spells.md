@@ -1058,6 +1058,6 @@ Controls 1d4 master undead. No controlled undead can be more than 4 Hit Dice abo
 
 ## Related pages
 
-- [[Campaign Rules]]
-- [[Divine Progression Engine]]
-- [[Option Index]]
+- [Campaign Rules](Campaign-Rules)
+- [Divine Progression Engine](Divine-Progression-Engine)
+- [Option Index](Option-Index)

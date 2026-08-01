@@ -9,7 +9,7 @@ Champion of Persephone.
 
 ## The transformation
 
-In this form, Maarin's divine connection to [[Persephone]] becomes visible as
+In this form, Maarin's divine connection to [Persephone](Persephone) becomes visible as
 living bloom, underworld mist, and pink-magenta light. Her armor grows into a
 regal mass of blackened metal, gold filigree, flowers, vines, and flowing
 petal-like ribbons. The form emphasizes what Maarin already is: physically
@@ -40,8 +40,8 @@ unknown whether either item can function without the other.
 
 ## Related pages
 
-- [[Maarin]]
-- [[Maarin's Artifacts and Signature Items|Maarin-Artifacts]]
-- [[Persephone]]
-- [[Matcha Frappuccino]]
-- [[Battle Beneath the Champions' Garrison|Battle-Beneath-the-Champions-Garrison]]
+- [Maarin](Maarin)
+- [Maarin's Artifacts and Signature Items](Maarin-Artifacts)
+- [Persephone](Persephone)
+- [Matcha Frappuccino](Matcha-Frappuccino)
+- [Battle Beneath the Champions' Garrison](Battle-Beneath-the-Champions-Garrison)

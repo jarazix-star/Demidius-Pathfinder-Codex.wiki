@@ -27,7 +27,7 @@ Do not spend it merely to improve a roll that has already succeeded or on a chec
 
 ## Related pages
 
-- [[Probability Engine]]
-- [[Divine Abilities]]
-- [[Demidius Thorne]]
-- [[Campaign Rules]]
+- [Probability Engine](Probability-Engine)
+- [Divine Abilities](Divine-Abilities)
+- [Demidius Thorne](Demidius-Thorne)
+- [Campaign Rules](Campaign-Rules)

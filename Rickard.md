@@ -5,8 +5,8 @@
 *Interpretive crew scene: Rickard is shown in a closed helmet because his
 ancestry and appearance have not yet been recorded.*
 
-**Rickard** is a neutral-good paladin of [[Hermes]] who joined the crew of the
-*[[Dawnrunner]]*.
+**Rickard** is a neutral-good paladin of [Hermes](Hermes) who joined the crew of the
+*[Dawnrunner](Dawnrunner)*.
 
 ## Crew profile
 
@@ -28,12 +28,12 @@ by that older entry.
 
 ## Rescue at Misthold
 
-Rickard was among the divine heroes imprisoned at [[Misthold]] to fight in
-Rosalind Galeheart's games. During [[Queen Lidda Beaumont]]'s mission to
-recover [[Odysseus]], the party infiltrated the event and
-[[Demidius Thorne]] used the [[Key of Daedalus]] to free him. Rickard escaped
-with the party to the *[[Dawnrunner]]* and
-*[[Matcha Frappuccino|Matcha-Frappuccino]]*, and later joined the Dawnrunner's
+Rickard was among the divine heroes imprisoned at [Misthold](Misthold) to fight in
+Rosalind Galeheart's games. During [Queen Lidda Beaumont](Queen-Lidda-Beaumont)'s mission to
+recover [Odysseus](Odysseus), the party infiltrated the event and
+[Demidius Thorne](Demidius-Thorne) used the [Key of Daedalus](Key-of-Daedalus) to free him. Rickard escaped
+with the party to the *[Dawnrunner](Dawnrunner)* and
+*[Matcha Frappuccino](Matcha-Frappuccino)*, and later joined the Dawnrunner's
 crew.
 
 ## Information still needed
@@ -47,8 +47,8 @@ crew.
 
 ## Related pages
 
-- [[Rescue of the Champions and Blessed|Rescue-of-the-Champions-and-Blessed]]
-- [[Dawnrunner]]
-- [[Demidius Thorne]]
-- [[Hermes]]
-- [[Party Roster]]
+- [Rescue of the Champions and Blessed](Rescue-of-the-Champions-and-Blessed)
+- [Dawnrunner](Dawnrunner)
+- [Demidius Thorne](Demidius-Thorne)
+- [Hermes](Hermes)
+- [Party Roster](Party-Roster)

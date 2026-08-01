@@ -2,15 +2,15 @@
 
 ![The canonical arcane workshop aboard the Dawnrunner](images/dawnrunner/arcane-workshop/dawnrunner-arcane-workshop.png)
 
-The arcane workshop aboard the *[[Dawnrunner]]* is the ship's principal space
+The arcane workshop aboard the *[Dawnrunner](Dawnrunner)* is the ship's principal space
 for magical research, item creation, alchemical preparation, and the careful
 study of unusual materials. It expands the laboratory recorded among the
 galleon's upgrades into a dedicated working environment suitable for the
 ship's mythic spellcasters and crafters.
 
 The workshop belongs to the same enormous three-deck, three-masted galleon as
-the [[Dawnrunner Ship Design|Dawnrunner-Ship-Design]] and
-[[Dawnrunner — Captain's Quarters|Dawnrunner-Captains-Quarters]]. It is not a
+the [Dawnrunner Ship Design](Dawnrunner-Ship-Design) and
+[Dawnrunner — Captain's Quarters](Dawnrunner-Captains-Quarters). It is not a
 small wizard's cabin or a room transplanted from a landbound tower.
 
 ## Canonical appearance
@@ -45,8 +45,8 @@ exact mechanical inventory. Individual crystals, formulae, vessels, and
 instruments shown in the room should not be treated as named artifacts or
 ship upgrades unless the campaign records them separately.
 
-[[Aristea Enontië|Aristea-Enontie]] is the party's pre-eminent crafter and
-arcane damage specialist. The historical elven [[Aristea]] also served aboard
+[Aristea Enontië](Aristea-Enontie) is the party's pre-eminent crafter and
+arcane damage specialist. The historical elven [Aristea](Aristea) also served aboard
 the *Dawnrunner* as navigator, chief engineer, merchant-mage, and item creator.
 The workshop is therefore closely associated with her work, although no
 exclusive ownership of the room has been recorded.
@@ -62,10 +62,10 @@ crystal-lit arcane apparatus.
 
 ## Related pages
 
-- [[Dawnrunner]]
-- [[Dawnrunner Ship Design|Dawnrunner-Ship-Design]]
-- [[Dawnrunner — Captain's Quarters|Dawnrunner-Captains-Quarters]]
-- [[Aristea Enontië|Aristea-Enontie]]
-- [[Aristea]]
-- [[Artifacts]]
+- [Dawnrunner](Dawnrunner)
+- [Dawnrunner Ship Design](Dawnrunner-Ship-Design)
+- [Dawnrunner — Captain's Quarters](Dawnrunner-Captains-Quarters)
+- [Aristea Enontië](Aristea-Enontie)
+- [Aristea](Aristea)
+- [Artifacts](Artifacts)
 

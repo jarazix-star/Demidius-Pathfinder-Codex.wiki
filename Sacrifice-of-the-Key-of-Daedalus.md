@@ -6,9 +6,9 @@
 
 *Demidius leaves the greatest key he possesses among Persephone's narcissus and walks away without looking back.*
 
-After [[Aristea]] was killed at the [[Battle for Tradegulf]] and her soul was
-drawn into Tartarus by [[Eris]], [[Demidius Thorne]] found a field of narcissus
-flowers. There he offered the [[Key of Daedalus]] to [[Persephone]], Queen of
+After [Aristea](Aristea) was killed at the [Battle for Tradegulf](Battle-for-Tradegulf) and her soul was
+drawn into Tartarus by [Eris](Eris), [Demidius Thorne](Demidius-Thorne) found a field of narcissus
+flowers. There he offered the [Key of Daedalus](Key-of-Daedalus) to [Persephone](Persephone), Queen of
 the Underworld, and asked her to return Aristea to the living.
 
 This was not an attempt to force open Tartarus or steal Aristea's soul.
@@ -43,8 +43,8 @@ not merely to open a road into the realm of the dead, but to permit Aristea's
 soul to return.
 
 Persephone accepted the offering. Aristea returned in a kobold body as
-[[Aristea Enontië|Aristea-Enontie]] and later
-[[reunited with Demidius and Philomela in Tradegulf|Aristeas-Reincarnation]].
+[Aristea Enontië](Aristea-Enontie) and later
+[reunited with Demidius and Philomela in Tradegulf](Aristeas-Reincarnation).
 
 ## Demidius's address to Persephone
 
@@ -198,11 +198,11 @@ of the Underworld.
 Persephone accepted the sacrifice and returned Aristea to the living in a
 kobold body. The reincarnated woman took the surname **Enontië**, meaning
 “reincarnated” in High Elvish, and is now known as
-[[Aristea Enontië|Aristea-Enontie]]. She is permanently enlarged and stands at
+[Aristea Enontië](Aristea-Enontie). She is permanently enlarged and stands at
 roughly the same height as the other player characters.
 
 The elven incarnation remains deceased and is preserved separately as
-[[Aristea of the Shifting Tides|Aristea]]. The precise method and moment of
+[Aristea of the Shifting Tides](Aristea). The precise method and moment of
 Aristea's return, her memories of Tartarus, and any conditions attached to
 Persephone's mercy have not yet been recorded.
 
@@ -212,7 +212,7 @@ Persephone's mercy have not yet been recorded.
 - Demidius no longer treats the Key as an available possession or strategic
   asset.
 - Persephone accepted the offering and returned Aristea to life as
-  [[Aristea Enontië|Aristea-Enontie]], a kobold.
+  [Aristea Enontië](Aristea-Enontie), a kobold.
 - The deceased half-elven incarnation and all of her existing artwork remain
   canonical historical records.
 - Whether surrendering the Key changes its open corridors, ownership,
@@ -221,12 +221,12 @@ Persephone's mercy have not yet been recorded.
 
 ## Related pages
 
-- [[Aristea]]
-- [[Aristea Enontië|Aristea-Enontie]]
-- [[Demidius Thorne]]
-- [[Persephone]]
-- [[Key of Daedalus]]
-- [[Battle for Tradegulf]]
-- [[The Culling]]
-- [[Events and Timeline]]
-- [[Campaign Timeline]]
+- [Aristea](Aristea)
+- [Aristea Enontië](Aristea-Enontie)
+- [Demidius Thorne](Demidius-Thorne)
+- [Persephone](Persephone)
+- [Key of Daedalus](Key-of-Daedalus)
+- [Battle for Tradegulf](Battle-for-Tradegulf)
+- [The Culling](The-Culling)
+- [Events and Timeline](Events-and-Timeline)
+- [Campaign Timeline](Campaign-Timeline)

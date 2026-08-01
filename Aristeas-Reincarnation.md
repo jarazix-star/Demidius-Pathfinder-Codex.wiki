@@ -5,10 +5,10 @@
 *Different scales. The same soul. A family reunited while a wounded city begins
 to rise around them.*
 
-The reincarnation of [[Aristea Enontië|Aristea-Enontie]] brought an end to the
-ordeal that began when [[Eris]] killed Aristea during the
-[[Battle for Tradegulf]]. Persephone returned Aristea to the living in a new
-kobold body after [[Demidius Thorne]] surrendered the [[Key of Daedalus]] and
+The reincarnation of [Aristea Enontië](Aristea-Enontie) brought an end to the
+ordeal that began when [Eris](Eris) killed Aristea during the
+[Battle for Tradegulf](Battle-for-Tradegulf). Persephone returned Aristea to the living in a new
+kobold body after [Demidius Thorne](Demidius-Thorne) surrendered the [Key of Daedalus](Key-of-Daedalus) and
 asked for “one spring of my own.”
 
 Aristea’s return did not restore the world to the way it had been. Her elven
@@ -23,13 +23,13 @@ appear alive but unconscious. Eris then drew Aristea’s soul into Tartarus,
 placing it beyond the reach of ordinary resurrection magic.
 
 The deceased half-elven incarnation and all art depicting her remain preserved
-on [[Aristea of the Shifting Tides|Aristea]]. Reincarnation continues her
+on [Aristea of the Shifting Tides](Aristea). Reincarnation continues her
 identity; it does not erase her previous life or retroactively replace it.
 
 ## The price of one spring
 
 Demidius entered a field of narcissus and
-[[offered the Key of Daedalus to Persephone|Sacrifice-of-the-Key-of-Daedalus]].
+[offered the Key of Daedalus to Persephone](Sacrifice-of-the-Key-of-Daedalus).
 He confessed his love for Aristea, renounced any attempt to force or steal her
 return, and walked away without reclaiming the artifact.
 
@@ -44,18 +44,18 @@ enlarged and stands at approximately the same scale as the other player
 characters. Her proportions remain distinctly kobold and draconic.
 
 She retains the continuity of Aristea’s soul, relationships, history, devotion
-to [[Nereus]], magical identity, and love for Demidius. The precise mechanical
+to [Nereus](Nereus), magical identity, and love for Demidius. The precise mechanical
 changes caused by reincarnation have not yet been fully reconciled.
 
 ## Reunion in Tradegulf
 
-Aristea reunited with Demidius and [[Philomela Thorne]] in the damaged coastal
+Aristea reunited with Demidius and [Philomela Thorne](Philomela-Thorne) in the damaged coastal
 city of Tradegulf. Philomela accepted Aristea’s new form without hesitation,
 meeting the returned woman as the same person her son had loved and mourned.
 
 Their reunion unfolded amid relief work rather than apart from it. Survivors
 were fed, wounded people received care, and makeshift shelters rose among the
-broken waterfront buildings. [[Amparo Decoris Ignatius]] helped the recovery
+broken waterfront buildings. [Amparo Decoris Ignatius](Amparo-Decoris-Ignatius) helped the recovery
 effort in the background, placing the family’s joy beside the city’s continuing
 need.
 
@@ -85,14 +85,14 @@ Not yet recorded:
 
 ## Related pages
 
-- [[Demidius and Aristea's Engagement|Demidius-and-Aristeas-Engagement]]
+- [Demidius and Aristea's Engagement](Demidius-and-Aristeas-Engagement)
 
-- [[Aristea Enontië|Aristea-Enontie]]
-- [[Aristea of the Shifting Tides|Aristea]]
-- [[One Spring of My Own|Sacrifice-of-the-Key-of-Daedalus]]
-- [[Demidius Thorne]]
-- [[Philomela Thorne]]
-- [[Amparo Decoris Ignatius]]
-- [[Persephone]]
-- [[Battle for Tradegulf]]
-- [[Events and Timeline]]
+- [Aristea Enontië](Aristea-Enontie)
+- [Aristea of the Shifting Tides](Aristea)
+- [One Spring of My Own](Sacrifice-of-the-Key-of-Daedalus)
+- [Demidius Thorne](Demidius-Thorne)
+- [Philomela Thorne](Philomela-Thorne)
+- [Amparo Decoris Ignatius](Amparo-Decoris-Ignatius)
+- [Persephone](Persephone)
+- [Battle for Tradegulf](Battle-for-Tradegulf)
+- [Events and Timeline](Events-and-Timeline)

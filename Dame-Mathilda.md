@@ -2,7 +2,7 @@
 
 ![Dame Mathilda, paladin of Apollo](images/characters/dame-mathilda.png)
 
-**Dame Mathilda** is a level-50 paladin of [[Apollo]] whose divine strength and connection to the Sunlit Chain make her Maarin's preferred candidate to succeed Declan as its lord. Mathilda was offered godhood and refused it. She has now agreed to Maarin and the party's succession proposal.
+**Dame Mathilda** is a level-50 paladin of [Apollo](Apollo) whose divine strength and connection to the Sunlit Chain make her Maarin's preferred candidate to succeed Declan as its lord. Mathilda was offered godhood and refused it. She has now agreed to Maarin and the party's succession proposal.
 
 ## Confirmed identity
 
@@ -27,11 +27,11 @@ Mathilda refused godhood despite possessing extraordinary power and a strong con
 
 Mathilda possesses the **Sword of Helios**. Its appearance, artifact status, mechanics, history, and relationship to Apollo or Helios have not yet been recorded. The current record establishes only its name, ownership, and relevance to her divine credentials.
 
-The map of the [[Sunlit Chain]] records multiple solar sites, including Helios' Gift, the Sunspike, Sunspike Cove, Heliospire, Solaris, and Sunhaven Isle. This solar geography reinforces Maarin's view that Mathilda is uniquely suited to the Chain, although the sites' religious and magical histories remain unknown.
+The map of the [Sunlit Chain](Sunlit-Chain) records multiple solar sites, including Helios' Gift, the Sunspike, Sunspike Cove, Heliospire, Solaris, and Sunhaven Isle. This solar geography reinforces Maarin's view that Mathilda is uniquely suited to the Chain, although the sites' religious and magical histories remain unknown.
 
 ## The Battle for Tradegulf
 
-The heroes recently fought for Tradegulf, a city in old Nysia. During that battle, [[Aristea]] died and the party killed Declan. [[Maarin]] delivered the decisive killing blow.
+The heroes recently fought for Tradegulf, a city in old Nysia. During that battle, [Aristea](Aristea) died and the party killed Declan. [Maarin](Maarin) delivered the decisive killing blow.
 
 Declan was one of the seven **Pirate Lords of the Isles of Berres**. His death reduced their number to six and left his domain, the **Sunlit Chain**, without a lord. The party now possesses his Wayfinder, one of Poseidon's fourteen magical compasses that function in the cursed Shipbreaker Sea. Because Maarin killed him and the heroes come from the Isles of Berres, Maarin believes they have the strongest available claim to succeed him.
 
@@ -45,7 +45,7 @@ The proposed plan is:
 2. Give Declan's Wayfinder to Dame Mathilda.
 3. Install Mathilda as Lord of the Sunlit Chain, following her acceptance.
 4. Install Aelwyn as her second, using Aelwyn's reputation as a local folk hero to strengthen Mathilda's credibility.
-5. Use the resulting alliance as a launching point for an invasion of Nysia, supported by the Scepter and the [[Key of Daedalus]].
+5. Use the resulting alliance as a launching point for an invasion of Nysia, supported by the Scepter and the [Key of Daedalus](Key-of-Daedalus).
 
 Mathilda agreed to Maarin and the party's proposal. The record does not yet confirm the formal abdication, transfer of Declan's Wayfinder, Mathilda's installation, Aelwyn's appointment, or the beginning of the invasion.
 
@@ -57,7 +57,7 @@ Aelwyn's proposed role is political as well as operational. Aelwyn is described 
 
 ## Named regional powers
 
-- **Wavelord Santiago** — one of the five named living members of the [[Council of Seven]] and powerful enough that Maarin does not believe the heroes can presently hold the Chain against him.
+- **Wavelord Santiago** — one of the five named living members of the [Council of Seven](Council-of-Seven) and powerful enough that Maarin does not believe the heroes can presently hold the Chain against him.
 - **Smokey Roberts** — another living council member and a potential challenger to the succession; he was killed during the Culling but successfully resurrected.
 - **The Storm King** — a powerful storm giant. He is a separate regional entity, not one of the Pirate Lords, but his strength makes direct party rule unsafe.
 
@@ -79,15 +79,15 @@ Their domains, forces, alliances, motives, and relationships to Declan are not y
 
 ## Related pages
 
-- [[Campaign Timeline]]
-- [[Strategic Assets]]
-- [[People and Places]]
-- [[Maarin]]
-- [[Aristea]]
-- [[Apollo]]
-- [[Key of Daedalus]]
-- [[Council of Seven]]
-- [[Sunlit Chain]]
-- [[Old Nysia]]
-- [[Succession of the Sunlit Chain]]
-- [[Events and Timeline]]
+- [Campaign Timeline](Campaign-Timeline)
+- [Strategic Assets](Strategic-Assets)
+- [People and Places](People-and-Places)
+- [Maarin](Maarin)
+- [Aristea](Aristea)
+- [Apollo](Apollo)
+- [Key of Daedalus](Key-of-Daedalus)
+- [Council of Seven](Council-of-Seven)
+- [Sunlit Chain](Sunlit-Chain)
+- [Old Nysia](Old-Nysia)
+- [Succession of the Sunlit Chain](Succession-of-the-Sunlit-Chain)
+- [Events and Timeline](Events-and-Timeline)

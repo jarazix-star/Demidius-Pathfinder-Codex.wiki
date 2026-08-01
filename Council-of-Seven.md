@@ -2,9 +2,9 @@
 
 ![The Council of Seven with Declan's throne standing empty](images/factions/council-of-seven.png)
 
-The **Council of Seven**, also called the **Seven Pirate Kings of the Isles of Berres**, is the ruling council of the [[Isles of Berres|People and Places#The Isles of Berres]]. Its members are also described more generally as the Pirate Lords. The council included Pirate Kings and Pirate Queens; the title did not depend on gender.
+The **Council of Seven**, also called the **Seven Pirate Kings of the Isles of Berres**, is the ruling council of the [Isles of Berres](People-and-Places#The-Isles-of-Berres). Its members are also described more generally as the Pirate Lords. The council included Pirate Kings and Pirate Queens; the title did not depend on gender.
 
-Declan's death at the [[Battle for Tradegulf]] left his seat and his island domain, the [[Sunlit Chain]], vacant. Bloody Anne was subsequently killed during [[The Culling]]. Five named Pirate Kings and Queens are currently living, although the formal status and succession of both vacant seats remain unrecorded.
+Declan's death at the [Battle for Tradegulf](Battle-for-Tradegulf) left his seat and his island domain, the [Sunlit Chain](Sunlit-Chain), vacant. Bloody Anne was subsequently killed during [The Culling](The-Culling). Five named Pirate Kings and Queens are currently living, although the formal status and succession of both vacant seats remain unrecorded.
 
 ## Wayfinders and control of the sea
 
@@ -12,7 +12,7 @@ Poseidon cursed the Shipbreaker Sea so that ordinary navigational instruments fa
 
 This arrangement gives the Council practical control over reliable travel through the Isles. It also makes the instruments symbols of succession. Bloody Anne's history records that hiding her late husband's compass preserved his claim, and the heroes now use their possession of Declan's Wayfinder as part of their claim to his vacant lordship.
 
-Declan's death did not destroy a Wayfinder: the heroes possess his. [[Sly]] was Declan's second-in-command, but Sly died during the [[Battle for Tradegulf]]. Three attempts to resurrect Sly have failed, although Sly was explicitly not Culling-eligible. The current location and custody of the Wayfinder associated with Sly's office remain unrecorded. See [[Campaign Setting]].
+Declan's death did not destroy a Wayfinder: the heroes possess his. [Sly](Sly) was Declan's second-in-command, but Sly died during the [Battle for Tradegulf](Battle-for-Tradegulf). Three attempts to resurrect Sly have failed, although Sly was explicitly not Culling-eligible. The current location and custody of the Wayfinder associated with Sly's office remain unrecorded. See [Campaign Setting](Campaign-Setting).
 
 ## Current roster
 
@@ -33,8 +33,8 @@ Declan, called the **Sea Serpent**, was a cunning Pirate King reputed to possess
 Declan won his seat from the previous Pirate King, **Calico Bill**. He challenged Bill's fleet of seventy-five ships with only his own ship and no crew. When the fleets met, the kraken lifted Calico Bill's flagship and several other vessels from the water and crushed them. Declan offered the survivors a choice between fighting the kraken and swearing fealty; they accepted him as their new Pirate King.
 
 Thirty-eight years ago, Declan sailed to
-[[Lavawyn Point|Sunlit-Chain#lavawyn-point-and-the-hidden-temple]] on Volcaris
-and attacked [[Echidna]] at her hidden temple. Pilgrims said she appeared
+[Lavawyn Point](Sunlit-Chain#lavawyn-point-and-the-hidden-temple) on Volcaris
+and attacked [Echidna](Echidna) at her hidden temple. Pilgrims said she appeared
 physically weak and repeatedly exposed herself while preventing Declan's crew
 from entering the sanctuary. Before Declan killed her, she sealed the temple.
 He then cut her heart from her body. The surviving pilgrims could not reenter
@@ -42,7 +42,7 @@ and believed divine patronage was required to pass the seal. The event
 confirmed the temple's existence to the wider world. Volcanic activity at
 Lavawyn Point increased significantly after Echidna's death.
 
-Maarin killed Declan during the [[Battle for Tradegulf]]. The heroes now hold his Wayfinder and claim the right to succeed him as lord of the [[Sunlit Chain]]. [[Maarin]] and the party proposed transferring that claim to [[Dame Mathilda]], and Mathilda agreed, although the formal transfer and installation remain pending or unrecorded. Declan's second-in-command, [[Sly]], was killed by [[Eris]] during the same conflict.
+Maarin killed Declan during the [Battle for Tradegulf](Battle-for-Tradegulf). The heroes now hold his Wayfinder and claim the right to succeed him as lord of the [Sunlit Chain](Sunlit-Chain). [Maarin](Maarin) and the party proposed transferring that claim to [Dame Mathilda](Dame-Mathilda), and Mathilda agreed, although the formal transfer and installation remain pending or unrecorded. Declan's second-in-command, [Sly](Sly), was killed by [Eris](Eris) during the same conflict.
 
 ## Smokey Roberts
 
@@ -54,18 +54,18 @@ Roberts survived Ardmore's reign by paying the demanded tribute of twenty-five p
 
 In battle, Roberts is surrounded by concealing smoke. Witnesses describe a shadowed figure with glowing orange eyes, followed by the crack of a pistol and ominous laughter. He is a **Gun Chemist/Gunslinger** who fights with two pistols.
 
-Roberts is said never to have lost a battle he personally chose. Other Pirate Kings seek and sometimes pay for his strategic advice. He is a demigod of [[Athena]].
+Roberts is said never to have lost a battle he personally chose. Other Pirate Kings seek and sometimes pay for his strategic advice. He is a demigod of [Athena](Athena).
 
-During [[The Culling]], Smokey was killed and then successfully resurrected. Apollo's death also inflicted a plague on Smokey's territory on the Berres mainland, killing approximately ninety percent of its population.
+During [The Culling](The-Culling), Smokey was killed and then successfully resurrected. Apollo's death also inflicted a plague on Smokey's territory on the Berres mainland, killing approximately ninety percent of its population.
 
-The [[Hellknight Order of the Godclaw]] targeted Roberts's Athena bloodline as the paternal source for an attempted new god of war loyal to the order. The Godclaw used attractive women to lure him into producing children it could exploit; [[Demidius Thorne]] and [[Paradox]] were confirmed results. Whether Roberts, the women, or Athena knew the plan's true purpose remains unrecorded.
+The [Hellknight Order of the Godclaw](Hellknight-Order-of-the-Godclaw) targeted Roberts's Athena bloodline as the paternal source for an attempted new god of war loyal to the order. The Godclaw used attractive women to lure him into producing children it could exploit; [Demidius Thorne](Demidius-Thorne) and [Paradox](Paradox) were confirmed results. Whether Roberts, the women, or Athena knew the plan's true purpose remains unrecorded.
 
-[[Aelwyn]], a platinum-skinned female paladin serving aboard the *[[Matcha Frappuccino]]*, and Demidius are both children of Smokey Roberts and are paternal half-siblings. Roberts is described as distant and mysterious in Demidius's backstory; the fuller history of his relationships with either child remains unrecorded. Aelwyn is not presently confirmed as part of the Godclaw project.
+[Aelwyn](Aelwyn), a platinum-skinned female paladin serving aboard the *[Matcha Frappuccino](Matcha-Frappuccino)*, and Demidius are both children of Smokey Roberts and are paternal half-siblings. Roberts is described as distant and mysterious in Demidius's backstory; the fuller history of his relationships with either child remains unrecorded. Aelwyn is not presently confirmed as part of the Godclaw project.
 
-Smokey's now-deceased fixer, the gunslinger [[Tenor]], created a ritual
+Smokey's now-deceased fixer, the gunslinger [Tenor](Tenor), created a ritual
 connection among Smokey's many children. Whenever one linked sibling killed
 another, the killer absorbed a portion of the slain sibling's power. After
-[[Siopi]], Smokey's eldest child, died, a [[Misthold Bloodline Tournament]] was
+[Siopi](Siopi), Smokey's eldest child, died, a [Misthold Bloodline Tournament](Misthold-Bloodline-Tournament) was
 held. One unnamed male child killed more than fifty siblings during the event,
 became a mortal god through the accumulated power, and swore to kill Demidius.
 Smokey's knowledge of or responsibility for Tenor's rite and the tournament
@@ -75,7 +75,7 @@ remain unknown.
 
 **Anne Read**, called **Bloody Anne**, became a Pirate Queen after the Lodingen Empire killed her former husband. She escaped custody and execution by faking a pregnancy. Her father paid for her release and provided a ship to return her to his estate, but Anne and her new first mate, **Salty Bonny**, seized the vessel and sailed for the Isles of Berres. Anne had secretly recovered her late husband's compass, preserving her claim to his seat.
 
-Bloody Anne was killed during [[The Culling]] and is currently dead. Her killer, the circumstances of her death, the status of her Wayfinder, and the succession to her council seat remain unrecorded.
+Bloody Anne was killed during [The Culling](The-Culling) and is currently dead. Her killer, the circumstances of her death, the status of her Wayfinder, and the succession to her council seat remain unrecorded.
 
 Her most notorious deed was the **Bloody Dawn**. Anne's small fleet destroyed the escorts of the *King's Lance*, flagship of the King of Aevum, and demanded its unconditional surrender. The defenders instead proposed an honor duel. Anne personally fought and killed their champion, who proved to be the King of Aevum.
 
@@ -87,10 +87,10 @@ When the crew surrendered after the duel, Anne ruled that the duel itself had vi
 
 Bluebeard is believed to have stolen more than four hundred operational ships during his career and once possessed the council's largest fleet. He later lost one hundred vessels on the **Day the Seas Burned**.
 
-During the party's retreat from [[Misthold]], they crossed Bluebeard's
+During the party's retreat from [Misthold](Misthold), they crossed Bluebeard's
 territory. He pursued with wild abandon as his flagship and two ships of the
-line gained on the heroes. [[Gideon]], Champion of Apollo, used all his godly
-power to fire [[one arrow carrying the power of the sun|Gideons-Sunshot]].
+line gained on the heroes. [Gideon](Gideon), Champion of Apollo, used all his godly
+power to fire [one arrow carrying the power of the sun](Gideons-Sunshot).
 The attack killed everyone aboard Bluebeard's flagship except Bluebeard
 himself. The flagship's resulting condition, the fate of the two escorting
 ships, and Bluebeard's response remain unrecorded.
@@ -99,11 +99,11 @@ ships, and Bluebeard's response remain unrecorded.
 
 **Rosalind Galeheart**, the **Rose of the Sea**, is a charismatic captain who commands the wind and inspires extraordinary daring in her crews. Stories equate her beauty with Aphrodite, sometimes claiming that she is the goddess reborn, but Rosalind dismisses that comparison. Her true past remains obscure.
 
-Rosalind's lands hosted a great event and games at [[Misthold]] that operated
-as a temporary truce among Pirate Lords. [[Smokey Roberts]] attended. The party
-infiltrated the gathering while searching for [[Odysseus]], freed divine
+Rosalind's lands hosted a great event and games at [Misthold](Misthold) that operated
+as a temporary truce among Pirate Lords. [Smokey Roberts](Smokey-Roberts) attended. The party
+infiltrated the gathering while searching for [Odysseus](Odysseus), freed divine
 heroes held for the games, and escaped aboard the newly completed
-*[[Dawnrunner]]* and *[[Matcha Frappuccino|Matcha-Frappuccino]]*. [[Maarin]]
+*[Dawnrunner](Dawnrunner)* and *[Matcha Frappuccino](Matcha-Frappuccino)*. [Maarin](Maarin)
 stopped pursuit with a tsunami that destroyed more than seventy ships of the
 line and killed countless thousands.
 
@@ -144,12 +144,12 @@ seventy-five ships. Declan's kraken crushed his flagship and forced the
 surviving captains to swear fealty. A later temple tradition states explicitly
 that Calico Bill fell in this battle against the Sea Serpent.
 
-Calico Bill was reportedly blessed by [[Nereus]], who granted him the great
+Calico Bill was reportedly blessed by [Nereus](Nereus), who granted him the great
 shield **Seabreaker**. The shield was said to let its bearer strike with the
 full might of the sea. It was never recovered after Bill's death, and many
 believe it returned to Nereus's former temple at
-[[Lavawyn Point|Sunlit-Chain#lavawyn-point-and-the-hidden-temple]]. The record does not establish whether Seabreaker
-has any connection to [[Rhos Aias|Shard-of-the-Shield-of-Ajax]].
+[Lavawyn Point](Sunlit-Chain#lavawyn-point-and-the-hidden-temple). The record does not establish whether Seabreaker
+has any connection to [Rhos Aias](Shard-of-the-Shield-of-Ajax).
 
 ### Captain Steelhook McCoy
 
@@ -175,12 +175,12 @@ Her solution is to abdicate in favor of Dame Mathilda, whose Apollo-linked power
 
 ## Related pages
 
-- [[Dame Mathilda]]
-- [[Maarin]]
-- [[Campaign Timeline]]
-- [[People and Places]]
-- [[Strategic Assets]]
-- [[Campaign Setting]]
-- [[Sunlit Chain]]
-- [[Tenor]]
-- [[Misthold Bloodline Tournament]]
+- [Dame Mathilda](Dame-Mathilda)
+- [Maarin](Maarin)
+- [Campaign Timeline](Campaign-Timeline)
+- [People and Places](People-and-Places)
+- [Strategic Assets](Strategic-Assets)
+- [Campaign Setting](Campaign-Setting)
+- [Sunlit Chain](Sunlit-Chain)
+- [Tenor](Tenor)
+- [Misthold Bloodline Tournament](Misthold-Bloodline-Tournament)

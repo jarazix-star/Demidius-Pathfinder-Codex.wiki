@@ -2,19 +2,19 @@
 
 ![Maarin petitions Nereus at Lavawyn Point](images/events/maarins-petition-to-nereus.png)
 
-After the party recovered and hatched [[Okeanikos]] on
-[[Lavawyn Point|Sunlit-Chain#lavawyn-point-and-the-hidden-temple]], [[Maarin]]
-made a personal appeal to [[Nereus]]. She sacrificed fifty pounds of meat,
+After the party recovered and hatched [Okeanikos](Okeanikos) on
+[Lavawyn Point](Sunlit-Chain#lavawyn-point-and-the-hidden-temple), [Maarin](Maarin)
+made a personal appeal to [Nereus](Nereus). She sacrificed fifty pounds of meat,
 offered an apology for two injuries connected to the expedition, thanked the
 sea god for his care of Okeanikos, and invited him to consider joining the
-[[New Gods|Gods-and-Divine-Factions#new-gods]].
+[New Gods](Gods-and-Divine-Factions#new-gods).
 
 ## Why Maarin apologized
 
-Maarin first apologized for giving Nereus's shield to [[Tenor]]. The party had
+Maarin first apologized for giving Nereus's shield to [Tenor](Tenor). The party had
 made that agreement while carrying families who survived the volcanic
 eruption at
-[[Palmara Reef|Sunlit-Chain#palmara-reef-and-the-lava-haze]]. During
+[Palmara Reef](Sunlit-Chain#palmara-reef-and-the-lava-haze). During
 Okeanikos's birth, a lava comet launched from Volcaris and created an active
 Lava Haze around the reef. The party's successful Profession (sailor) check
 carried its ships out of the worst of the cloud, but the island remained
@@ -24,7 +24,7 @@ of cutting exposed eyes and lungs.
 Maarin believed that refusing Tenor could place the refugees at risk of
 murder, capture, or enslavement. The decision was therefore made under
 pressure to protect innocent passengers, shortly after the party had freed the
-enslaved grippli of [[Sounon]].
+enslaved grippli of [Sounon](Sounon).
 
 She also apologized for the explosion of Nereus's temple. Maarin did not know
 whether rescuing Okeanikos caused the destruction or whether the temple would
@@ -100,11 +100,11 @@ was ever recovered, or whether he joined the New Gods.
 
 ## Related pages
 
-- [[Maarin]]
-- [[Nereus]]
-- [[Okeanikos]]
-- [[Tenor]]
-- [[Sounon]]
-- [[Sunlit Chain]]
-- [[Gods and Divine Factions]]
-- [[Events and Timeline]]
+- [Maarin](Maarin)
+- [Nereus](Nereus)
+- [Okeanikos](Okeanikos)
+- [Tenor](Tenor)
+- [Sounon](Sounon)
+- [Sunlit Chain](Sunlit-Chain)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)
+- [Events and Timeline](Events-and-Timeline)

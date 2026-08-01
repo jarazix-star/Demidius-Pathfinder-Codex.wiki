@@ -3,7 +3,7 @@
 ![Halfhead's Halfblade](images/artifacts/auction/halfheads-halfblade.png)
 
 The object recorded as **Halfhead's Halfblade** sold for **250,000 gp** at the
-[[Grand Artifact Auction]].
+[Grand Artifact Auction](Grand-Artifact-Auction).
 
 The handwritten auction source makes the exact name slightly uncertain.
 Later campaign records identify it as an **exceptionally powerful
@@ -17,7 +17,7 @@ broken, shortened, or associated with masks.
 
 ## Related pages
 
-- [[Auction Artifact Catalog]]
-- [[Grand Artifact Auction]]
-- [[Artifacts]]
-- [[Recovered Artifacts and Magic Items]]
+- [Auction Artifact Catalog](Auction-Artifact-Catalog)
+- [Grand Artifact Auction](Grand-Artifact-Auction)
+- [Artifacts](Artifacts)
+- [Recovered Artifacts and Magic Items](Recovered-Artifacts-and-Magic-Items)

@@ -30,7 +30,7 @@ The cost sequence for Mythic Feats purchased with Boons is **1, 1, 2, 3, 4, 5, a
 
 Only Mythic Feats bought with Boons count toward this escalating purchase history unless the GM rules otherwise.
 
-Every Mythic Feat also adds 1 point to the character's Mythic Power pool under [[the campaign's mythic progression formula|Divine Progression Engine#Mythic progression formula]].
+Every Mythic Feat also adds 1 point to the character's Mythic Power pool under [the campaign's mythic progression formula](Divine-Progression-Engine#Mythic-progression-formula).
 
 ## Banked favors
 
@@ -48,22 +48,22 @@ Template advancement is cumulative:
 
 Boons can change a divine bloodline or increase divine status. Adoption by a deity costs 5 Boons, advancement to Demigod costs 5 Boons, and advancement to Mortal God costs 10 Boons. The recorded prices do not establish whether prerequisites can be skipped; unusual transitions still require campaign approval.
 
-[[Maarin]] is a confirmed example of Boon-based advancement: she gained demigod strength and was adopted by Persephone through divine rewards.
+[Maarin](Maarin) is a confirmed example of Boon-based advancement: she gained demigod strength and was adopted by Persephone through divine rewards.
 
 ## Retrieving Siopi's people from outside time and space
 
-The party spent Boons on one of the largest banked favors recorded: retrieving **[[Siopi]]'s** family — including her mother — after magic revealed they had not died when erased by [[Terra Obscura]]'s reality-altering map, but had instead been sent somewhere outside time and space. See [[Terra Obscura]] and [[Siopi]] for the full account. The exact number of Boons spent has not been recorded.
+The party spent Boons on one of the largest banked favors recorded: retrieving **[Siopi](Siopi)**'s family — including her mother — after magic revealed they had not died when erased by [Terra Obscura](Terra-Obscura)'s reality-altering map, but had instead been sent somewhere outside time and space. See [Terra Obscura](Terra-Obscura) and [Siopi](Siopi) for the full account. The exact number of Boons spent has not been recorded.
 
 ## Sparing Siopi's life
 
-After Leo struck Siopi down during **[[The Attack on the Warehouse|The-Attack-on-the-Warehouse]]**, **[[Maarin]]** and **[[Demidius Thorne]]** spent Boons petitioning the gods directly to cure Siopi and let her live. The gods agreed — at the cost of taking her recovered family from her a second time. See [[The Attack on the Warehouse|The-Attack-on-the-Warehouse]] and [[Siopi]].
+After Leo struck Siopi down during **[The Attack on the Warehouse](The-Attack-on-the-Warehouse)**, **[Maarin](Maarin)** and **[Demidius Thorne](Demidius-Thorne)** spent Boons petitioning the gods directly to cure Siopi and let her live. The gods agreed — at the cost of taking her recovered family from her a second time. See [The Attack on the Warehouse](The-Attack-on-the-Warehouse) and [Siopi](Siopi).
 
 ## Related pages
 
-- [[Campaign Rules]]
-- [[Godling Bloodlines]]
-- [[Maarin]]
-- [[Gods and Divine Factions]]
-- [[Divine Progression Engine]]
-- [[Siopi]]
-- [[Terra Obscura]]
+- [Campaign Rules](Campaign-Rules)
+- [Godling Bloodlines](Godling-Bloodlines)
+- [Maarin](Maarin)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)
+- [Divine Progression Engine](Divine-Progression-Engine)
+- [Siopi](Siopi)
+- [Terra Obscura](Terra-Obscura)

@@ -26,5 +26,5 @@ Hephaestus was the divine smith and master of fire, metalwork, and ingenious dev
 
 ## Related pages
 
-- [[Greek Mythology]]
-- [[Gods and Divine Factions]]
+- [Greek Mythology](Greek-Mythology)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)

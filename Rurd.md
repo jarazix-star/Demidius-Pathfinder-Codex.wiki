@@ -2,7 +2,7 @@
 
 ![Rurd Dawnrunner crew reference sheet](images/rurd-reference-sheet.png)
 
-Rurd is a 7th-level lawful-good male gnome wizard and worshiper of Hephaestus who was recruited as an engineer aboard the [[Dawnrunner]]. His current ship assignment and status have not yet been reconfirmed. He loves tinkering and creating strange, exotic magical experiments.
+Rurd is a 7th-level lawful-good male gnome wizard and worshiper of Hephaestus who was recruited as an engineer aboard the [Dawnrunner](Dawnrunner). His current ship assignment and status have not yet been reconfirmed. He loves tinkering and creating strange, exotic magical experiments.
 
 Because magical experimentation is expensive, Rurd became an adventurer to fund his research. He hopes shipboard service will give him more time to experiment while still earning what he could make adventuring.
 

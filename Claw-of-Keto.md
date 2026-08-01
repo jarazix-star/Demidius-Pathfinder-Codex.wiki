@@ -2,11 +2,11 @@
 
 ![The sea-forged Claw of Keto, recovered from the coral golem beneath the Temple of Poseidon](images/artifacts/claw-of-keto-v2.png)
 
-The **Claw of Keto** is one of **three components** of the **[[Scepter of Keto]]**, the campaign navigation artifact that can bypass [[Poseidon]]'s curse over the Isles of Berres.
+The **Claw of Keto** is one of **three components** of the **[Scepter of Keto](Scepter-of-Keto)**, the campaign navigation artifact that can bypass [Poseidon](Poseidon)'s curse over the Isles of Berres.
 
 ## Recovery on Sounon
 
-The claw was first pursued during [[Awakening on Sounon]] inside the **[[Temple of Poseidon]]**.
+The claw was first pursued during [Awakening on Sounon](Awakening-on-Sounon) inside the **[Temple of Poseidon](Temple-of-Poseidon)**.
 
 | Step | Outcome |
 |---|---|
@@ -18,14 +18,14 @@ Later downtime research (witch's journal and related lore) also describes a **Po
 
 ## Place in the Scepter
 
-The Scepter of Keto has **three parts**. The Claw of Keto is the piece obtained on Sounon. The connector, or mounting piece, was guarded by the immortal Gorgon sisters on the sunken island of Sarpedon. The bottom part, called **the Shaft**, was stolen by [[Odysseus]] at [[Stormspire]]. All three have been recovered, and the party fully assembled the Scepter in a ritual at [[Volcaris|Sunlit-Chain]]. Final custody remains unrecorded.
+The Scepter of Keto has **three parts**. The Claw of Keto is the piece obtained on Sounon. The connector, or mounting piece, was guarded by the immortal Gorgon sisters on the sunken island of Sarpedon. The bottom part, called **the Shaft**, was stolen by [Odysseus](Odysseus) at [Stormspire](Stormspire). All three have been recovered, and the party fully assembled the Scepter in a ritual at [Volcaris](Sunlit-Chain). Final custody remains unrecorded.
 
 ## Related pages
 
-- [[Scepter of Keto]]
-- [[Temple of Poseidon]]
-- [[Awakening on Sounon]]
-- [[Sounon]]
-- [[Keto]]
-- [[Poseidon]]
-- [[Artifacts]]
+- [Scepter of Keto](Scepter-of-Keto)
+- [Temple of Poseidon](Temple-of-Poseidon)
+- [Awakening on Sounon](Awakening-on-Sounon)
+- [Sounon](Sounon)
+- [Keto](Keto)
+- [Poseidon](Poseidon)
+- [Artifacts](Artifacts)

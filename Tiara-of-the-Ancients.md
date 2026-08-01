@@ -6,7 +6,7 @@ The **Tiara of the Ancients** is associated with wisdom, knowledge, and love.
 A spoken catchphrase produces a magical-girl transformation that grants
 immunity to mind-affecting effects and additional powers not yet revealed.
 
-[[Maarin]] claimed the tiara. Its complete mechanics and catchphrase remain
+[Maarin](Maarin) claimed the tiara. Its complete mechanics and catchphrase remain
 unrecorded.
 
-See also [[Artifacts]] and [[Recovered Artifacts and Magic Items]].
+See also [Artifacts](Artifacts) and [Recovered Artifacts and Magic Items](Recovered-Artifacts-and-Magic-Items).

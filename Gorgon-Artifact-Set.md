@@ -36,6 +36,6 @@ unresolved.
 
 ## Related pages
 
-- [[Artifacts]]
-- [[Recovered Artifacts and Magic Items]]
-- [[Boons]]
+- [Artifacts](Artifacts)
+- [Recovered Artifacts and Magic Items](Recovered-Artifacts-and-Magic-Items)
+- [Boons](Boons)

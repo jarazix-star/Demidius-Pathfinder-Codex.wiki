@@ -5,14 +5,14 @@
 ![Aristea character reference sheet](images/aristea-reference-sheet.png)
 
 Aristea of the Shifting Tides was the elven incarnation of
-[[Aristea Enontië|Aristea-Enontie]], a mythic half-elven island wizard,
+[Aristea Enontië](Aristea-Enontie), a mythic half-elven island wizard,
 sea-devotee, merchant-mage, item creator, shapeshifter, Demidius's cohort, and
 the Dawnrunner's navigator and chief engineer. Her verified level-17 build was
 **Exploiter Wizard 9 / Crossblooded Wildblooded Sorcerer 1 / Arcane Trickster
-7**. She was neutral good and devoted to [[Nereus]], specializing in water,
+7**. She was neutral good and devoted to [Nereus](Nereus), specializing in water,
 cold, controlled transformation, crafting, healing, and a campaign-specific
-sneak-attack ray engine. [[Eris]] killed this incarnation with *death knell*
-during the [[Battle for Tradegulf]], concealed the death by making Aristea
+sneak-attack ray engine. [Eris](Eris) killed this incarnation with *death knell*
+during the [Battle for Tradegulf](Battle-for-Tradegulf), concealed the death by making Aristea
 appear alive but unconscious, and pulled her soul into Tartarus. Persephone
 later returned that soul to life in a kobold body.
 
@@ -28,7 +28,7 @@ later returned that soul to life in a kobold body.
 | Ancestry | Mythic half-elf |
 | Alignment | Neutral good |
 | Deity | Nereus |
-| Divine mantle | [[Animal Lord of the Tides]] |
+| Divine mantle | [Animal Lord of the Tides](Animal-Lord-of-the-Tides) |
 | Sacred form | Narwhal |
 | Epithet | The Silver Tusk of Nereus, among some island mystics |
 | Shipboard position | Navigator and chief engineer of the Dawnrunner before her death |
@@ -42,7 +42,7 @@ later returned that soul to life in a kobold body.
 - She benefits from full healing when sleeping in the demiplane.
 - She has campaign-specific crafting acceleration.
 - Her rules include a ×3-time demiplane and special ray/sneak-attack interactions, though the exact table wording still needs reconfirmation.
-- Eris killed her with *death knell* during the Battle for Tradegulf, the same battle in which [[Maarin]] killed Declan.
+- Eris killed her with *death knell* during the Battle for Tradegulf, the same battle in which [Maarin](Maarin) killed Declan.
 - Eris made Aristea appear alive but unconscious, concealing her death from the party.
 - After Declan fell and Eris vanished in a blinding flash, the party's vision cleared and they discovered that Aristea and Sly were dead.
 - Eris pulled Aristea's soul into Tartarus, preventing ordinary resurrection.
@@ -77,7 +77,7 @@ Aristea treated form as fluid and purpose-shaped, like a tide reshaping a shorel
 
 ## Animal Lord of the Tides
 
-During a pilgrimage to a submerged ruin sacred to Nereus, Aristea completed a divine trial by navigating crushing depths without magic, relying only on faith and breath. Through boons gathered from Nereus across her travels, she received the sacred [[Animal Lord of the Tides]] template and the ability to assume a sacred narwhal form.
+During a pilgrimage to a submerged ruin sacred to Nereus, Aristea completed a divine trial by navigating crushing depths without magic, relying only on faith and breath. Through boons gathered from Nereus across her travels, she received the sacred [Animal Lord of the Tides](Animal-Lord-of-the-Tides) template and the ability to assume a sacred narwhal form.
 
 In narwhal form:
 
@@ -94,11 +94,11 @@ Aristea's voyages combined trade in rare arctic reagents and deep-sea components
 
 ## The unfinished tide
 
-Aristea and [[Demidius Thorne]] shared a thoughtful, restrained love. Demidius chose to wait until marriage before sexual intimacy, and Aristea honored that choice without hesitation. They parted before Aristea earned her divine mantle and before Demidius fully entered his mythic path.
+Aristea and [Demidius Thorne](Demidius-Thorne) shared a thoughtful, restrained love. Demidius chose to wait until marriage before sexual intimacy, and Aristea honored that choice without hesitation. They parted before Aristea earned her divine mantle and before Demidius fully entered his mythic path.
 
 The backstory frames a possible reunion as two people reshaped by gods and fate rather than uncertain youths. The later campaign record confirms that Aristea became Demidius's cohort and received supernatural Loyalty toward him from the inherited demiplane, but it does not yet establish when they reunited or how their earlier romance related to that later bond.
 
-A simulacrum of Aristea now helps a simulacrum of Demidius run [[Kiss from a Rose]], Demidius's hostel in a suburb of [[Glistria]]. Both duplicates dress humbly. The record does not yet establish how Aristea's death and soul imprisonment affect her simulacrum.
+A simulacrum of Aristea now helps a simulacrum of Demidius run [Kiss from a Rose](Kiss-from-a-Rose), Demidius's hostel in a suburb of [Glistria](Glistria). Both duplicates dress humbly. The record does not yet establish how Aristea's death and soul imprisonment affect her simulacrum.
 
 ## The Tartarus objective — resolved
 
@@ -114,10 +114,10 @@ Aristea required the group to:
 The Key of Daedalus could create return corridors to locations already
 visited, but it could not solve the first insertion or Aristea's imprisonment.
 Demidius
-[[sacrificed the Key to Persephone|Sacrifice-of-the-Key-of-Daedalus]], asking
+[sacrificed the Key to Persephone](Sacrifice-of-the-Key-of-Daedalus), asking
 the Queen of the Underworld to return Aristea to the living. Persephone granted
 the return, and Aristea now lives in a reincarnated kobold body as
-[[Aristea Enontië|Aristea-Enontie]]. The Key remains surrendered.
+[Aristea Enontië](Aristea-Enontie). The Key remains surrendered.
 
 ## Mechanical identity — incomplete
 
@@ -138,10 +138,10 @@ The remaining mechanical unknowns are her current mythic tier under the campaign
 
 ## Stormspire trade diversion
 
-During the mission to [[Stormspire]], elven Aristea sold huge quantities of
+During the mission to [Stormspire](Stormspire), elven Aristea sold huge quantities of
 goods to the storm giants. Her commercial operation formed one part of the
-larger diversion that allowed [[Odysseus]] to steal the final component of the
-[[Scepter of Keto]]. This occurred before her death and reincarnation.
+larger diversion that allowed [Odysseus](Odysseus) to steal the final component of the
+[Scepter of Keto](Scepter-of-Keto). This occurred before her death and reincarnation.
 
 ## Appearance
 
@@ -154,17 +154,17 @@ retroactively replaced by her kobold incarnation.
 
 ## Related pages
 
-- [[Aristea’s Reincarnation|Aristeas-Reincarnation]]
-- [[Party Roster]]
-- [[Aristea Enontië|Aristea-Enontie]]
-- [[Campaign Guide]]
-- [[Campaign Timeline]]
-- [[Inherited Demiplane]]
-- [[Fatal Flaws]]
-- [[Nereus]]
-- [[Raid on the Maker's Knot|Raid-on-the-Makers-Knot]]
-- [[One Spring of My Own|Sacrifice-of-the-Key-of-Daedalus]]
-- [[Animal Lord of the Tides]]
-- [[Kiss from a Rose]]
-- [[Battle for Tradegulf]]
-- [[Eris]]
+- [Aristea’s Reincarnation](Aristeas-Reincarnation)
+- [Party Roster](Party-Roster)
+- [Aristea Enontië](Aristea-Enontie)
+- [Campaign Guide](Campaign-Guide)
+- [Campaign Timeline](Campaign-Timeline)
+- [Inherited Demiplane](Inherited-Demiplane)
+- [Fatal Flaws](Fatal-Flaws)
+- [Nereus](Nereus)
+- [Raid on the Maker's Knot](Raid-on-the-Makers-Knot)
+- [One Spring of My Own](Sacrifice-of-the-Key-of-Daedalus)
+- [Animal Lord of the Tides](Animal-Lord-of-the-Tides)
+- [Kiss from a Rose](Kiss-from-a-Rose)
+- [Battle for Tradegulf](Battle-for-Tradegulf)
+- [Eris](Eris)

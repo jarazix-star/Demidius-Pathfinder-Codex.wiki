@@ -26,5 +26,5 @@ Atlas fought against Zeus in the Titanomachy and was condemned to hold the heave
 
 ## Related pages
 
-- [[Greek Mythology]]
-- [[Gods and Divine Factions]]
+- [Greek Mythology](Greek-Mythology)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)

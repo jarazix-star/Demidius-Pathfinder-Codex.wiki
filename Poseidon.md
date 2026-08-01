@@ -16,7 +16,7 @@ Poseidon received dominion over the sea after the defeat of Kronos and wielded t
 | Alignment | CN |
 | Domains or status | Weather, Water, Chaos, Erosion, Destruction |
 
-The banned artifact *[[The Mother's Lament|The-Mothers-Lament]]* accuses Poseidon of raping Medusa and of sexually assaulting Gaia while she slept. It further claims he used his daughter Charybdis to expand his sea domain and then allowed Zeus to punish her for those actions. The Olympian Council feared the book would reduce Poseidon's worship. These are confirmed accusations within the artifact; their status as universally accepted history remains disputed or unrecorded.
+The banned artifact *[The Mother's Lament](The-Mothers-Lament)* accuses Poseidon of raping Medusa and of sexually assaulting Gaia while she slept. It further claims he used his daughter Charybdis to expand his sea domain and then allowed Zeus to punish her for those actions. The Olympian Council feared the book would reduce Poseidon's worship. These are confirmed accusations within the artifact; their status as universally accepted history remains disputed or unrecorded.
 
 > Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
 
@@ -28,6 +28,6 @@ The banned artifact *[[The Mother's Lament|The-Mothers-Lament]]* accuses Poseido
 
 ## Related pages
 
-- [[Greek Mythology]]
-- [[Gods and Divine Factions]]
-- [[The Mother's Lament|The-Mothers-Lament]]
+- [Greek Mythology](Greek-Mythology)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)
+- [The Mother's Lament](The-Mothers-Lament)

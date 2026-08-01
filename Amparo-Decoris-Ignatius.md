@@ -11,7 +11,7 @@ became a demigod. That transformation gave Eris a separate claim over them.
 
 Amparo and the minor goddess Ena share the same father and are half-sisters.
 
-Amparo's player, Calliopie (they/them), previously played **[[Siopi]]**. Amparo joined the party in Siopi's place after Siopi departed. See [[Siopi]] for that departure.
+Amparo's player, Calliopie (they/them), previously played **[Siopi](Siopi)**. Amparo joined the party in Siopi's place after Siopi departed. See [Siopi](Siopi) for that departure.
 
 ## Character identity
 
@@ -58,7 +58,7 @@ Amparo's relationship with Hestia has two distinct foundations:
 - **Bloodline:** Amparo was born with divine ancestry tied to Hestia and was already a one-quarter godling.
 - **Champion office:** Amparo first became Blessed of Hestia and then completed
   a third Hestian trial during the
-  [[Battle Beneath the Champions' Garrison|Battle-Beneath-the-Champions-Garrison]].
+  [Battle Beneath the Champions' Garrison](Battle-Beneath-the-Champions-Garrison).
   With Hestia's Champion office vacant, Amparo became Hestia's unique Champion.
 
 As a life oracle, Amparo's divine identity aligns them with healing,
@@ -71,9 +71,9 @@ Mythic Tiers and four Mythic Power relative to Amparo's pre-Champion state.
 
 Amparo ate an Apple of Discord and rose from one-quarter godling to demigod. The elevation came with a divine complication: Eris gained some form of claim over them.
 
-The claim had at least one demonstrated consequence at the [[Battle for Tradegulf]]: the Dungeon Master's account says that the Apple having been eaten helped allow Eris to participate on both sides of the battle without breaking any rules.
+The claim had at least one demonstrated consequence at the [Battle for Tradegulf](Battle-for-Tradegulf): the Dungeon Master's account says that the Apple having been eaten helped allow Eris to participate on both sides of the battle without breaking any rules.
 
-After Declan fell, [[Pat]] revealed the appearance of a six-foot-tall woman and addressed Amparo as Eris's “future Champion.” Eris declared the battle Amparo's first trial, disappeared in a blinding flash, and then whispered privately to Amparo, “You'll be seeing me again my dear.” The Dungeon Master's summary confirms that Amparo helped sow discord into the world and completed their first trial toward becoming a champion of Eris.
+After Declan fell, [Pat](Pat) revealed the appearance of a six-foot-tall woman and addressed Amparo as Eris's “future Champion.” Eris declared the battle Amparo's first trial, disappeared in a blinding flash, and then whispered privately to Amparo, “You'll be seeing me again my dear.” The Dungeon Master's summary confirms that Amparo helped sow discord into the world and completed their first trial toward becoming a champion of Eris.
 
 The record does not establish that Amparo understood or accepted the trial beforehand. The full consequences of completing it, the requirements of later trials, and whether Amparo can refuse the champion path remain open.
 
@@ -83,7 +83,7 @@ The record does not establish that Amparo understood or accepted the trial befor
 
 Hestia is the source of Amparo's divine bloodline and Champion office. Amparo
 completed their third Hestian trial when heroic healing restored the party
-during the [[Battle Beneath the Champions' Garrison|Battle-Beneath-the-Champions-Garrison]].
+during the [Battle Beneath the Champions' Garrison](Battle-Beneath-the-Champions-Garrison).
 Hestia's expectations and Amparo's two new godly powers remain unrecorded.
 
 ### Eris
@@ -97,7 +97,7 @@ established.
 
 ### Ena
 
-Amparo and [[Ena]] are half-sisters through their shared father. Their father's identity and the maternal branches of their family remain unrecorded.
+Amparo and [Ena](Ena) are half-sisters through their shared father. Their father's identity and the maternal branches of their family remain unrecorded.
 
 ## Group role
 
@@ -105,7 +105,7 @@ Amparo is identified as a life oracle. This suggests a central association with 
 
 Amparo also serves as first mate aboard the *Matcha Frappuccino*. This gives them an established command role within the Dawnrunner's allied fleet and makes their leadership responsibilities distinct from Demidius's captaincy of the Dawnrunner. The ship has at least nine named officers, though several exact offices remain unrecorded.
 
-[[Maarin]], a champion of Persephone, is captain of the *Matcha Frappuccino*. Amparo therefore serves directly beneath Maarin in the ship's command structure.
+[Maarin](Maarin), a champion of Persephone, is captain of the *Matcha Frappuccino*. Amparo therefore serves directly beneath Maarin in the ship's command structure.
 
 Potential areas for the final profile include:
 
@@ -134,26 +134,26 @@ These are documentation categories, not yet confirmed abilities.
 
 ## Stormspire cookoff
 
-During the mission to [[Stormspire]], Amparo, [[Tulip]], and others held a
-large cookoff inside a pavilion erected by [[Demidius Thorne]]. The
-festivities helped distract the storm giants while [[Odysseus]] stole the final
-component of the [[Scepter of Keto]].
+During the mission to [Stormspire](Stormspire), Amparo, [Tulip](Tulip), and others held a
+large cookoff inside a pavilion erected by [Demidius Thorne](Demidius-Thorne). The
+festivities helped distract the storm giants while [Odysseus](Odysseus) stole the final
+component of the [Scepter of Keto](Scepter-of-Keto).
 
 ## Related pages
 
-- [[Demidius's Address to the Senate of Tradegulf|Address-to-the-Senate-of-Tradegulf]]
-- [[Divine Anchoring]]
-- [[Siopi]]
-- [[Raid on the Maker's Knot|Raid-on-the-Makers-Knot]]
-- [[Demidius, Mayor of Tradegulf|Demidius-Mayor-of-Tradegulf]]
+- [Demidius's Address to the Senate of Tradegulf](Address-to-the-Senate-of-Tradegulf)
+- [Divine Anchoring](Divine-Anchoring)
+- [Siopi](Siopi)
+- [Raid on the Maker's Knot](Raid-on-the-Makers-Knot)
+- [Demidius, Mayor of Tradegulf](Demidius-Mayor-of-Tradegulf)
 
-- [[Amparo's Artifacts and Signature Items|Amparo-Artifacts]]
-- [[Party Roster]]
-- [[Demidius Thorne]]
-- [[Notable Figures]]
-- [[People and Places]]
-- [[Campaign Guide]]
-- [[Matcha Frappuccino]]
-- [[Battle for Tradegulf]]
-- [[Eris]]
-- [[Pat]]
+- [Amparo's Artifacts and Signature Items](Amparo-Artifacts)
+- [Party Roster](Party-Roster)
+- [Demidius Thorne](Demidius-Thorne)
+- [Notable Figures](Notable-Figures)
+- [People and Places](People-and-Places)
+- [Campaign Guide](Campaign-Guide)
+- [Matcha Frappuccino](Matcha-Frappuccino)
+- [Battle for Tradegulf](Battle-for-Tradegulf)
+- [Eris](Eris)
+- [Pat](Pat)

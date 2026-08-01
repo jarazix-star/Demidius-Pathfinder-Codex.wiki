@@ -26,5 +26,5 @@ Styx was both an Oceanid goddess and the dreadful river that marked the boundary
 
 ## Related pages
 
-- [[Greek Mythology]]
-- [[Gods and Divine Factions]]
+- [Greek Mythology](Greek-Mythology)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)

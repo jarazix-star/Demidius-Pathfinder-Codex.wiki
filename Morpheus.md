@@ -26,5 +26,5 @@ Morpheus was a divine shaper of dreams who specialized in appearing in human for
 
 ## Related pages
 
-- [[Greek Mythology]]
-- [[Gods and Divine Factions]]
+- [Greek Mythology](Greek-Mythology)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)

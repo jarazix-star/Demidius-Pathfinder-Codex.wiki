@@ -35,7 +35,7 @@ transformed appearance. Future art should retain:
 
 ## Related pages
 
-- [[Roy]]
-- [[Roy's Artifacts and Signature Items|Roy-Artifacts]]
-- [[Roy's Adamantine Shield Guardian|Roys-Adamantine-Shield-Guardian]]
-- [[Dawnrunner]]
+- [Roy](Roy)
+- [Roy's Artifacts and Signature Items](Roy-Artifacts)
+- [Roy's Adamantine Shield Guardian](Roys-Adamantine-Shield-Guardian)
+- [Dawnrunner](Dawnrunner)

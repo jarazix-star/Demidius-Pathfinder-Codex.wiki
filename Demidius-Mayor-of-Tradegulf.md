@@ -8,7 +8,7 @@
 
 Demidius Thorne's address to the Senate moved enough of its members to produce an immediate and unexpected result: the Senate appointed him **Mayor of Tradegulf**.
 
-Although the Senate itself is seated in [[Glistria]], its decision grants Demidius municipal authority within [[Tradegulf]] during the city's reconstruction.
+Although the Senate itself is seated in [Glistria](Glistria), its decision grants Demidius municipal authority within [Tradegulf](Tradegulf) during the city's reconstruction.
 
 ## Mayoral authority
 
@@ -20,7 +20,7 @@ As Mayor, Demidius has authority to:
 - restore and recreate the city's docks; and
 - provide civic leadership during the power vacuum following the invasion and the collapse of the old guild system.
 
-This formalizes much of the work Demidius, [[Aristea Enontie|Aristea-Enontie]], [[Amparo Decoris Ignatius]], and their allies had already begun: feeding the hungry, housing displaced residents, supporting the temples, protecting honest labor, and preventing frightened citizens from becoming another unruly mob.
+This formalizes much of the work Demidius, [Aristea Enontie](Aristea-Enontie), [Amparo Decoris Ignatius](Amparo-Decoris-Ignatius), and their allies had already begun: feeding the hungry, housing displaced residents, supporting the temples, protecting honest labor, and preventing frightened citizens from becoming another unruly mob.
 
 ## The impossible budget
 
@@ -39,30 +39,30 @@ His authority also creates tension with entrenched interests. The Senate has emp
 ## Sequence
 
 1. The old guild and legal systems collapsed, leaving a power vacuum.
-2. Demidius addressed the [[Crafter's Bow]] and redirected many of its members toward protection and relief work.
+2. Demidius addressed the [Crafter's Bow](Crafters-Bow) and redirected many of its members toward protection and relief work.
 3. He continued daily speeches and coordinated rebuilding with Amparo and other allies.
-4. He delivered his [[Address to the Senate of Tradegulf]].
+4. He delivered his [Address to the Senate of Tradegulf](Address-to-the-Senate-of-Tradegulf).
 5. The Senate appointed Demidius Mayor of Tradegulf.
 
 ## Current objective
 
-Rebuild Tradegulf without a tax base, restore its docks and markets, establish a legitimate guard force, and prevent the city's recovery from being captured by gangs, corrupt merchants, or the remnants of the [[Makers Knot]].
+Rebuild Tradegulf without a tax base, restore its docks and markets, establish a legitimate guard force, and prevent the city's recovery from being captured by gangs, corrupt merchants, or the remnants of the [Makers Knot](Makers-Knot).
 
 ---
 
 ## Related pages
 
-- [[Demidius's Plan to Save Tradegulf|Demidius-Plan-to-Save-Tradegulf]]
-- [[Demidius Thorne]]
-- [[Tradegulf]]
-- [[Glistria]]
-- [[Address to the Senate of Tradegulf]]
-- [[Battle for Tradegulf]]
-- [[The Crafter's Bow|Crafter's-Bow]]
-- [[Demidius's Speech to the Crafter's Bow|Demidius-Speech-to-the-Crafters-Bow]]
-- [[Makers Knot|Makers-Knot]]
-- [[Amparo Decoris Ignatius]]
-- [[Aristea Enontie|Aristea-Enontie]]
-- [[Old Nysian Power Vacuum|Old-Nysian-Power-Vacuum]]
-- [[Events and Timeline]]
+- [Demidius's Plan to Save Tradegulf](Demidius-Plan-to-Save-Tradegulf)
+- [Demidius Thorne](Demidius-Thorne)
+- [Tradegulf](Tradegulf)
+- [Glistria](Glistria)
+- [Address to the Senate of Tradegulf](Address-to-the-Senate-of-Tradegulf)
+- [Battle for Tradegulf](Battle-for-Tradegulf)
+- [The Crafter's Bow](Crafter's-Bow)
+- [Demidius's Speech to the Crafter's Bow](Demidius-Speech-to-the-Crafters-Bow)
+- [Makers Knot](Makers-Knot)
+- [Amparo Decoris Ignatius](Amparo-Decoris-Ignatius)
+- [Aristea Enontie](Aristea-Enontie)
+- [Old Nysian Power Vacuum](Old-Nysian-Power-Vacuum)
+- [Events and Timeline](Events-and-Timeline)
 

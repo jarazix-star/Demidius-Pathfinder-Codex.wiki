@@ -2,15 +2,15 @@
 
 ![The Dawnrunner crew singing together in the mess hall while a storm breaks beyond the stern windows](images/dawnrunner/ballad-of-the-dawnrunner.png)
 
-**Type:** Sea shanty of the [[Dawnrunner]] crew
-**Associated vessel:** [[Dawnrunner]]
-**Notable voices:** [[Roy]], [[Demidius Thorne]], and the ship's company
+**Type:** Sea shanty of the [Dawnrunner](Dawnrunner) crew
+**Associated vessel:** [Dawnrunner](Dawnrunner)
+**Notable voices:** [Roy](Roy), [Demidius Thorne](Demidius-Thorne), and the ship's company
 
 *The Ballad of the Dawnrunner* is an affectionate crew song about the people
 who made the galleon a home. Like any proper shanty, it mixes remembered events,
 private jokes, heroic exaggeration, and just enough truth to embarrass everyone
 named in it. Its refrain promises a place aboard for anyone willing to hold the
-line, while its recurring watered-wine joke commemorates [[Zujuck]]'s unfortunate
+line, while its recurring watered-wine joke commemorates [Zujuck](Zujuck)'s unfortunate
 effect on nearby alcohol.
 
 ## Verse I
@@ -111,20 +111,20 @@ effect on nearby alcohol.
 
 ## Crew named in the song
 
-- [[Demidius Thorne]], captain of the Dawnrunner
-- [[Roy]], bard and first mate
-- [[Lilly]], bosun
-- [[Zujuck]], lookout
-- [[Aristea]] and [[Aristea Enontië|Aristea-Enontie]], remembered in the song through her work aboard ship
-- [[Rurd]] and [[Erika]], inventors of varying attitudes toward combustion
-- [[Alecia]] and [[Unni]], healers and musicians
-- [[Shas]] and [[Zel]], protectors of cargo and freedom
-- [[Matthias]] and [[Jenqa the Green Revenger]]
-- [[Bix]], the longest-serving follower of Demidius
+- [Demidius Thorne](Demidius-Thorne), captain of the Dawnrunner
+- [Roy](Roy), bard and first mate
+- [Lilly](Lilly), bosun
+- [Zujuck](Zujuck), lookout
+- [Aristea](Aristea) and [Aristea Enontië](Aristea-Enontie), remembered in the song through her work aboard ship
+- [Rurd](Rurd) and [Erika](Erika), inventors of varying attitudes toward combustion
+- [Alecia](Alecia) and [Unni](Unni), healers and musicians
+- [Shas](Shas) and [Zel](Zel), protectors of cargo and freedom
+- [Matthias](Matthias) and [Jenqa the Green Revenger](Jenqa-the-Green-Revenger)
+- [Bix](Bix), the longest-serving follower of Demidius
 
 ## Related pages
 
-- [[Dawnrunner]]
-- [[Dawnrunner Ship Design|Dawnrunner-Ship-Design]]
-- [[Dawnrunner Crew Quarters|Dawnrunner-Crew-Quarters]]
-- [[Dawnrunner — Captain's Quarters|Dawnrunner-Captains-Quarters]]
+- [Dawnrunner](Dawnrunner)
+- [Dawnrunner Ship Design](Dawnrunner-Ship-Design)
+- [Dawnrunner Crew Quarters](Dawnrunner-Crew-Quarters)
+- [Dawnrunner — Captain's Quarters](Dawnrunner-Captains-Quarters)

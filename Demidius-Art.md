@@ -19,13 +19,13 @@ jewelry into one reference.
 
 ## Signature jewelry
 
-### [[Hermes’ Earrings of Arcane Refrain|Hermes-Earrings-of-Arcane-Refrain]]
+### [Hermes’ Earrings of Arcane Refrain](Hermes-Earrings-of-Arcane-Refrain)
 
 Demidius wears a matched pair of refined gold wing earrings with elongated
 faceted sapphire-blue crystal drops. They are deliberately proportionate:
 visible beside his face without overwhelming it or crossing his jaw.
 
-### [[Eyebrow Piercing of Confidence]]
+### [Eyebrow Piercing of Confidence](Eyebrow-Piercing-of-Confidence)
 
 The piercing is a small piece of artifact jewelry set at the outer eyebrow. It
 glows purple with a restrained violet aura. It is not a forehead gem, tattoo,
@@ -49,8 +49,8 @@ language but must not be silently replaced by the ship's complete heraldry.
 
 ## Related pages
 
-- [[Demidius Thorne]]
-- [[Demidius's Magic Items|Demidius-Magic-Items]]
-- [[Hermes’ Earrings of Arcane Refrain|Hermes-Earrings-of-Arcane-Refrain]]
-- [[Eyebrow Piercing of Confidence]]
-- [[Dawnrunner]]
+- [Demidius Thorne](Demidius-Thorne)
+- [Demidius's Magic Items](Demidius-Magic-Items)
+- [Hermes’ Earrings of Arcane Refrain](Hermes-Earrings-of-Arcane-Refrain)
+- [Eyebrow Piercing of Confidence](Eyebrow-Piercing-of-Confidence)
+- [Dawnrunner](Dawnrunner)

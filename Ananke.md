@@ -26,5 +26,5 @@ Ananke personified necessity, inevitability, and compulsion. In Orphic thought s
 
 ## Related pages
 
-- [[Greek Mythology]]
-- [[Gods and Divine Factions]]
+- [Greek Mythology](Greek-Mythology)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)

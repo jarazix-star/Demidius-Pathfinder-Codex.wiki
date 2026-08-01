@@ -2,7 +2,7 @@
 
 ![Queen Lidda Beaumont visual reference](images/queen-lidda-beaumont-reference.png)
 
-Queen Lidda Beaumont is the ruler of Nysia, the Slayer of War, and a minor goddess of Dueling associated with the War subdomain. Immediately after the deaths at the [[Battle for Tradegulf]] triggered [[The Culling]] early, she killed Ares outside Tradegulf and became one of the clearest examples of the campaign's changing divine order.
+Queen Lidda Beaumont is the ruler of Nysia, the Slayer of War, and a minor goddess of Dueling associated with the War subdomain. Immediately after the deaths at the [Battle for Tradegulf](Battle-for-Tradegulf) triggered [The Culling](The-Culling) early, she killed Ares outside Tradegulf and became one of the clearest examples of the campaign's changing divine order.
 
 ## Confirmed profile
 
@@ -10,12 +10,12 @@ Queen Lidda Beaumont is the ruler of Nysia, the Slayer of War, and a minor godde
 |---|---|
 | Full name | Queen Lidda Beaumont |
 | Realm | Nysia |
-| Seat of rule | [[Arverdon Palace]] |
+| Seat of rule | [Arverdon Palace](Arverdon-Palace) |
 | Titles | Queen of Nysia; Slayer of War; Minor Goddess of Dueling |
 | Divine association | Dueling; War subdomain |
 | Ascension | Publicly proclaimed by the heavens after killing Ares |
-| Known weapon | [[Queen Beaumont's Red-Tasseled Longsword|Queen-Beaumonts-Red-Tasseled-Longsword]]; called “our blade” while addressing [[Perlot]] |
-| Connection to Demidius | Gave him the [[Glasses of Beaumont]] |
+| Known weapon | [Queen Beaumont's Red-Tasseled Longsword](Queen-Beaumonts-Red-Tasseled-Longsword); called “our blade” while addressing [Perlot](Perlot) |
+| Connection to Demidius | Gave him the [Glasses of Beaumont](Glasses-of-Beaumont) |
 
 ## The death of Ares
 
@@ -23,16 +23,16 @@ On June 28, 2026, immediately after the Battle for Tradegulf triggered the Culli
 
 Beaumont drew a red-tasseled longsword, addressed Perlot while calling it “our blade,” and decapitated Ares with a single strike. The heavens then proclaimed her Queen of Nysia, Slayer of War, and Minor Goddess of Dueling. Her victory demonstrated publicly that gods could be challenged, killed, replaced, or reconciled during the new divine upheaval.
 
-The exact nature of Beaumont's relationship with Perlot is partly resolved: the two are the parents of **[[Prince Luis|Prince-Luis]]**. The shared wording surrounding the sword and whether she already possessed divine power before the duel remain unrecorded.
+The exact nature of Beaumont's relationship with Perlot is partly resolved: the two are the parents of **[Prince Luis](Prince-Luis)**. The shared wording surrounding the sword and whether she already possessed divine power before the duel remain unrecorded.
 
 ## Relationship with Demidius
 
 Beaumont later gave Demidius the Glasses of Beaumont. Three times per day, the glasses reveal a creature's alignment unerringly, and three times per day they provide *true seeing*. The circumstances and purpose of the gift have not yet been recorded, but it establishes a continuing alliance, obligation, or relationship between Demidius and the newly ascended queen.
 
-Before the [[Stormspire]] operation, Beaumont also sent Demidius and the party
-to find her operative [[Odysseus]], who had been missing for twenty years.
-They found him imprisoned at [[Misthold]] during a great gathering hosted in
-Rosalind Galeheart's lands and rescued him with the [[Key of Daedalus]].
+Before the [Stormspire](Stormspire) operation, Beaumont also sent Demidius and the party
+to find her operative [Odysseus](Odysseus), who had been missing for twenty years.
+They found him imprisoned at [Misthold](Misthold) during a great gathering hosted in
+Rosalind Galeheart's lands and rescued him with the [Key of Daedalus](Key-of-Daedalus).
 
 ## Appearance
 
@@ -42,9 +42,9 @@ She carries a tall heater shield decorated with a radiant gold sword or compass-
 
 ## Age, ancestry, and Perlot
 
-Beaumont is over **200 years old** and appears to be a **halfling** — in truth, she is a **halfling-shaped aasimar**. Despite her age and status, she remains unmarried. By all appearances she is still waiting for **[[Perlot]]** to propose to her.
+Beaumont is over **200 years old** and appears to be a **halfling** — in truth, she is a **halfling-shaped aasimar**. Despite her age and status, she remains unmarried. By all appearances she is still waiting for **[Perlot](Perlot)** to propose to her.
 
-Her son, **[[Prince Luis|Prince-Luis]]**, was not conventionally conceived — he is **magically created**, but was **blessed by Perlot**. In Beaumont's own view, that blessing only reinforces how much Perlot loves her, rather than raising any doubt about their relationship.
+Her son, **[Prince Luis](Prince-Luis)**, was not conventionally conceived — he is **magically created**, but was **blessed by Perlot**. In Beaumont's own view, that blessing only reinforces how much Perlot loves her, rather than raising any doubt about their relationship.
 
 ## Four Cullings
 
@@ -52,11 +52,11 @@ The coming Culling will be the **fourth** on record, and the fourth that Beaumon
 
 ## Closing Terra Obscura
 
-Beaumont personally responded when her forces were summoned by the alarms the party triggered while trying to steal the reality-altering artifact from [[Terra Obscura]]'s archmage mapmaker. Rather than flee past her, the party — operating as the [[Court of Roses]] — chose to tell her directly what they'd learned and hand over their research. She took the danger seriously: her forces took over Terra Obscura, the mapmaker and his artifact were never seen again, and she personally closed the guild. See [[Terra Obscura]] for the full account.
+Beaumont personally responded when her forces were summoned by the alarms the party triggered while trying to steal the reality-altering artifact from [Terra Obscura](Terra-Obscura)'s archmage mapmaker. Rather than flee past her, the party — operating as the [Court of Roses](Court-of-Roses) — chose to tell her directly what they'd learned and hand over their research. She took the danger seriously: her forces took over Terra Obscura, the mapmaker and his artifact were never seen again, and she personally closed the guild. See [Terra Obscura](Terra-Obscura) for the full account.
 
 ## A secret protector, unknown to her
 
-**[[Aurellion|Grave-Regent]]**, the Grave Regent, repeatedly defeated Beaumont's enemies and saved her personally on multiple occasions during [[The Culling]] — entirely in secret, and possibly while also funding her government outright. As he died at the end of **[[The Assault on the Silent Court|The-Assault-on-the-Silent-Court]]**, he said it was too bad he would not be there to save the queen, a line that deeply worried Demidius. **Confirmed: Beaumont is who he meant.** Whether Beaumont herself has ever known of Aurellion's protection is unrecorded. See [[Aurellion's Resurrection|Aurellions-Resurrection]] for what happened to Aurellion afterward, and [[Strategic Assets]] for this warning tracked as an open threat.
+**[Aurellion](Grave-Regent)**, the Grave Regent, repeatedly defeated Beaumont's enemies and saved her personally on multiple occasions during [The Culling](The-Culling) — entirely in secret, and possibly while also funding her government outright. As he died at the end of **[The Assault on the Silent Court](The-Assault-on-the-Silent-Court)**, he said it was too bad he would not be there to save the queen, a line that deeply worried Demidius. **Confirmed: Beaumont is who he meant.** Whether Beaumont herself has ever known of Aurellion's protection is unrecorded. See [Aurellion's Resurrection](Aurellions-Resurrection) for what happened to Aurellion afterward, and [Strategic Assets](Strategic-Assets) for this warning tracked as an open threat.
 
 ## Information still needed
 
@@ -73,21 +73,21 @@ Beaumont personally responded when her forces were summoned by the alarms the pa
 
 ## Related pages
 
-- [[Quest to Rescue Odysseus]]
-- [[Rescue of the Champions and Blessed|Rescue-of-the-Champions-and-Blessed]]
-- [[Terra Obscura]]
-- [[Court of Roses]]
-- [[Campaign Timeline]]
-- [[Campaign Guide]]
-- [[Grave Regent]]
-- [[The Assault on the Silent Court|The-Assault-on-the-Silent-Court]]
-- [[Aurellion's Resurrection|Aurellions-Resurrection]]
-- [[Strategic Assets]]
-- [[Ares]]
-- [[Perlot]]
-- [[Prince Luis|Prince-Luis]]
-- [[Demidius Thorne]]
-- [[Artifacts]]
-- [[Queen Beaumont's Red-Tasseled Longsword|Queen-Beaumonts-Red-Tasseled-Longsword]]
-- [[People and Places]]
-- [[Notable Figures]]
+- [Quest to Rescue Odysseus](Quest-to-Rescue-Odysseus)
+- [Rescue of the Champions and Blessed](Rescue-of-the-Champions-and-Blessed)
+- [Terra Obscura](Terra-Obscura)
+- [Court of Roses](Court-of-Roses)
+- [Campaign Timeline](Campaign-Timeline)
+- [Campaign Guide](Campaign-Guide)
+- [Grave Regent](Grave-Regent)
+- [The Assault on the Silent Court](The-Assault-on-the-Silent-Court)
+- [Aurellion's Resurrection](Aurellions-Resurrection)
+- [Strategic Assets](Strategic-Assets)
+- [Ares](Ares)
+- [Perlot](Perlot)
+- [Prince Luis](Prince-Luis)
+- [Demidius Thorne](Demidius-Thorne)
+- [Artifacts](Artifacts)
+- [Queen Beaumont's Red-Tasseled Longsword](Queen-Beaumonts-Red-Tasseled-Longsword)
+- [People and Places](People-and-Places)
+- [Notable Figures](Notable-Figures)

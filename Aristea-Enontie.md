@@ -10,10 +10,10 @@ the same soul.*
 > is superseded by the confirmed reincarnation recorded on this page.
 
 **Aristea Enontië** is the reincarnated continuation of
-[[Aristea of the Shifting Tides|Aristea]], whose elven incarnation was killed
-at the [[Battle for Tradegulf]] and whose soul was taken into Tartarus by
-[[Eris]]. After [[Demidius Thorne]] sacrificed the [[Key of Daedalus]] and
-asked [[Persephone]] for “one spring of my own,” Aristea returned to the living
+[Aristea of the Shifting Tides](Aristea), whose elven incarnation was killed
+at the [Battle for Tradegulf](Battle-for-Tradegulf) and whose soul was taken into Tartarus by
+[Eris](Eris). After [Demidius Thorne](Demidius-Thorne) sacrificed the [Key of Daedalus](Key-of-Daedalus) and
+asked [Persephone](Persephone) for “one spring of my own,” Aristea returned to the living
 as a kobold.
 
 The surname **Enontië** means **“reincarnated” in High Elvish**. It distinguishes
@@ -30,8 +30,8 @@ different souls.
 | Previous incarnation | [Aristea of the Shifting Tides](Aristea), mythic half-elf |
 | Class and level | Level 18. Class breakdown carried forward from the pre-reincarnation record (Exploiter Wizard 9 / Crossblooded Wildblooded Sorcerer 1 / Arcane Trickster 7 = 17) and not yet reconciled with the new total; which class received the 18th level is unconfirmed |
 | Alignment | Neutral good |
-| Deity | [[Nereus]] |
-| Divine mantle | [[Animal Lord of the Tides]] |
+| Deity | [Nereus](Nereus) |
+| Divine mantle | [Animal Lord of the Tides](Animal-Lord-of-the-Tides) |
 | Sacred form | Narwhal |
 | Relationship to Demidius | Reincarnated love, cohort, and ally |
 | Group role | Crafter, ray combatant, water-and-cold controller, healer, shapeshifter, and merchant-mage |
@@ -46,7 +46,7 @@ is supplied.
 
 Eris killed Aristea with *death knell*, concealed the death, and pulled her
 soul into Tartarus. Demidius later entered a field of narcissus and
-[[offered the Key of Daedalus to Persephone|Sacrifice-of-the-Key-of-Daedalus]].
+[offered the Key of Daedalus to Persephone](Sacrifice-of-the-Key-of-Daedalus).
 He confessed his love for Aristea, renounced any attempt to force or steal her
 return, and walked away without reclaiming the artifact.
 
@@ -55,7 +55,7 @@ ritual, location and moment of her return, her memories of Tartarus, and any
 conditions attached to Persephone's mercy have not yet been recorded. The Key
 remains sacrificed unless the campaign establishes otherwise.
 
-Aristea later [[reunited with Demidius and Philomela in ravaged Tradegulf|Aristeas-Reincarnation]]
+Aristea later [reunited with Demidius and Philomela in ravaged Tradegulf](Aristeas-Reincarnation)
 while survivors around them distributed food, treated the wounded, and raised
 temporary shelters.
 
@@ -90,7 +90,7 @@ not human with cosmetic scales.
 
 The reference sheet above is her **definitive current appearance**. The
 existing silver-haired half-elven artwork remains canonical for
-[[the deceased elven incarnation|Aristea]].
+[the deceased elven incarnation](Aristea).
 
 ## Open questions
 
@@ -105,26 +105,26 @@ existing silver-haired half-elven artwork remains canonical for
 
 ## Battle beneath the Champions' garrison
 
-During the [[Battle Beneath the Champions' Garrison|Battle-Beneath-the-Champions-Garrison]],
+During the [Battle Beneath the Champions' Garrison](Battle-Beneath-the-Champions-Garrison),
 the false Oros attempted and failed to dominate Aristea. Demidius then exposed
 him as a kobold mortal god of Fel, and Aristea answered immediately with ice
 rays. She helped complete the trial and received **2 Boons**.
 
 ## Related pages
 
-- [[Demidius and Aristea's Engagement|Demidius-and-Aristeas-Engagement]]
-- [[Demidius, Mayor of Tradegulf|Demidius-Mayor-of-Tradegulf]]
+- [Demidius and Aristea's Engagement](Demidius-and-Aristeas-Engagement)
+- [Demidius, Mayor of Tradegulf](Demidius-Mayor-of-Tradegulf)
 
-- [[Aristea's Artifacts and Signature Items|Aristea-Artifacts]]
-- [[Aristea’s Reincarnation|Aristeas-Reincarnation]]
-- [[Aristea of the Shifting Tides|Aristea]]
-- [[Demidius Thorne]]
-- [[One Spring of My Own|Sacrifice-of-the-Key-of-Daedalus]]
-- [[Persephone]]
-- [[Nereus]]
-- [[Animal Lord of the Tides]]
-- [[Party Roster]]
-- [[Dawnrunner]]
+- [Aristea's Artifacts and Signature Items](Aristea-Artifacts)
+- [Aristea’s Reincarnation](Aristeas-Reincarnation)
+- [Aristea of the Shifting Tides](Aristea)
+- [Demidius Thorne](Demidius-Thorne)
+- [One Spring of My Own](Sacrifice-of-the-Key-of-Daedalus)
+- [Persephone](Persephone)
+- [Nereus](Nereus)
+- [Animal Lord of the Tides](Animal-Lord-of-the-Tides)
+- [Party Roster](Party-Roster)
+- [Dawnrunner](Dawnrunner)
 
 ## Engagement to Demidius
 

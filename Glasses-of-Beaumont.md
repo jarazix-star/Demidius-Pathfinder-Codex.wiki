@@ -2,7 +2,7 @@
 
 ![Glasses of Beaumont](images/artifacts/glasses-of-beaumont.png)
 
-The **Glasses of Beaumont** are a magical gift from [[Queen Lidda Beaumont]] to Demidius. Their value lies in information superiority rather than direct force.
+The **Glasses of Beaumont** are a magical gift from [Queen Lidda Beaumont](Queen-Lidda-Beaumont) to Demidius. Their value lies in information superiority rather than direct force.
 
 ## Recorded effects
 
@@ -19,7 +19,7 @@ Beaumont gave the glasses to Demidius after killing Ares during the Culling. The
 
 ## Related pages
 
-- [[Artifacts]]
-- [[Queen Lidda Beaumont]]
-- [[Strategic Assets]]
-- [[Demidius Thorne]]
+- [Artifacts](Artifacts)
+- [Queen Lidda Beaumont](Queen-Lidda-Beaumont)
+- [Strategic Assets](Strategic-Assets)
+- [Demidius Thorne](Demidius-Thorne)

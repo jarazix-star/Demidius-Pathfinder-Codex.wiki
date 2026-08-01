@@ -26,5 +26,5 @@ Triton was the sea-born son of Poseidon and Amphitrite, commonly shown with a hu
 
 ## Related pages
 
-- [[Greek Mythology]]
-- [[Gods and Divine Factions]]
+- [Greek Mythology](Greek-Mythology)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)

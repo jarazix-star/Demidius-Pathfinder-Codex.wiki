@@ -20,7 +20,7 @@ Roy is a level 18 player character, the first mate of the Dawnrunner, and the on
 | Deity | Hestia |
 | Signature instrument | Ocarina |
 | Shipboard position | First mate of the Dawnrunner |
-| Captain | [[Demidius Thorne]] |
+| Captain | [Demidius Thorne](Demidius-Thorne) |
 | Signature talent | Exceptional ability to tell lies |
 | Crew role | Trusted morale leader |
 | Self-description | “The gayest bard ever” |
@@ -45,25 +45,25 @@ Roy is a bard whose confirmed instrument is the ocarina. His exact archetype, pe
 
 Roy's exceptional ability to tell lies is a defining skill. The source of that talent—skill ranks, feats, magic, class abilities, artifacts, or personal aptitude—has not yet been recorded.
 
-His tavern repertoire includes a well-worn set of morale-boosting bawdy limericks (twelve and growing, including Dawnrunner crew-targeted verses); see [[Roy's Favorite Dirty Limericks|Roys-Five-Favorite-Dirty-Limericks]].
+His tavern repertoire includes a well-worn set of morale-boosting bawdy limericks (twelve and growing, including Dawnrunner crew-targeted verses); see [Roy's Favorite Dirty Limericks](Roys-Five-Favorite-Dirty-Limericks).
 
 ## Battle for the Bone Market
 
-During the [[Battle for the Bone Market|Battle-for-the-Bone-Market]], fought after the party defeated [[Aurellion|Grave-Regent]], the party's forces steamrolled the Necropolis's undead army with no unrecoverable losses — though at one point Roy needed a healing potion to stay alive.
+During the [Battle for the Bone Market](Battle-for-the-Bone-Market), fought after the party defeated [Aurellion](Grave-Regent), the party's forces steamrolled the Necropolis's undead army with no unrecoverable losses — though at one point Roy needed a healing potion to stay alive.
 
 ## The Court of Roses
 
-Roy is the character most closely tied to the **[[Court of Roses]]** — the alternate identity the party has used while investigating and sabotaging corrupt institutions in [[Tradegulf]], most notably in bringing down [[Terra Obscura]]'s archmage mapmaker. A fear aura and "suzerain" designation referenced elsewhere in play are tied specifically to Roy and to the Court of Roses as a group, though the exact mechanics have not yet been recorded here.
+Roy is the character most closely tied to the **[Court of Roses](Court-of-Roses)** — the alternate identity the party has used while investigating and sabotaging corrupt institutions in [Tradegulf](Tradegulf), most notably in bringing down [Terra Obscura](Terra-Obscura)'s archmage mapmaker. A fear aura and "suzerain" designation referenced elsewhere in play are tied specifically to Roy and to the Court of Roses as a group, though the exact mechanics have not yet been recorded here.
 
 After the Crown closed Terra Obscura, Roy revealed to the authorities that Demidius was **the Black Rose** — Demidius's individual codename within the Court of Roses — giving them the evidence that led to Demidius's fine and, later, a 250,000 gp bounty. A separate **150,000 gp bounty** was placed on Roy and all his officers.
 
-**Why Roy disappeared, resolved:** Roy had discovered that the Merchant's Guild, [[Terra Obscura]], the Ivory Ladder, and the [[Maker's Knot|Makers-Knot]] were all the same organization — and that they were **slavers**. Rather than telling the party, he gathered his own information and reported it directly to the Crown. This is why he vanished for weeks. Demidius was eventually brought before Prince Luis Beaumont, the Crown's Chief Investigator, at Arverdon Palace, and reunited with Roy there for the first time in weeks. Demidius claimed to know nothing and was released; Roy was kept there longer for further questioning.
+**Why Roy disappeared, resolved:** Roy had discovered that the Merchant's Guild, [Terra Obscura](Terra-Obscura), the Ivory Ladder, and the [Maker's Knot](Makers-Knot) were all the same organization — and that they were **slavers**. Rather than telling the party, he gathered his own information and reported it directly to the Crown. This is why he vanished for weeks. Demidius was eventually brought before Prince Luis Beaumont, the Crown's Chief Investigator, at Arverdon Palace, and reunited with Roy there for the first time in weeks. Demidius claimed to know nothing and was released; Roy was kept there longer for further questioning.
 
 ## Magical girl transformation
 
 Roy has gained the ability to use a magical wand to transform into a magical girl. The transformed appearance retains Roy's current black curls with pink and purple dyed sections and replaces his usual performance attire with layered pink-and-lavender regalia built around heart, star, ribbon, and musical motifs.
 
-The wand's origin and the transformation's exact mechanical effects have not yet been recorded. See [[Roy's Magical Girl Transformation|Roys-Magical-Girl-Transformation]] for the canonical visual reference and current details.
+The wand's origin and the transformation's exact mechanical effects have not yet been recorded. See [Roy's Magical Girl Transformation](Roys-Magical-Girl-Transformation) for the canonical visual reference and current details.
 
 ## Pure mortal among godlings
 
@@ -73,11 +73,11 @@ The current workbook progression gives pure mortals bonus feats at levels 5, 20,
 
 ## Misthold and Stormspire
 
-During [[Queen Lidda Beaumont]]'s mission to recover [[Odysseus]], Roy's
+During [Queen Lidda Beaumont](Queen-Lidda-Beaumont)'s mission to recover [Odysseus](Odysseus), Roy's
 exceptional deception helped the party pass as guards and infiltrate the prison
-at [[Misthold]]. At [[Stormspire]], Roy performed music with
-[[Demidius Thorne]] as part of the public diversion that concealed Odysseus's
-theft of the final [[Scepter of Keto]] component.
+at [Misthold](Misthold). At [Stormspire](Stormspire), Roy performed music with
+[Demidius Thorne](Demidius-Thorne) as part of the public diversion that concealed Odysseus's
+theft of the final [Scepter of Keto](Scepter-of-Keto) component.
 
 ## Open character details
 
@@ -92,7 +92,7 @@ theft of the final [[Scepter of Keto]] component.
 
 ## Battle beneath the Champions' garrison
 
-During the [[Battle Beneath the Champions' Garrison|Battle-Beneath-the-Champions-Garrison]],
+During the [Battle Beneath the Champions' Garrison](Battle-Beneath-the-Champions-Garrison),
 Roy seized control of the enemy shield guardian and turned it against the
 clone or abomination of Fel. The guardian killed the clone, creating the
 decisive opening in a battle that had reduced the party to only three standing
@@ -104,25 +104,25 @@ members. Roy received **3 Boons** for the completed trial.
 
 Roy has since acquired an **adamantine shield guardian** that will be a major part of his identity and adventures going forward. The towering construct is distinguished by adamantine armor, purple arcane light, floral decoration selected by Roy, a devastating **vorpal punch**, and the ability to **absorb spells**.
 
-The guardian's exact name, control item, spell-absorption limits, and full statistics have not yet been recorded. See [[Roy's Adamantine Shield Guardian|Roys-Adamantine-Shield-Guardian]].
+The guardian's exact name, control item, spell-absorption limits, and full statistics have not yet been recorded. See [Roy's Adamantine Shield Guardian](Roys-Adamantine-Shield-Guardian).
 
 ## Related pages
 
-- [[Roy's Favorite Dirty Limericks|Roys-Five-Favorite-Dirty-Limericks]]
-- [[Roy's Magical Girl Transformation|Roys-Magical-Girl-Transformation]]
-- [[Roy's Artifacts and Signature Items|Roy-Artifacts]]
-- [[Roy's Adamantine Shield Guardian|Roys-Adamantine-Shield-Guardian]]
-- [[Party Roster]]
-- [[Demidius Thorne]]
-- [[Godling Bloodlines]]
-- [[Strategic Assets]]
-- [[Lilly]]
-- [[Zujuck]]
-- [[Binky]]
-- [[Court of Roses]]
-- [[Terra Obscura]]
-- [[Maker's Knot|Makers-Knot]]
-- [[Raid on the Maker's Knot|Raid-on-the-Makers-Knot]]
-- [[Prince Luis|Prince-Luis]]
-- [[Arverdon Palace]]
-- [[Battle for the Bone Market|Battle-for-the-Bone-Market]]
+- [Roy's Favorite Dirty Limericks](Roys-Five-Favorite-Dirty-Limericks)
+- [Roy's Magical Girl Transformation](Roys-Magical-Girl-Transformation)
+- [Roy's Artifacts and Signature Items](Roy-Artifacts)
+- [Roy's Adamantine Shield Guardian](Roys-Adamantine-Shield-Guardian)
+- [Party Roster](Party-Roster)
+- [Demidius Thorne](Demidius-Thorne)
+- [Godling Bloodlines](Godling-Bloodlines)
+- [Strategic Assets](Strategic-Assets)
+- [Lilly](Lilly)
+- [Zujuck](Zujuck)
+- [Binky](Binky)
+- [Court of Roses](Court-of-Roses)
+- [Terra Obscura](Terra-Obscura)
+- [Maker's Knot](Makers-Knot)
+- [Raid on the Maker's Knot](Raid-on-the-Makers-Knot)
+- [Prince Luis](Prince-Luis)
+- [Arverdon Palace](Arverdon-Palace)
+- [Battle for the Bone Market](Battle-for-the-Bone-Market)

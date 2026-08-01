@@ -26,5 +26,5 @@ The Moirai—Clotho, Lachesis, and Atropos—spun, measured, and cut the thread 
 
 ## Related pages
 
-- [[Greek Mythology]]
-- [[Gods and Divine Factions]]
+- [Greek Mythology](Greek-Mythology)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)

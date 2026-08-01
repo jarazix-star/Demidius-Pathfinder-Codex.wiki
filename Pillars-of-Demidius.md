@@ -14,7 +14,7 @@ Every major option, artifact, spell, divine ability, and campaign asset should s
 
 Demidius spends probability resources only on rolls that materially alter the encounter or campaign. The core tools are Seven-Pipped Gem, Fortune's Child, Fate's Favored, Make Your Own Luck, the luckstone, Invoke Deity (Luck), rerolls, and post-roll modifiers.
 
-Primary engine: [[Probability Engine|Probability-Engine]]
+Primary engine: [Probability Engine](Probability-Engine)
 
 ## Pillar II — Magical Supremacy
 
@@ -22,7 +22,7 @@ Primary engine: [[Probability Engine|Probability-Engine]]
 
 Demidius removes protections, counters recovery, pierces resistance, and follows with control or enchantment after defenses fall.
 
-Primary engine: [[Magical Supremacy Engine|Magical-Supremacy-Engine]]
+Primary engine: [Magical Supremacy Engine](Magical-Supremacy-Engine)
 
 ## Pillar III — Influence
 
@@ -30,7 +30,7 @@ Primary engine: [[Magical Supremacy Engine|Magical-Supremacy-Engine]]
 
 Charisma, Epic Leadership, the Dawnrunner, political alliances, social magic, and loyal companions turn Demidius into a campaign-scale actor.
 
-Primary engine: [[Influence Engine|Influence-Engine]]
+Primary engine: [Influence Engine](Influence-Engine)
 
 ## Pillar IV — Infrastructure
 
@@ -38,7 +38,7 @@ Primary engine: [[Influence Engine|Influence-Engine]]
 
 The inherited demiplane, Key of Daedalus, Dawnrunner, permanent gates, time manipulation, logistics, and secure recovery determine where and how the party operates.
 
-Primary engine: [[Infrastructure Engine|Infrastructure-Engine]]
+Primary engine: [Infrastructure Engine](Infrastructure-Engine)
 
 ## Pillar V — Divinity
 
@@ -46,7 +46,7 @@ Primary engine: [[Infrastructure Engine|Infrastructure-Engine]]
 
 Hermes's gifts, custom divine abilities, mythic progression, legendary-item development, divine relationships, and Fatal Flaws all belong here.
 
-Primary engine: [[Divine Progression Engine|Divine-Progression-Engine]]
+Primary engine: [Divine Progression Engine](Divine-Progression-Engine)
 
 ## Pillar impact scale
 

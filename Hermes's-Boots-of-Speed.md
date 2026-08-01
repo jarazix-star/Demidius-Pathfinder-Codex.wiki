@@ -2,7 +2,7 @@
 
 ![Hermes's Boots of Speed](images/artifacts/hermes-boots-of-speed.png)
 
-**Hermes's Boots of Speed** are a divine gift from [[Hermes]] to [[Demidius Thorne]]. They function as **boots of striding and springing** and add two scarce encounter powers.
+**Hermes's Boots of Speed** are a divine gift from [Hermes](Hermes) to [Demidius Thorne](Demidius-Thorne). They function as **boots of striding and springing** and add two scarce encounter powers.
 
 ## Continuous effect
 
@@ -23,9 +23,9 @@ The 3/day free-action *haste* is a party-wide action-economy spike and emergency
 
 ## Related pages
 
-- [[Artifacts]]
-- [[Demidius Magic Items|Demidius-Magic-Items]]
-- [[Action Economy Engine]]
-- [[Charisma Engine]]
-- [[Demidius Thorne]]
-- [[Hermes]]
+- [Artifacts](Artifacts)
+- [Demidius Magic Items](Demidius-Magic-Items)
+- [Action Economy Engine](Action-Economy-Engine)
+- [Charisma Engine](Charisma-Engine)
+- [Demidius Thorne](Demidius-Thorne)
+- [Hermes](Hermes)

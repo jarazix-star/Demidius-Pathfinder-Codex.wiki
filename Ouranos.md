@@ -26,5 +26,5 @@ Ouranos was the starry Sky, born from and joined with Gaia to father the Titans,
 
 ## Related pages
 
-- [[Greek Mythology]]
-- [[Gods and Divine Factions]]
+- [Greek Mythology](Greek-Mythology)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)

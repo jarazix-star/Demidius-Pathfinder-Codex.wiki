@@ -4,12 +4,12 @@
 
 Bix is a chaotic-good male grippli godling of Hermes and an officer aboard the Dawnrunner. He has one red eye and one blue eye, is newly married to another member of the ship's standard crew, and is Demidius's longest-serving follower.
 
-Bix is the reincarnation of **[[Paradox]]**, Demidius's deceased half-brother and son of [[Smokey Roberts|Council-of-Seven#smokey-roberts]]. This is now confirmed. **Demidius does not know it.**
+Bix is the reincarnation of **[Paradox](Paradox)**, Demidius's deceased half-brother and son of [Smokey Roberts](Council-of-Seven#smokey-roberts). This is now confirmed. **Demidius does not know it.**
 
 ## Enslavement on Sounon
 
 When the campaign began, Bix was part of an enslaved grippli population on
-[[Sounon]]. The island also held many kuo-toa. Bix was an island resident
+[Sounon](Sounon). The island also held many kuo-toa. Bix was an island resident
 rather than a confirmed member of the shipwrecked group. Who enslaved the
 grippli, how long Bix had been held, and how he and the others were freed remain
 unrecorded.
@@ -77,9 +77,9 @@ Nothing in the current record establishes how the brother died, how reincarnatio
 
 ## Related pages
 
-- [[Demidius Thorne]]
-- [[Party Roster]]
-- [[Strategic Assets]]
-- [[Inherited Demiplane]]
-- [[Zujuck]]
-- [[Lilly]]
+- [Demidius Thorne](Demidius-Thorne)
+- [Party Roster](Party-Roster)
+- [Strategic Assets](Strategic-Assets)
+- [Inherited Demiplane](Inherited-Demiplane)
+- [Zujuck](Zujuck)
+- [Lilly](Lilly)

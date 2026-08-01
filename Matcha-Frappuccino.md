@@ -1,27 +1,27 @@
 # Matcha Frappuccino
 
-The *Matcha Frappuccino* is a galleon and the Dawnrunner's sister ship. [[Maarin]] is its captain, and [[Amparo Decoris Ignatius]] serves as first mate. Its crew will share [[Sounon]] as a home with Demidius's crew of the *[[Dawnrunner]]*.
+The *Matcha Frappuccino* is a galleon and the Dawnrunner's sister ship. [Maarin](Maarin) is its captain, and [Amparo Decoris Ignatius](Amparo-Decoris-Ignatius) serves as first mate. Its crew will share [Sounon](Sounon) as a home with Demidius's crew of the *[Dawnrunner](Dawnrunner)*.
 
 *Matcha Frappuccino* is the ship's current canonical name. Compatibility pages preserve links created under earlier mistaken names.
 
-> **Ship design:** The Matcha now has a dedicated [[canonical exterior, figurehead, sail, flag, and rear-cabin reference|Matcha-Frappuccino-Ship-Design]]. Crew, officers, statistics, and service history remain on this page.
+> **Ship design:** The Matcha now has a dedicated [canonical exterior, figurehead, sail, flag, and rear-cabin reference](Matcha-Frappuccino-Ship-Design). Crew, officers, statistics, and service history remain on this page.
 
 ## From the Pumpkin Spice to the sister galleons
 
-Before the *Matcha Frappuccino* and *Dawnrunner* were built, both allied crews served aboard the *[[Pumpkin Spice]]*. [[Maarin]] captained that earlier ship, with [[Aelwyn]] as her bosun. The two crews split into separate ships after arriving in [[Tradegulf]] following [[The Journey to Nysia|Journey-to-Nysia]]: [[Demidius Thorne]] insisted on commanding his own vessel rather than continuing to share one, so Maarin and Demidius each placed an order with Tradegulf's shipbuilders, the party sold the *Pumpkin Spice*, and the crew took jobs with Tradegulf's local guard while the two new galleons were built. When the crews moved into the two new sister galleons, Aelwyn continued under Maarin as bosun of the *Matcha Frappuccino*.
+Before the *Matcha Frappuccino* and *Dawnrunner* were built, both allied crews served aboard the *[Pumpkin Spice](Pumpkin-Spice)*. [Maarin](Maarin) captained that earlier ship, with [Aelwyn](Aelwyn) as her bosun. The two crews split into separate ships after arriving in [Tradegulf](Tradegulf) following [The Journey to Nysia](Journey-to-Nysia): [Demidius Thorne](Demidius-Thorne) insisted on commanding his own vessel rather than continuing to share one, so Maarin and Demidius each placed an order with Tradegulf's shipbuilders, the party sold the *Pumpkin Spice*, and the crew took jobs with Tradegulf's local guard while the two new galleons were built. When the crews moved into the two new sister galleons, Aelwyn continued under Maarin as bosun of the *Matcha Frappuccino*.
 
 One of the two new galleons' first major operations was
-[[Queen Lidda Beaumont]]'s mission to recover [[Odysseus]] at [[Misthold]].
+[Queen Lidda Beaumont](Queen-Lidda-Beaumont)'s mission to recover [Odysseus](Odysseus) at [Misthold](Misthold).
 The *Matcha Frappuccino* and *Dawnrunner* were teleported to Rosalind
 Galeheart's lands and waited outside Misthold's docks during the infiltration.
-After the [[Key of Daedalus]] carried the rescuers and freed captives back to
+After the [Key of Daedalus](Key-of-Daedalus) carried the rescuers and freed captives back to
 the ships, Maarin stopped pursuit with a tsunami that destroyed more than
 seventy ships of the line and killed countless thousands.
 
 During the retreat from Stormspire, Smokey Roberts supercharged Odysseus's
 curse of losing his way. Almost every other accompanying ship was lost at sea.
 Maarin navigated the *Matcha Frappuccino* to safety by using the completed
-[[Scepter of Keto]], while Demidius's extreme sailing skill preserved the
+[Scepter of Keto](Scepter-of-Keto), while Demidius's extreme sailing skill preserved the
 *Dawnrunner*.
 
 ## Flag, heraldry, and colors
@@ -64,23 +64,23 @@ Across all three proposals, individual ancestry, body shape, personal accessorie
 
 | Officer | Confirmed information |
 |---|---|
-| [[Maarin]] | Captain; level 18 mistsoul undine warpriest and champion of Persephone |
-| [[Okeanikos]] | Level 16 mortal god; Maarin's cohort and worshiper |
-| [[Alley]] | Spymaster; female goblin rogue; worshiper of Hermes; married Tulip immediately before the Odysseus rescue mission |
-| [[Amparo Decoris Ignatius]] | First mate; level 18 undine life oracle and demigod |
-| [[Tulip]] | Head chef and healer; male gnome unicorn-bloodline sorcerer; demigod of Aphrodite; Demidius's half-brother; married Alley immediately before the Odysseus rescue mission; keeps [[Tulip's Top 10 Recipes|Tulips-Top-10-Recipes]] |
-| [[Valax]] | Pure mortal male fighter; officer, exact office not recorded; carries an artifact bow and four of the eight known pieces of the [[Shard of the Shield of Ajax|Shard-of-the-Shield-of-Ajax]] |
-| [[Aelwyn]] | Bosun; formerly bosun of the *Pumpkin Spice* under Maarin; platinum-skinned female paladin; child of Smokey Roberts and Demidius's paternal half-sister; regional folk hero hunted by the Sunken Enclave and cursed by Alexander |
+| [Maarin](Maarin) | Captain; level 18 mistsoul undine warpriest and champion of Persephone |
+| [Okeanikos](Okeanikos) | Level 16 mortal god; Maarin's cohort and worshiper |
+| [Alley](Alley) | Spymaster; female goblin rogue; worshiper of Hermes; married Tulip immediately before the Odysseus rescue mission |
+| [Amparo Decoris Ignatius](Amparo-Decoris-Ignatius) | First mate; level 18 undine life oracle and demigod |
+| [Tulip](Tulip) | Head chef and healer; male gnome unicorn-bloodline sorcerer; demigod of Aphrodite; Demidius's half-brother; married Alley immediately before the Odysseus rescue mission; keeps [Tulip's Top 10 Recipes](Tulips-Top-10-Recipes) |
+| [Valax](Valax) | Pure mortal male fighter; officer, exact office not recorded; carries an artifact bow and four of the eight known pieces of the [Shard of the Shield of Ajax](Shard-of-the-Shield-of-Ajax) |
+| [Aelwyn](Aelwyn) | Bosun; formerly bosun of the *Pumpkin Spice* under Maarin; platinum-skinned female paladin; child of Smokey Roberts and Demidius's paternal half-sister; regional folk hero hunted by the Sunken Enclave and cursed by Alexander |
 | Razin | Officer; exact office not recorded |
-| [[Filius]] | Healer; male Oread, mortal god of the World Tree, and Mystic Theurge |
+| [Filius](Filius) | Healer; male Oread, mortal god of the World Tree, and Mystic Theurge |
 
 The supplied list establishes officer status but does not assign departments or command order beyond Maarin as captain, Amparo as first mate, and Aelwyn as bosun.
 
-The *Matcha Frappuccino* is connected by portal to [[Pete]]'s artificer shop in [[Glistria]]. Pete is the Dawnrunner's male gnome shopkeeper, a petty officer, and a mystery-box merchant. The portal's exact location aboard the ship, operating rules, and security have not yet been recorded.
+The *Matcha Frappuccino* is connected by portal to [Pete](Pete)'s artificer shop in [Glistria](Glistria). Pete is the Dawnrunner's male gnome shopkeeper, a petty officer, and a mystery-box merchant. The portal's exact location aboard the ship, operating rules, and security have not yet been recorded.
 
-After the [[Battle for Tradegulf]], Maarin proposed Aelwyn as [[Dame Mathilda]]'s second. Mathilda agreed to become Lord of the leaderless Sunlit Chain, and Aelwyn's local reputation would lend the succession credibility. Aelwyn's formal appointment remains pending or unrecorded.
+After the [Battle for Tradegulf](Battle-for-Tradegulf), Maarin proposed Aelwyn as [Dame Mathilda](Dame-Mathilda)'s second. Mathilda agreed to become Lord of the leaderless Sunlit Chain, and Aelwyn's local reputation would lend the succession credibility. Aelwyn's formal appointment remains pending or unrecorded.
 
-Aelwyn's reputation is rooted partly in her attack on the slaving operation at Ironclaw Isle, where people were being worked to death in a platinum mine. She killed the Iron Tyrant's heir and daughter; the daughter was a quarter-godling of [[Alexander]] and heir of one of his demigods. Alexander cursed Aelwyn afterward. The Sunken Enclave now has a bounty on Aelwyn and the rest of the party, though its reason for targeting the others remains unknown.
+Aelwyn's reputation is rooted partly in her attack on the slaving operation at Ironclaw Isle, where people were being worked to death in a platinum mine. She killed the Iron Tyrant's heir and daughter; the daughter was a quarter-godling of [Alexander](Alexander) and heir of one of his demigods. Alexander cursed Aelwyn afterward. The Sunken Enclave now has a bounty on Aelwyn and the rest of the party, though its reason for targeting the others remains unknown.
 
 ## Ship statistics
 
@@ -148,14 +148,14 @@ The weapon and ammunition ledger consumes **47 cargo spaces**.
 
 ## Related pages
 
-- [[Matcha Frappuccino — Ship Design|Matcha-Frappuccino-Ship-Design]]
-- [[Maarin]]
-- [[Okeanikos]]
-- [[Wedding of Tulip and Alley]]
-- [[Tulip's Top 10 Recipes|Tulips-Top-10-Recipes]]
-- [[Amparo Decoris Ignatius]]
-- [[Dawnrunner]]
-- [[Strategic Assets]]
-- [[Campaign Guide]]
-- [[Pumpkin Spice]]
-- [[The Journey to Nysia|Journey-to-Nysia]]
+- [Matcha Frappuccino — Ship Design](Matcha-Frappuccino-Ship-Design)
+- [Maarin](Maarin)
+- [Okeanikos](Okeanikos)
+- [Wedding of Tulip and Alley](Wedding-of-Tulip-and-Alley)
+- [Tulip's Top 10 Recipes](Tulips-Top-10-Recipes)
+- [Amparo Decoris Ignatius](Amparo-Decoris-Ignatius)
+- [Dawnrunner](Dawnrunner)
+- [Strategic Assets](Strategic-Assets)
+- [Campaign Guide](Campaign-Guide)
+- [Pumpkin Spice](Pumpkin-Spice)
+- [The Journey to Nysia](Journey-to-Nysia)

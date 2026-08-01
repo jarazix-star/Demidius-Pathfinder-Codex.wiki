@@ -18,7 +18,7 @@ It can also be done by **summoning** the target while holding the Lantern: when 
 
 The Lantern has, in the past, been used to summon and control countless fey, demons, elementals, and other outsiders.
 
-Rumor holds that it was created and used by **the architect of the Abyssal War** to force the powerful demons of [[Tartarus]] to work together, and to summon them out of Tartarus entirely to wage war on the material plane.
+Rumor holds that it was created and used by **the architect of the Abyssal War** to force the powerful demons of [Tartarus](Tartarus) to work together, and to summon them out of Tartarus entirely to wage war on the material plane.
 
 ## Open questions
 
@@ -26,10 +26,10 @@ Rumor holds that it was created and used by **the architect of the Abyssal War**
 - The Lantern's present owner, condition, and whereabouts.
 - Limits on the connection needed to burn a belonging or complete a summoning — proximity, duration, or ritual requirements.
 - Whether the true name or secret it reveals grants any further power over the target beyond knowledge of it.
-- Whether this is the same artifact or tradition of summoning implicated in the [[Terra Obscura]] "key to Tartarus" incident, or an unrelated item.
+- Whether this is the same artifact or tradition of summoning implicated in the [Terra Obscura](Terra-Obscura) "key to Tartarus" incident, or an unrelated item.
 
 ## Related pages
 
-- [[Tartarus]]
-- [[Artifacts]]
-- [[Recovered Artifacts and Magic Items]]
+- [Tartarus](Tartarus)
+- [Artifacts](Artifacts)
+- [Recovered Artifacts and Magic Items](Recovered-Artifacts-and-Magic-Items)

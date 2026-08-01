@@ -2,7 +2,7 @@
 
 ![Canonical four-view turnaround of the Matcha Frappuccino](images/matcha-frappuccino/ship-design/matcha-frappuccino-ship-turnaround.png)
 
-This page records the canonical physical design of the *[[Matcha Frappuccino]]* itself. Crew organization, officers, statistics, upgrades, and service history remain on the main ship page.
+This page records the canonical physical design of the *[Matcha Frappuccino](Matcha-Frappuccino)* itself. Crew organization, officers, statistics, upgrades, and service history remain on the main ship page.
 
 The *Matcha Frappuccino* is a three-masted galleon. Its long hull, pronounced beakhead, two visible gun decks, broad beam, heavy square rig, and high multi-level stern galleries draw on the formidable silhouette associated with **Queen Anne's Revenge**. This is a fantasy campaign design rather than a historical reconstruction. The construction inspiration does not override the ship's own heraldry or identity.
 
@@ -26,7 +26,7 @@ The side views establish the hull proportions, gun-port rhythm, mast spacing, be
 
 The figurehead is a dignified sea-and-tea guardian: an adult feminine undine-like botanical spirit whose long carved hair becomes waves and tea leaves. She holds a single shallow ceremonial cup close to her chest. Her lower form merges into symmetrical wave-and-leaf carving attached directly to the beakhead.
 
-The sculpture uses dark weathered wood, aged pewter, restrained matcha-green enamel, and small cream highlights. It is protective and serene rather than martial. It carries no weapon and is not a portrait of [[Maarin]].
+The sculpture uses dark weathered wood, aged pewter, restrained matcha-green enamel, and small cream highlights. It is protective and serene rather than martial. It carries no weapon and is not a portrait of [Maarin](Maarin).
 
 ## Sails
 
@@ -71,9 +71,9 @@ The design is separated into five ComfyUI reference packs so one subsystem can b
 
 ## Related pages
 
-- [[Matcha Frappuccino]]
-- [[Maarin]]
-- [[Amparo Decoris Ignatius]]
-- [[Dawnrunner]]
-- [[Strategic Assets]]
+- [Matcha Frappuccino](Matcha-Frappuccino)
+- [Maarin](Maarin)
+- [Amparo Decoris Ignatius](Amparo-Decoris-Ignatius)
+- [Dawnrunner](Dawnrunner)
+- [Strategic Assets](Strategic-Assets)
 

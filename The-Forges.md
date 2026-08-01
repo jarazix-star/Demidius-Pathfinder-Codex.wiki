@@ -7,7 +7,7 @@ foundry while conscious slaves and Praxius's chimeric miners labor in the
 hidden underbelly below. This establishes one representative complex, not the
 Forges' unresolved full layout.*
 
-**The Forges** are the industrial heart of the Necropolis, run by **[[Praxius]]**, the Flesh Artisan, as head of its forges under the **[[Silent Council]]**. The forge area itself consists of many buildings that serve as residences for a mix of undead and living slaves.
+**The Forges** are the industrial heart of the Necropolis, run by **[Praxius](Praxius)**, the Flesh Artisan, as head of its forges under the **[Silent Council](Silent-Council)**. The forge area itself consists of many buildings that serve as residences for a mix of undead and living slaves.
 
 ## Two castes of slave
 
@@ -16,7 +16,7 @@ Forges' unresolved full layout.*
 
 ## Chimeric miners
 
-Since Praxius decided to "improve" his workforce, many of his own **chimeric creations** also work as miners, alongside the enslaved living and undead labor force. This is the same caste of chimeric-living slaves credited elsewhere with revolutionizing the Necropolis's mining and smithing output (see [[Praxius]]).
+Since Praxius decided to "improve" his workforce, many of his own **chimeric creations** also work as miners, alongside the enslaved living and undead labor force. This is the same caste of chimeric-living slaves credited elsewhere with revolutionizing the Necropolis's mining and smithing output (see [Praxius](Praxius)).
 
 ## Production
 
@@ -26,7 +26,7 @@ Under Praxius's leadership, the Forges produce low-tier alchemical items, poison
 
 - The exact number and proportion of the two slave castes.
 - How self-deceived "necromancer" slaves are kept unaware of their true status.
-- The layout of the forges and mines, and their relationship to [[Praxius's Tower|Praxius-Tower]] and [[Silent Court]].
+- The layout of the forges and mines, and their relationship to [Praxius's Tower](Praxius-Tower) and [Silent Court](Silent-Court).
 - Whether any slaves have been, or could be, freed or made aware of their condition.
 
 ## Source
@@ -35,8 +35,8 @@ Recorded from Discord chat logs.
 
 ## Related pages
 
-- [[Praxius]]
-- [[Praxius's Tower|Praxius-Tower]]
-- [[Silent Council]]
-- [[Silent Court]]
-- [[Necropolis Expedition|Necropolis-Expedition]]
+- [Praxius](Praxius)
+- [Praxius's Tower](Praxius-Tower)
+- [Silent Council](Silent-Council)
+- [Silent Court](Silent-Court)
+- [Necropolis Expedition](Necropolis-Expedition)

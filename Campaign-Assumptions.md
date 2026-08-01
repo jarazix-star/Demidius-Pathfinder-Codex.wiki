@@ -20,4 +20,4 @@
 - The group has already fought the Lords of Order and the Dogs of War.
 - The workbook's `Gods` sheet is the pre-Arrival roster; `Updated Gods` is the current faction baseline, subject to later campaign events.
 
-See [[Gods and Divine Factions]] and [[Godling Bloodlines]].
+See [Gods and Divine Factions](Gods-and-Divine-Factions) and [Godling Bloodlines](Godling-Bloodlines).

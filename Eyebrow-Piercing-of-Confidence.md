@@ -5,7 +5,7 @@
 The **Eyebrow Piercing of Confidence** is Demidius's unique major artifact,
 worn in the eyes slot. It expresses the strengths and dangers of his
 luck-centered build in a single object: exceptional mental power purchased at
-the cost of more dangerous [[Fatal Flaws]].
+the cost of more dangerous [Fatal Flaws](Fatal-Flaws).
 
 ## Appearance
 
@@ -14,7 +14,7 @@ The artifact is a small, elegant eyebrow piercing with a distinct purple glow. I
 ## Recorded effects
 
 - Grants a +4 luck bonus to Intelligence, Wisdom, and Charisma.
-- [[Fortune's Child|Hermes]] and **Fate's Favored** each increase that luck
+- [Fortune's Child](Hermes) and **Fate's Favored** each increase that luck
   bonus by 1, producing a +6 bonus for Demidius when both apply.
 - Improves spellcasting, social authority, Leadership, Will saves, skill use, and divine-resource capacity through those ability scores.
 - Raises the DC of every Fatal Flaw by 5.
@@ -38,7 +38,7 @@ DC increase are also tracked manually.
 
 ## Related pages
 
-- [[Artifacts]]
-- [[Fatal Flaws]]
-- [[Probability Engine]]
-- [[Demidius Thorne]]
+- [Artifacts](Artifacts)
+- [Fatal Flaws](Fatal-Flaws)
+- [Probability Engine](Probability-Engine)
+- [Demidius Thorne](Demidius-Thorne)

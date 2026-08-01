@@ -2,7 +2,7 @@
 
 ![Interpretive Dawnrunner crew reference for Qarvel Drah'kar](images/qarvel-drahkar-reference-sheet.png)
 
-**Qarvel Drah'kar** is a sea elf petty officer and siege engineer aboard the *[[Dawnrunner]]*. He advocates a commercial model built around sustainable sea hunting, counter-piracy, and limited compensation for recovering stolen goods.
+**Qarvel Drah'kar** is a sea elf petty officer and siege engineer aboard the *[Dawnrunner](Dawnrunner)*. He advocates a commercial model built around sustainable sea hunting, counter-piracy, and limited compensation for recovering stolen goods.
 
 ## Crew profile
 
@@ -41,6 +41,6 @@ Only Qarvel's sea elf ancestry and male identity are recorded. The reference she
 
 ## Related pages
 
-- [[Dawnrunner]]
-- [[Demidius Thorne]]
-- [[Strategic Assets]]
+- [Dawnrunner](Dawnrunner)
+- [Demidius Thorne](Demidius-Thorne)
+- [Strategic Assets](Strategic-Assets)

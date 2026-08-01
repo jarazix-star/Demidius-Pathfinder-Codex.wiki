@@ -44,6 +44,6 @@ The blood should be treated as a catastrophic contamination hazard. Separate sea
 
 ## Related pages
 
-- [[Demidius Thorne]]
-- [[Strategic Assets]]
-- [[Artifacts]]
+- [Demidius Thorne](Demidius-Thorne)
+- [Strategic Assets](Strategic-Assets)
+- [Artifacts](Artifacts)

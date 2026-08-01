@@ -2,7 +2,7 @@
 
 ![Obsidian Bracelet](images/artifacts/auction/obsidian-bracelet.png)
 
-The **Obsidian Bracelet** appears in the [[Grand Artifact Auction]] record, but
+The **Obsidian Bracelet** appears in the [Grand Artifact Auction](Grand-Artifact-Auction) record, but
 no price is listed.
 
 Its material beyond the name, powers, provenance, sale status, seller, buyer,
@@ -13,6 +13,6 @@ volcanic, fire, shadow, or protective mechanics.
 
 ## Related pages
 
-- [[Auction Artifact Catalog]]
-- [[Grand Artifact Auction]]
-- [[Artifacts]]
+- [Auction Artifact Catalog](Auction-Artifact-Catalog)
+- [Grand Artifact Auction](Grand-Artifact-Auction)
+- [Artifacts](Artifacts)

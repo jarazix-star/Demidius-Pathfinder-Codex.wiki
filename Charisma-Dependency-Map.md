@@ -72,9 +72,9 @@ A bonus to the **Charisma score** is not itself a bonus to every Charisma-linked
 
 ## Related pages
 
-- [[Charisma Engine]]
-- [[Demidius Thorne]]
-- [[Seven-Pipped Gem]]
-- [[Fatal Flaws]]
-- [[Campaign Rules]]
-- [[Artifacts]]
+- [Charisma Engine](Charisma-Engine)
+- [Demidius Thorne](Demidius-Thorne)
+- [Seven-Pipped Gem](Seven-Pipped-Gem)
+- [Fatal Flaws](Fatal-Flaws)
+- [Campaign Rules](Campaign-Rules)
+- [Artifacts](Artifacts)

@@ -6,14 +6,14 @@
 relationship with the Cobras and the outcome of any encounter remain
 unrecorded.*
 
-The **Cobras** are a loose criminal network active throughout [[Tradegulf]] and
-[[Glistria]]. They began as street thugs before the Battle for Tradegulf and
+The **Cobras** are a loose criminal network active throughout [Tradegulf](Tradegulf) and
+[Glistria](Glistria). They began as street thugs before the Battle for Tradegulf and
 expanded by absorbing many smaller gangs during the collapse of civic
 authority.
 
 ## Structure and activity
 
-Unlike the [[Champions]], the Cobras are not presently known for attempting to
+Unlike the [Champions](Champions), the Cobras are not presently known for attempting to
 replace municipal government. They hold some territory, but chiefly operate as
 an association of criminals, thieves, violent opportunists, and formerly
 independent gangs.
@@ -28,7 +28,7 @@ The Cobras benefit from:
 
 - unpaid or absent guards;
 - abandoned guild properties and warehouses;
-- panic buying and supply hoarding after [[The Culling]];
+- panic buying and supply hoarding after [The Culling](The-Culling);
 - refugees and residents moving through insecure streets;
 - conflicts among the Crown, Senate, Champions, and Crafter's Bow.
 
@@ -47,7 +47,7 @@ with no recorded public obligations.
 
 ## Related pages
 
-- [[Old Nysian Power Vacuum|Old-Nysian-Power-Vacuum]]
-- [[Champions]]
-- [[The Crafter's Bow|Crafter's-Bow]]
-- [[Glistria]]
+- [Old Nysian Power Vacuum](Old-Nysian-Power-Vacuum)
+- [Champions](Champions)
+- [The Crafter's Bow](Crafter's-Bow)
+- [Glistria](Glistria)

@@ -2,7 +2,7 @@
 
 > **No art yet.**
 
-**Drowsy Dread** is a level-30 mortal god associated with [[Hypnos]] and [[Hecate]], and a **Blessed of Hecate**. The name is a title or epithet rather than a birth name; no other name has been recorded.
+**Drowsy Dread** is a level-30 mortal god associated with [Hypnos](Hypnos) and [Hecate](Hecate), and a **Blessed of Hecate**. The name is a title or epithet rather than a birth name; no other name has been recorded.
 
 ## Confirmed identity
 
@@ -10,7 +10,7 @@
 |---|---|
 | Nature | Mortal god |
 | Character level | 30 |
-| Divine associations | [[Hypnos]] and [[Hecate]] |
+| Divine associations | [Hypnos](Hypnos) and [Hecate](Hecate) |
 | Divine status | Blessed of Hecate |
 | Recorded plan | Put a city to sleep, then gate in an invasion force |
 | Current status | Outcome not recorded |
@@ -35,7 +35,7 @@ Recorded in `DISCORD_CAMPAIGN_DUMP_EXTRACTION_2026-07-28.md` (downtime-actions-a
 
 ## Related pages
 
-- [[Hecate]]
-- [[Hypnos]]
-- [[Gods and Divine Factions]]
-- [[Notable Figures]]
+- [Hecate](Hecate)
+- [Hypnos](Hypnos)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)
+- [Notable Figures](Notable-Figures)

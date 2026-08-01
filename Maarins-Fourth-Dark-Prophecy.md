@@ -2,15 +2,15 @@
 
 > **No art yet.**
 
-**Maarin's Fourth Dark Prophecy** is the vision that established why the [[Necropolis Expedition|Necropolis-Expedition]] happened at all — long an open question on that page. It came from her **Dark Prophecy** Fatal Flaw, the same source as her [[Maarin's Second Dark Prophecy|Maarins-Second-Dark-Prophecy]] and [[Maarin's Third Dark Prophecy|Maarins-First-Dark-Prophecy]].
+**Maarin's Fourth Dark Prophecy** is the vision that established why the [Necropolis Expedition](Necropolis-Expedition) happened at all — long an open question on that page. It came from her **Dark Prophecy** Fatal Flaw, the same source as her [Maarin's Second Dark Prophecy](Maarins-Second-Dark-Prophecy) and [Maarin's Third Dark Prophecy](Maarins-First-Dark-Prophecy).
 
 ## The vision
 
-Maarin saw a future in which the group **did not go to the Necropolis**. In that future, many people died, including **[[Prince Luis|Prince-Luis]]**. The Prince's men rallied afterward and defeated most of the undead they faced, but several of the undead leaders escaped and fled the country.
+Maarin saw a future in which the group **did not go to the Necropolis**. In that future, many people died, including **[Prince Luis](Prince-Luis)**. The Prince's men rallied afterward and defeated most of the undead they faced, but several of the undead leaders escaped and fled the country.
 
 ## The gods' wrath
 
-Shortly after the vision, **[[Hermes]]** and **[[Persephone]]** unleashed their wrath on **[[Siopi]]** and **[[Demidius Thorne]]** directly:
+Shortly after the vision, **[Hermes](Hermes)** and **[Persephone](Persephone)** unleashed their wrath on **[Siopi](Siopi)** and **[Demidius Thorne](Demidius-Thorne)** directly:
 
 - Demidius was cursed to have the bonus granted by his **Suzerain Template cut in half**.
 - Siopi was cursed with a **−20 penalty on all Knowledge checks**.
@@ -21,8 +21,8 @@ When the vision ended, Maarin understood the message clearly: for Siopi and Demi
 
 ## Why it matters
 
-- **Finally explains why the Necropolis Expedition happened**, an open question that had stood on [[Necropolis Expedition|Necropolis-Expedition]] since that page was first written.
-- Directly ties the expedition to the fallout of [[The Attack on the Warehouse|The-Attack-on-the-Warehouse]] and Siopi's Hastur affliction — this is very likely the gods' way of extracting further penance from Siopi and Demidius beyond what was already exacted there, though that link has not been stated outright.
+- **Finally explains why the Necropolis Expedition happened**, an open question that had stood on [Necropolis Expedition](Necropolis-Expedition) since that page was first written.
+- Directly ties the expedition to the fallout of [The Attack on the Warehouse](The-Attack-on-the-Warehouse) and Siopi's Hastur affliction — this is very likely the gods' way of extracting further penance from Siopi and Demidius beyond what was already exacted there, though that link has not been stated outright.
 - The vision's depiction of Prince Luis dying echoes what actually happened at the real Necropolis Expedition: he did die there, though he was later revived through Demidius's ritual.
 
 ## Open questions
@@ -34,16 +34,16 @@ When the vision ended, Maarin understood the message clearly: for Siopi and Demi
 
 ## Related pages
 
-- [[Necropolis Expedition|Necropolis-Expedition]]
-- [[Maarin]]
-- [[Maarin's Second Dark Prophecy|Maarins-Second-Dark-Prophecy]]
-- [[Maarin's Third Dark Prophecy|Maarins-First-Dark-Prophecy]]
-- [[Siopi]]
-- [[Demidius Thorne]]
-- [[Hermes]]
-- [[Persephone]]
-- [[Prince Luis|Prince-Luis]]
-- [[The Attack on the Warehouse|The-Attack-on-the-Warehouse]]
+- [Necropolis Expedition](Necropolis-Expedition)
+- [Maarin](Maarin)
+- [Maarin's Second Dark Prophecy](Maarins-Second-Dark-Prophecy)
+- [Maarin's Third Dark Prophecy](Maarins-First-Dark-Prophecy)
+- [Siopi](Siopi)
+- [Demidius Thorne](Demidius-Thorne)
+- [Hermes](Hermes)
+- [Persephone](Persephone)
+- [Prince Luis](Prince-Luis)
+- [The Attack on the Warehouse](The-Attack-on-the-Warehouse)
 
 ## Source
 

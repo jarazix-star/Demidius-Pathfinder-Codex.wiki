@@ -26,5 +26,5 @@ Harpocrates was the Greek and Roman adaptation of the Egyptian child Horus. A mi
 
 ## Related pages
 
-- [[Greek Mythology]]
-- [[Gods and Divine Factions]]
+- [Greek Mythology](Greek-Mythology)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)

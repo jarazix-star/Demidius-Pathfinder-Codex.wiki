@@ -2,7 +2,7 @@
 
 ![Amparo character reference](images/amparo-reference-sheet.png)
 
-This is [[Amparo Decoris Ignatius]]'s dedicated artifact and
+This is [Amparo Decoris Ignatius](Amparo-Decoris-Ignatius)'s dedicated artifact and
 signature-equipment collection.
 
 ## Consumed divine relic
@@ -10,7 +10,7 @@ signature-equipment collection.
 ### Apple of Discord
 
 Amparo ate an **Apple of Discord**, rising from a one-quarter godling to a
-demigod. The act also gave [[Eris]] a claim over them and began the path on
+demigod. The act also gave [Eris](Eris) a claim over them and began the path on
 which Eris now calls Amparo a future champion.
 
 The Apple was consumed and is not current equipment. Its complete mechanics,
@@ -27,8 +27,8 @@ No other individually named artifact has yet been assigned to Amparo.
 
 ## Related pages
 
-- [[Artifacts]]
-- [[Amparo Decoris Ignatius]]
-- [[Eris]]
-- [[Hestia]]
-- [[Matcha Frappuccino]]
+- [Artifacts](Artifacts)
+- [Amparo Decoris Ignatius](Amparo-Decoris-Ignatius)
+- [Eris](Eris)
+- [Hestia](Hestia)
+- [Matcha Frappuccino](Matcha-Frappuccino)

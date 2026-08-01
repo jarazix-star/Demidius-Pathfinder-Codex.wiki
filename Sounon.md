@@ -2,7 +2,7 @@
 
 ![Map of Sounon](images/locations/sounon-map.png)
 
-**Sounon** is an island in the [[Sunlit Chain]], within the [[Isles of Berres]], where the campaign began in **150 P.A.** Its identity and location were initially unknown to the heroes. It will serve as the shared home of [[Demidius|Demidius Thorne]]'s and [[Maarin]]'s crews, making it the principal home base of the [[Dawnrunner]] and the *[[Matcha Frappuccino]]*.
+**Sounon** is an island in the [Sunlit Chain](Sunlit-Chain), within the [Isles of Berres](Isles-of-Berres), where the campaign began in **150 P.A.** Its identity and location were initially unknown to the heroes. It will serve as the shared home of [Demidius](Demidius-Thorne)'s and [Maarin](Maarin)'s crews, making it the principal home base of the [Dawnrunner](Dawnrunner) and the *[Matcha Frappuccino](Matcha-Frappuccino)*.
 
 ## Campaign significance
 
@@ -11,45 +11,45 @@
 | Campaign origin | The campaign began on Sounon |
 | Starting year | 150 P.A. |
 | Starting situation | A group of shipwreck survivors awoke after ten years in magical stasis without initially knowing which island they were on |
-| Confirmed shipwrecked survivors | [[Siopi]], [[Maarin]], [[Paradox]], [[Kaelen Thorne]], [[Alley]], and [[Tulip]], plus others not yet recalled |
-| Other person present | [[Pete]] was on Sounon, but whether he was shipwrecked is unconfirmed |
-| Starting inhabitants | Numerous kuo-toa and an enslaved grippli population that included [[Bix]] and spiritual leader [[Ulaa]] |
+| Confirmed shipwrecked survivors | [Siopi](Siopi), [Maarin](Maarin), [Paradox](Paradox), [Kaelen Thorne](Kaelen-Thorne), [Alley](Alley), and [Tulip](Tulip), plus others not yet recalled |
+| Other person present | [Pete](Pete) was on Sounon, but whether he was shipwrecked is unconfirmed |
+| Starting inhabitants | Numerous kuo-toa and an enslaved grippli population that included [Bix](Bix) and spiritual leader [Ulaa](Ulaa) |
 | Region | The Sunlit Chain, formerly ruled by Sea Serpent Declan |
 | Current importance | Intended shared home of Demidius's and Maarin's crews |
 | Associated ships | *Dawnrunner* and *Matcha Frappuccino* |
 | Long-term function | Home base for the two captains, their officers, and their crews |
 
-Sounon's role joins two otherwise independent galleons and command structures around a common home. Reliable access is a strategic concern because Poseidon's curse prevents ordinary compass and nighttime celestial navigation throughout the [[Shipbreaker Sea|Campaign Setting#The Shipbreaker Sea]]. The settlement, naval, defensive, and political arrangements needed to support that role have not yet been recorded.
+Sounon's role joins two otherwise independent galleons and command structures around a common home. Reliable access is a strategic concern because Poseidon's curse prevents ordinary compass and nighttime celestial navigation throughout the [Shipbreaker Sea](Campaign-Setting#The-Shipbreaker-Sea). The settlement, naval, defensive, and political arrangements needed to support that role have not yet been recorded.
 
 ## The opening shipwreck and ten-year stasis
 
 The campaign opened with a group of characters shipwrecked on Sounon. Every
 member of that shipwrecked group had spent **ten years in magical stasis**
 before awakening on the island. Some companions remained **asleep and could not
-be woken, harmed, or moved**. Confirmed members included [[Siopi]],
-[[Maarin]], [[Paradox]], [[Kaelen Thorne]], [[Alley]], and [[Tulip]]. Other
+be woken, harmed, or moved**. Confirmed members included [Siopi](Siopi),
+[Maarin](Maarin), [Paradox](Paradox), [Kaelen Thorne](Kaelen-Thorne), [Alley](Alley), and [Tulip](Tulip). Other
 shipwreck survivors were present, but their names have not yet been recovered
 from the campaign record. One early casualty, provisionally called **Josh**,
 was killed by octopuses on the way to the offshore wreck.
 
-[[Pete]] was also on Sounon during the opening events. It is not yet known
+[Pete](Pete) was also on Sounon during the opening events. It is not yet known
 whether he arrived in the same shipwreck, was caught in the same stasis, or was
 already present by another route.
 
 The island was not uninhabited. It held many **kuo-toa** and a population of
 enslaved **grippli**, including Hermes-worshiping natives and later allies such
-as [[Bix]] and spiritual leader [[Ulaa]]. The kuo-toa forced surrendered
+as [Bix](Bix) and spiritual leader [Ulaa](Ulaa). The kuo-toa forced surrendered
 survivors into a **weekly food quota** after trapping them at the offshore
 wreck. A grippli **statue of Hermes** turned would-be thieves into trees.
 
-The survivors later entered the **[[Temple of Poseidon]]**, recovered the true
-**[[Claw of Keto]]** (after first taking a fake claw), completed an olive-tree
+The survivors later entered the **[Temple of Poseidon](Temple-of-Poseidon)**, recovered the true
+**[Claw of Keto](Claw-of-Keto)** (after first taking a fake claw), completed an olive-tree
 tile mural for a divine boon, and fled when undead overran the party and
-consumed [[Paradox]]. Full narrative: [[Awakening on Sounon]].
+consumed [Paradox](Paradox). Full narrative: [Awakening on Sounon](Awakening-on-Sounon).
 
 A recovered witch's journal establishes that the ship and its navigation were
 deliberately sabotaged toward Sounon. It also records that a demigod of Hermes
-was tasked with assembling the [[Scepter of Keto]] for an invasion. The
+was tasked with assembling the [Scepter of Keto](Scepter-of-Keto) for an invasion. The
 journal mentions a recovered claw and rumors concerning the scepter's
 connector, but it does not resolve every participant or motive.
 
@@ -57,9 +57,9 @@ connector, but it does not resolve every participant or motive.
 
 Ulaa later decided that the party's involvement in his people's relocation
 would expose them to further danger. He and most of the grippli purchased
-passage on another ship to an unidentified village or island. [[Pete]], who is
+passage on another ship to an unidentified village or island. [Pete](Pete), who is
 a gnome, stayed with the party; six grippli also remained and became
-Demidius's followers. Ulaa thanked the party and gave them the [[Ember Blade]],
+Demidius's followers. Ulaa thanked the party and gave them the [Ember Blade](Ember-Blade),
 a green-obsidian sword he had stolen years earlier at Hermes's direction.
 
 The party last saw Ulaa when he left them on an island that was destroyed soon
@@ -69,7 +69,7 @@ afterward. His survival and current location are unknown.
 
 The supplied map depicts a tropical island or closely joined island landmass surrounded by open water. Its labeled features are:
 
-- **Temple of Springs** — a ruin or temple complex amid dense palms and water in the northwestern region. Relationship to the **[[Temple of Poseidon]]** of the opening arc is not yet fully mapped.
+- **Temple of Springs** — a ruin or temple complex amid dense palms and water in the northwestern region. Relationship to the **[Temple of Poseidon](Temple-of-Poseidon)** of the opening arc is not yet fully mapped.
 - **Hidden Cove** — a sheltered western inlet below the Temple of Springs.
 - **Village Ruins** — a ruined settlement in the eastern interior, connected by waterways and roads or paths.
 - **Ship Wreck** — a wreck lying offshore to the southwest; site of the kuo-toa trap and food-quota surrender.
@@ -109,19 +109,19 @@ These are planning implications rather than established improvements. No constru
 
 ## Related pages
 
-- [[Campaign Timeline]]
-- [[Campaign Guide]]
-- [[Dawnrunner]]
-- [[Matcha Frappuccino]]
-- [[Demidius Thorne]]
-- [[Maarin]]
-- [[People and Places]]
-- [[Campaign Setting]]
-- [[Sunlit Chain]]
-- [[Awakening on Sounon]]
-- [[Temple of Poseidon]]
-- [[Claw of Keto]]
-- [[Scepter of Keto]]
-- [[Ulaa]]
-- [[The Ember Blade|Ember-Blade]]
-- [[Events and Timeline]]
+- [Campaign Timeline](Campaign-Timeline)
+- [Campaign Guide](Campaign-Guide)
+- [Dawnrunner](Dawnrunner)
+- [Matcha Frappuccino](Matcha-Frappuccino)
+- [Demidius Thorne](Demidius-Thorne)
+- [Maarin](Maarin)
+- [People and Places](People-and-Places)
+- [Campaign Setting](Campaign-Setting)
+- [Sunlit Chain](Sunlit-Chain)
+- [Awakening on Sounon](Awakening-on-Sounon)
+- [Temple of Poseidon](Temple-of-Poseidon)
+- [Claw of Keto](Claw-of-Keto)
+- [Scepter of Keto](Scepter-of-Keto)
+- [Ulaa](Ulaa)
+- [The Ember Blade](Ember-Blade)
+- [Events and Timeline](Events-and-Timeline)

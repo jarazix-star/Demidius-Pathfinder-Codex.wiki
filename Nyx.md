@@ -26,5 +26,5 @@ Nyx was the primordial Night, born near the beginning of creation and mother of 
 
 ## Related pages
 
-- [[Greek Mythology]]
-- [[Gods and Divine Factions]]
+- [Greek Mythology](Greek-Mythology)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)

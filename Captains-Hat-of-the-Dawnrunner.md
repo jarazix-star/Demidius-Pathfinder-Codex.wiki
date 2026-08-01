@@ -3,9 +3,9 @@
 ![Captain's Hat of the Dawnrunner](images/artifacts/captains-hat-of-the-dawnrunner.png)
 
 The **Captain's Hat of the Dawnrunner** is core artifact headgear worn by
-[[Demidius Thorne]]. Its black leather, silver-and-gold edging, winged
+[Demidius Thorne](Demidius-Thorne). Its black leather, silver-and-gold edging, winged
 fleur-de-lis, crimson rose, thorned embroidery, compass ornament, and dark
-plume carry the heraldry of the [[Dawnrunner]].
+plume carry the heraldry of the [Dawnrunner](Dawnrunner).
 
 ## Recorded statistics
 
@@ -42,8 +42,8 @@ The two sailing bonuses are intentionally different: the Dawnrunner receives
 
 ## Related pages
 
-- [[Demidius's Artifacts and Magic Items|Demidius-Magic-Items]]
-- [[Artifacts]]
-- [[Demidius Thorne]]
-- [[Dawnrunner]]
-- [[Matcha Frappuccino]]
+- [Demidius's Artifacts and Magic Items](Demidius-Magic-Items)
+- [Artifacts](Artifacts)
+- [Demidius Thorne](Demidius-Thorne)
+- [Dawnrunner](Dawnrunner)
+- [Matcha Frappuccino](Matcha-Frappuccino)

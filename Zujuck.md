@@ -2,7 +2,7 @@
 
 ![Zujuck character reference sheet](images/zujuck-reference-sheet.png)
 
-Zujuck is a 15th-level chaotic-neutral half-air-elemental demigod and a non-player member of the Dawnrunner's crew. He serves as the ship's lookout and is the brother of [[Lilly]], the bosun. Zujuck has a good heart but terrible impulse control. Both siblings worship Hermes.
+Zujuck is a 15th-level chaotic-neutral half-air-elemental demigod and a non-player member of the Dawnrunner's crew. He serves as the ship's lookout and is the brother of [Lilly](Lilly), the bosun. Zujuck has a good heart but terrible impulse control. Both siblings worship Hermes.
 
 All alcohol in proximity to Zujuck becomes water.
 
@@ -39,7 +39,7 @@ Zujuck's good intentions make him a natural protector of the crew. His poor impu
 
 In Zujuck's proximity, all alcohol becomes water. Zujuck believes Lilly causes this transformation. The phenomenon is centered on his proximity, but its true cause and precise mechanics are not yet documented.
 
-**Confirmed radius:** during a bar crawl the party took through Tradegulf (see [[Court of Roses]] and [[Terra Obscura]]), the effect was observed to reach roughly **10 feet**, repeatedly causing chaos across three or four bars. [[Lilly]] spent the night quietly paying off the affected waitresses. This incident later became evidence used to identify [[Demidius Thorne]] as the Black Rose, since Zujuck's presence was tied specifically to Demidius.
+**Confirmed radius:** during a bar crawl the party took through Tradegulf (see [Court of Roses](Court-of-Roses) and [Terra Obscura](Terra-Obscura)), the effect was observed to reach roughly **10 feet**, repeatedly causing chaos across three or four bars. [Lilly](Lilly) spent the night quietly paying off the affected waitresses. This incident later became evidence used to identify [Demidius Thorne](Demidius-Thorne) as the Black Rose, since Zujuck's presence was tied specifically to Demidius.
 
 Important questions include:
 
@@ -52,7 +52,7 @@ Important questions include:
 
 Until those points are confirmed, the wiki should not assume exceptions or additional effects.
 
-The *[[Dawnrunner]]* works around the problem by providing access to an extradimensional off-duty drinking space described as a dimensional “speakeasy.” Crew members can spend their saved drink rations there beyond the reach of Zujuck's proximity effect. This confirms a spatial workaround rather than an immunity: the alcohol remains outside Zujuck's proximity. The speakeasy's name, entrance, creator, planar mechanics, capacity, staff, security, and precise relationship to the ship remain unrecorded.
+The *[Dawnrunner](Dawnrunner)* works around the problem by providing access to an extradimensional off-duty drinking space described as a dimensional “speakeasy.” Crew members can spend their saved drink rations there beyond the reach of Zujuck's proximity effect. This confirms a spatial workaround rather than an immunity: the alcohol remains outside Zujuck's proximity. The speakeasy's name, entrance, creator, planar mechanics, capacity, staff, security, and precise relationship to the ship remain unrecorded.
 
 ## Family
 
@@ -74,10 +74,10 @@ Both siblings worship Hermes. Lilly is specifically a demigod of Hermes; Zujuck'
 
 ## Related pages
 
-- [[Party Roster]]
-- [[Lilly]]
-- [[Demidius Thorne]]
-- [[Strategic Assets]]
-- [[People and Places]]
-- [[Court of Roses]]
-- [[Terra Obscura]]
+- [Party Roster](Party-Roster)
+- [Lilly](Lilly)
+- [Demidius Thorne](Demidius-Thorne)
+- [Strategic Assets](Strategic-Assets)
+- [People and Places](People-and-Places)
+- [Court of Roses](Court-of-Roses)
+- [Terra Obscura](Terra-Obscura)

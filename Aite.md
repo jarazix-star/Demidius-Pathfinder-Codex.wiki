@@ -26,5 +26,5 @@ Ate personified ruinous delusion, reckless impulse, and the blindness that leads
 
 ## Related pages
 
-- [[Greek Mythology]]
-- [[Gods and Divine Factions]]
+- [Greek Mythology](Greek-Mythology)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)

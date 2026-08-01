@@ -6,17 +6,17 @@
 reliquary, and exact positioning of the participants are artistic
 reconstruction; the four recorded diversion activities are canonical.*
 
-After the [[Escape from Misthold]], the party brought [[Odysseus]] to
-[[Stormspire]] to steal the final component required for the
-[[Scepter of Keto]]. Rather than begin with an open assault, the heroes
+After the [Escape from Misthold](Escape-from-Misthold), the party brought [Odysseus](Odysseus) to
+[Stormspire](Stormspire) to steal the final component required for the
+[Scepter of Keto](Scepter-of-Keto). Rather than begin with an open assault, the heroes
 occupied the floating city's attention with an enormous carnival-like
 gathering for its storm giants.
 
 ## The four-part diversion
 
-- The elven incarnation of [[Aristea]] sold huge quantities of goods.
-- [[Demidius Thorne]] and [[Roy]] entertained the crowds with music.
-- [[Amparo Decoris Ignatius]], [[Tulip]], and others held a cookoff.
+- The elven incarnation of [Aristea](Aristea) sold huge quantities of goods.
+- [Demidius Thorne](Demidius-Thorne) and [Roy](Roy) entertained the crowds with music.
+- [Amparo Decoris Ignatius](Amparo-Decoris-Ignatius), [Tulip](Tulip), and others held a cookoff.
 - Demidius erected the huge pavilion that housed the festivities.
 
 The overlapping market, concert, feast, and competition created the opening
@@ -27,7 +27,7 @@ he slipped away and stole the final Scepter component.
 
 The theft and Odysseus's deliberate sabotage prompted Stormspire to fall from
 the sky. Odysseus intended to destroy an enemy of Nysia and the New Gods even
-at the cost of the unconsenting settlement below. [[Maarin]] used her extreme
+at the cost of the unconsenting settlement below. [Maarin](Maarin) used her extreme
 weather control to arrest the floating city's fall and prevent the impact.
 
 The event therefore combined one of the party's most elaborate peaceful
@@ -45,10 +45,10 @@ diversions with one of Odysseus's most ruthless plans.
 
 ## Related pages
 
-- [[Stormspire]]
-- [[Escape from Misthold]]
-- [[Odysseus]]
-- [[The Storm King]]
-- [[Scepter of Keto]]
-- [[Events and Timeline]]
-- [[Campaign Timeline]]
+- [Stormspire](Stormspire)
+- [Escape from Misthold](Escape-from-Misthold)
+- [Odysseus](Odysseus)
+- [The Storm King](The-Storm-King)
+- [Scepter of Keto](Scepter-of-Keto)
+- [Events and Timeline](Events-and-Timeline)
+- [Campaign Timeline](Campaign-Timeline)

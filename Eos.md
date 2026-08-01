@@ -26,5 +26,5 @@ Eos was the rosy-fingered goddess of dawn who opened heaven for the sun each mor
 
 ## Related pages
 
-- [[Greek Mythology]]
-- [[Gods and Divine Factions]]
+- [Greek Mythology](Greek-Mythology)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)

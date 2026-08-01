@@ -16,12 +16,12 @@ Athena sprang fully armed from Zeus's head and became patron of wisdom, skilled 
 | Alignment | LG |
 | Domains or status | War, Law, Artifice, Knowledge, Protection |
 
-*[[The Mother's Lament|The-Mothers-Lament]]* says Athena cursed Medusa after Poseidon raped her. The book uses Medusa's story as one example of the gods punishing the victims and children associated with the Mothers of Monsters. This is a confirmed claim made by the banned artifact; Athena's response and the account's contested status remain unrecorded.
+*[The Mother's Lament](The-Mothers-Lament)* says Athena cursed Medusa after Poseidon raped her. The book uses Medusa's story as one example of the gods punishing the victims and children associated with the Mothers of Monsters. This is a confirmed claim made by the banned artifact; Athena's response and the account's contested status remain unrecorded.
 
-[[Smokey Roberts|Council-of-Seven#smokey-roberts]] is a demigod of Athena. The
-[[Hellknight Order of the Godclaw]] targeted his bloodline in an attempt to
-produce and raise a new god of war loyal to the order. [[Demidius Thorne]] is a
-confirmed result of that operation. [[Paradox]] was another result and another
+[Smokey Roberts](Council-of-Seven#smokey-roberts) is a demigod of Athena. The
+[Hellknight Order of the Godclaw](Hellknight-Order-of-the-Godclaw) targeted his bloodline in an attempt to
+produce and raise a new god of war loyal to the order. [Demidius Thorne](Demidius-Thorne) is a
+confirmed result of that operation. [Paradox](Paradox) was another result and another
 child of Smokey. Athena's knowledge, approval, opposition, or other response
 to the project remains unrecorded.
 
@@ -35,8 +35,8 @@ to the project remains unrecorded.
 
 ## Related pages
 
-- [[Greek Mythology]]
-- [[Gods and Divine Factions]]
-- [[The Mother's Lament|The-Mothers-Lament]]
-- [[Smokey Roberts|Council-of-Seven#smokey-roberts]]
-- [[Hellknight Order of the Godclaw]]
+- [Greek Mythology](Greek-Mythology)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)
+- [The Mother's Lament](The-Mothers-Lament)
+- [Smokey Roberts](Council-of-Seven#smokey-roberts)
+- [Hellknight Order of the Godclaw](Hellknight-Order-of-the-Godclaw)

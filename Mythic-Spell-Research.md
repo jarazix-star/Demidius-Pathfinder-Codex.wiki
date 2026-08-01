@@ -5,7 +5,7 @@
 ![Demidius and Aristea researching mythic magic within the accelerated demiplane](images/scenes/aristea-demidius-mythic-research.png)
 
 This is a Demidius-specific advancement resource within the
-[[Demidius Optimization]] codex. It records spell-selection strategy rather
+[Demidius Optimization](Demidius-Optimization) codex. It records spell-selection strategy rather
 than general campaign rules.
 
 ## Selection rule
@@ -76,6 +76,6 @@ The full 2,100-entry dataset is in:
 
 ## Epic spell compendium
 
-The campaign's separate 10th- and 11th-level spell reference is available at [[Epic Spells]]. It consolidates 78 arcane and divine source-list entries into 58 unique spell records while preserving which text was directly transcribed, conservatively reconstructed, or remains ambiguous.
+The campaign's separate 10th- and 11th-level spell reference is available at [Epic Spells](Epic-Spells). It consolidates 78 arcane and divine source-list entries into 58 unique spell records while preserving which text was directly transcribed, conservatively reconstructed, or remains ambiguous.
 
 These are post-20 options, not automatic selections. Demidius's campaign rule allowing wizard spells to be cast as divine spells does not by itself grant epic spell slots, learning, preparation, or GM approval.

@@ -2,13 +2,13 @@
 
 ![Maarin character reference](images/maarin-reference-sheet.png)
 
-This is [[Maarin]]'s dedicated artifact and signature-equipment collection.
+This is [Maarin](Maarin)'s dedicated artifact and signature-equipment collection.
 
 ## Campaign artifact association
 
 ### Scepter of Keto
 
-Maarin is strongly associated with the [[Scepter of Keto]]. The party recovered
+Maarin is strongly associated with the [Scepter of Keto](Scepter-of-Keto). The party recovered
 its components so it could bypass Poseidon's navigation curse across the Isles
 of Berres. During the cursed retreat from Stormspire, Maarin found her way
 through the Isles because of the Scepter.
@@ -33,9 +33,9 @@ unrecorded.
 
 ## Related pages
 
-- [[Artifacts]]
-- [[Maarin]]
-- [[Scepter of Keto]]
-- [[Matcha Frappuccino]]
-- [[Persephone]]
-- [[Recovered Artifacts and Magic Items]]
+- [Artifacts](Artifacts)
+- [Maarin](Maarin)
+- [Scepter of Keto](Scepter-of-Keto)
+- [Matcha Frappuccino](Matcha-Frappuccino)
+- [Persephone](Persephone)
+- [Recovered Artifacts and Magic Items](Recovered-Artifacts-and-Magic-Items)

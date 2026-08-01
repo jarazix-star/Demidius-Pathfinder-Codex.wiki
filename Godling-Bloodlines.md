@@ -73,19 +73,19 @@ Greater powers generally require the lesser version, and master powers require b
 
 ## Character connections
 
-- [[Roy]] is the only confirmed pure mortal in the group.
-- [[Amparo Decoris Ignatius]] was born a one-quarter godling of Hestia's bloodline and later became a demigod through an Apple of Discord.
-- [[Zujuck]] is a half-air-elemental demigod.
-- [[Lilly]] is a demigod of Hermes.
-- [[Demidius Thorne]] is identified as a demigod of Aphrodite and advances through custom gifts from Hermes.
-- [[Maarin]] is an undine who began as a one-quarter godling of another bloodline, gained demigod strength through boons, and was adopted by Persephone as her champion.
+- [Roy](Roy) is the only confirmed pure mortal in the group.
+- [Amparo Decoris Ignatius](Amparo-Decoris-Ignatius) was born a one-quarter godling of Hestia's bloodline and later became a demigod through an Apple of Discord.
+- [Zujuck](Zujuck) is a half-air-elemental demigod.
+- [Lilly](Lilly) is a demigod of Hermes.
+- [Demidius Thorne](Demidius-Thorne) is identified as a demigod of Aphrodite and advances through custom gifts from Hermes.
+- [Maarin](Maarin) is an undine who began as a one-quarter godling of another bloodline, gained demigod strength through boons, and was adopted by Persephone as her champion.
 
-The campaign's divine [[Boons]] provide the formal advancement route: 5 Boons for adoption by a deity, 5 Boons to advance to Demigod, and 10 Boons to advance to Mortal God. Boons can also purchase and improve templates or buy Mythic Feats.
+The campaign's divine [Boons](Boons) provide the formal advancement route: 5 Boons for adoption by a deity, 5 Boons to advance to Demigod, and 10 Boons to advance to Mortal God. Boons can also purchase and improve templates or buy Mythic Feats.
 
 ## Related pages
 
-- [[Fatal Flaws]]
-- [[Fatal Flaw Catalog]]
-- [[Gods and Divine Factions]]
-- [[Divine Progression Engine]]
-- [[Campaign Rules]]
+- [Fatal Flaws](Fatal-Flaws)
+- [Fatal Flaw Catalog](Fatal-Flaw-Catalog)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)
+- [Divine Progression Engine](Divine-Progression-Engine)
+- [Campaign Rules](Campaign-Rules)

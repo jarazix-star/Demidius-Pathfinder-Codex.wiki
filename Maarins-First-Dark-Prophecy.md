@@ -4,9 +4,9 @@
 
 *Interpretive scene: the Matcha Frappuccino officers consider the warned future after Filius has been found.*
 
-> **Renumbered.** This page's file name and some older cross-links still say "First," but the user has confirmed this is actually Maarin's **third** confirmed **Dark Prophecy** vision — after the one concerning [[Okeanikos]] ([[Maarin's Second Dark Prophecy|Maarins-Second-Dark-Prophecy]]), and before the one concerning the [[Necropolis Expedition|Necropolis-Expedition]] ([[Maarin's Fourth Dark Prophecy|Maarins-Fourth-Dark-Prophecy]]). Maarin's actual first Dark Prophecy has not yet been recorded. The file itself keeps its original name for link stability.
+> **Renumbered.** This page's file name and some older cross-links still say "First," but the user has confirmed this is actually Maarin's **third** confirmed **Dark Prophecy** vision — after the one concerning [Okeanikos](Okeanikos) ([Maarin's Second Dark Prophecy](Maarins-Second-Dark-Prophecy)), and before the one concerning the [Necropolis Expedition](Necropolis-Expedition) ([Maarin's Fourth Dark Prophecy](Maarins-Fourth-Dark-Prophecy)). Maarin's actual first Dark Prophecy has not yet been recorded. The file itself keeps its original name for link stability.
 
-Shortly after returning from **Yuletown**, [[Maarin]] experienced this vision from the **Dark Prophecy** Fatal Flaw. The vision led the party to [[Filius]], but the catastrophic future it depicted has not occurred and should not be treated as inevitable.
+Shortly after returning from **Yuletown**, [Maarin](Maarin) experienced this vision from the **Dark Prophecy** Fatal Flaw. The vision led the party to [Filius](Filius), but the catastrophic future it depicted has not occurred and should not be treated as inevitable.
 
 ## The vision
 
@@ -18,7 +18,7 @@ As the man fell to his knees, his stone armor crumbled from his body. The world 
 
 ## Gaia awakens
 
-[[Gaia]] awakened and towered over the world, screaming in rage and weeping over the fallen man. When she stamped upon the ground, a rift opened. Gargantuan giants crawled from it with humanoid bodies and serpentine legs, tails, or lower bodies.
+[Gaia](Gaia) awakened and towered over the world, screaming in rage and weeping over the fallen man. When she stamped upon the ground, a rift opened. Gargantuan giants crawled from it with humanoid bodies and serpentine legs, tails, or lower bodies.
 
 The vision accelerated across many years. Gaia, her giants, and the Primordials entered the world and hunted down every pantheon. As each pantheon was destroyed, the cosmos itself appeared to protest and the Material Plane began to shatter.
 
@@ -36,7 +36,7 @@ The figure shook their head and snapped their fingers. A bright flash erased the
 
 The vision led the party to Filius. Its stone-covered victim is therefore identified with Filius, a male Oread, mortal god of the World Tree, and Mystic Theurge. His association with the World Tree explains the staff imagery, although the vision only establishes that the staff **appeared** to be made from a branch of Yggdrasil.
 
-Filius is now alive and serves as a healer aboard the *[[Matcha Frappuccino]]*. Finding him may allow the party to prevent the warned future, but it does not prove the prophecy has been permanently averted.
+Filius is now alive and serves as a healer aboard the *[Matcha Frappuccino](Matcha-Frappuccino)*. Finding him may allow the party to prevent the warned future, but it does not prove the prophecy has been permanently averted.
 
 ## Canonical status
 
@@ -64,10 +64,10 @@ The death of Filius, Gaia's war, destruction of the pantheons, collapse of the M
 
 ## Related pages
 
-- [[Maarin]]
-- [[Filius]]
-- [[Gaia]]
-- [[Fatal Flaw Catalog]]
-- [[Campaign Timeline]]
-- [[Maarin's Second Dark Prophecy|Maarins-Second-Dark-Prophecy]]
-- [[Maarin's Fourth Dark Prophecy|Maarins-Fourth-Dark-Prophecy]]
+- [Maarin](Maarin)
+- [Filius](Filius)
+- [Gaia](Gaia)
+- [Fatal Flaw Catalog](Fatal-Flaw-Catalog)
+- [Campaign Timeline](Campaign-Timeline)
+- [Maarin's Second Dark Prophecy](Maarins-Second-Dark-Prophecy)
+- [Maarin's Fourth Dark Prophecy](Maarins-Fourth-Dark-Prophecy)

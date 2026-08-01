@@ -26,5 +26,5 @@ Polemos personified war itself rather than a particular style of fighting. Greek
 
 ## Related pages
 
-- [[Greek Mythology]]
-- [[Gods and Divine Factions]]
+- [Greek Mythology](Greek-Mythology)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)

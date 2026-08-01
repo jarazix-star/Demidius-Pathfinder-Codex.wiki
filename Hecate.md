@@ -26,10 +26,10 @@ Hecate was a goddess of crossroads, night, torches, spirits, and magic who retai
 
 ## Followers
 
-**[[Drowsy Dread|Drowsy-Dread]]** is a level-30 mortal god and Blessed of Hecate, recorded as plotting to put a city to sleep and gate in an invasion force.
+**[Drowsy Dread](Drowsy-Dread)** is a level-30 mortal god and Blessed of Hecate, recorded as plotting to put a city to sleep and gate in an invasion force.
 
 ## Related pages
 
-- [[Drowsy Dread|Drowsy-Dread]]
-- [[Greek Mythology]]
-- [[Gods and Divine Factions]]
+- [Drowsy Dread](Drowsy-Dread)
+- [Greek Mythology](Greek-Mythology)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)

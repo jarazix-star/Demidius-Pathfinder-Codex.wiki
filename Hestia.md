@@ -26,5 +26,5 @@ Hestia, firstborn child of Kronos and Rhea, embodied the household hearth and th
 
 ## Related pages
 
-- [[Greek Mythology]]
-- [[Gods and Divine Factions]]
+- [Greek Mythology](Greek-Mythology)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)

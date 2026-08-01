@@ -17,7 +17,7 @@ The Probability Engine replaces the former Luck Engine. It includes luck bonuses
 
 Seven-Pipped Gem is a **divine ability**, not an artifact. At 18 HD it grants +9 luck to any d20 roll, increased to +11 by Fortune's Child and Fate's Favored. Gambling and Sleight of Hand use full HD, producing +20. It is declared before the GM announces success or failure and uses an immediate action.
 
-See [[Seven-Pipped Gem|Divine-Abilities]] and CR-05.
+See [Seven-Pipped Gem](Divine-Abilities) and CR-05.
 
 ## Permanent infrastructure
 

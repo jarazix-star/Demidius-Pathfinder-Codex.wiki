@@ -2,11 +2,11 @@
 
 > **No art yet.**
 
-> **Status: Proposed plan, not yet executed.** This page records [[Demidius Thorne]]'s own strategic plan for [[Tradegulf]] following his appointment as [[Demidius, Mayor of Tradegulf|Demidius-Mayor-of-Tradegulf]]. It is a stated intention, not a confirmed sequence of campaign events; individual steps should be moved to past tense in this record only once actually played out.
+> **Status: Proposed plan, not yet executed.** This page records [Demidius Thorne](Demidius-Thorne)'s own strategic plan for [Tradegulf](Tradegulf) following his appointment as [Demidius, Mayor of Tradegulf](Demidius-Mayor-of-Tradegulf). It is a stated intention, not a confirmed sequence of campaign events; individual steps should be moved to past tense in this record only once actually played out.
 
 ## Intent
 
-Restore Tradegulf so it can govern, defend, and prosper without depending permanently on Demidius. His goal is not to remain mayor or become the city's permanent ruler — he intends to leave behind functioning institutions, honest leadership, restored commerce, trained defenders, and a stable government before departing to fulfill his obligations as [[Champion of Hermes|Demidius-Thorne#champion-of-hermes]].
+Restore Tradegulf so it can govern, defend, and prosper without depending permanently on Demidius. His goal is not to remain mayor or become the city's permanent ruler — he intends to leave behind functioning institutions, honest leadership, restored commerce, trained defenders, and a stable government before departing to fulfill his obligations as [Champion of Hermes](Demidius-Thorne#champion-of-hermes).
 
 > "Heroes are not foundations. They are bridges. My duty is not to rule this city forever, but to help you build one that stands long after I am gone."
 
@@ -14,15 +14,15 @@ Restore Tradegulf so it can govern, defend, and prosper without depending perman
 
 Using Knowledge (Nobility), Knowledge (Local), and Diplomacy — accelerated by his ability to shift a creature's attitude for days rather than hours with one minute of effort, and to gather information in ten minutes at a –5 penalty — Demidius intends to determine who currently holds real power in Tradegulf and who might be trusted with power once the immediate crisis passes.
 
-He is looking for a noble family, merchant consortium, guild, or coalition wealthy enough to support the provisional government; people who genuinely want to help and won't immediately surrender to corruption; reliable harbor authorities, shipwright guilds, banks, warehouse owners, and essential suppliers; and respected judges, magistrates, and administrators. He hopes to secure support from the Churches of [[Hermes]], [[Apollo]], and [[Persephone]] — a coalition of respected churches to provide moral legitimacy without making the government appear controlled by a single faith.
+He is looking for a noble family, merchant consortium, guild, or coalition wealthy enough to support the provisional government; people who genuinely want to help and won't immediately surrender to corruption; reliable harbor authorities, shipwright guilds, banks, warehouse owners, and essential suppliers; and respected judges, magistrates, and administrators. He hopes to secure support from the Churches of [Hermes](Hermes), [Apollo](Apollo), and [Persephone](Persephone) — a coalition of respected churches to provide moral legitimacy without making the government appear controlled by a single faith.
 
 ## Step 2. Restore Leadership
 
-Demidius is hoping [[Gideon]] proves a strong leader — a Lawful Good bard of Apollo, persuasive and politically capable, with a Champion's strength and experience. He would not make Gideon permanent mayor immediately, since Gideon will have only recently returned from death and may need time to understand Tradegulf's current condition. A better initial role might be Protector of Tradegulf, Lord Commander, Marshal of Tradegulf, or Commander of the City Guard — letting Gideon become a visible defender while the civilian government stabilizes. If the investigation from Step 1 identifies a trustworthy civilian leader, that person might serve as mayor with Gideon's support; alternatively, Gideon himself may eventually take the office once recovered.
+Demidius is hoping [Gideon](Gideon) proves a strong leader — a Lawful Good bard of Apollo, persuasive and politically capable, with a Champion's strength and experience. He would not make Gideon permanent mayor immediately, since Gideon will have only recently returned from death and may need time to understand Tradegulf's current condition. A better initial role might be Protector of Tradegulf, Lord Commander, Marshal of Tradegulf, or Commander of the City Guard — letting Gideon become a visible defender while the civilian government stabilizes. If the investigation from Step 1 identifies a trustworthy civilian leader, that person might serve as mayor with Gideon's support; alternatively, Gideon himself may eventually take the office once recovered.
 
 ### Resurrection priorities
 
-Demidius can cast *true resurrection* in one round, three times per day, and intends to use this every day while he remains in Tradegulf. His first attempts are for people he personally knows: [[Ulaa]], [[Crystal]], [[Gideon]], [[Siopi]] (though this may fail), and [[Paradox]] (though this will likely fail). If Gideon is restored, Demidius will also restore his sister — not otherwise recorded on the wiki.
+Demidius can cast *true resurrection* in one round, three times per day, and intends to use this every day while he remains in Tradegulf. His first attempts are for people he personally knows: [Ulaa](Ulaa), [Crystal](Crystal), [Gideon](Gideon), [Siopi](Siopi) (though this may fail), and [Paradox](Paradox) (though this will likely fail). If Gideon is restored, Demidius will also restore his sister — not otherwise recorded on the wiki.
 
 After trusted friends and known allies, priority goes to whoever will multiply the city's ability to recover: civic leaders, military commanders, priests and healers, engineers and architects, judges and magistrates, diplomats and negotiators, master shipwrights and craftsmen, merchants with essential supply networks, then other citizens. A master shipwright, healer, or administrator may save more lives over time than another individual warrior.
 
@@ -45,7 +45,7 @@ Exists to restore, administer, and protect Tradegulf — a collection of profess
 | **Town Watch** | Patrol, crime prevention, public order, emergency response |
 | **Harbor Guard** | Dock protection, anti-piracy, customs, anti-smuggling, shipyard security |
 | **Messenger Corps** | Established in honor of Hermes; courier service, dispatches, contact with neighboring settlements, early warning |
-| **Engineering Corps** | Roads, bridges, docks, shipyards, walls, public buildings, cranes; assists [[Aristea Enontië|Aristea-Enontie]]'s reconstruction work |
+| **Engineering Corps** | Roads, bridges, docks, shipyards, walls, public buildings, cranes; assists [Aristea Enontië](Aristea-Enontie)'s reconstruction work |
 | **Medical Corps** | Hospitals, clinics, healing, field-medic training, disease prevention |
 | **Supply Corps** | Food security, warehouse management, equipment distribution, emergency reserves |
 | **Fire Brigade and Disaster Response** | Fire suppression, rescue, collapse response, disaster preparedness |
@@ -64,7 +64,7 @@ The Civic Corps protects Tradegulf; the Hundred accompanies Demidius and takes t
 
 ## Step 5. Rebuild Tradegulf with Aristea
 
-For an adventure or two, Demidius intends to leave [[Aristea Enontië|Aristea-Enontie]] behind to continue rebuilding, using **Mythic Fabricate** to repair damaged objects, rebuild infrastructure, and create items at an extraordinary rate. Two currently unassigned simulacra will remain to assist her.
+For an adventure or two, Demidius intends to leave [Aristea Enontië](Aristea-Enontie) behind to continue rebuilding, using **Mythic Fabricate** to repair damaged objects, rebuild infrastructure, and create items at an extraordinary rate. Two currently unassigned simulacra will remain to assist her.
 
 **Mythic Fabricate capabilities:** converts 100 cubic feet of material per caster level (10 cubic feet per caster level for mineral matter), at one round per 100 cubic feet; Aristea adds her mythic tier to Craft checks for the quality of created items. She can also repair a damaged object or construct — 10 points of damage per caster level, to a maximum of 150 points, in one round regardless of the object's size — and, by expending two uses of mythic power, increase an existing item's hardness and hit points up to twice those of a normal nonmagical object of its size and material.
 
@@ -90,7 +90,7 @@ People need visible proof Tradegulf has a future. Restore public squares, harbor
 
 ## Step 10. Speak with Aphrodite
 
-Before asking his grandmother for anything, Demidius intends to approach her as family: tell her that he loves her and misses her, that [[Philomela Thorne|Philomela-Thorne]] is safe, give her his recent paintings, personally invite her to his wedding (see [[Demidius and Aristea's Engagement|Demidius-and-Aristeas-Engagement]]), tell her about [[Tulip]]'s wedding (see [[Wedding of Tulip and Alley|Wedding-of-Tulip-and-Alley]]), and lament his inability to connect with his other brother — including that he does not know whether that brother still lives, because the memory of him was removed. He plans to give her a masquerade mask and pink diamond earrings with seashell studs. The mask is not a random choice: it speaks to the same concealment at the heart of the "other brother" thread — see **[[Aurellion|Grave-Regent]]**, the Grave Regent, the brother Aphrodite is secretly protecting behind the world's belief that he is dead.
+Before asking his grandmother for anything, Demidius intends to approach her as family: tell her that he loves her and misses her, that [Philomela Thorne](Philomela-Thorne) is safe, give her his recent paintings, personally invite her to his wedding (see [Demidius and Aristea's Engagement](Demidius-and-Aristeas-Engagement)), tell her about [Tulip](Tulip)'s wedding (see [Wedding of Tulip and Alley](Wedding-of-Tulip-and-Alley)), and lament his inability to connect with his other brother — including that he does not know whether that brother still lives, because the memory of him was removed. He plans to give her a masquerade mask and pink diamond earrings with seashell studs. The mask is not a random choice: it speaks to the same concealment at the heart of the "other brother" thread — see **[Aurellion](Grave-Regent)**, the Grave Regent, the brother Aphrodite is secretly protecting behind the world's belief that he is dead.
 
 Only after speaking with genuine affection will he ask about his brother: if his brother still lives, whether Aphrodite can tell him that Demidius loves him and ask whether he knows of any caches of gold or resources that could help bankroll Tradegulf's — or the country's — survival; if his brother does not live, whether she knows where he safeguarded resources meant to protect the people or things he loved.
 
@@ -98,11 +98,11 @@ Only after speaking with genuine affection will he ask about his brother: if his
 
 Demidius also intends to tell Aphrodite that if she brings someone to his wedding, and that someone is his brother, he would be overjoyed. The gifts, affection, and invitation are genuine regardless of whether she can help financially.
 
-**Confirmed directly by the user: the "other brother" described here is [[Aurellion|Grave-Regent]]**, the Grave Regent (the user simply hadn't recalled his name when this plan was first dictated). He is also confirmed as the same figure who formerly owned the [[Inherited Demiplane]] — the two identification threads on this page were always the same person. He is not the unnamed mortal god from the [[Misthold Bloodline Tournament]], who is a known active threat rather than someone Aphrodite is protecting.
+**Confirmed directly by the user: the "other brother" described here is [Aurellion](Grave-Regent)**, the Grave Regent (the user simply hadn't recalled his name when this plan was first dictated). He is also confirmed as the same figure who formerly owned the [Inherited Demiplane](Inherited-Demiplane) — the two identification threads on this page were always the same person. He is not the unnamed mortal god from the [Misthold Bloodline Tournament](Misthold-Bloodline-Tournament), who is a known active threat rather than someone Aphrodite is protecting.
 
-**Why the memory was removed, and why this plan never names him:** Aphrodite showed Demidius directly that Aurellion had survived (see [[Grave Regent|Grave-Regent]] for the full sequence), and Demidius deliberately extracted that specific memory into gems afterward, so he could not reveal Aurellion's survival even under magical compulsion. This plan's careful phrasing — "my other brother," never "Aurellion" — reflects the same caution: Demidius avoids saying the name aloud even in his own private planning, in case something is listening. The masquerade mask he intends to give Aphrodite has a matching practical purpose beyond sentiment: if she brings Aurellion to the wedding, the mask lets him attend in disguise without anyone recognizing him.
+**Why the memory was removed, and why this plan never names him:** Aphrodite showed Demidius directly that Aurellion had survived (see [Grave Regent](Grave-Regent) for the full sequence), and Demidius deliberately extracted that specific memory into gems afterward, so he could not reveal Aurellion's survival even under magical compulsion. This plan's careful phrasing — "my other brother," never "Aurellion" — reflects the same caution: Demidius avoids saying the name aloud even in his own private planning, in case something is listening. The masquerade mask he intends to give Aphrodite has a matching practical purpose beyond sentiment: if she brings Aurellion to the wedding, the mask lets him attend in disguise without anyone recognizing him.
 
-**This step is current, not superseded.** Demidius has since directly met and spoken with Aurellion in person during the aftermath of the [[Necropolis Expedition|Necropolis-Expedition]] — confirmed alive, and the brothers parted on decent terms (a game of chess, mutual recognition, no violence). Aurellion also gave Demidius **the secret to unlock his own vault** before leaving. But that alone hasn't resolved Tradegulf's crisis: **the city's government is broke and the city itself remains ruined**, so the underlying need this step was built around — real money, at scale — is as urgent as ever. Demidius now has two live paths to it rather than one hypothetical: the vault secret directly, and the planned Aphrodite conversation, which he still intends to have. See [[Aurellion's Resurrection|Aurellions-Resurrection]] for the full account of the meeting.
+**This step is current, not superseded.** Demidius has since directly met and spoken with Aurellion in person during the aftermath of the [Necropolis Expedition](Necropolis-Expedition) — confirmed alive, and the brothers parted on decent terms (a game of chess, mutual recognition, no violence). Aurellion also gave Demidius **the secret to unlock his own vault** before leaving. But that alone hasn't resolved Tradegulf's crisis: **the city's government is broke and the city itself remains ruined**, so the underlying need this step was built around — real money, at scale — is as urgent as ever. Demidius now has two live paths to it rather than one hypothetical: the vault secret directly, and the planned Aphrodite conversation, which he still intends to have. See [Aurellion's Resurrection](Aurellions-Resurrection) for the full account of the meeting.
 
 ## Step 11. Transfer Power to the Permanent Mayor
 
@@ -130,23 +130,23 @@ The Tradegulf Civic Corps remains with the city, handed to its permanent mayor. 
 
 ## Related pages
 
-- [[Demidius, Mayor of Tradegulf|Demidius-Mayor-of-Tradegulf]]
-- [[Demidius's Address to the Senate of Tradegulf|Address-to-the-Senate-of-Tradegulf]]
-- [[Tradegulf]]
-- [[Old Nysian Power Vacuum|Old-Nysian-Power-Vacuum]]
-- [[Demidius Thorne]]
-- [[Aristea Enontië|Aristea-Enontie]]
-- [[Gideon]]
-- [[Crystal]]
-- [[Ulaa]]
-- [[Siopi]]
-- [[Paradox]]
-- [[Aphrodite]]
-- [[Hermes]]
-- [[Demidius and Aristea's Engagement|Demidius-and-Aristeas-Engagement]]
-- [[Wedding of Tulip and Alley|Wedding-of-Tulip-and-Alley]]
-- [[Misthold Bloodline Tournament]]
-- [[Notable Figures]]
-- [[Grave Regent]]
-- [[Aurellion's Resurrection|Aurellions-Resurrection]]
-- [[Strategic Assets]]
+- [Demidius, Mayor of Tradegulf](Demidius-Mayor-of-Tradegulf)
+- [Demidius's Address to the Senate of Tradegulf](Address-to-the-Senate-of-Tradegulf)
+- [Tradegulf](Tradegulf)
+- [Old Nysian Power Vacuum](Old-Nysian-Power-Vacuum)
+- [Demidius Thorne](Demidius-Thorne)
+- [Aristea Enontië](Aristea-Enontie)
+- [Gideon](Gideon)
+- [Crystal](Crystal)
+- [Ulaa](Ulaa)
+- [Siopi](Siopi)
+- [Paradox](Paradox)
+- [Aphrodite](Aphrodite)
+- [Hermes](Hermes)
+- [Demidius and Aristea's Engagement](Demidius-and-Aristeas-Engagement)
+- [Wedding of Tulip and Alley](Wedding-of-Tulip-and-Alley)
+- [Misthold Bloodline Tournament](Misthold-Bloodline-Tournament)
+- [Notable Figures](Notable-Figures)
+- [Grave Regent](Grave-Regent)
+- [Aurellion's Resurrection](Aurellions-Resurrection)
+- [Strategic Assets](Strategic-Assets)

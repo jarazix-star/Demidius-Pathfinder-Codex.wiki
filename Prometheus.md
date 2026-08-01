@@ -26,5 +26,5 @@ Prometheus championed humanity, tricked Zeus over sacrificial portions, and stol
 
 ## Related pages
 
-- [[Greek Mythology]]
-- [[Gods and Divine Factions]]
+- [Greek Mythology](Greek-Mythology)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)

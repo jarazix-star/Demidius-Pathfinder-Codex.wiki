@@ -3,18 +3,18 @@
 ![Queen Beaumont's red-tasseled longsword](images/artifacts/queen-beaumont-red-tasseled-longsword.png)
 
 This full-length longsword is the confirmed battle weapon of
-[[Queen Lidda Beaumont]]. It has an ornate gold guard, a red-wrapped hilt, a
+[Queen Lidda Beaumont](Queen-Lidda-Beaumont). It has an ornate gold guard, a red-wrapped hilt, a
 red gemstone, and several long crimson tassels. Its proper name has not yet
 been revealed.
 
 ## Confirmed history
 
-Immediately after the [[Battle for Tradegulf]] triggered [[The Culling]],
-[[Ares]] challenged Beaumont outside Tradegulf. She offered him a chance to
+Immediately after the [Battle for Tradegulf](Battle-for-Tradegulf) triggered [The Culling](The-Culling),
+[Ares](Ares) challenged Beaumont outside Tradegulf. She offered him a chance to
 withdraw and reconcile with the New Gods. When he refused, Beaumont drew this
 sword and decapitated him with one strike.
 
-While drawing it, she addressed [[Perlot]] and called it
+While drawing it, she addressed [Perlot](Perlot) and called it
 “our blade.” That wording confirms a connection between Perlot and the weapon,
 but the exact relationship remains unknown.
 
@@ -30,12 +30,12 @@ campaign's artifacts. The following details are not yet recorded:
 - the nature of its bond with Perlot;
 - whether it can be wielded by anyone other than Beaumont.
 
-It should **not** be confused with the [[Sword of Helios|Dame Mathilda]].
+It should **not** be confused with the [Sword of Helios](Dame-Mathilda).
 
 ## Related pages
 
-- [[Artifacts]]
-- [[Queen Lidda Beaumont]]
-- [[Ares]]
-- [[Battle for Tradegulf]]
-- [[The Culling]]
+- [Artifacts](Artifacts)
+- [Queen Lidda Beaumont](Queen-Lidda-Beaumont)
+- [Ares](Ares)
+- [Battle for Tradegulf](Battle-for-Tradegulf)
+- [The Culling](The-Culling)

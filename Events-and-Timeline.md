@@ -4,7 +4,7 @@
 
 Immediately after defeating the false Oros beneath the Champions' garrison, the party tied themselves to Divine Sources to gain protection against Realm Magic. Demidius established a temple-level bond, replacing the weaker shrine-level source he had possessed before. The individual sources chosen by the other heroes have not yet been recorded.
 
-**Full event:** [[Divine Anchoring|Divine-Anchoring]]
+**Full event:** [Divine Anchoring](Divine-Anchoring)
 
 ![A living chart-table chronicle of the Arrival](images/events/events-and-timeline-v2.png)
 

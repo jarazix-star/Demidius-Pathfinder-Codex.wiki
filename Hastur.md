@@ -2,7 +2,7 @@
 
 > **No canonical portrait yet.** A Demidius-style character LoRA is currently in training; Hastur's campaign portrait is deferred until that process is complete. Only his symbol, the Yellow Sign, is illustrated below.
 
-**Hastur**, also known as **the Yellow King**, is one of the outsider entities who crossed into Zatera alongside [[Fel]] at [[the Arrival|Gods-and-Divine-Factions#the-arrival]]. He is not part of the Greek-derived pantheon and holds no seat among the New Gods, Lords of Order, Neutral Immortal Alliance, Titans, Dogs of War, or Primordials. He is an entity of the Outer Realms in his own right.
+**Hastur**, also known as **the Yellow King**, is one of the outsider entities who crossed into Zatera alongside [Fel](Fel) at [the Arrival](Gods-and-Divine-Factions#the-arrival). He is not part of the Greek-derived pantheon and holds no seat among the New Gods, Lords of Order, Neutral Immortal Alliance, Titans, Dogs of War, or Primordials. He is an entity of the Outer Realms in his own right.
 
 ## Confirmed identity
 
@@ -10,7 +10,7 @@
 |---|---|
 | Titles | Hastur; the Yellow King; the King in Yellow |
 | Nature | One of the Great Old Ones, possibly ranking among the Outer Gods |
-| Origin | The Outer Realms; came to Zatera at the Arrival, alongside [[Fel]] |
+| Origin | The Outer Realms; came to Zatera at the Arrival, alongside [Fel](Fel) |
 | Faction | Unaffiliated with the post-Arrival factions |
 | Symbol | The Yellow Sign |
 | Home realm (traditional lore) | Carcosa, on the shores of the Lake of Hali |
@@ -64,25 +64,25 @@ around hidden chambers, and they actively work to bring innocents into the
 fold by exposing them to the Yellow Sign. The cult's defining themes are
 decadence, disorder, and nihilism.
 
-**This has now been placed in Zatera, through Siopi.** After the Nightmare-gate incident fractured her mind (see below), Siopi's Hastur-aware personality took a cartographer's job at **[[Terra Obscura]]**, began writing a book about Hastur, and used the guild's own presses to print it **en masse**. Around the same time, symbols of the Yellow Sign began appearing around Tradegulf, and people — including party crew members — started falling into the madness that follows exposure to it. This is the campaign's first confirmed Yellow King cult activity, and it matches [[Dream]]'s general rule that this is how Old One cults actually start.
+**This has now been placed in Zatera, through Siopi.** After the Nightmare-gate incident fractured her mind (see below), Siopi's Hastur-aware personality took a cartographer's job at **[Terra Obscura](Terra-Obscura)**, began writing a book about Hastur, and used the guild's own presses to print it **en masse**. Around the same time, symbols of the Yellow Sign began appearing around Tradegulf, and people — including party crew members — started falling into the madness that follows exposure to it. This is the campaign's first confirmed Yellow King cult activity, and it matches [Dream](Dream)'s general rule that this is how Old One cults actually start.
 
 ## Siopi under Hastur's spell
 
-**[[Siopi]]** came under Hastur's spell — the first confirmed instance of his
+**[Siopi](Siopi)** came under Hastur's spell — the first confirmed instance of his
 influence reaching into an actual campaign event rather than remaining
-background lore. In response, the gods sent **[[Leo]]**, then Champion of
+background lore. In response, the gods sent **[Leo](Leo)**, then Champion of
 Hermes, to bring Siopi to justice on their behalf, leading a combined force
-of Hades, Hermes, and Persephone in the **[[The Attack on the
-Warehouse|The-Attack-on-the-Warehouse]]**. **Leo struck Siopi down** as
+of Hades, Hermes, and Persephone in the **[The Attack on the
+Warehouse](The-Attack-on-the-Warehouse)**. **Leo struck Siopi down** as
 she tried to flee, but she did not stay dead: Maarin and Demidius spent
 Boons to petition the gods to cure and spare her, and the gods agreed — at
 the cost of taking her recovered family from her a second time. Siopi
 survived, devastated, left the party, and was later killed off-camera by
-**[[Tenor]]**. She cannot be resurrected. See [[Leo]] and [[Siopi]].
+**[Tenor](Tenor)**. She cannot be resurrected. See [Leo](Leo) and [Siopi](Siopi).
 
-**The mechanism is now confirmed.** Researching ingredients for Terra Obscura's reality-altering ink, Siopi accidentally opened a gate to a [[Nightmare]] realm inside the party's Tradegulf warehouse — breaching a ward that had until then kept [[Nysia]] immune to Nightmare Creatures. Something crossed through the gate and into her mind, fracturing it into multiple personalities. At least one of those personalities became aware of, and came under the spell of, Hastur.
+**The mechanism is now confirmed.** Researching ingredients for Terra Obscura's reality-altering ink, Siopi accidentally opened a gate to a [Nightmare](Nightmare) realm inside the party's Tradegulf warehouse — breaching a ward that had until then kept [Nysia](Nysia) immune to Nightmare Creatures. Something crossed through the gate and into her mind, fracturing it into multiple personalities. At least one of those personalities became aware of, and came under the spell of, Hastur.
 
-That Hastur-aware personality eventually obtained **"the key to Tartarus"** — most likely, though unconfirmed, by opening Terra Obscura's own vaults. **[[Hades]] and [[Persephone]]** together destroyed Terra Obscura in response, killing over 500 people. See [[Terra Obscura]] and [[Tartarus]].
+That Hastur-aware personality eventually obtained **"the key to Tartarus"** — most likely, though unconfirmed, by opening Terra Obscura's own vaults. **[Hades](Hades) and [Persephone](Persephone)** together destroyed Terra Obscura in response, killing over 500 people. See [Terra Obscura](Terra-Obscura) and [Tartarus](Tartarus).
 
 This confirms Hastur is not merely dormant background lore: his influence
 has directly shaped at least one major campaign event.
@@ -108,19 +108,19 @@ has directly shaped at least one major campaign event.
 
 ## Related pages
 
-- [[Leo]]
-- [[Siopi]]
-- [[Necropolis Expedition]]
-- [[Dream]]
-- [[Nightmare]]
-- [[Terra Obscura]]
-- [[Nysia]]
-- [[The Attack on the Warehouse|The-Attack-on-the-Warehouse]]
-- [[Hades]]
-- [[Persephone]]
-- [[Fel]]
-- [[Gods and Divine Factions]]
-- [[Campaign Setting]]
-- [[Campaign Timeline]]
-- [[Events and Timeline]]
-- [[Zatera]]
+- [Leo](Leo)
+- [Siopi](Siopi)
+- [Necropolis Expedition](Necropolis-Expedition)
+- [Dream](Dream)
+- [Nightmare](Nightmare)
+- [Terra Obscura](Terra-Obscura)
+- [Nysia](Nysia)
+- [The Attack on the Warehouse](The-Attack-on-the-Warehouse)
+- [Hades](Hades)
+- [Persephone](Persephone)
+- [Fel](Fel)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)
+- [Campaign Setting](Campaign-Setting)
+- [Campaign Timeline](Campaign-Timeline)
+- [Events and Timeline](Events-and-Timeline)
+- [Zatera](Zatera)

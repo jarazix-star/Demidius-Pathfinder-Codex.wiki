@@ -4,7 +4,7 @@
 
 **Zatera** is the world of the campaign. The supplied world map depicts it in **150 P.A.**, or **150 Post-Arrival**.
 
-The event called the **Arrival** is the coming of [[Fel]], a primordial dragon from the Outer Realms, bringing with him [[Hastur]] (the Yellow King) and other outsider entities. [[Kronos]] was also freed from the Underworld in the same span and the old pantheon split apart as a result, but that split is a consequence of the Arrival, not its namesake — year 0 P.A. is reckoned from Fel's crossing.
+The event called the **Arrival** is the coming of [Fel](Fel), a primordial dragon from the Outer Realms, bringing with him [Hastur](Hastur) (the Yellow King) and other outsider entities. [Kronos](Kronos) was also freed from the Underworld in the same span and the old pantheon split apart as a result, but that split is a consequence of the Arrival, not its namesake — year 0 P.A. is reckoned from Fel's crossing.
 
 ## Major mapped lands
 
@@ -18,17 +18,17 @@ The event called the **Arrival** is the coming of [[Fel]], a primordial dragon f
 | **Polemosland** | Central-southern land beside the Bay of Monsters |
 | **Hoterra** | Large eastern continent |
 | **Prathia** | Large southwestern continent north and east of Nysia |
-| **[[Nysia]]** | Southwestern continent |
+| **[Nysia](Nysia)** | Southwestern continent |
 | **Trazac** | Southern island or narrow continent |
 | **Salleria** | Southeastern continent near Mount Orthrys |
 | **Fritia** | Southern polar or edge-of-map landmass |
-| **[[Isles of Berres]]** | Dense western archipelago within the Shipbreaker Sea; open its regional index for the Sunlit Chain, Sounon, Misthold, and Stormspire maps |
+| **[Isles of Berres](Isles-of-Berres)** | Dense western archipelago within the Shipbreaker Sea; open its regional index for the Sunlit Chain, Sounon, Misthold, and Stormspire maps |
 
 The map shows Lodingen in two separately labeled areas. Whether these are disconnected imperial territories, historical labels, or distinct political divisions has not yet been explained.
 
 ## Named islands and archipelagos
 
-- **[[Isles of Berres]]** — the campaign's starting kingdom and regional map index, including the [[Sunlit Chain]], [[Sounon]], [[Misthold]], and [[Stormspire]].
+- **[Isles of Berres](Isles-of-Berres)** — the campaign's starting kingdom and regional map index, including the [Sunlit Chain](Sunlit-Chain), [Sounon](Sounon), [Misthold](Misthold), and [Stormspire](Stormspire).
 - **Ena's Revenge** — an archipelago between the two mapped Lodingen territories.
 - **The Chamenes** — a name applied to several scattered island groups across the world map.
 - **Kular** — a small island south of the central Chamenes.
@@ -62,7 +62,7 @@ The Citadel of Order's name suggests a relationship to the Lords of Order, but i
 
 ## Nysia and the campaign region
 
-The map places [[Nysia]] in the far southwest, adjoining or closely
+The map places [Nysia](Nysia) in the far southwest, adjoining or closely
 associated with Prathia and facing the Dancing Sea. The printed map label is
 **Nysia**. The Isles of
 Berres lie to the northwest across the Shipbreaker Sea. This provides global
@@ -70,9 +70,9 @@ context for the heroes' Berresian origin and their Nysian operations, but
 does not define exact routes or distances between Sounon, Tradegulf, and
 modern Nysia.
 
-Open [[Nysia]] for the continental index. From there, continue to
-[[Old Nysia]] for the historical regional map and [[Glistria]] for the
-detailed city map. See [[Isles of Berres]] for the campaign archipelago and
+Open [Nysia](Nysia) for the continental index. From there, continue to
+[Old Nysia](Old-Nysia) for the historical regional map and [Glistria](Glistria) for the
+detailed city map. See [Isles of Berres](Isles-of-Berres) for the campaign archipelago and
 its own mapped regions.
 
 ## Scale and limitations
@@ -81,7 +81,7 @@ The printed scale runs from 0 to 2,500 miles. The map is suitable for continenta
 
 ## Open details
 
-- The exact route, purpose, and date of Fel's crossing, and the identities and current activity of [[Hastur]] and any other outsiders who arrived with him.
+- The exact route, purpose, and date of Fel's crossing, and the identities and current activity of [Hastur](Hastur) and any other outsiders who arrived with him.
 - The political borders and capitals of the major lands in 150 P.A.
 - The relationship between the two areas labeled Lodingen.
 - The identity and distribution of the Chamenes island groups.
@@ -90,13 +90,13 @@ The printed scale runs from 0 to 2,500 miles. The map is suitable for continenta
 
 ## Related pages
 
-- [[Campaign Setting]]
-- [[Campaign Timeline]]
-- [[Isles of Berres]]
-- [[Nysia]]
-- [[Sounon]]
-- [[Sunlit Chain]]
-- [[Old Nysia]]
-- [[Council of Seven]]
-- [[Fel]]
-- [[Gods and Divine Factions]]
+- [Campaign Setting](Campaign-Setting)
+- [Campaign Timeline](Campaign-Timeline)
+- [Isles of Berres](Isles-of-Berres)
+- [Nysia](Nysia)
+- [Sounon](Sounon)
+- [Sunlit Chain](Sunlit-Chain)
+- [Old Nysia](Old-Nysia)
+- [Council of Seven](Council-of-Seven)
+- [Fel](Fel)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)

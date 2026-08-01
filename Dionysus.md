@@ -26,5 +26,5 @@ Dionysus was the god of wine, ecstasy, theater, and transformed identity, born f
 
 ## Related pages
 
-- [[Greek Mythology]]
-- [[Gods and Divine Factions]]
+- [Greek Mythology](Greek-Mythology)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)

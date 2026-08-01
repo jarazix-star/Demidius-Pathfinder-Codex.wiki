@@ -2,7 +2,7 @@
 
 ![Demidius Thorne with his gold tattoos, artifact piercing, and emerging Aphroditean eyes](images/demidius-reference-sheet-divine-growth.png)
 
-See the dedicated [[Demidius — Canonical Art|Demidius-Art]] page for the
+See the dedicated [Demidius — Canonical Art](Demidius-Art) page for the
 current identity reference, including close views of Hermes' earrings and the
 glowing purple eyebrow piercing.
 
@@ -29,11 +29,11 @@ The rapier remains a thematic backup weapon. Personal weapon damage is not the s
 | Class identity | Oracle (Spirit Guide) and divine spellcaster |
 | Campaign role | Captain, face, controller, Suzerain, and party enabler |
 | Divine relationships | Demigod of Aphrodite; Champion of Hermes after three completed Hermes trials |
-| Parents | [[Philomela Thorne]], mother; [[Smokey Roberts|Council-of-Seven#smokey-roberts]], father |
-| Siblings | Deceased siblings [[Siopi]] and [[Paradox]]; [[Tulip]], [[Aelwyn]], another deceased brother, and others not yet identified |
+| Parents | [Philomela Thorne](Philomela-Thorne), mother; [Smokey Roberts](Council-of-Seven#smokey-roberts), father |
+| Siblings | Deceased siblings [Siopi](Siopi) and [Paradox](Paradox); [Tulip](Tulip), [Aelwyn](Aelwyn), another deceased brother, and others not yet identified |
 | Birthplace | Lodingen |
-| Childhood home | [[Motu Leilani]] |
-| Strategic base | The Dawnrunner, inherited demiplane, and [[Kiss from a Rose]] hostel |
+| Childhood home | [Motu Leilani](Motu-Leilani) |
+| Strategic base | The Dawnrunner, inherited demiplane, and [Kiss from a Rose](Kiss-from-a-Rose) hostel |
 | Signature statistic | Charisma |
 | Signature ability | Seven-Pipped Gem |
 | Legendary item | Eyebrow Piercing of Confidence |
@@ -44,9 +44,9 @@ The rapier remains a thematic backup weapon. Personal weapon damage is not the s
 
 Demidius is a handsome, lean, clean-shaven musetouched aasimar. His canonical identity has strong dark eyebrows, blue-violet almond-shaped eyes, refined high cheekbones, a straight elegant nose, a handsome defined but non-square jaw, warm olive-tan skin, and a subtle but visible cleft chin. His long, dense, dark hair is naturally wavy-to-curly, with a stable hairline, loose face-framing curls, and generous natural volume. These facial and hair traits do not change between costumes or scenes.
 
-The primary likeness reference depicts Demidius before his later divine growth: his eyes are naturally blue-violet and the gold tattoos are not yet present. Current depictions preserve that exact face and hair while adding a slight luminous pink-purple shift to his eyes and the later metallic-gold tattoos. His default colors are black, silver, crimson, and gold, and his Dawnrunner presentation uses roses, thorns, wings, and the fleur-de-lis. He wears [[Hermes’ Earrings of Arcane Refrain|Hermes-Earrings-of-Arcane-Refrain]], a matched pair with sculpted gold wing fittings and elongated faceted sapphire-blue crystal drops in slender pointed gold frames. The drops hang beside the neck without crossing his cheek or jaw. His standard outfit includes an ivory-white ruffled shirt worn unbuttoned and low-open beneath his black-and-gold Dawnrunner coat. The ruffles frame the chest opening; he is not shirtless.
+The primary likeness reference depicts Demidius before his later divine growth: his eyes are naturally blue-violet and the gold tattoos are not yet present. Current depictions preserve that exact face and hair while adding a slight luminous pink-purple shift to his eyes and the later metallic-gold tattoos. His default colors are black, silver, crimson, and gold, and his Dawnrunner presentation uses roses, thorns, wings, and the fleur-de-lis. He wears [Hermes’ Earrings of Arcane Refrain](Hermes-Earrings-of-Arcane-Refrain), a matched pair with sculpted gold wing fittings and elongated faceted sapphire-blue crystal drops in slender pointed gold frames. The drops hang beside the neck without crossing his cheek or jaw. His standard outfit includes an ivory-white ruffled shirt worn unbuttoned and low-open beneath his black-and-gold Dawnrunner coat. The ruffles frame the chest opening; he is not shirtless.
 
-His permanent identifying details are metallic-gold rose-and-vine tattoos along the outer upper chest and pectoral edges, metallic-gold thorn tattoos over the backs of his hands and fingers, and the small glowing-purple [[Eyebrow Piercing of Confidence]]. The center of his chest and sternum remain bare, and he has no tattoos on his face or neck. The piercing is elegant artifact jewelry, not a painted mark or scar.
+His permanent identifying details are metallic-gold rose-and-vine tattoos along the outer upper chest and pectoral edges, metallic-gold thorn tattoos over the backs of his hands and fingers, and the small glowing-purple [Eyebrow Piercing of Confidence](Eyebrow-Piercing-of-Confidence). The center of his chest and sternum remain bare, and he has no tattoos on his face or neck. The piercing is elegant artifact jewelry, not a painted mark or scar.
 
 ## Personal heraldry
 
@@ -65,9 +65,9 @@ complete ship heraldry, or the Matcha Frappuccino's flag.
 
 ## Magic items
 
-- **[[Hermes’ Earrings of Arcane Refrain|Hermes-Earrings-of-Arcane-Refrain]]:** grants **Quicken Spell**, **Reach Spell**, and **Selective Spell** while worn.
+- **[Hermes’ Earrings of Arcane Refrain](Hermes-Earrings-of-Arcane-Refrain):** grants **Quicken Spell**, **Reach Spell**, and **Selective Spell** while worn.
 
-See [[Demidius's Artifacts and Magic Items|Demidius-Magic-Items]] for the separate artifact and magic-item
+See [Demidius's Artifacts and Magic Items](Demidius-Magic-Items) for the separate artifact and magic-item
 index.
 
 As Demidius's Aphroditean power grows, his eyes are shifting into a luminous blend of pink and purple. This newer eye color is used for his primary reference art. Older blue-eyed artwork and earlier approved costumes remain valid depictions and do not require retroactive alteration.
@@ -78,15 +78,15 @@ As Demidius's Aphroditean power grows, his eyes are shifting into a luminous ble
 
 Demidius first became Blessed of Hermes after completing two trials. He later
 completed his third Hermes trial during the
-[[Battle Beneath the Champions' Garrison|Battle-Beneath-the-Champions-Garrison]],
+[Battle Beneath the Champions' Garrison](Battle-Beneath-the-Champions-Garrison),
 where he exposed the false Oros, stripped the kobold mortal god of Fel's
 protections, and helped save the party. With Hermes's Champion office vacant
-— [[Leo]], the previous Champion, died at the [[Necropolis Expedition]] with
+— [Leo](Leo), the previous Champion, died at the [Necropolis Expedition](Necropolis-Expedition) with
 his soul locked beyond recovery — Demidius became the god's unique Champion
 and a leader among Hermes's followers. Demidius's own suggestion — throwing
-livestock and bombs into the Feeding Pits — opened the [[Battle of the
-Feeding Pits|Battle-of-the-Feeding-Pits]] that Leo led and ultimately died
-in, fighting [[Vorun]].
+livestock and bombs into the Feeding Pits — opened the [Battle of the
+Feeding Pits](Battle-of-the-Feeding-Pits) that Leo led and ultimately died
+in, fighting [Vorun](Vorun).
 
 He retains the Advanced simple template from the Blessed stage and gains two
 additional godly powers drawn from Hermes's domains. Those powers have not yet
@@ -97,84 +97,84 @@ The false Oros's personal name and the real Oros's fate remain unknown.
 
 ## Early life in Lodingen
 
-Demidius was born in Lodingen, though his memories of that time are faint and fragmented. He remembers stern figures in ornate armor monitoring his meals, moods, and dreams and subjecting him to endless tests as if he were a rare specimen. His mother, [[Philomela Thorne]], seemed distant and shadowlike until the day she spirited him away. Demidius still remembers the fear on her face as they fled.
+Demidius was born in Lodingen, though his memories of that time are faint and fragmented. He remembers stern figures in ornate armor monitoring his meals, moods, and dreams and subjecting him to endless tests as if he were a rare specimen. His mother, [Philomela Thorne](Philomela-Thorne), seemed distant and shadowlike until the day she spirited him away. Demidius still remembers the fear on her face as they fled.
 
-Philomela later told him that they had escaped the [[Hellknight Order of the Godclaw]].
+Philomela later told him that they had escaped the [Hellknight Order of the Godclaw](Hellknight-Order-of-the-Godclaw).
 
 The Godclaw was attempting to raise an Athena-descended demigod into a new god
 of war loyal to the order. It targeted Demidius's father,
-[[Smokey Roberts|Council-of-Seven#smokey-roberts]], because Smokey is a
-demigod of [[Athena]], then used attractive women to produce children through
+[Smokey Roberts](Council-of-Seven#smokey-roberts), because Smokey is a
+demigod of [Athena](Athena), then used attractive women to produce children through
 him for the project. Demidius is a confirmed result. A later account also
-identifies [[Paradox]] as another result and child of Smokey Roberts. Whether
+identifies [Paradox](Paradox) as another result and child of Smokey Roberts. Whether
 Smokey, Philomela, the other women, or Athena knew the program's true purpose
 remains unrecorded.
 
 ## Motu Leilani
 
-Mother and son fled deep into the Isles of Berres and found sanctuary on [[Motu Leilani]], the Heavenly Island. The secluded island was home to the kobold [[Tagata Fetu]], the People of the Stars. Demidius and Philomela were the community's only known non-kobold residents. There they finally became close, and Philomela revealed that [[Aphrodite]] was Demidius's great-grandmother and that her divine blood flowed in his veins.
+Mother and son fled deep into the Isles of Berres and found sanctuary on [Motu Leilani](Motu-Leilani), the Heavenly Island. The secluded island was home to the kobold [Tagata Fetu](Tagata-Fetu), the People of the Stars. Demidius and Philomela were the community's only known non-kobold residents. There they finally became close, and Philomela revealed that [Aphrodite](Aphrodite) was Demidius's great-grandmother and that her divine blood flowed in his veins.
 
-The Tagata Fetu taught Demidius spirit and tribal magic through juju chants and dances. His natural aptitude led many to believe he would inherit the oracle's mantle from [[Fetu’mana|Fetumana]], the tribe's kobold lorekeeper and “Star Spirit.” Fetu’mana instead received a vision that Demidius's destiny lay beyond Motu Leilani in a search for his scattered siblings.
+The Tagata Fetu taught Demidius spirit and tribal magic through juju chants and dances. His natural aptitude led many to believe he would inherit the oracle's mantle from [Fetu’mana](Fetumana), the tribe's kobold lorekeeper and “Star Spirit.” Fetu’mana instead received a vision that Demidius's destiny lay beyond Motu Leilani in a search for his scattered siblings.
 
 ## Departure and sibling search
 
 The vision led to a tearful parting. Philomela confessed that she had hidden the craft that carried her to Motu Leilani years before and entrusted Demidius with what she knew about some of his kin. Demidius left the island ten years before the present account.
 
-He has wandered the Isles ever since, relying on charm and wit more often than his blade. He recently recovered a long-lost vessel that had vanished at sea a decade earlier. The backstory does not explicitly identify that vessel as the Dawnrunner, so the record leaves its identity open. His search led him toward [[Siopi]], [[Paradox]], and other siblings while the threat of the Godclaw followed behind him. Siopi and Paradox are now deceased, although the circumstances of their deaths remain unrecorded.
+He has wandered the Isles ever since, relying on charm and wit more often than his blade. He recently recovered a long-lost vessel that had vanished at sea a decade earlier. The backstory does not explicitly identify that vessel as the Dawnrunner, so the record leaves its identity open. His search led him toward [Siopi](Siopi), [Paradox](Paradox), and other siblings while the threat of the Godclaw followed behind him. Siopi and Paradox are now deceased, although the circumstances of their deaths remain unrecorded.
 
 ## Family
 
-[[Philomela Thorne]] is Demidius's mother.
-[[Smokey Roberts|Council-of-Seven#smokey-roberts]] is his father and a demigod
-of Athena. [[Siopi]] and [[Paradox]] are Smokey's children and therefore
+[Philomela Thorne](Philomela-Thorne) is Demidius's mother.
+[Smokey Roberts](Council-of-Seven#smokey-roberts) is his father and a demigod
+of Athena. [Siopi](Siopi) and [Paradox](Paradox) are Smokey's children and therefore
 Demidius's half-siblings. Siopi is deceased. Siopi was
 Smokey's eldest child.
 Paradox left seven reported wives and six reported biological children across
-the Isles. [[Tulip]] is another half-brother and fellow demigod of Aphrodite.
+the Isles. [Tulip](Tulip) is another half-brother and fellow demigod of Aphrodite.
 
-[[Aelwyn]], a platinum-skinned female paladin and officer aboard the *Matcha Frappuccino*, is Demidius's paternal half-sister because she is also a child of Smokey Roberts. The history of their sibling relationship has not yet been recorded.
+[Aelwyn](Aelwyn), a platinum-skinned female paladin and officer aboard the *Matcha Frappuccino*, is Demidius's paternal half-sister because she is also a child of Smokey Roberts. The history of their sibling relationship has not yet been recorded.
 
 ### Two brothers he knows, and one he doesn't
 
-Demidius currently has two confirmed brothers within his own circle: **[[Tulip]]** (a fellow demigod of Aphrodite) and **[[Bix]]** (son of Smokey Roberts). Demidius knows Tulip is his brother. He does **not** know that Bix is [[Paradox]] reincarnated — see [[Bix]] for the character-knowledge boundary.
+Demidius currently has two confirmed brothers within his own circle: **[Tulip](Tulip)** (a fellow demigod of Aphrodite) and **[Bix](Bix)** (son of Smokey Roberts). Demidius knows Tulip is his brother. He does **not** know that Bix is [Paradox](Paradox) reincarnated — see [Bix](Bix) for the character-knowledge boundary.
 
-A third brother has a strong role in the wider campaign: **[[Aurellion|Grave-Regent]]**, called the **Grave Regent**, a human demigod of Aphrodite publicly thought dead and secretly protected by [[Aphrodite]]. **Confirmed: he is the same "deceased brother" who formerly owned Demidius's [[Inherited Demiplane]]**, and the same "other brother" Demidius planned to ask Aphrodite about in [[Demidius's Plan to Save Tradegulf|Demidius-Plan-to-Save-Tradegulf]] — both were always the same person. Demidius has since met him in person; see [[Grave Regent]] and [[Aurellion's Resurrection|Aurellions-Resurrection]] for what happened.
+A third brother has a strong role in the wider campaign: **[Aurellion](Grave-Regent)**, called the **Grave Regent**, a human demigod of Aphrodite publicly thought dead and secretly protected by [Aphrodite](Aphrodite). **Confirmed: he is the same "deceased brother" who formerly owned Demidius's [Inherited Demiplane](Inherited-Demiplane)**, and the same "other brother" Demidius planned to ask Aphrodite about in [Demidius's Plan to Save Tradegulf](Demidius-Plan-to-Save-Tradegulf) — both were always the same person. Demidius has since met him in person; see [Grave Regent](Grave-Regent) and [Aurellion's Resurrection](Aurellions-Resurrection) for what happened.
 
 ### Aphrodite's quest, completed
 
-As the party entered the Necropolis, Aphrodite gave Demidius a quest: kill one of her demigods, who had "become ugly" through undeath. Aurellion, also a demigod of Aphrodite, concealed his own undeath behind a continuous glamour. During the confrontation that followed, Aurellion recognized Demidius as his brother and offered to let the party live rather than fight to the end — and was accidentally resurrected to life, rather than destroyed, after his death (see [[Aurellion's Resurrection|Aurellions-Resurrection]]). **Aphrodite was satisfied by this outcome, and Demidius felt the quest complete** — the strongest evidence yet that Aurellion was its target all along, since his undeath (not necessarily his life) was what the quest was really about. Full account: [[Grave Regent|Grave-Regent]], [[The Assault on the Silent Court|The-Assault-on-the-Silent-Court]], and [[Aurellion's Resurrection|Aurellions-Resurrection]].
+As the party entered the Necropolis, Aphrodite gave Demidius a quest: kill one of her demigods, who had "become ugly" through undeath. Aurellion, also a demigod of Aphrodite, concealed his own undeath behind a continuous glamour. During the confrontation that followed, Aurellion recognized Demidius as his brother and offered to let the party live rather than fight to the end — and was accidentally resurrected to life, rather than destroyed, after his death (see [Aurellion's Resurrection](Aurellions-Resurrection)). **Aphrodite was satisfied by this outcome, and Demidius felt the quest complete** — the strongest evidence yet that Aurellion was its target all along, since his undeath (not necessarily his life) was what the quest was really about. Full account: [Grave Regent](Grave-Regent), [The Assault on the Silent Court](The-Assault-on-the-Silent-Court), and [Aurellion's Resurrection](Aurellions-Resurrection).
 
-Letting Aurellion walk free initially cost Demidius standing with two churches — **Persephone's and Hades's churches held him in contempt** for it, though — ironically — not the [[Maarin]] and [[Okeanikos]] who actually performed the resurrection ritual; the blame fell on Demidius specifically for not finishing Aurellion off. Both grudges have since eased: Persephone's church, in light of Demidius's earlier sacrifice of the [[Key of Daedalus]] to her; Hades's church, fully forgiving him after he donated the [[Obsidian Crown]] (called "the obsidian bracelet" by the user — treated as very likely the same item). The encounter also earned him a parting gift: **the secret to unlock Aurellion's vault**, unused as of the last account. See [[Aurellion's Resurrection|Aurellions-Resurrection]] for the full event.
+Letting Aurellion walk free initially cost Demidius standing with two churches — **Persephone's and Hades's churches held him in contempt** for it, though — ironically — not the [Maarin](Maarin) and [Okeanikos](Okeanikos) who actually performed the resurrection ritual; the blame fell on Demidius specifically for not finishing Aurellion off. Both grudges have since eased: Persephone's church, in light of Demidius's earlier sacrifice of the [Key of Daedalus](Key-of-Daedalus) to her; Hades's church, fully forgiving him after he donated the [Obsidian Crown](Obsidian-Crown) (called "the obsidian bracelet" by the user — treated as very likely the same item). The encounter also earned him a parting gift: **the secret to unlock Aurellion's vault**, unused as of the last account. See [Aurellion's Resurrection](Aurellions-Resurrection) for the full event.
 
-Siopi donated half of the money required to open [[Kiss from a Rose]], Demidius's hostel in a suburb of [[Glistria]]. Simulacra of Demidius and [[Aristea]] now operate it in humble clothing.
+Siopi donated half of the money required to open [Kiss from a Rose](Kiss-from-a-Rose), Demidius's hostel in a suburb of [Glistria](Glistria). Simulacra of Demidius and [Aristea](Aristea) now operate it in humble clothing.
 
 ### Siopi's betrayal
 
 Long before Tradegulf, during a side quest recovering a **Seed of the World Tree** (later used by the New Gods to form their own realm), Siopi was forced to choose someone to magically age near death, with the choices including a stranger she had only just met. **She chose Demidius instead, and very nearly killed him.**
 
-Demidius considered this a betrayal, and it colored his response much later, after Terra Obscura, when Siopi grew obsessed with the mapmaker's ink and Demidius and [[Maarin]] both urged her to stop: he did not push hard, not because of that new situation, but because of this older one. Maarin, who did not carry that history, remained desperate to help Siopi regardless. See [[Siopi]] for the full account of both incidents.
+Demidius considered this a betrayal, and it colored his response much later, after Terra Obscura, when Siopi grew obsessed with the mapmaker's ink and Demidius and [Maarin](Maarin) both urged her to stop: he did not push hard, not because of that new situation, but because of this older one. Maarin, who did not carry that history, remained desperate to help Siopi regardless. See [Siopi](Siopi) for the full account of both incidents.
 
-Demidius's "deceased" brother, whose demiplane he inherited, is confirmed as [[Aurellion|Grave-Regent]] (see Two brothers he knows, and one he doesn't, above) — not Bix, who is separately confirmed as [[Paradox]] reincarnated. Other siblings remain unidentified and are the object of Demidius's continuing search.
+Demidius's "deceased" brother, whose demiplane he inherited, is confirmed as [Aurellion](Grave-Regent) (see Two brothers he knows, and one he doesn't, above) — not Bix, who is separately confirmed as [Paradox](Paradox) reincarnated. Other siblings remain unidentified and are the object of Demidius's continuing search.
 
-That search is now shadowed by [[Tenor]]'s bloodline rite. At the
-[[Misthold Bloodline Tournament]], one unnamed male child of Smokey Roberts
+That search is now shadowed by [Tenor](Tenor)'s bloodline rite. At the
+[Misthold Bloodline Tournament](Misthold-Bloodline-Tournament), one unnamed male child of Smokey Roberts
 killed more than fifty siblings, absorbed portions of their power, became a
 mortal god, and swore to kill Demidius.
 
 ## Romantic history
 
 Demidius's romantic life has included a mutual and renewed love with the elven
-[[Aristea of the Shifting Tides|Aristea]], now continued after Persephone
-returned her as [[Aristea Enontië|Aristea-Enontie]]; rejected courtship of his
-former cohort [[Nyssa]]; and a magically imposed fixation on the Pirate Queen
+[Aristea of the Shifting Tides](Aristea), now continued after Persephone
+returned her as [Aristea Enontië](Aristea-Enontie); rejected courtship of his
+former cohort [Nyssa](Nyssa); and a magically imposed fixation on the Pirate Queen
 Rosalind Galeheart. The last of these was caused by an Aphroditean curse and
 ended when the curse was lifted; Demidius and Rosalind have never met. See
-[[Demidius Romantic History]] for the complete account.
+[Demidius Romantic History](Demidius-Romantic-History) for the complete account.
 
 Among godlings and demigods he also keeps a small set of **fated-love legends**
 used as charts of reefs rather than scripture—stories of children of the gods
 who were star-crossed or sworn to each other, some ending happy, some not. See
-**[[Tales of Fated Divine Lovers|Tales-of-Fated-Divine-Lovers]]**.
+**[Tales of Fated Divine Lovers](Tales-of-Fated-Divine-Lovers)**.
 
 ## Why Charisma matters
 
@@ -194,7 +194,7 @@ Demidius specializes in exposing protected enemies. Dispel checks, anti-recovery
 
 ### Divine allies
 
-Demidius can cast **Greater Planar Ally**, confirmed when he used it to bring a **planetar** into [[The Party's Assault on the Necropolis|The-Partys-Assault-on-the-Necropolis]], where it worked to dispel the enemy general's spells.
+Demidius can cast **Greater Planar Ally**, confirmed when he used it to bring a **planetar** into [The Party's Assault on the Necropolis](The-Partys-Assault-on-the-Necropolis), where it worked to dispel the enemy general's spells.
 
 ### Command and influence
 
@@ -207,106 +207,106 @@ His enhanced Suzerain power can distribute powers to **every ally within 250 fee
 The inherited demiplane gives Demidius exceptional reach and preparation
 capacity. Its sleep blessing imposes permanent Loyalty toward its owner.
 
-The [[Key of Daedalus]] formerly extended that reach through week-long planar
-corridors. After the [[Battle for Tradegulf]], Demidius teleported to a remote
+The [Key of Daedalus](Key-of-Daedalus) formerly extended that reach through week-long planar
+corridors. After the [Battle for Tradegulf](Battle-for-Tradegulf), Demidius teleported to a remote
 island and used it to
-[[retrieve Philomela Thorne|Rescue-of-Philomela-Thorne]]. Philomela probably
+[retrieve Philomela Thorne](Rescue-of-Philomela-Thorne). Philomela probably
 was not in real danger; the Key's Paranoia curse likely convinced Demidius
 that she required rescue.
 
 After Aristea's soul was imprisoned in Tartarus, Demidius
-[[sacrificed the Key to Persephone|Sacrifice-of-the-Key-of-Daedalus]]. He left
+[sacrificed the Key to Persephone](Sacrifice-of-the-Key-of-Daedalus). He left
 it among narcissus flowers and asked Persephone to return Aristea to the
 living. The Key is no longer part of his available equipment. Persephone
 accepted the sacrifice and returned Aristea as the kobold
-[[Aristea Enontië|Aristea-Enontie]].
+[Aristea Enontië](Aristea-Enontie).
 
 Demidius later reunited Aristea with Philomela amid the reconstruction of
-Tradegulf. See [[Aristea’s Reincarnation|Aristeas-Reincarnation]].
+Tradegulf. See [Aristea’s Reincarnation](Aristeas-Reincarnation).
 
 ### Blood of the Lernaean Hydra
 
-Demidius possesses two doses of [[Blood of the Lernaean Hydra]], an extraordinarily lethal campaign poison. The larger account identifies ten vials, although the relationship between vials and doses and the custody of the remainder remain unknown. Its use requires GM clarification and extreme contamination precautions.
+Demidius possesses two doses of [Blood of the Lernaean Hydra](Blood-of-the-Lernaean-Hydra), an extraordinarily lethal campaign poison. The larger account identifies ten vials, although the relationship between vials and doses and the custody of the remainder remain unknown. Its use requires GM clarification and extreme contamination precautions.
 
 ## Current optimization priorities
 
-Demidius should acquire *wandering weather* as soon as possible for mobile weather control aboard the [[Dawnrunner]]. The third-party spell *billow the sail* is the strongest direct propulsion candidate if the GM approves it, because it explicitly increases sailing speed by 25%. *Calculated luck* is an A-rated conditional setup for encounters involving several caster-level checks, but Seven-Pipped Gem remains better for one pivotal check.
+Demidius should acquire *wandering weather* as soon as possible for mobile weather control aboard the [Dawnrunner](Dawnrunner). The third-party spell *billow the sail* is the strongest direct propulsion candidate if the GM approves it, because it explicitly increases sailing speed by 25%. *Calculated luck* is an A-rated conditional setup for encounters involving several caster-level checks, but Seven-Pipped Gem remains better for one pivotal check.
 
-See [[Demidius Optimization]] for the complete optimization hub and
-[[Demidius Optimization Update]] for the latest decision boundaries,
+See [Demidius Optimization](Demidius-Optimization) for the complete optimization hub and
+[Demidius Optimization Update](Demidius-Optimization-Update) for the latest decision boundaries,
 interaction questions, and citations.
 
 ## Misthold and Stormspire
 
-During [[Queen Lidda Beaumont]]'s mission to recover [[Odysseus]], Demidius
+During [Queen Lidda Beaumont](Queen-Lidda-Beaumont)'s mission to recover [Odysseus](Odysseus), Demidius
 used diplomacy to help the party infiltrate Rosalind Galeheart's great games
-at [[Misthold]]. He then used the [[Key of Daedalus]] to open the prisoners'
-cells and carry the rescuers and captives to the *[[Dawnrunner]]* and
-*[[Matcha Frappuccino|Matcha-Frappuccino]]* outside the docks.
+at [Misthold](Misthold). He then used the [Key of Daedalus](Key-of-Daedalus) to open the prisoners'
+cells and carry the rescuers and captives to the *[Dawnrunner](Dawnrunner)* and
+*[Matcha Frappuccino](Matcha-Frappuccino)* outside the docks.
 
-At [[Stormspire]], Demidius erected a huge pavilion for the storm giants and
-performed music with [[Roy]] as part of the diversion that allowed Odysseus to
-steal the final component of the [[Scepter of Keto]].
+At [Stormspire](Stormspire), Demidius erected a huge pavilion for the storm giants and
+performed music with [Roy](Roy) as part of the diversion that allowed Odysseus to
+steal the final component of the [Scepter of Keto](Scepter-of-Keto).
 
 ## Unmasked as the Black Rose
 
-Within the [[Court of Roses]], Demidius's individual codename was **the Black Rose**. After the Crown closed [[Terra Obscura]], [[Roy]] revealed the Black Rose's true identity to the authorities, giving them evidence that Demidius had brought [[Zujuck]] along on the operation. Demidius was fined 50,000 gp, talked down to 35,000 gp, on top of restitution [[Lilly]] had already paid Tradegulf's tavern staff.
+Within the [Court of Roses](Court-of-Roses), Demidius's individual codename was **the Black Rose**. After the Crown closed [Terra Obscura](Terra-Obscura), [Roy](Roy) revealed the Black Rose's true identity to the authorities, giving them evidence that Demidius had brought [Zujuck](Zujuck) along on the operation. Demidius was fined 50,000 gp, talked down to 35,000 gp, on top of restitution [Lilly](Lilly) had already paid Tradegulf's tavern staff.
 
-The party later learned the Ivory Ladder, the Maker's Knot, the Merchant Guild, and Terra Obscura were all the same organization. Between Roy's reveal and [[Maarin]] separately naming Demidius in connection with Terra Obscura, the Merchant Guild placed a **250,000 gp bounty** on his head (with a separate 150,000 gp bounty on Roy and his officers).
+The party later learned the Ivory Ladder, the Maker's Knot, the Merchant Guild, and Terra Obscura were all the same organization. Between Roy's reveal and [Maarin](Maarin) separately naming Demidius in connection with Terra Obscura, the Merchant Guild placed a **250,000 gp bounty** on his head (with a separate 150,000 gp bounty on Roy and his officers).
 
-Isolated by the fallout — Roy vanished afterward, and Maarin, at the time at best contentious with Demidius, had herself previously threatened to kill him — and stuck in Tradegulf after the Merchant Guild had his ship order cancelled outright, Demidius turned to the **[[Maker's Knot|Makers-Knot]]** for protection.
+Isolated by the fallout — Roy vanished afterward, and Maarin, at the time at best contentious with Demidius, had herself previously threatened to kill him — and stuck in Tradegulf after the Merchant Guild had his ship order cancelled outright, Demidius turned to the **[Maker's Knot](Makers-Knot)** for protection.
 
-**Roy's disappearance, explained:** Roy had discovered that the Merchant's Guild, [[Terra Obscura]], the Ivory Ladder, and the Maker's Knot were all one organization of **slavers**, and reported it straight to the Crown without telling the party. Demidius was later summoned before [[Prince Luis|Prince-Luis]] Beaumont, the Crown's Chief Investigator, at [[Arverdon Palace]] — reuniting with Roy there for the first time in weeks. Demidius claimed to know nothing and was released; Roy was kept there longer. They offered to make the bounty disappear by joining him as a member, claiming all the credit themselves, or simply protecting him directly, for a price of 100,000 gp, a job done for them, or two Hermes Boons. **Demidius chose to join as a member and do three jobs for them.** For the first, when Maker's Knot members set out to burn down a blacksmith's business over stolen apprentice tools, Demidius talked them into threatening the blacksmith instead of burning him out — on condition that Demidius himself deliver the threat, which he did as **the Black Rose**. The other two jobs are unrecorded. The bounty is gone as a result, but Tradegulf's other merchants and shipbuilders still won't deal with Demidius, leaving the Maker's Knot as his only remaining source for a ship. See [[Court of Roses]] for the full account.
+**Roy's disappearance, explained:** Roy had discovered that the Merchant's Guild, [Terra Obscura](Terra-Obscura), the Ivory Ladder, and the Maker's Knot were all one organization of **slavers**, and reported it straight to the Crown without telling the party. Demidius was later summoned before [Prince Luis](Prince-Luis) Beaumont, the Crown's Chief Investigator, at [Arverdon Palace](Arverdon-Palace) — reuniting with Roy there for the first time in weeks. Demidius claimed to know nothing and was released; Roy was kept there longer. They offered to make the bounty disappear by joining him as a member, claiming all the credit themselves, or simply protecting him directly, for a price of 100,000 gp, a job done for them, or two Hermes Boons. **Demidius chose to join as a member and do three jobs for them.** For the first, when Maker's Knot members set out to burn down a blacksmith's business over stolen apprentice tools, Demidius talked them into threatening the blacksmith instead of burning him out — on condition that Demidius himself deliver the threat, which he did as **the Black Rose**. The other two jobs are unrecorded. The bounty is gone as a result, but Tradegulf's other merchants and shipbuilders still won't deal with Demidius, leaving the Maker's Knot as his only remaining source for a ship. See [Court of Roses](Court-of-Roses) for the full account.
 
 ## Divine costs
 
 Demidius's progress is not free. Known Fatal Flaws require daily gambling, make disengaging from battle difficult, impair some judgments of intent, and impose paranoia after use of the Key of Daedalus. The inherited demiplane adds a Loyalty Fatal Flaw to those who receive its sleep blessing.
 
-Hermes and Persephone also cursed Demidius directly, halving the bonus granted by his Suzerain Template, as part of the penance imposed on him and [[Siopi]] ahead of the [[Necropolis Expedition|Necropolis-Expedition]] (see [[Maarin's Fourth Dark Prophecy|Maarins-Fourth-Dark-Prophecy]]). Whether this curse was ever lifted has not been recorded.
+Hermes and Persephone also cursed Demidius directly, halving the bonus granted by his Suzerain Template, as part of the penance imposed on him and [Siopi](Siopi) ahead of the [Necropolis Expedition](Necropolis-Expedition) (see [Maarin's Fourth Dark Prophecy](Maarins-Fourth-Dark-Prophecy)). Whether this curse was ever lifted has not been recorded.
 
 These are operational constraints requiring prearranged extraction authority, independent verification, controlled daily routines, corridor security, and careful consent around the demiplane.
 
 ## Related pages
 
-- [[Demidius's Address to the Senate of Tradegulf|Address-to-the-Senate-of-Tradegulf]]
-- [[Demidius, Mayor of Tradegulf|Demidius-Mayor-of-Tradegulf]]
-- [[Demidius's Plan to Save Tradegulf|Demidius-Plan-to-Save-Tradegulf]]
-- [[Divine Anchoring]]
-- [[Leo]]
-- [[Prince Luis|Prince-Luis]]
-- [[Necropolis Expedition]]
-- [[The Party's Assault on the Necropolis|The-Partys-Assault-on-the-Necropolis]]
-- [[Battle of the Feeding Pits|Battle-of-the-Feeding-Pits]]
-- [[Aurellion's Resurrection|Aurellions-Resurrection]]
-- [[Maarin's Fourth Dark Prophecy|Maarins-Fourth-Dark-Prophecy]]
-- [[The Attack on the Warehouse|The-Attack-on-the-Warehouse]]
-- [[Court of Roses]]
-- [[Terra Obscura]]
+- [Demidius's Address to the Senate of Tradegulf](Address-to-the-Senate-of-Tradegulf)
+- [Demidius, Mayor of Tradegulf](Demidius-Mayor-of-Tradegulf)
+- [Demidius's Plan to Save Tradegulf](Demidius-Plan-to-Save-Tradegulf)
+- [Divine Anchoring](Divine-Anchoring)
+- [Leo](Leo)
+- [Prince Luis](Prince-Luis)
+- [Necropolis Expedition](Necropolis-Expedition)
+- [The Party's Assault on the Necropolis](The-Partys-Assault-on-the-Necropolis)
+- [Battle of the Feeding Pits](Battle-of-the-Feeding-Pits)
+- [Aurellion's Resurrection](Aurellions-Resurrection)
+- [Maarin's Fourth Dark Prophecy](Maarins-Fourth-Dark-Prophecy)
+- [The Attack on the Warehouse](The-Attack-on-the-Warehouse)
+- [Court of Roses](Court-of-Roses)
+- [Terra Obscura](Terra-Obscura)
 
-- [[Demidius — Canonical Art|Demidius-Art]]
-- [[Build Philosophy]]
-- [[Demidius Optimization Update]]
-- [[Demidius Optimization]]
-- [[Probability Engine]]
-- [[Charisma Engine]]
-- [[Fatal Flaws]]
-- [[Demidius Romantic History]]
-- [[Tales of Fated Divine Lovers|Tales-of-Fated-Divine-Lovers]] — three flavor legends of godling lovers (happy, tragic, bittersweet)
-- [[Tenor]]
-- [[Misthold Bloodline Tournament]]
-- [[Hermes’ Earrings of Arcane Refrain|Hermes-Earrings-of-Arcane-Refrain]]
-- [[Strategic Assets]]
-- [[One Spring of My Own|Sacrifice-of-the-Key-of-Daedalus]]
-- [[Aristea Enontië|Aristea-Enontie]]
-- [[Tulip]]
-- [[Aphrodite]]
-- [[Aelwyn]]
-- [[Philomela Thorne]]
-- [[Motu Leilani]]
-- [[Tagata Fetu]]
-- [[Fetu’mana|Fetumana]]
-- [[Siopi]]
-- [[Paradox]]
-- [[Hellknight Order of the Godclaw]]
-- [[Kiss from a Rose]]
-- [[Demidius and Aristea's Engagement|Demidius-and-Aristeas-Engagement]]
+- [Demidius — Canonical Art](Demidius-Art)
+- [Build Philosophy](Build-Philosophy)
+- [Demidius Optimization Update](Demidius-Optimization-Update)
+- [Demidius Optimization](Demidius-Optimization)
+- [Probability Engine](Probability-Engine)
+- [Charisma Engine](Charisma-Engine)
+- [Fatal Flaws](Fatal-Flaws)
+- [Demidius Romantic History](Demidius-Romantic-History)
+- [Tales of Fated Divine Lovers](Tales-of-Fated-Divine-Lovers) — three flavor legends of godling lovers (happy, tragic, bittersweet)
+- [Tenor](Tenor)
+- [Misthold Bloodline Tournament](Misthold-Bloodline-Tournament)
+- [Hermes’ Earrings of Arcane Refrain](Hermes-Earrings-of-Arcane-Refrain)
+- [Strategic Assets](Strategic-Assets)
+- [One Spring of My Own](Sacrifice-of-the-Key-of-Daedalus)
+- [Aristea Enontië](Aristea-Enontie)
+- [Tulip](Tulip)
+- [Aphrodite](Aphrodite)
+- [Aelwyn](Aelwyn)
+- [Philomela Thorne](Philomela-Thorne)
+- [Motu Leilani](Motu-Leilani)
+- [Tagata Fetu](Tagata-Fetu)
+- [Fetu’mana](Fetumana)
+- [Siopi](Siopi)
+- [Paradox](Paradox)
+- [Hellknight Order of the Godclaw](Hellknight-Order-of-the-Godclaw)
+- [Kiss from a Rose](Kiss-from-a-Rose)
+- [Demidius and Aristea's Engagement](Demidius-and-Aristeas-Engagement)

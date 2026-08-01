@@ -5,9 +5,9 @@
 *After Tradegulf, Demidius crosses a golden threshold believing that he must rescue his mother.*
 
 The event remembered as the **rescue of Philomela Thorne** occurred after the
-[[Battle for Tradegulf]]. [[Demidius Thorne]] teleported to a remote island and
-then used the [[Key of Daedalus]] to reach and retrieve his mother,
-[[Philomela Thorne]].
+[Battle for Tradegulf](Battle-for-Tradegulf). [Demidius Thorne](Demidius-Thorne) teleported to a remote island and
+then used the [Key of Daedalus](Key-of-Daedalus) to reach and retrieve his mother,
+[Philomela Thorne](Philomela-Thorne).
 
 Philomela probably did **not** require rescue from an actual threat. The best
 current interpretation is that the Key's permanent **Paranoia** Fatal Flaw
@@ -18,7 +18,7 @@ not a confirmed danger to Philomela.
 ## Sequence
 
 1. The Battle for Tradegulf ended with Declan's death, the deaths of
-   [[Aristea]] and [[Sly]], and the early beginning of [[The Culling]].
+   [Aristea](Aristea) and [Sly](Sly), and the early beginning of [The Culling](The-Culling).
 2. After the battle, Demidius teleported away from Tradegulf to a remote
    island.
 3. From that island, he employed the Key of Daedalus.
@@ -30,7 +30,7 @@ Paranoia effect likely created the perceived emergency that caused him to use
 that power.
 
 The event also echoes an important pattern in Demidius's life: Philomela once
-risked everything to rescue him from the [[Hellknight Order of the Godclaw]].
+risked everything to rescue him from the [Hellknight Order of the Godclaw](Hellknight-Order-of-the-Godclaw).
 After Tradegulf, her son became convinced that he needed to do the same for
 her, even though she was probably safe.
 
@@ -62,10 +62,10 @@ These details should remain open until the campaign record provides them.
 
 ## Related pages
 
-- [[Demidius Thorne]]
-- [[Philomela Thorne]]
-- [[Key of Daedalus]]
-- [[Battle for Tradegulf]]
-- [[The Culling]]
-- [[Events and Timeline]]
-- [[Campaign Timeline]]
+- [Demidius Thorne](Demidius-Thorne)
+- [Philomela Thorne](Philomela-Thorne)
+- [Key of Daedalus](Key-of-Daedalus)
+- [Battle for Tradegulf](Battle-for-Tradegulf)
+- [The Culling](The-Culling)
+- [Events and Timeline](Events-and-Timeline)
+- [Campaign Timeline](Campaign-Timeline)

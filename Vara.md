@@ -2,7 +2,7 @@
 
 ![Vara, New Goddess of dreams, memory, and fate](images/deities/vara-arrival-v2.png)
 
-Vara is a good-aligned member of the [[New Gods|Gods and Divine Factions#New Gods]], the divine coalition supported by the heroes of *[[The Arrival|Home]]*. Her broad portfolio joins the inward worlds of dream, thought, memory, and imagination to espionage, industry, and fate.
+Vara is a good-aligned member of the [New Gods](Gods-and-Divine-Factions#New-Gods), the divine coalition supported by the heroes of *[The Arrival](Home)*. Her broad portfolio joins the inward worlds of dream, thought, memory, and imagination to espionage, industry, and fate.
 
 ## Divine profile
 
@@ -20,7 +20,7 @@ Vara's precise history, worship, trials, champions, and part in the divine order
 
 ## A mortal who warded off nightmares
 
-Vara was once **mortal**. In that mortal life, she warded off the realm of nightmares that [[Siopi]] later broke back open by accident (see [[Nightmare]] and [[Terra Obscura]]) — the ward that had, until then, kept Nysia immune to Nightmare Creatures. The circumstances of Vara's original warding, and of her ascension from mortal to goddess, have not been recorded.
+Vara was once **mortal**. In that mortal life, she warded off the realm of nightmares that [Siopi](Siopi) later broke back open by accident (see [Nightmare](Nightmare) and [Terra Obscura](Terra-Obscura)) — the ward that had, until then, kept Nysia immune to Nightmare Creatures. The circumstances of Vara's original warding, and of her ascension from mortal to goddess, have not been recorded.
 
 ## Artwork note
 
@@ -34,10 +34,10 @@ The portrait interprets Vara through her recorded domains, presenting memory and
 
 ## Related pages
 
-- [[Gods and Divine Factions]]
-- [[The Arrival|Home]]
-- [[Dream]]
-- [[Nightmare]]
-- [[Siopi]]
-- [[Terra Obscura]]
-- [[Nysia]]
+- [Gods and Divine Factions](Gods-and-Divine-Factions)
+- [The Arrival](Home)
+- [Dream](Dream)
+- [Nightmare](Nightmare)
+- [Siopi](Siopi)
+- [Terra Obscura](Terra-Obscura)
+- [Nysia](Nysia)

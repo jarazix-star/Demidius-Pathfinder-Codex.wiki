@@ -148,7 +148,7 @@ This appendix is the canonical source for rulings used throughout **The Arrival*
 ### CR-19 — Inherited demiplane access and time
 
 - **Status:** Verified Campaign Rule
-- **Origin:** Formerly owned by [[Aurellion|Grave-Regent]], Demidius's brother.
+- **Origin:** Formerly owned by [Aurellion](Grave-Regent), Demidius's brother.
 - **Time:** May run three times faster or three times slower than outside time.
 - **Gate:** A stone circle with a 10-foot radius; the key is required to open it.
 - **Dionysian nexus:** Produces one bottle of watered-down Dionysian wine each month because the demiplane is partly built around a bottle of full-strength Dionysian wine.
@@ -200,7 +200,7 @@ This appendix is the canonical source for rulings used throughout **The Arrival*
 - **Banked divine favor:** Boons may be banked toward a later negotiated favor, such as a bonus on a save against a god or a Diplomacy check involving a god. The exact benefit is situational.
 - **Templates:** Lesser costs 2 Boons; Greater costs 3 additional Boons, or 5 total; Master costs 5 additional Boons, or 10 total.
 - **Bloodline and divine status:** Adoption by a deity costs 5 Boons; advancement to Demigod costs 5; advancement to Mortal God costs 10.
-- **Full reference:** See [[Boons]].
+- **Full reference:** See [Boons](Boons).
 
 ### CR-26 — Mythic Tier and Mythic Power calculation
 
@@ -286,7 +286,7 @@ This appendix is the canonical source for rulings used throughout **The Arrival*
 | CR-12 | Leadership Engine |
 | CR-13 | Post-20 and mythic planning |
 | CR-14 | Recommendation and retraining priorities |
-| CR-15 | [[Charisma Dependency Map]], Will saves, Fatal Flaw Defense |
+| CR-15 | [Charisma Dependency Map](Charisma-Dependency-Map), Will saves, Fatal Flaw Defense |
 | CR-16–CR-17 | Fatal Flaw Defense, risk management, party procedures |
 | CR-18 | Artifact Compendium, planar operations, Fatal Flaw Defense |
 | CR-19–CR-21 | Infrastructure Engine, inherited demiplane, Loyalty registry |
@@ -316,7 +316,7 @@ When a campaign ruling changes:
 
 ## Related pages
 
-- [[Divine Anchoring]]
-- [[Maarin's Divine Anchor|Maarins-Divine-Anchor]]
-- [[Divine Progression Engine]]
-- [[Gods and Divine Factions]]
+- [Divine Anchoring](Divine-Anchoring)
+- [Maarin's Divine Anchor](Maarins-Divine-Anchor)
+- [Divine Progression Engine](Divine-Progression-Engine)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)

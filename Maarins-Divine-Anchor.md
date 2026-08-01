@@ -2,7 +2,7 @@
 
 ![Maarin before the temple of Persephone](images/events/maarins-petition-to-nereus.png)
 
-Maarin has bound herself to the Divine Source within the [[Temple of Persephone|Persephone]] in [[Tradegulf]]. The connection gives her a divine anchor against hostile [[Realm Magic|Campaign-Rules]] and formally places her within the temple's leadership.
+Maarin has bound herself to the Divine Source within the [Temple of Persephone](Persephone) in [Tradegulf](Tradegulf). The connection gives her a divine anchor against hostile [Realm Magic](Campaign-Rules) and formally places her within the temple's leadership.
 
 ## Position in the temple
 
@@ -22,12 +22,12 @@ This bond was established after the battle beneath the Champions' garrison, when
 
 ## Related pages
 
-- [[Maarin]]
-- [[Temple of Persephone|Persephone]]
-- [[Tradegulf]]
-- [[Divine Anchoring]]
-- [[Battle Beneath the Champions' Garrison|Battle-Beneath-the-Champions-Garrison]]
-- [[Events and Timeline]]
-- [[Campaign Rules]]
-- [[Gods and Divine Factions]]
+- [Maarin](Maarin)
+- [Temple of Persephone](Persephone)
+- [Tradegulf](Tradegulf)
+- [Divine Anchoring](Divine-Anchoring)
+- [Battle Beneath the Champions' Garrison](Battle-Beneath-the-Champions-Garrison)
+- [Events and Timeline](Events-and-Timeline)
+- [Campaign Rules](Campaign-Rules)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)
 

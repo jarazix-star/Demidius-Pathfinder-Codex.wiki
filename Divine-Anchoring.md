@@ -8,7 +8,7 @@ Following the defeat of the false Oros, the party recognized that **Realm Magic*
 
 To protect themselves, the party members deliberately tied themselves to **Divine Sources**. These bonds act as divine anchors, giving the heroes protection against hostile Realm Magic and making it more difficult for outside powers to rewrite, bind, or overwhelm them through the magic of a realm.
 
-**This is not a one-time precaution.** As the party has grown into genuine demigod- and Champion-tier power, they have become plausible targets for **Bloodline Destruction** and comparable realm-magic attacks — the kind of threat that becomes viable only against targets significant enough to be worth the ritual cost. Divine Anchoring is now an ongoing practice the party must actively maintain, not a bond established once and forgotten. See [[Campaign Rules]] CR-32 for the underlying mechanic.
+**This is not a one-time precaution.** As the party has grown into genuine demigod- and Champion-tier power, they have become plausible targets for **Bloodline Destruction** and comparable realm-magic attacks — the kind of threat that becomes viable only against targets significant enough to be worth the ritual cost. Divine Anchoring is now an ongoing practice the party must actively maintain, not a bond established once and forgotten. See [Campaign Rules](Campaign-Rules) CR-32 for the underlying mechanic.
 
 ## Why It Mattered — and Why It Still Does
 

@@ -2,9 +2,9 @@
 
 ![Map of Misthold](images/locations/misthold-map.png)
 
-**Misthold** is the name supplied for this cloud-covered archipelago or region and for a prominent fortified settlement shown near the map's upper-right edge. It lies in [[Rosalind Galeheart|Council of Seven]]'s territory within the wider [[Isles of Berres]], though its exact position among the Isles remains unrecorded. The map depicts scattered islands, larger landmasses, mountains, settlements, palaces, towers, unusual terrain, and isolated magical or navigational landmarks.
+**Misthold** is the name supplied for this cloud-covered archipelago or region and for a prominent fortified settlement shown near the map's upper-right edge. It lies in [Rosalind Galeheart](Council-of-Seven)'s territory within the wider [Isles of Berres](Isles-of-Berres), though its exact position among the Isles remains unrecorded. The map depicts scattered islands, larger landmasses, mountains, settlements, palaces, towers, unusual terrain, and isolated magical or navigational landmarks.
 
-Its precise position within [[Zatera]], government below Galeheart's pirate lordship, and relationship to the other mapped Berresian regions have not yet been recorded. The map provides no visible scale or compass, so directions below are map-relative.
+Its precise position within [Zatera](Zatera), government below Galeheart's pirate lordship, and relationship to the other mapped Berresian regions have not yet been recorded. The map provides no visible scale or compass, so directions below are map-relative.
 
 ## Major strongholds and settlements
 
@@ -53,52 +53,52 @@ These are cartographic observations rather than confirmed current military capab
 
 ## Galeheart's great games and the recovery of Odysseus
 
-Before the later bloodline tournament, [[Queen Lidda Beaumont]] sent the party
-to find her missing operative, [[Odysseus]]. The newly completed galleons
-*[[Dawnrunner]]* and *[[Matcha Frappuccino|Matcha-Frappuccino]]* were
-teleported to the lands of [[Rosalind Galeheart|Council-of-Seven#rosalind-galeheart]]
+Before the later bloodline tournament, [Queen Lidda Beaumont](Queen-Lidda-Beaumont) sent the party
+to find her missing operative, [Odysseus](Odysseus). The newly completed galleons
+*[Dawnrunner](Dawnrunner)* and *[Matcha Frappuccino](Matcha-Frappuccino)* were
+teleported to the lands of [Rosalind Galeheart](Council-of-Seven#rosalind-galeheart)
 for a great event held at Misthold. The gathering functioned as a temporary
-truce among Pirate Lords; [[Smokey Roberts|Council-of-Seven#smokey-roberts]]
+truce among Pirate Lords; [Smokey Roberts](Council-of-Seven#smokey-roberts)
 was among those in attendance.
 
 The party discovered Odysseus and several divine heroes imprisoned for the
-games. [[Achilles]], the unmatched great champion of the Dogs of War, was also
-present at the event. Odysseus supplied guard uniforms, [[Demidius Thorne]]
-used diplomacy, and [[Roy]] bluffed the group through the defenses. Demidius
-then used the [[Key of Daedalus]] to open the cells and free:
+games. [Achilles](Achilles), the unmatched great champion of the Dogs of War, was also
+present at the event. Odysseus supplied guard uniforms, [Demidius Thorne](Demidius-Thorne)
+used diplomacy, and [Roy](Roy) bluffed the group through the defenses. Demidius
+then used the [Key of Daedalus](Key-of-Daedalus) to open the cells and free:
 
-- [[Gideon]], Champion of [[Apollo]].
-- [[Crystal]], Champion of [[Artemis]].
-- [[Binky]], Blessed of [[Ena|Gods-and-Divine-Factions#minor-gods]].
-- [[Rickard]], a neutral-good paladin of [[Hermes]].
-- An unnamed Blessed of [[Hades]].
+- [Gideon](Gideon), Champion of [Apollo](Apollo).
+- [Crystal](Crystal), Champion of [Artemis](Artemis).
+- [Binky](Binky), Blessed of [Ena](Gods-and-Divine-Factions#minor-gods).
+- [Rickard](Rickard), a neutral-good paladin of [Hermes](Hermes).
+- An unnamed Blessed of [Hades](Hades).
 - Other prisoners whose identities remain unrecorded.
 
 The Key carried the rescuers and freed captives back to the two ships waiting
-outside Misthold's docks. To stop pursuit, [[Maarin]] created a catastrophic
+outside Misthold's docks. To stop pursuit, [Maarin](Maarin) created a catastrophic
 tsunami that destroyed more than seventy ships of the line and killed
 countless thousands. The party escaped Misthold and proceeded to
-[[Stormspire]] with Odysseus.
+[Stormspire](Stormspire) with Odysseus.
 
-See [[Quest to Rescue Odysseus]] for the mission, [[Rescue of the Champions
-and Blessed|Rescue-of-the-Champions-and-Blessed]] for the prison break, and
-[[Escape from Misthold]] for the illustrated account of the retreat.
+See [Quest to Rescue Odysseus](Quest-to-Rescue-Odysseus) for the mission, [Rescue of the Champions
+and Blessed](Rescue-of-the-Champions-and-Blessed) for the prison break, and
+[Escape from Misthold](Escape-from-Misthold) for the illustrated account of the retreat.
 
 This operation was a separate, earlier event from the bloodline tournament
 held after Siopi's death.
 
 ## Bloodline tournament
 
-After [[Siopi]], eldest of
-[[Smokey Roberts|Council-of-Seven#smokey-roberts]]'s many children, died, a
-[[Misthold Bloodline Tournament]] was held here in a huge colosseum. The prize
+After [Siopi](Siopi), eldest of
+[Smokey Roberts](Council-of-Seven#smokey-roberts)'s many children, died, a
+[Misthold Bloodline Tournament](Misthold-Bloodline-Tournament) was held here in a huge colosseum. The prize
 consisted of magical peaches that allowed a recipient to abstain from
-[[The Culling]].
+[The Culling](The-Culling).
 
 During the tournament, one unnamed child of Smokey Roberts killed more than
-fifty siblings. Because of the ritual connection created by [[Tenor]], he
+fifty siblings. Because of the ritual connection created by [Tenor](Tenor), he
 absorbed portions of their power, became a mortal god, and swore to kill
-[[Demidius Thorne]].
+[Demidius Thorne](Demidius-Thorne).
 
 ## Open details
 
@@ -121,11 +121,11 @@ absorbed portions of their power, became a mortal god, and swore to kill
 
 ## Related pages
 
-- [[Campaign Setting]]
-- [[Zatera]]
-- [[People and Places]]
-- [[Misthold Bloodline Tournament]]
-- [[Quest to Rescue Odysseus]]
-- [[Rescue of the Champions and Blessed|Rescue-of-the-Champions-and-Blessed]]
-- [[Escape from Misthold]]
-- [[Tenor]]
+- [Campaign Setting](Campaign-Setting)
+- [Zatera](Zatera)
+- [People and Places](People-and-Places)
+- [Misthold Bloodline Tournament](Misthold-Bloodline-Tournament)
+- [Quest to Rescue Odysseus](Quest-to-Rescue-Odysseus)
+- [Rescue of the Champions and Blessed](Rescue-of-the-Champions-and-Blessed)
+- [Escape from Misthold](Escape-from-Misthold)
+- [Tenor](Tenor)

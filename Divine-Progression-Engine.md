@@ -6,7 +6,7 @@
 
 Divine Progression covers Hermes's gifts, demigod abilities, custom obedience progression, legendary-item development, apotheosis, and the costs imposed by Fatal Flaws.
 
-The campaign-wide progression is documented in [[Godling Bloodlines]]. The post-Arrival pantheon and current allegiances are recorded in [[Gods and Divine Factions]].
+The campaign-wide progression is documented in [Godling Bloodlines](Godling-Bloodlines). The post-Arrival pantheon and current allegiances are recorded in [Gods and Divine Factions](Gods-and-Divine-Factions).
 
 ## Mythic progression formula
 
@@ -15,7 +15,7 @@ Let `G` be unlocked godly powers, `P` be unlocked mythic path powers, and `F` be
 - `Mythic Tier = G + floor(P / 2)`
 - `Mythic Power points = 2G + 2P + F`
 
-Each godly power grants one tier and two Mythic Power points. Mythic path powers grant a tier for every complete pair, while every individual path power grants two Mythic Power points. Every Mythic Feat grants one Mythic Power point, including feats purchased through [[Boons]].
+Each godly power grants one tier and two Mythic Power points. Mythic path powers grant a tier for every complete pair, while every individual path power grants two Mythic Power points. Every Mythic Feat grants one Mythic Power point, including feats purchased through [Boons](Boons).
 
 ## Current divine gifts and divine-linked assets
 
@@ -30,8 +30,8 @@ Choose divine abilities that reinforce Probability, Magical Supremacy, Influence
 
 ## Related pages
 
-- [[Godling Bloodlines]]
-- [[Gods and Divine Factions]]
-- [[Fatal Flaws]]
-- [[Divine Abilities]]
-- [[Boons]]
+- [Godling Bloodlines](Godling-Bloodlines)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)
+- [Fatal Flaws](Fatal-Flaws)
+- [Divine Abilities](Divine-Abilities)
+- [Boons](Boons)

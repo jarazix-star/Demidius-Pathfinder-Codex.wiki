@@ -26,5 +26,5 @@ Iapetus was a Titan son of Uranus and Gaia and father of Atlas, Prometheus, Epim
 
 ## Related pages
 
-- [[Greek Mythology]]
-- [[Gods and Divine Factions]]
+- [Greek Mythology](Greek-Mythology)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)

@@ -26,5 +26,5 @@ Galatea was a Nereid loved by the Cyclops Polyphemus, though she favored the you
 
 ## Related pages
 
-- [[Greek Mythology]]
-- [[Gods and Divine Factions]]
+- [Greek Mythology](Greek-Mythology)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)

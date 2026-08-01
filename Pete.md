@@ -2,17 +2,17 @@
 
 ![Pete, Dawnrunner shopkeeper and artificer](images/characters/pete-shopkeeper-artificer-v2.png)
 
-**Pete** is the *[[Dawnrunner]]*'s shopkeeper, as well as a male gnome, skilled artificer, merchant, and named petty officer. He sells mystery boxes to the crew in every port, and [[Demidius Thorne]] is his best customer.
+**Pete** is the *[Dawnrunner](Dawnrunner)*'s shopkeeper, as well as a male gnome, skilled artificer, merchant, and named petty officer. He sells mystery boxes to the crew in every port, and [Demidius Thorne](Demidius-Thorne) is his best customer.
 
-Pete also operates a shop in [[Glistria]]. The shop contains portals connecting it to both the *Dawnrunner* and the *[[Matcha Frappuccino]]*, making Pete and his business a shared logistical link between the two crews. The portals' construction, limits, security, activation requirements, and exact destinations aboard the ships have not yet been recorded.
+Pete also operates a shop in [Glistria](Glistria). The shop contains portals connecting it to both the *Dawnrunner* and the *[Matcha Frappuccino](Matcha-Frappuccino)*, making Pete and his business a shared logistical link between the two crews. The portals' construction, limits, security, activation requirements, and exact destinations aboard the ships have not yet been recorded.
 
-Pete is in a relationship with [[Fizz]], an avatar of [[Hermes]].
+Pete is in a relationship with [Fizz](Fizz), an avatar of [Hermes](Hermes).
 
-Pete was present on [[Sounon]] when the campaign began. It has not been
+Pete was present on [Sounon](Sounon) when the campaign began. It has not been
 confirmed whether he was one of the shipwreck survivors, shared their ten-year
 magical stasis, or reached the island by another route.
 
-When [[Ulaa]] and most of the freed grippli later purchased passage to another
+When [Ulaa](Ulaa) and most of the freed grippli later purchased passage to another
 settlement, Pete remained aboard the party's ship. Pete is a gnome and was
 separate from the six grippli who also stayed and became Demidius's followers.
 
@@ -44,7 +44,7 @@ Pete also sells ioun stones with **random resonance**. A normal stone has a
 choose whether a resonance is fixed or random; Pete's shop inventory uses the
 random method.
 
-The recovered rules are indexed in [[Recovered Artifacts and Magic Items]].
+The recovered rules are indexed in [Recovered Artifacts and Magic Items](Recovered-Artifacts-and-Magic-Items).
 
 ## Glistria shop and ship portals
 
@@ -60,18 +60,18 @@ The reference sheet preserves Pete's confirmed identity as a male gnome, artific
 
 ## Charity founded in Tradegulf
 
-During a downtime action, Pete teamed up with [[Tulip]], [[Alley]], [[Valax]], and [[Fizz]] to found a charity in [[Tradegulf]] giving away free food, hot meals, tents, and bedrolls to anyone who needs them.
+During a downtime action, Pete teamed up with [Tulip](Tulip), [Alley](Alley), [Valax](Valax), and [Fizz](Fizz) to found a charity in [Tradegulf](Tradegulf) giving away free food, hot meals, tents, and bedrolls to anyone who needs them.
 
 ## Related pages
 
-- [[Dawnrunner]]
-- [[Matcha Frappuccino]]
-- [[Tradegulf]]
-- [[Glistria]]
-- [[Fizz]]
-- [[Hermes]]
-- [[Demidius Thorne]]
-- [[Party Roster]]
-- [[Zephyra Coralshade]]
-- [[Ulaa]]
-- [[Recovered Artifacts and Magic Items]]
+- [Dawnrunner](Dawnrunner)
+- [Matcha Frappuccino](Matcha-Frappuccino)
+- [Tradegulf](Tradegulf)
+- [Glistria](Glistria)
+- [Fizz](Fizz)
+- [Hermes](Hermes)
+- [Demidius Thorne](Demidius-Thorne)
+- [Party Roster](Party-Roster)
+- [Zephyra Coralshade](Zephyra-Coralshade)
+- [Ulaa](Ulaa)
+- [Recovered Artifacts and Magic Items](Recovered-Artifacts-and-Magic-Items)

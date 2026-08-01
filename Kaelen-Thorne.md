@@ -14,7 +14,7 @@
 | Party status | Deceased former player character |
 | Parents | An elven herbalist and an elven ranger; names not yet recorded |
 | Teacher | Ylvara, an elven elder |
-| Deity | [[Hermes]] |
+| Deity | [Hermes](Hermes) |
 | Central outlook | The balance between civilization and nature sometimes must be enforced |
 
 ## Childhood and training
@@ -31,13 +31,13 @@ Kaelen came to understand that harmony between the civilized world and nature di
 
 > She likes animals. She does not like you.
 
-Kaelen worshiped [[Hermes]]. How she understood the messenger god through her
+Kaelen worshiped [Hermes](Hermes). How she understood the messenger god through her
 druidic calling—and whether she emphasized travel, boundaries, animal
 husbandry, or another aspect of his divine portfolio—has not yet been recorded.
 
 ## Shipwreck on Sounon
 
-Kaelen was one of the confirmed characters shipwrecked on [[Sounon]] at the
+Kaelen was one of the confirmed characters shipwrecked on [Sounon](Sounon) at the
 beginning of the campaign. Like the other members of that group, she had spent
 ten years in magical stasis before awakening on the island. Her vessel, the
 cause of the wreck, and what happened to her during the missing decade remain
@@ -49,7 +49,7 @@ unrecorded.
 - How and when she joined the group before the Sounon shipwreck.
 - Her adventures with Demidius and the other heroes.
 - The circumstances and date of her death.
-- Whether her surname establishes a family relationship with [[Demidius Thorne]] or another branch of the Thorne family.
+- Whether her surname establishes a family relationship with [Demidius Thorne](Demidius-Thorne) or another branch of the Thorne family.
 - Her appearance and any surviving possessions, memorials, or unfinished obligations.
 
 ## Artwork record
@@ -63,7 +63,7 @@ unrecorded.
 
 ## Related pages
 
-- [[Party Roster]]
-- [[Notable Figures]]
-- [[Campaign Timeline]]
-- [[Demidius Thorne]]
+- [Party Roster](Party-Roster)
+- [Notable Figures](Notable-Figures)
+- [Campaign Timeline](Campaign-Timeline)
+- [Demidius Thorne](Demidius-Thorne)

@@ -26,5 +26,5 @@ Thanatos personified peaceful death and was the twin brother of Hypnos. Sisyphus
 
 ## Related pages
 
-- [[Greek Mythology]]
-- [[Gods and Divine Factions]]
+- [Greek Mythology](Greek-Mythology)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)

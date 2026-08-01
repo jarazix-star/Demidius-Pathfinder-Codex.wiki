@@ -2,7 +2,7 @@
 
 ![Okeanikos character reference](images/okeanikos-reference-sheet.png)
 
-This is [[Okeanikos]]'s dedicated artifact and signature-equipment collection.
+This is [Okeanikos](Okeanikos)'s dedicated artifact and signature-equipment collection.
 
 ## Signature equipment
 
@@ -24,8 +24,8 @@ visual props into unsupported campaign mechanics.
 
 ## Related pages
 
-- [[Artifacts]]
-- [[Okeanikos]]
-- [[Maarin]]
-- [[Echidna]]
-- [[Matcha Frappuccino]]
+- [Artifacts](Artifacts)
+- [Okeanikos](Okeanikos)
+- [Maarin](Maarin)
+- [Echidna](Echidna)
+- [Matcha Frappuccino](Matcha-Frappuccino)

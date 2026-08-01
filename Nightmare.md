@@ -6,11 +6,11 @@
 sleeping core inside a predatory enclosed realm, while Nysia's ward remains
 breached by an open but still-empty back door.*
 
-**Nightmare** planes are built the same way [[Dream]] is, but around a different kind of core: a sleeping god of nightmares, a sleeping Old One, or — more troublingly — the **collective nightmares of a large group of mortals**. The latter can be deliberately manufactured: cultists sometimes build "**Nightmare farms**" specifically to generate enough collective nightmare energy to stabilize a Nightmare plane of their own.
+**Nightmare** planes are built the same way [Dream](Dream) is, but around a different kind of core: a sleeping god of nightmares, a sleeping Old One, or — more troublingly — the **collective nightmares of a large group of mortals**. The latter can be deliberately manufactured: cultists sometimes build "**Nightmare farms**" specifically to generate enough collective nightmare energy to stabilize a Nightmare plane of their own.
 
 ## Nightmare Lords
 
-Just as [[Dream]] has Dream Lords, Nightmare planes are ruled by powerful beings called **Nightmare Lords**, who can reach out to people and cultists through dreams.
+Just as [Dream](Dream) has Dream Lords, Nightmare planes are ruled by powerful beings called **Nightmare Lords**, who can reach out to people and cultists through dreams.
 
 ## Reach and limits
 
@@ -18,16 +18,16 @@ A Nightmare Lord or nightmare god can normally only reach beings already connect
 
 ## Nysia's broken ward
 
-Nysia was formerly **immune to Nightmare Creatures**, protected by a ward blocking their entry. That immunity has now been compromised: a gate opened behind the ward (see [[Siopi]]'s accident at [[Terra Obscura]]) has given Nightmare creatures a **back door** into Nysia. As of the last confirmed report, nothing has come through to actively pull anyone in — but the door is open.
+Nysia was formerly **immune to Nightmare Creatures**, protected by a ward blocking their entry. That immunity has now been compromised: a gate opened behind the ward (see [Siopi](Siopi)'s accident at [Terra Obscura](Terra-Obscura)) has given Nightmare creatures a **back door** into Nysia. As of the last confirmed report, nothing has come through to actively pull anyone in — but the door is open.
 
 ## Related pages
 
-- [[Dream]]
-- [[Siopi]]
-- [[Terra Obscura]]
-- [[Nysia]]
-- [[Hastur]]
-- [[Vara]]
+- [Dream](Dream)
+- [Siopi](Siopi)
+- [Terra Obscura](Terra-Obscura)
+- [Nysia](Nysia)
+- [Hastur](Hastur)
+- [Vara](Vara)
 
 ## Source
 

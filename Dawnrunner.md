@@ -1,27 +1,27 @@
 # Dawnrunner
 
-The **Dawnrunner** is Demidius Thorne's galleon, mobile headquarters, and the center of an expanding command organization. The ship carries a mixed company of player characters, cohorts, godlings, demigods, specialists, officers, and ordinary crew. Its crew will call [[Sounon]], where the campaign began, home alongside Maarin's crew of the *[[Matcha Frappuccino]]*.
+The **Dawnrunner** is Demidius Thorne's galleon, mobile headquarters, and the center of an expanding command organization. The ship carries a mixed company of player characters, cohorts, godlings, demigods, specialists, officers, and ordinary crew. Its crew will call [Sounon](Sounon), where the campaign began, home alongside Maarin's crew of the *[Matcha Frappuccino](Matcha-Frappuccino)*.
 
 The ship's canonical hull, four-view turnaround, Aphrodite figurehead, sail
 plan, flag, stern galleries, and rear captain's quarters are collected on
-[[Dawnrunner Ship Design|Dawnrunner-Ship-Design]]. The command suite also has
+[Dawnrunner Ship Design](Dawnrunner-Ship-Design). The command suite also has
 a dedicated visual tour at
-[[Dawnrunner — Captain's Quarters|Dawnrunner-Captains-Quarters]].
+[Dawnrunner — Captain's Quarters](Dawnrunner-Captains-Quarters).
 The ship's laboratory and magical research space are detailed at
-[[Dawnrunner — Arcane Workshop|Dawnrunner-Arcane-Workshop]].
+[Dawnrunner — Arcane Workshop](Dawnrunner-Arcane-Workshop).
 The ship's principal storage deck is detailed at
-[[Dawnrunner Cargo Hold|Dawnrunner-Cargo-Hold]].
+[Dawnrunner Cargo Hold](Dawnrunner-Cargo-Hold).
 The general sleeping deck is detailed at
-[[Dawnrunner Crew Quarters|Dawnrunner-Crew-Quarters]].
+[Dawnrunner Crew Quarters](Dawnrunner-Crew-Quarters).
 The ship's standard private cabins are detailed at
-[[Dawnrunner Officer and Guest Quarters|Dawnrunner-Officer-and-Guest-Quarters]].
+[Dawnrunner Officer and Guest Quarters](Dawnrunner-Officer-and-Guest-Quarters).
 The crew's best-known song is preserved as
-[[The Ballad of the Dawnrunner]], a shanty celebrating the ship's officers,
+[The Ballad of the Dawnrunner](The-Ballad-of-the-Dawnrunner), a shanty celebrating the ship's officers,
 specialists, private jokes, and promise to carry its people home.
 
 ## Commissioning
 
-The *Dawnrunner* was ordered from shipbuilders in [[Tradegulf]], after the party arrived there following [[The Journey to Nysia|Journey-to-Nysia]] and sold their previous shared ship, the *[[Pumpkin Spice]]*. [[Demidius Thorne]] insisted on commanding his own vessel rather than continuing to share one with [[Maarin]], who placed a separate order that became the *[[Matcha Frappuccino]]*. The crew took jobs with Tradegulf's local guard while both ships were under construction.
+The *Dawnrunner* was ordered from shipbuilders in [Tradegulf](Tradegulf), after the party arrived there following [The Journey to Nysia](Journey-to-Nysia) and sold their previous shared ship, the *[Pumpkin Spice](Pumpkin-Spice)*. [Demidius Thorne](Demidius-Thorne) insisted on commanding his own vessel rather than continuing to share one with [Maarin](Maarin), who placed a separate order that became the *[Matcha Frappuccino](Matcha-Frappuccino)*. The crew took jobs with Tradegulf's local guard while both ships were under construction.
 
 ## Recovered design history
 
@@ -29,9 +29,9 @@ The original order for the *Dawnrunner* included an underwater-access
 smuggling hold intended for trafficking enslaved people. This records the
 builders' intended use, not Demidius's present purpose for the ship. The
 recovered detail is an important part of the vessel's history and of the
-corrupt network the crew later opposed. Tradegulf's shipbuilders — commissioned during the same visit that introduced the party to the [[Maker's Knot|Makers-Knot]] posing as the city's temple of Hermes — are a plausible link to that network, though this has not been confirmed.
+corrupt network the crew later opposed. Tradegulf's shipbuilders — commissioned during the same visit that introduced the party to the [Maker's Knot](Makers-Knot) posing as the city's temple of Hermes — are a plausible link to that network, though this has not been confirmed.
 
-This compartment's existence was confirmed directly ahead of the [[Raid on the Maker's Knot|Raid-on-the-Makers-Knot]]: Demidius struck a pact with an advanced pixie, nicknamed **Tute-Tute**, to steal the deed to his own ship, and that scheme is how the party learned a secret underwater slave-smuggling compartment had been added to the *Dawnrunner*.
+This compartment's existence was confirmed directly ahead of the [Raid on the Maker's Knot](Raid-on-the-Makers-Knot): Demidius struck a pact with an advanced pixie, nicknamed **Tute-Tute**, to steal the deed to his own ship, and that scheme is how the party learned a secret underwater slave-smuggling compartment had been added to the *Dawnrunner*.
 
 When recalculating the ship's cargo capacity, apply percentage changes first
 and subtract occupied cargo space afterward.
@@ -46,7 +46,7 @@ storage, and access to the rear galleries. Its dark walnut, raven-black,
 crimson, silver, and antique-gold interior carries the ship's winged
 fleur-de-lis, roses, and thornwork throughout.
 
-See [[Dawnrunner — Captain's Quarters|Dawnrunner-Captains-Quarters]] for the
+See [Dawnrunner — Captain's Quarters](Dawnrunner-Captains-Quarters) for the
 individual views and a detailed tour of the suite.
 
 ## Cargo hold
@@ -59,7 +59,7 @@ Heavy dark-walnut beams and warm protected lanterns keep it practical, while
 restrained winged fleur-de-lis, rose, and thorn ornament identifies it as part
 of Demidius's command ship.
 
-See [[Dawnrunner Cargo Hold|Dawnrunner-Cargo-Hold]] for both canonical views
+See [Dawnrunner Cargo Hold](Dawnrunner-Cargo-Hold) for both canonical views
 and the room's complete visual rules.
 
 ## Crew quarters
@@ -71,7 +71,7 @@ central passage. Each berth has nearby personal storage, while enclosed
 lanterns, round hull ports, crimson bedding, and restrained ship heraldry keep
 the compartment warm, orderly, and unmistakably part of the *Dawnrunner*.
 
-See [[Dawnrunner Crew Quarters|Dawnrunner-Crew-Quarters]] for the complete
+See [Dawnrunner Crew Quarters](Dawnrunner-Crew-Quarters) for the complete
 visual description.
 
 ## Officer and guest quarters
@@ -83,7 +83,7 @@ single berth, writing desk, secure sea chest, shelves, enclosed lanterns, and a
 round hull port. The rooms provide privacy and a place to work while remaining
 efficient enough for a heavily crewed galleon.
 
-See [[Dawnrunner Officer and Guest Quarters|Dawnrunner-Officer-and-Guest-Quarters]]
+See [Dawnrunner Officer and Guest Quarters](Dawnrunner-Officer-and-Guest-Quarters)
 for the cabin's complete visual rules.
 
 ## Flag and ensign
@@ -100,24 +100,24 @@ The flag is the definitive visual authority for the vessel's ensign, command
 colors, and any future depiction of its sail or hull heraldry. It must remain
 visually distinct from both Demidius's simpler personal heraldry and the
 black-green, matcha, cream, crossed-oar, and botanical identity of the
-*[[Matcha Frappuccino]]*.
+*[Matcha Frappuccino](Matcha-Frappuccino)*.
 
 One of the two new galleons' first major operations was
-[[Queen Lidda Beaumont]]'s mission to recover [[Odysseus]] at [[Misthold]].
+[Queen Lidda Beaumont](Queen-Lidda-Beaumont)'s mission to recover [Odysseus](Odysseus) at [Misthold](Misthold).
 The *Dawnrunner* and *Matcha Frappuccino* were teleported to Rosalind
 Galeheart's lands and waited outside Misthold's docks while the party
 infiltrated her great games. The rescued prisoners escaped to the ships through
-the [[Key of Daedalus]] before [[Maarin]] destroyed the pursuing fleet with a
+the [Key of Daedalus](Key-of-Daedalus) before [Maarin](Maarin) destroyed the pursuing fleet with a
 tsunami.
 
 The escape then crossed Bluebeard's territory. When Bluebeard's flagship and
-two ships of the line began to overtake the fugitives, [[Gideon]] expended all
+two ships of the line began to overtake the fugitives, [Gideon](Gideon) expended all
 of his godly power in a single sun-charged arrow. The shot killed everyone
 aboard the flagship except Bluebeard; Gideon was terribly burned by the
-backlash and was nursed back to health. See [[Gideon's Sunshot|Gideons-Sunshot]].
+backlash and was nursed back to health. See [Gideon's Sunshot](Gideons-Sunshot).
 
-During the continuing retreat, [[Demidius Thorne]] hosted the wayfinding-cursed
-[[Odysseus]]. The curse imposed a −40 penalty on Demidius's Profession
+During the continuing retreat, [Demidius Thorne](Demidius-Thorne) hosted the wayfinding-cursed
+[Odysseus](Odysseus). The curse imposed a −40 penalty on Demidius's Profession
 (sailor) checks, reducing his recorded +113 modifier to +73 before other
 situational modifiers. After Smokey Roberts supercharged the curse at
 Stormspire, almost every other accompanying ship was lost at sea, but
@@ -127,10 +127,10 @@ Demidius's sailing skill brought the *Dawnrunner* through.
 
 | Officer | Position | Recorded details |
 |---|---|---|
-| [[Demidius Thorne]] | Captain | Level 18; neutral good; Champion of Hermes |
-| [[Roy]] | First mate | Level 18 chaotic-good bard; pure mortal; worships Hestia; legendary liar and trusted morale leader |
-| [[Aristea]] | Navigator and chief engineer before her death | Level 17 neutral-good mythic half-elf; Exploiter Wizard 9 / Crossblooded Wildblooded Sorcerer 1 / Arcane Trickster 7; worships Nereus; water-and-cold specialist, merchant-mage, [[Animal Lord of the Tides]], item creator, shapeshifter, healer, and Demidius's cohort |
-| [[Lilly]] | Bosun | Demigod of Hermes; runs logistics and helps keep Zujuck in line |
+| [Demidius Thorne](Demidius-Thorne) | Captain | Level 18; neutral good; Champion of Hermes |
+| [Roy](Roy) | First mate | Level 18 chaotic-good bard; pure mortal; worships Hestia; legendary liar and trusted morale leader |
+| [Aristea](Aristea) | Navigator and chief engineer before her death | Level 17 neutral-good mythic half-elf; Exploiter Wizard 9 / Crossblooded Wildblooded Sorcerer 1 / Arcane Trickster 7; worships Nereus; water-and-cold specialist, merchant-mage, [Animal Lord of the Tides](Animal-Lord-of-the-Tides), item creator, shapeshifter, healer, and Demidius's cohort |
+| [Lilly](Lilly) | Bosun | Demigod of Hermes; runs logistics and helps keep Zujuck in line |
 
 Aristea's entry describes her position before her death and imprisonment in Tartarus. The current navigator and any changes to the command structure after her death have not been recorded.
 
@@ -140,7 +140,7 @@ Aristea's entry describes her position before her death and imprisonment in Tart
 
 The Dawnrunner's officer and crew uniforms use a shared black, silver, and deep-crimson visual language. Black represents the night and unknown seas; silver represents honor, truth, and the Dawn; red roses represent passion, loyalty, love, and the bonds of the crew. Thorned vines pair beauty with danger and protection, while wings represent freedom. A winged silver fleur-de-lis, frequently combined with roses and thorns, serves as the vessel's central heraldic mark.
 
-The corrected officer lineup above depicts [[Lilly]] in accordance with her established appearance: a feminine raven-headed tengu with a long beak, red facial markings, dark feathers, and folded black wings.
+The corrected officer lineup above depicts [Lilly](Lilly) in accordance with her established appearance: a feminine raven-headed tengu with a long beak, red facial markings, dark feathers, and folded black wings.
 
 ### Crew uniforms and naval armor
 
@@ -172,34 +172,34 @@ aboard until that reconciliation is complete.
 
 | Crew member | Recorded position or specialty | Level | Ancestry or status | Alignment | Deity |
 |---|---|---:|---|---|---|
-| [[Pete]] | Shopkeeper; skilled artificer and mystery-box merchant | — | Male gnome | — | Owns a portal-linked shop in Glistria; partner of Fizz, an avatar of Hermes |
-| [[Bix]] | Officer | — | Grippli godling | CG | Hermes |
-| [[Lilly]] | Bosun and logistics | — | Demigod | — | Hermes |
-| [[Zujuck]] | Lookout | 15 | Demigod; air bloodline | CN | Hermes |
-| [[Alecia]] | Healer; recorded recruit, current assignment unconfirmed | 9 | Human paladin | LG | Apollo |
-| [[Unni]] | Bard and musician; recorded recruit, current assignment unconfirmed | 10 | Half-elf | LG | Apollo |
-| [[Erika]] | Cook; recorded recruit, current assignment unconfirmed | 6 | Half-elf sorcerer | NG | Hestia |
-| [[Shas]] | Security and escort; recorded recruit, current assignment unconfirmed | 8 | Lizardfolk fighter | NG | Hermes |
-| [[Zel]] | Healer; recorded recruit, current assignment unconfirmed | 7 | Sylph oracle | NG | Hermes |
-| [[Matthias]] | Siege engineer; recorded recruit, current assignment unconfirmed | 7 | Human hunter | LN | Artemis |
-| [[Rurd]] | Engineer; recorded recruit, current assignment unconfirmed | 7 | Gnome wizard | LG | Hephaestus |
-| [[Jenqa the Green Revenger]] | Counter-piracy; recorded recruit, current assignment unconfirmed | 10 | Goblin | LG/LN | Athena |
-| [[Binky]] | Siege engineer and cannon specialist | — | Goblin alchemist | — | Ena |
+| [Pete](Pete) | Shopkeeper; skilled artificer and mystery-box merchant | — | Male gnome | — | Owns a portal-linked shop in Glistria; partner of Fizz, an avatar of Hermes |
+| [Bix](Bix) | Officer | — | Grippli godling | CG | Hermes |
+| [Lilly](Lilly) | Bosun and logistics | — | Demigod | — | Hermes |
+| [Zujuck](Zujuck) | Lookout | 15 | Demigod; air bloodline | CN | Hermes |
+| [Alecia](Alecia) | Healer; recorded recruit, current assignment unconfirmed | 9 | Human paladin | LG | Apollo |
+| [Unni](Unni) | Bard and musician; recorded recruit, current assignment unconfirmed | 10 | Half-elf | LG | Apollo |
+| [Erika](Erika) | Cook; recorded recruit, current assignment unconfirmed | 6 | Half-elf sorcerer | NG | Hestia |
+| [Shas](Shas) | Security and escort; recorded recruit, current assignment unconfirmed | 8 | Lizardfolk fighter | NG | Hermes |
+| [Zel](Zel) | Healer; recorded recruit, current assignment unconfirmed | 7 | Sylph oracle | NG | Hermes |
+| [Matthias](Matthias) | Siege engineer; recorded recruit, current assignment unconfirmed | 7 | Human hunter | LN | Artemis |
+| [Rurd](Rurd) | Engineer; recorded recruit, current assignment unconfirmed | 7 | Gnome wizard | LG | Hephaestus |
+| [Jenqa the Green Revenger](Jenqa-the-Green-Revenger) | Counter-piracy; recorded recruit, current assignment unconfirmed | 10 | Goblin | LG/LN | Athena |
+| [Binky](Binky) | Siege engineer and cannon specialist | — | Goblin alchemist | — | Ena |
 | [Crystal, the Vengeful Bride](Crystal) | Elite; missing and believed dead | — | Kidnapped during the Culling; death unconfirmed | — | Artemis |
-| [[Gideon]] | Elite; archer-bard; missing and believed dead | 20 | Male bard; probably blond; kidnapped during the Culling; death unconfirmed | Plays his bowstring like a harp | Apollo |
-| [[Vornix Drazgul]] | Quartermaster; petty officer; advocate for charitable anti-corruption operations | Not recorded | Male kobold; bronze-brown scales, amber eyes, brass-capped horn, three brass tail rings | Not recorded | Not recorded |
-| [[Qarvel Drah'kar]] | Petty officer; siege engineer; proposes sea-game commerce and community-focused counter-piracy | Not recorded | Male sea elf | Not recorded | Not recorded |
-| [[Zephyra Coralshade]] | Petty officer; siege engineer; proposes paired-fare luxury passage | Not recorded | Female sea elf | Not recorded | Not recorded |
+| [Gideon](Gideon) | Elite; archer-bard; missing and believed dead | 20 | Male bard; probably blond; kidnapped during the Culling; death unconfirmed | Plays his bowstring like a harp | Apollo |
+| [Vornix Drazgul](Vornix-Drazgul) | Quartermaster; petty officer; advocate for charitable anti-corruption operations | Not recorded | Male kobold; bronze-brown scales, amber eyes, brass-capped horn, three brass tail rings | Not recorded | Not recorded |
+| [Qarvel Drah'kar](Qarvel-Drahkar) | Petty officer; siege engineer; proposes sea-game commerce and community-focused counter-piracy | Not recorded | Male sea elf | Not recorded | Not recorded |
+| [Zephyra Coralshade](Zephyra-Coralshade) | Petty officer; siege engineer; proposes paired-fare luxury passage | Not recorded | Female sea elf | Not recorded | Not recorded |
 
-Pete is the Dawnrunner's shopkeeper, a male gnome, and a skilled artificer who sells mystery boxes in every port; Demidius is his best customer. Pete owns a shop in [[Glistria]] with portals to both the *Dawnrunner* and the *[[Matcha Frappuccino]]*. He is in a relationship with [[Fizz]], an avatar of [[Hermes]]. The portals' mechanics and security remain unrecorded.
+Pete is the Dawnrunner's shopkeeper, a male gnome, and a skilled artificer who sells mystery boxes in every port; Demidius is his best customer. Pete owns a shop in [Glistria](Glistria) with portals to both the *Dawnrunner* and the *[Matcha Frappuccino](Matcha-Frappuccino)*. He is in a relationship with [Fizz](Fizz), an avatar of [Hermes](Hermes). The portals' mechanics and security remain unrecorded.
 
-Crystal and Gideon are confirmed named petty officers who worked as Elites aboard the Dawnrunner. Both were kidnapped during [[The Culling]] and are now missing and believed dead, although neither death has been confirmed. Their kidnappers, the circumstances and location of the abduction, and their ultimate fates remain unrecorded. Crystal is known as **the Vengeful Bride**, although the origin and meaning of that epithet remain unrecorded. Gideon is a level 20 male bard and archer, probably blond, who plays his bowstring like a harp. Vornix Drazgul, Qarvel Drah'kar, and Zephyra Coralshade were confirmed separately by the user as petty officers hired by Demidius. Vornix is the ship's quartermaster, while Qarvel and Zephyra serve as siege engineers. Their shares, levels, classes, and possible correspondence to unnamed workbook entries remain unrecorded. [[Rickard]] has now joined the crew and is confirmed as a neutral-good paladin of Hermes. The workbook also contains an incomplete entry for an unnamed paladin of Hermes; Rickard matches that class and deity, but the record does not explicitly establish that he is the same person.
+Crystal and Gideon are confirmed named petty officers who worked as Elites aboard the Dawnrunner. Both were kidnapped during [The Culling](The-Culling) and are now missing and believed dead, although neither death has been confirmed. Their kidnappers, the circumstances and location of the abduction, and their ultimate fates remain unrecorded. Crystal is known as **the Vengeful Bride**, although the origin and meaning of that epithet remain unrecorded. Gideon is a level 20 male bard and archer, probably blond, who plays his bowstring like a harp. Vornix Drazgul, Qarvel Drah'kar, and Zephyra Coralshade were confirmed separately by the user as petty officers hired by Demidius. Vornix is the ship's quartermaster, while Qarvel and Zephyra serve as siege engineers. Their shares, levels, classes, and possible correspondence to unnamed workbook entries remain unrecorded. [Rickard](Rickard) has now joined the crew and is confirmed as a neutral-good paladin of Hermes. The workbook also contains an incomplete entry for an unnamed paladin of Hermes; Rickard matches that class and deity, but the record does not explicitly establish that he is the same person.
 
 ## Additional crew
 
 The crew sheet records fourteen additional one-eighth-share petty officers and fifteen general crew members of approximately 3rd level. Their names and duties are not recorded in this workbook.
 
-[[Rickard]], a neutral-good paladin of Hermes, is an additional confirmed crew
+[Rickard](Rickard), a neutral-good paladin of Hermes, is an additional confirmed crew
 member. His rank, duties, level, and crew share have not yet been recorded.
 
 ## Shipboard conduct rules
@@ -210,7 +210,7 @@ The *Dawnrunner* uses drink rations that crew members may save and spend while o
 
 ### Dimensional speakeasy
 
-Because all alcohol in [[Zujuck's|Zujuck]] proximity becomes water, the *Dawnrunner* provides access to an extradimensional off-duty drinking space—a dimensional “speakeasy”—where crew members can redeem or spend their saved drink rations beyond the reach of his proximity effect.
+Because all alcohol in [Zujuck's](Zujuck) proximity becomes water, the *Dawnrunner* provides access to an extradimensional off-duty drinking space—a dimensional “speakeasy”—where crew members can redeem or spend their saved drink rations beyond the reach of his proximity effect.
 
 The speakeasy's formal name, entrance, location relative to the ship, creator, planar nature, capacity, staff, inventory, security, opening hours, and rules for guests remain unrecorded. Its confirmed purpose is to let off-duty crew use their drink rations without Zujuck turning the alcohol into water.
 
@@ -238,11 +238,11 @@ The values below preserve the workbook snapshot for reference. Hull, upgrades, a
 | Maximum speed | 60 feet; 6 miles per hour |
 | Siege-weapon limit | 60 below deck plus 6 on deck |
 
-Recorded upgrades include a [[laboratory|Dawnrunner-Arcane-Workshop]], two Lightweight upgrades, and Magic Swiftness. The armament ledger lists a Gatling Lightning Ballista, sixteen light ballistae, two standard catapults, and five heavy ballistae. The workbook's own rules derive Armor Class and saves from Profession (sailor) and apply further penalties when the ship is below minimum crew. Current totals therefore require Demidius's current modifier and present staffing level.
+Recorded upgrades include a [laboratory](Dawnrunner-Arcane-Workshop), two Lightweight upgrades, and Magic Swiftness. The armament ledger lists a Gatling Lightning Ballista, sixteen light ballistae, two standard catapults, and five heavy ballistae. The workbook's own rules derive Armor Class and saves from Profession (sailor) and apply further penalties when the ship is below minimum crew. Current totals therefore require Demidius's current modifier and present staffing level.
 
 ## Priority magical support
 
-[[Demidius Thorne]] should take *wandering weather* as soon as possible. *Ultimate Wilderness* verifies it as an 8th-level spell that functions as *control weather* and can remain centered on the caster while the caster moves. That mobile center is ideal for carrying favorable weather with the Dawnrunner. A numerical speed increase still requires a campaign ruling connecting the selected wind to the ship workbook's movement formula.
+[Demidius Thorne](Demidius-Thorne) should take *wandering weather* as soon as possible. *Ultimate Wilderness* verifies it as an 8th-level spell that functions as *control weather* and can remain centered on the caster while the caster moves. That mobile center is ideal for carrying favorable weather with the Dawnrunner. A numerical speed increase still requires a campaign ruling connecting the selected wind to the ship workbook's movement formula.
 
 **Source:** *Ultimate Wilderness* (PZO1140), PDF p. 238 / printed p. 237; [d20PFSRD spell entry](https://www.d20pfsrd.com/magic/all-spells/w/wandering-weather/).
 
@@ -253,8 +253,8 @@ A stronger direct propulsion candidate is the third-party spell *billow the sail
 ## Crew stories
 
 The eight full backgrounds extracted from the workbook are preserved on the
-individual pages for [[Alecia]], [[Unni]], [[Erika]], [[Shas]], [[Zel]],
-[[Matthias]], [[Rurd]], and [[Jenqa the Green Revenger]]. Each page includes a
+individual pages for [Alecia](Alecia), [Unni](Unni), [Erika](Erika), [Shas](Shas), [Zel](Zel),
+[Matthias](Matthias), [Rurd](Rurd), and [Jenqa the Green Revenger](Jenqa-the-Green-Revenger). Each page includes a
 full Dawnrunner-format visual reference sheet. Those records establish that
 they were recruited, not that all eight remain assigned to the Dawnrunner now.
 
@@ -266,22 +266,22 @@ The workbook spells Lilly as “Lily” and Zujuck as “Zujuc.” This wiki ret
 
 ## Related pages
 
-- [[Demidius and Aristea's Engagement|Demidius-and-Aristeas-Engagement]]
+- [Demidius and Aristea's Engagement](Demidius-and-Aristeas-Engagement)
 
-- [[The Ballad of the Dawnrunner]]
-- [[Dawnrunner Ship Design|Dawnrunner-Ship-Design]]
-- [[Dawnrunner — Captain's Quarters|Dawnrunner-Captains-Quarters]]
-- [[Dawnrunner — Arcane Workshop|Dawnrunner-Arcane-Workshop]]
-- [[Dawnrunner Cargo Hold|Dawnrunner-Cargo-Hold]]
-- [[Dawnrunner Crew Quarters|Dawnrunner-Crew-Quarters]]
-- [[Dawnrunner Officer and Guest Quarters|Dawnrunner-Officer-and-Guest-Quarters]]
-- [[Party Roster]]
-- [[Strategic Assets]]
-- [[Events and Timeline]]
-- [[Campaign Guide]]
-- [[Matcha Frappuccino]]
-- [[Pumpkin Spice]]
-- [[The Journey to Nysia|Journey-to-Nysia]]
-- [[Tradegulf]]
-- [[Maker's Knot|Makers-Knot]]
-- [[Raid on the Maker's Knot|Raid-on-the-Makers-Knot]]
+- [The Ballad of the Dawnrunner](The-Ballad-of-the-Dawnrunner)
+- [Dawnrunner Ship Design](Dawnrunner-Ship-Design)
+- [Dawnrunner — Captain's Quarters](Dawnrunner-Captains-Quarters)
+- [Dawnrunner — Arcane Workshop](Dawnrunner-Arcane-Workshop)
+- [Dawnrunner Cargo Hold](Dawnrunner-Cargo-Hold)
+- [Dawnrunner Crew Quarters](Dawnrunner-Crew-Quarters)
+- [Dawnrunner Officer and Guest Quarters](Dawnrunner-Officer-and-Guest-Quarters)
+- [Party Roster](Party-Roster)
+- [Strategic Assets](Strategic-Assets)
+- [Events and Timeline](Events-and-Timeline)
+- [Campaign Guide](Campaign-Guide)
+- [Matcha Frappuccino](Matcha-Frappuccino)
+- [Pumpkin Spice](Pumpkin-Spice)
+- [The Journey to Nysia](Journey-to-Nysia)
+- [Tradegulf](Tradegulf)
+- [Maker's Knot](Makers-Knot)
+- [Raid on the Maker's Knot](Raid-on-the-Makers-Knot)

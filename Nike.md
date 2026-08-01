@@ -26,5 +26,5 @@ Nike personified victory in war, athletics, music, and civic competition. She of
 
 ## Related pages
 
-- [[Greek Mythology]]
-- [[Gods and Divine Factions]]
+- [Greek Mythology](Greek-Mythology)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)

@@ -29,5 +29,5 @@ Hera was queen of the gods, sister and wife of Zeus, and guardian of marriage an
 
 ## Related pages
 
-- [[Greek Mythology]]
-- [[Gods and Divine Factions]]
+- [Greek Mythology](Greek-Mythology)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)

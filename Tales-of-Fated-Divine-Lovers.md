@@ -88,12 +88,12 @@ Whether any of the three pairs were "real" in the strict campaign sense is besid
 
 ## Related pages
 
-- [[Demidius Thorne]]
-- [[Demidius Romantic History]]
-- [[Demidius and Aristea's Engagement|Demidius-and-Aristeas-Engagement]]
-- [[Aristea Enontië|Aristea-Enontie]]
-- [[Gods and Divine Factions]]
-- [[The Arrival|Home]]
-- [[The Culling]]
-- [[Misthold Bloodline Tournament]]
-- [[Roy's Favorite Dirty Limericks|Roys-Five-Favorite-Dirty-Limericks]]
+- [Demidius Thorne](Demidius-Thorne)
+- [Demidius Romantic History](Demidius-Romantic-History)
+- [Demidius and Aristea's Engagement](Demidius-and-Aristeas-Engagement)
+- [Aristea Enontië](Aristea-Enontie)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)
+- [The Arrival](Home)
+- [The Culling](The-Culling)
+- [Misthold Bloodline Tournament](Misthold-Bloodline-Tournament)
+- [Roy's Favorite Dirty Limericks](Roys-Five-Favorite-Dirty-Limericks)

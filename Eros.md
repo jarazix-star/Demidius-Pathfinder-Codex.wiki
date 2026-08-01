@@ -26,5 +26,5 @@ Eros was the god of sexual attraction and generative desire, later imagined as A
 
 ## Related pages
 
-- [[Greek Mythology]]
-- [[Gods and Divine Factions]]
+- [Greek Mythology](Greek-Mythology)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)

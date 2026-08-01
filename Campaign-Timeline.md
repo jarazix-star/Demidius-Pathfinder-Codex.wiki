@@ -1,7 +1,7 @@
 # The Arrival — Campaign Timeline
 
 > This detailed chronology is now cataloged and cross-linked from
-> [[Events and Timeline]].
+> [Events and Timeline](Events-and-Timeline).
 
 ![Demidius, Maarin, Amparo, and Roy planning the rescue of Aristea's soul from Tartarus](images/scenes/party-planar-rescue-map.png)
 
@@ -13,16 +13,16 @@ This chronology separates dated events from verified milestones whose exact camp
 
 ### 0 P.A. — The Arrival
 
-P.A. means **Post-Arrival**. Year 0 is defined by [[Fel]]'s crossing into Zatera from the Outer Realms, bringing with him a retinue of alien outsider entities including [[Hastur]], also known as **the Yellow King**.
+P.A. means **Post-Arrival**. Year 0 is defined by [Fel](Fel)'s crossing into Zatera from the Outer Realms, bringing with him a retinue of alien outsider entities including [Hastur](Hastur), also known as **the Yellow King**.
 
-[[Kronos]]'s escape from the Underworld happened in the same span and triggered a major division, splitting the old pantheon into the New Gods, Lords of Order, Neutral Immortal Alliance, Titans of the Golden Court, Dogs of War, and a group of primordial or undecided powers. That division is a consequence of the Arrival, not its namesake — the era is named for Fel's coming, not for Kronos's release. See [[Gods and Divine Factions]] and [[Zatera]].
+[Kronos](Kronos)'s escape from the Underworld happened in the same span and triggered a major division, splitting the old pantheon into the New Gods, Lords of Order, Neutral Immortal Alliance, Titans of the Golden Court, Dogs of War, and a group of primordial or undecided powers. That division is a consequence of the Arrival, not its namesake — the era is named for Fel's coming, not for Kronos's release. See [Gods and Divine Factions](Gods-and-Divine-Factions) and [Zatera](Zatera).
 
 ### Approximately 112 P.A. — Declan kills Echidna at Lavawyn Point
 
 Thirty-eight years before the current 150 P.A. campaign—approximately 112 P.A.
-if the interval is counted directly—[[Sea Serpent Declan|Council-of-Seven#sea-serpent-declan]]
-sailed to [[Lavawyn Point|Sunlit-Chain#lavawyn-point-and-the-hidden-temple]]
-on Volcaris and attacked [[Echidna]] at her hidden temple. Pilgrims reported
+if the interval is counted directly—[Sea Serpent Declan](Council-of-Seven#sea-serpent-declan)
+sailed to [Lavawyn Point](Sunlit-Chain#lavawyn-point-and-the-hidden-temple)
+on Volcaris and attacked [Echidna](Echidna) at her hidden temple. Pilgrims reported
 that she was already physically weak and repeatedly endangered herself to
 prevent Declan's crew from entering. Echidna sealed the sanctuary before
 Declan killed her and removed her heart. The pilgrims could not reenter and
@@ -37,29 +37,29 @@ campaign began with a group shipwrecked on an unidentified island in the Isles
 of Berres. Survivors began to wake and find one another; some companions
 remained asleep and could not be woken, harmed, or moved. Every member of the
 shipwrecked group had spent ten years in magical stasis. Confirmed survivors
-included [[Siopi]], [[Maarin]], [[Paradox]], [[Kaelen Thorne]], [[Alley]], and
-[[Tulip]], with other survivors not yet recalled. [[Pete]] was present,
+included [Siopi](Siopi), [Maarin](Maarin), [Paradox](Paradox), [Kaelen Thorne](Kaelen-Thorne), [Alley](Alley), and
+[Tulip](Tulip), with other survivors not yet recalled. [Pete](Pete) was present,
 although whether he was part of the shipwreck is uncertain. The island, now
-known as [[Sounon]], was home to many kuo-toa and an enslaved grippli
-population that included [[Bix]] and Hermes-worshiping natives led later by
-[[Ulaa]].
+known as [Sounon](Sounon), was home to many kuo-toa and an enslaved grippli
+population that included [Bix](Bix) and Hermes-worshiping natives led later by
+[Ulaa](Ulaa).
 
 #### Opening arc (relative order)
 
 1. Investigation of the offshore wreck; a companion provisionally called **Josh** dies to octopuses.
 2. Kuo-toa ambush at the wreck; the party surrenders and is forced into a **weekly food quota**.
 3. Contact with grippli Hermes-worshipers, the cursed Hermes statue, Pete, Tulip, Alley, a bounty hunter, and the mind-controlling **captain** (later killed).
-4. Maarin's vision of the **[[Claw of Keto]]** in the **[[Temple of Poseidon]]**; Paradox's accidental sea-god bluff brings the party to the temple.
+4. Maarin's vision of the **[Claw of Keto](Claw-of-Keto)** in the **[Temple of Poseidon](Temple-of-Poseidon)**; Paradox's accidental sea-god bluff brings the party to the temple.
 5. False claw under ghoul attack (Poseidon holy symbol); undead breakout; true **Claw of Keto** recovered from a **coral golem**; olive mural completed for a divine boon.
 6. Ghouls overrun the party; survivors flee as Paradox is consumed.
 
-Full narrative: [[Awakening on Sounon]]. Sounon later becomes the shared home of Demidius's and Maarin's crews.
+Full narrative: [Awakening on Sounon](Awakening-on-Sounon). Sounon later becomes the shared home of Demidius's and Maarin's crews.
 
-By this year, new pantheons had risen, the Lodingen Republic had become the Lodingen Empire, the Fye Empire had fallen, Nysia had risen as a semi-constitutional monarchy, and the Isles of Berres had expanded. See [[Campaign Setting]].
+By this year, new pantheons had risen, the Lodingen Republic had become the Lodingen Empire, the Fye Empire had fallen, Nysia had risen as a semi-constitutional monarchy, and the Isles of Berres had expanded. See [Campaign Setting](Campaign-Setting).
 
 ### CY-2026-06-28 — The Culling begins: Beaumont slays Ares
 
-The 55 deaths at the [[Battle for Tradegulf]] triggered [[The Culling]] early. Immediately after Declan died, the world shook, the ocean split open, Maarin's storm faded, and the heavens broke. Outside the port of Tradegulf, Ares then challenged [[Queen Lidda Beaumont]] of Nysia. Beaumont offered him a final opportunity to withdraw and seek reconciliation with the New Gods. Ares refused and attacked.
+The 55 deaths at the [Battle for Tradegulf](Battle-for-Tradegulf) triggered [The Culling](The-Culling) early. Immediately after Declan died, the world shook, the ocean split open, Maarin's storm faded, and the heavens broke. Outside the port of Tradegulf, Ares then challenged [Queen Lidda Beaumont](Queen-Lidda-Beaumont) of Nysia. Beaumont offered him a final opportunity to withdraw and seek reconciliation with the New Gods. Ares refused and attacked.
 
 Beaumont drew a longsword with red tassels, referred to it as “our blade” while addressing Perlot, and decapitated Ares in one blow.
 
@@ -74,29 +74,29 @@ The heavens proclaimed Lidda Beaumont **Queen of Nysia, Slayer of War, and Minor
 
 ### Current Culling losses — dates not yet recorded
 
-The Culling has since claimed major figures across the setting. [[Alexander]] was killed and cannot be resurrected for fifty years. [[Apollo]] and [[Artemis]] are temporarily dead. Bloody Anne, Morgan the Runner, Darkness, several vice admirals, and the New Iron Tyrant are also recorded dead. [[Smokey Roberts]] was killed but successfully resurrected. Apollo's death inflicted a plague that killed approximately ninety percent of the population in Smokey Roberts's territory on the Berres mainland.
+The Culling has since claimed major figures across the setting. [Alexander](Alexander) was killed and cannot be resurrected for fifty years. [Apollo](Apollo) and [Artemis](Artemis) are temporarily dead. Bloody Anne, Morgan the Runner, Darkness, several vice admirals, and the New Iron Tyrant are also recorded dead. [Smokey Roberts](Smokey-Roberts) was killed but successfully resurrected. Apollo's death inflicted a plague that killed approximately ninety percent of the population in Smokey Roberts's territory on the Berres mainland.
 
-The New Gods also raided Lodingen, killing two of the ten Lords of Order champions stationed there. Alexander is one confirmed casualty; the second remains unidentified. See the [[current casualty ledger|The-Culling#current-major-casualty-ledger]].
+The New Gods also raided Lodingen, killing two of the ten Lords of Order champions stationed there. Alexander is one confirmed casualty; the second remains unidentified. See the [current casualty ledger](The-Culling#current-major-casualty-ledger).
 
 ## Verified milestones — date not yet recorded
 
 ### The Olympian Council bans The Mother's Lament
 
-After the fall of the Titans, the Olympian Council banned *[[The Mother's Lament|The-Mothers-Lament]]*. The Council feared that its accounts of Keto, Echidna, Gaia, and their children would reduce worship of Hades, Zeus, and Poseidon and increase worship of the three Mothers of Monsters. The precise date, authorship, original publication, and present enforcement of the ban remain unknown.
+After the fall of the Titans, the Olympian Council banned *[The Mother's Lament](The-Mothers-Lament)*. The Council feared that its accounts of Keto, Echidna, Gaia, and their children would reduce worship of Hades, Zeus, and Poseidon and increase worship of the three Mothers of Monsters. The precise date, authorship, original publication, and present enforcement of the ban remain unknown.
 
 ### Philomela escapes Lodingen with Demidius
 
 During Demidius's childhood, armored figures monitored and tested him in
-Lodingen. [[Philomela Thorne]] fled with her son and later identified their
-pursuers as the [[Hellknight Order of the Godclaw]]. The order was attempting
+Lodingen. [Philomela Thorne](Philomela-Thorne) fled with her son and later identified their
+pursuers as the [Hellknight Order of the Godclaw](Hellknight-Order-of-the-Godclaw). The order was attempting
 to elevate an Athena-descended demigod into a new god of war loyal to the
-Godclaw. It targeted [[Smokey Roberts|Council-of-Seven#smokey-roberts]], a
-demigod of [[Athena]], and used attractive women to produce children it could
-exploit. [[Demidius Thorne]] is a confirmed result. A later project record also
-identifies [[Paradox]] as another result and child of Smokey Roberts. Whether
+Godclaw. It targeted [Smokey Roberts](Council-of-Seven#smokey-roberts), a
+demigod of [Athena](Athena), and used attractive women to produce children it could
+exploit. [Demidius Thorne](Demidius-Thorne) is a confirmed result. A later project record also
+identifies [Paradox](Paradox) as another result and child of Smokey Roberts. Whether
 Smokey, the women, or Athena knew the true purpose remains unrecorded.
 Philomela and Demidius found refuge among the
-kobold [[Tagata Fetu]] on [[Motu Leilani]] as the community's only known
+kobold [Tagata Fetu](Tagata-Fetu) on [Motu Leilani](Motu-Leilani) as the community's only known
 non-kobold residents.
 
 ### Paradox escapes the Godclaw
@@ -105,13 +105,13 @@ Paradox was raised and invasively tested by the Godclaw. His mother, the daughte
 
 ### Paradox and Siopi are lost to the kraken
 
-As an adult, Paradox found his half-sibling [[Siopi]] and sailed with them. A
+As an adult, Paradox found his half-sibling [Siopi](Siopi) and sailed with them. A
 kraken destroyed their vessel. They later awoke with the shipwrecked group on
-[[Sounon]] after spending ten years in magical stasis.
+[Sounon](Sounon) after spending ten years in magical stasis.
 
 ### Demidius leaves Motu Leilani
 
-Ten years before the present account, the kobold lorekeeper [[Fetu’mana|Fetumana]] received a vision that Demidius must leave the island and seek his scattered siblings. Philomela revealed the craft she had hidden and entrusted him with what she knew of some of his kin. Demidius began searching the Isles for [[Siopi]], [[Paradox]], and others still unknown.
+Ten years before the present account, the kobold lorekeeper [Fetu’mana](Fetumana) received a vision that Demidius must leave the island and seek his scattered siblings. Philomela revealed the craft she had hidden and entrusted him with what she knew of some of his kin. Demidius began searching the Isles for [Siopi](Siopi), [Paradox](Paradox), and others still unknown.
 
 ### Demidius recovers a long-lost vessel
 
@@ -119,121 +119,121 @@ After years of wandering, Demidius recently recovered a vessel that had vanished
 
 ### Date unrecorded — Siopi dies and the Misthold tournament follows
 
-[[Siopi]], eldest of [[Smokey Roberts|Council-of-Seven#smokey-roberts]]'s many
+[Siopi](Siopi), eldest of [Smokey Roberts](Council-of-Seven#smokey-roberts)'s many
 children, died under circumstances that remain unknown. A
-[[Misthold Bloodline Tournament]] followed in a huge colosseum at Misthold.
+[Misthold Bloodline Tournament](Misthold-Bloodline-Tournament) followed in a huge colosseum at Misthold.
 Its reward included magical peaches that allowed a recipient to abstain from
-[[The Culling]].
+[The Culling](The-Culling).
 
-Smokey's deceased gunslinger fixer, [[Tenor]], had ritually linked Smokey's
+Smokey's deceased gunslinger fixer, [Tenor](Tenor), had ritually linked Smokey's
 children so that a sibling who killed another absorbed a portion of the slain
 sibling's power. During the tournament, one unnamed male child killed more
 than fifty siblings, became a mortal god, and swore to kill
-[[Demidius Thorne]].
+[Demidius Thorne](Demidius-Thorne).
 
 ### Nyssa's last confirmed appearance
 
-The party learned that [[Nyssa]] was an agent of Smokey Roberts. In the last
-encounter in which the crew saw her, Nyssa attacked alongside [[Tenor]] and her
+The party learned that [Nyssa](Nyssa) was an agent of Smokey Roberts. In the last
+encounter in which the crew saw her, Nyssa attacked alongside [Tenor](Tenor) and her
 husband, an unnamed child of Smokey Roberts who looked almost exactly like
-[[Demidius Thorne]]. Nyssa's husband was killed during the exchange and his
+[Demidius Thorne](Demidius-Thorne). Nyssa's husband was killed during the exchange and his
 body fell into the sea. Nyssa's present location and status remain unknown.
 
 ### The Journey to Nysia: Tradegulf and the new ships
 
-After completing the [[Sunken Temple of Sarpedon|Sunken-Temple-of-Sarpedon]], the party — still sharing the single ship *[[Pumpkin Spice]]* — found that one of the freed petrified people was an archmage, who gated them to the continent of [[Nysia]] at [[Maarin]]'s request. On Nysia the party found the archmage's own tower, sealed behind an unopenable gate for 1,000 years. They then chose [[Tradegulf]], the region's largest port, as their destination, visited its temples (including the [[Maker's Knot|Makers-Knot]], the city's unusual temple of Hermes), and commissioned the *[[Dawnrunner]]* and *[[Matcha Frappuccino]]* from local shipbuilders after selling the *Pumpkin Spice*. See [[The Journey to Nysia|Journey-to-Nysia]] for the full account.
+After completing the [Sunken Temple of Sarpedon](Sunken-Temple-of-Sarpedon), the party — still sharing the single ship *[Pumpkin Spice](Pumpkin-Spice)* — found that one of the freed petrified people was an archmage, who gated them to the continent of [Nysia](Nysia) at [Maarin](Maarin)'s request. On Nysia the party found the archmage's own tower, sealed behind an unopenable gate for 1,000 years. They then chose [Tradegulf](Tradegulf), the region's largest port, as their destination, visited its temples (including the [Maker's Knot](Makers-Knot), the city's unusual temple of Hermes), and commissioned the *[Dawnrunner](Dawnrunner)* and *[Matcha Frappuccino](Matcha-Frappuccino)* from local shipbuilders after selling the *Pumpkin Spice*. See [The Journey to Nysia](Journey-to-Nysia) for the full account.
 
 ### Tulip and Alley marry
 
-Immediately before the party departed to recover Odysseus, [[Tulip]] and
-[[Alley]] married. The *Matcha Frappuccino*'s head chef and healer and its
+Immediately before the party departed to recover Odysseus, [Tulip](Tulip) and
+[Alley](Alley) married. The *Matcha Frappuccino*'s head chef and healer and its
 spymaster entered the Misthold operation as newlyweds. See
-[[Wedding of Tulip and Alley]] for the illustrated event.
+[Wedding of Tulip and Alley](Wedding-of-Tulip-and-Alley) for the illustrated event.
 
 ### Beaumont's mission and the Misthold prison break
 
-See [[Quest to Rescue Odysseus]] and
-[[Rescue of the Champions and Blessed|Rescue-of-the-Champions-and-Blessed]]
+See [Quest to Rescue Odysseus](Quest-to-Rescue-Odysseus) and
+[Rescue of the Champions and Blessed](Rescue-of-the-Champions-and-Blessed)
 for the two illustrated stages preceding the escape.
 
-[[Queen Lidda Beaumont]] sent the party to recover her operative [[Odysseus]],
+[Queen Lidda Beaumont](Queen-Lidda-Beaumont) sent the party to recover her operative [Odysseus](Odysseus),
 who had been missing for twenty years. The newly completed
-*[[Dawnrunner]]* and *[[Matcha Frappuccino|Matcha-Frappuccino]]* were
-teleported to Rosalind Galeheart's lands for a great event at [[Misthold]] that
-served as a temporary truce among Pirate Lords. [[Smokey Roberts|Council-of-Seven#smokey-roberts]]
+*[Dawnrunner](Dawnrunner)* and *[Matcha Frappuccino](Matcha-Frappuccino)* were
+teleported to Rosalind Galeheart's lands for a great event at [Misthold](Misthold) that
+served as a temporary truce among Pirate Lords. [Smokey Roberts](Council-of-Seven#smokey-roberts)
 attended, as did Achilles, the unmatched great champion of the Dogs of War.
 
 The party found Odysseus and several divine heroes imprisoned to fight in the
-games. With guard uniforms supplied by Odysseus, [[Demidius Thorne]]'s
-diplomacy, and [[Roy]]'s deception, the heroes entered the prison. Demidius
-used the [[Key of Daedalus]] to free Odysseus, [[Gideon]], [[Crystal]],
-[[Binky]], [[Rickard]], an unnamed Blessed of [[Hades]], and other captives.
+games. With guard uniforms supplied by Odysseus, [Demidius Thorne](Demidius-Thorne)'s
+diplomacy, and [Roy](Roy)'s deception, the heroes entered the prison. Demidius
+used the [Key of Daedalus](Key-of-Daedalus) to free Odysseus, [Gideon](Gideon), [Crystal](Crystal),
+[Binky](Binky), [Rickard](Rickard), an unnamed Blessed of [Hades](Hades), and other captives.
 The Key then carried them to the two ships outside Misthold's docks.
 
-[[Maarin]] stopped pursuit with a catastrophic tsunami that destroyed more
+[Maarin](Maarin) stopped pursuit with a catastrophic tsunami that destroyed more
 than seventy ships of the line and killed countless thousands. The party
 escaped with Odysseus and continued to Stormspire.
 
-See [[Escape from Misthold]] for the illustrated event record.
+See [Escape from Misthold](Escape-from-Misthold) for the illustrated event record.
 
 ### Gideon's Sunshot
 
-The escape route carried the two crews through [[Bluebeard the Valiant|Council-of-Seven#bluebeard-the-valiant]]'s territory. Bluebeard pursued with his flagship and two ships of the line and steadily gained on the fugitives. When escape appeared impossible, [[Gideon]] used the whole of his godly power for the first time and fired a single arrow carrying the power of the sun. The shot killed everyone aboard Bluebeard's flagship except Bluebeard himself.
+The escape route carried the two crews through [Bluebeard the Valiant](Council-of-Seven#bluebeard-the-valiant)'s territory. Bluebeard pursued with his flagship and two ships of the line and steadily gained on the fugitives. When escape appeared impossible, [Gideon](Gideon) used the whole of his godly power for the first time and fired a single arrow carrying the power of the sun. The shot killed everyone aboard Bluebeard's flagship except Bluebeard himself.
 
-Channeling that power burned Gideon terribly and left him in immense pain. The crews nursed him back to health. See [[Gideon's Sunshot|Gideons-Sunshot]] for the illustrated event record.
+Channeling that power burned Gideon terribly and left him in immense pain. The crews nursed him back to health. See [Gideon's Sunshot](Gideons-Sunshot) for the illustrated event record.
 
-During the retreat, the party learned that [[Odysseus]] is cursed to lose his way. [[Demidius Thorne]] hosted him because Demidius's Profession (sailor) modifier was the stronger of the available options, but Odysseus imposed a −40 penalty on those checks. Against Demidius's recorded +113 modifier, that produces +73 before other situational modifiers.
+During the retreat, the party learned that [Odysseus](Odysseus) is cursed to lose his way. [Demidius Thorne](Demidius-Thorne) hosted him because Demidius's Profession (sailor) modifier was the stronger of the available options, but Odysseus imposed a −40 penalty on those checks. Against Demidius's recorded +113 modifier, that produces +73 before other situational modifiers.
 
 ### The Stormspire operation
 
-At [[Stormspire]], the party staged a large diversion for the storm giants.
-The elven incarnation of [[Aristea]] sold huge quantities of goods,
-[[Demidius Thorne]] and [[Roy]] performed music, and
-[[Amparo Decoris Ignatius]], [[Tulip]], and others held a cookoff in a vast
+At [Stormspire](Stormspire), the party staged a large diversion for the storm giants.
+The elven incarnation of [Aristea](Aristea) sold huge quantities of goods,
+[Demidius Thorne](Demidius-Thorne) and [Roy](Roy) performed music, and
+[Amparo Decoris Ignatius](Amparo-Decoris-Ignatius), [Tulip](Tulip), and others held a cookoff in a vast
 pavilion erected by Demidius.
 
-While the crowds and [[The Storm King]] were occupied, Odysseus stole the
-final component required to complete the [[Scepter of Keto]], which can bypass
+While the crowds and [The Storm King](The-Storm-King) were occupied, Odysseus stole the
+final component required to complete the [Scepter of Keto](Scepter-of-Keto), which can bypass
 Poseidon's navigation spell over the Isles of Berres. The theft and
 Odysseus's deliberate sabotage prompted the floating city to fall. He intended
 to eliminate an enemy of Nysia and the New Gods regardless of the lives below;
 Maarin used her weather power to stop Stormspire's fall and saved the
 settlement.
 
-See [[Stormspire Festival Diversion|Stormspire-Festival-Diversion]] for the
+See [Stormspire Festival Diversion](Stormspire-Festival-Diversion) for the
 illustrated event record.
 
-After the party reached Stormspire, [[Smokey Roberts|Council-of-Seven#smokey-roberts]] supercharged Odysseus's curse. Almost every other ship traveling with the heroes was lost at sea during the ensuing retreat. Maarin found her way by means of the now-complete [[Scepter of Keto]], while Demidius brought the *[[Dawnrunner]]* through by exceptional sailing skill despite hosting Odysseus. Which other vessels were lost and the exact mechanics of Smokey's intervention remain unrecorded.
+After the party reached Stormspire, [Smokey Roberts](Council-of-Seven#smokey-roberts) supercharged Odysseus's curse. Almost every other ship traveling with the heroes was lost at sea during the ensuing retreat. Maarin found her way by means of the now-complete [Scepter of Keto](Scepter-of-Keto), while Demidius brought the *[Dawnrunner](Dawnrunner)* through by exceptional sailing skill despite hosting Odysseus. Which other vessels were lost and the exact mechanics of Smokey's intervention remain unrecorded.
 
 ### Court of Roses: the fall of Terra Obscura
 
-At some point during the party's residence in Tradegulf — date and exact placement relative to other Tradegulf-era events unrecorded — [[Roy]] and [[Demidius Thorne]] began operating under the alias **[[Court of Roses]]**. [[Siopi]] was not part of that identity, generally following [[Maarin]]'s lead instead, but took part in the same investigation. A crew bar crawl (interrupted repeatedly by [[Zujuck]]'s alcohol-to-water curse) turned up a lead on **[[Terra Obscura]]**, Tradegulf's Cartography Guild, whose archmage mapmaker's reality-altering ink had unknowingly erased people from existence, including Siopi's own people and mother. A direct confrontation with the mapmaker failed outright; the party then infiltrated Terra Obscura, failed again, and was only saved when [[Queen Lidda Beaumont]] personally intervened and closed the guild. See [[Terra Obscura]] for the full account. The same Court of Roses operation is credited elsewhere with toppling Tradegulf's corrupt guild system more broadly (see [[Old Nysian Power Vacuum|Old-Nysian-Power-Vacuum]]).
+At some point during the party's residence in Tradegulf — date and exact placement relative to other Tradegulf-era events unrecorded — [Roy](Roy) and [Demidius Thorne](Demidius-Thorne) began operating under the alias **[Court of Roses](Court-of-Roses)**. [Siopi](Siopi) was not part of that identity, generally following [Maarin](Maarin)'s lead instead, but took part in the same investigation. A crew bar crawl (interrupted repeatedly by [Zujuck](Zujuck)'s alcohol-to-water curse) turned up a lead on **[Terra Obscura](Terra-Obscura)**, Tradegulf's Cartography Guild, whose archmage mapmaker's reality-altering ink had unknowingly erased people from existence, including Siopi's own people and mother. A direct confrontation with the mapmaker failed outright; the party then infiltrated Terra Obscura, failed again, and was only saved when [Queen Lidda Beaumont](Queen-Lidda-Beaumont) personally intervened and closed the guild. See [Terra Obscura](Terra-Obscura) for the full account. The same Court of Roses operation is credited elsewhere with toppling Tradegulf's corrupt guild system more broadly (see [Old Nysian Power Vacuum](Old-Nysian-Power-Vacuum)).
 
 ### The Battle for Tradegulf: Declan falls and Eris intervenes
 
-The heroes fought for Tradegulf, a city mapped in [[Old Nysia]]. During the [[battle|Battle-for-Tradegulf]], [[Maarin]] killed Declan and the party defeated his forces. Declan's second-in-command was [[Sly]]. [[Eris]] used *death knell* to kill both Sly and [[Aristea]], made Aristea appear alive but unconscious, and pulled her soul into Tartarus.
+The heroes fought for Tradegulf, a city mapped in [Old Nysia](Old-Nysia). During the [battle](Battle-for-Tradegulf), [Maarin](Maarin) killed Declan and the party defeated his forces. Declan's second-in-command was [Sly](Sly). [Eris](Eris) used *death knell* to kill both Sly and [Aristea](Aristea), made Aristea appear alive but unconscious, and pulled her soul into Tartarus.
 
-Immediately after Declan fell, [[Pat]] stood, assumed the appearance of a six-foot-tall woman, and revealed Eris's presence. Eris addressed [[Amparo Decoris Ignatius]] as her future champion and declared the battle Amparo's first trial. After Eris vanished in a blinding flash, the party discovered that Aristea and Sly were dead. Eris then whispered to Amparo that they would meet again. The Dungeon Master's summary confirms that Amparo helped sow discord and completed the first trial toward becoming Eris's champion.
+Immediately after Declan fell, [Pat](Pat) stood, assumed the appearance of a six-foot-tall woman, and revealed Eris's presence. Eris addressed [Amparo Decoris Ignatius](Amparo-Decoris-Ignatius) as her future champion and declared the battle Amparo's first trial. After Eris vanished in a blinding flash, the party discovered that Aristea and Sly were dead. Eris then whispered to Amparo that they would meet again. The Dungeon Master's summary confirms that Amparo helped sow discord and completed the first trial toward becoming Eris's champion.
 
-Eris also spread discord during the associated auction. The Dungeon Master states that the true death limit was 40; Eris told the attendees it was 100 after revealing that [[Odysseus]] had lied. Participants settled old debts, and the final kill count was 55.
+Eris also spread discord during the associated auction. The Dungeon Master states that the true death limit was 40; Eris told the attendees it was 100 after revealing that [Odysseus](Odysseus) had lied. Participants settled old debts, and the final kill count was 55.
 
-Those 55 deaths were sufficient to trigger [[The Culling]] early. It began immediately after the battle, leading directly into Queen Beaumont's confrontation with Ares.
+Those 55 deaths were sufficient to trigger [The Culling](The-Culling) early. It began immediately after the battle, leading directly into Queen Beaumont's confrontation with Ares.
 
-The witnessed onset occurred as soon as Declan died: the world shook, the ocean split open, [[Maarin]]'s storm faded, and the heavens broke. The Eris-and-Pat revelation also belongs to this immediate aftermath, but the available accounts do not establish their exact second-by-second sequence.
+The witnessed onset occurred as soon as Declan died: the world shook, the ocean split open, [Maarin](Maarin)'s storm faded, and the heavens broke. The Eris-and-Pat revelation also belongs to this immediate aftermath, but the available accounts do not establish their exact second-by-second sequence.
 
-Declan was one of the [[seven Pirate Kings and Queens|Council-of-Seven]] of the Isles of Berres. His death reduced their number to six and left the Sunlit Chain without a lord. The heroes took possession of his Wayfinder and, because Maarin killed him and the party comes from the Isles of Berres, gained what Maarin regards as the strongest claim to succeed him.
+Declan was one of the [seven Pirate Kings and Queens](Council-of-Seven) of the Isles of Berres. His death reduced their number to six and left the Sunlit Chain without a lord. The heroes took possession of his Wayfinder and, because Maarin killed him and the party comes from the Isles of Berres, gained what Maarin regards as the strongest claim to succeed him.
 
 ### The Grand Artifact Auction and Demidius's address
 
-After the battle and amid the worsening [[Old Nysian Power Vacuum|Old-Nysian-Power-Vacuum]],
-the authentic lots of the [[Grand Artifact Auction]] were sold at
-[[Arverdon Palace]]. Odysseus's earlier substitution had caused Declan's
+After the battle and amid the worsening [Old Nysian Power Vacuum](Old-Nysian-Power-Vacuum),
+the authentic lots of the [Grand Artifact Auction](Grand-Artifact-Auction) were sold at
+[Arverdon Palace](Arverdon-Palace). Odysseus's earlier substitution had caused Declan's
 raiders to steal false artifacts rather than the genuine collection.
 
-Just after the auction, [[Demidius Thorne]] addressed
-[[The Crafter's Bow|Crafter's-Bow]] with [[Maarin]] beside him, giving him a
+Just after the auction, [Demidius Thorne](Demidius-Thorne) addressed
+[The Crafter's Bow](Crafter's-Bow) with [Maarin](Maarin) beside him, giving him a
 notably disapproving look. The encounter made clear to them that the faction's
-leaders were members or agents of the [[Maker's Knot|Makers-Knot]], although
+leaders were members or agents of the [Maker's Knot](Makers-Knot), although
 its rank and file did not know this.
 
 Demidius confessed that he had once trusted righteous rhetoric and thereby
@@ -241,36 +241,36 @@ aided evil men and slavers through his own association with the Maker's Knot.
 He called on the faction to stop looting, return what could be returned,
 protect Tradegulf's markets, workshops, caravans, roads, and docks, and pursue
 exploiters through evidence rather than indiscriminate seizure. He grounded
-this proposed new purpose in [[Hermes]] as lord of roads, trade, travelers, and
+this proposed new purpose in [Hermes](Hermes) as lord of roads, trade, travelers, and
 clever hands.
 
 The complete speech is preserved at
-[[Demidius's Speech to the Crafter's Bow|Demidius-Speech-to-the-Crafters-Bow]].
+[Demidius's Speech to the Crafter's Bow](Demidius-Speech-to-the-Crafters-Bow).
 It worked well, sometimes too well: members guarded people who did not need
 protection. Demidius recruited volunteers for the temples, worked with
-[[Amparo Decoris Ignatius]] to build homes and feed people, and gave daily
+[Amparo Decoris Ignatius](Amparo-Decoris-Ignatius) to build homes and feed people, and gave daily
 speeches to prevent the movement from reverting to an unruly mob. The effort
 also served as restitution for his former Maker's Knot association. Whether
 the reform becomes permanent remains unknown.
 
 ### Gideon and Crystal are kidnapped during the Culling
 
-[[Gideon]] and [[Crystal]], petty officers and Elites aboard the [[Dawnrunner]], were kidnapped during [[The Culling]]. Both remain missing and are believed dead, but neither death has been confirmed. The kidnappers, date and place of the abduction, motive, evidence supporting the belief that they died, and their ultimate fates remain unrecorded.
+[Gideon](Gideon) and [Crystal](Crystal), petty officers and Elites aboard the [Dawnrunner](Dawnrunner), were kidnapped during [The Culling](The-Culling). Both remain missing and are believed dead, but neither death has been confirmed. The kidnappers, date and place of the abduction, motive, evidence supporting the belief that they died, and their ultimate fates remain unrecorded.
 
 ### Demidius rescues Philomela
 
-After the Battle for Tradegulf, [[Demidius Thorne]] teleported to a remote
-island and used the [[Key of Daedalus]] to
-[[retrieve his mother|Rescue-of-Philomela-Thorne]], [[Philomela Thorne]].
+After the Battle for Tradegulf, [Demidius Thorne](Demidius-Thorne) teleported to a remote
+island and used the [Key of Daedalus](Key-of-Daedalus) to
+[retrieve his mother](Rescue-of-Philomela-Thorne), [Philomela Thorne](Philomela-Thorne).
 Philomela probably did not require rescue from a real danger; the Key's
 permanent Paranoia Fatal Flaw likely led Demidius to believe that she did. Her
 location afterward remains unrecorded.
 
 ### Dame Mathilda accepts the Sunlit Chain proposal
 
-Maarin advised the party not to claim the Sunlit Chain directly because the surviving Pirate Lords—among them Wavelord Santiago and Smokey Roberts—are currently too powerful for the heroes to resist. The Storm King, a separate storm-giant power, presents an additional threat. She proposed abdicating the claim, giving Declan's Wayfinder to [[Dame Mathilda]], and installing the level-50 paladin of Apollo as the Chain's new lord. The party supported the proposal, and Mathilda agreed. Aelwyn is intended to serve as Mathilda's second and provide local credibility as a regional folk hero.
+Maarin advised the party not to claim the Sunlit Chain directly because the surviving Pirate Lords—among them Wavelord Santiago and Smokey Roberts—are currently too powerful for the heroes to resist. The Storm King, a separate storm-giant power, presents an additional threat. She proposed abdicating the claim, giving Declan's Wayfinder to [Dame Mathilda](Dame-Mathilda), and installing the level-50 paladin of Apollo as the Chain's new lord. The party supported the proposal, and Mathilda agreed. Aelwyn is intended to serve as Mathilda's second and provide local credibility as a regional folk hero.
 
-The accepted succession plan would create a stronger base for a future Nysian invasion using the Scepter and the [[Key of Daedalus]]. The formal abdication, Wayfinder transfer, Mathilda's installation, Aelwyn's appointment, and the invasion remain pending or unrecorded.
+The accepted succession plan would create a stronger base for a future Nysian invasion using the Scepter and the [Key of Daedalus](Key-of-Daedalus). The formal abdication, Wayfinder transfer, Mathilda's installation, Aelwyn's appointment, and the invasion remain pending or unrecorded.
 
 ### Demidius inherits his brother's demiplane
 
@@ -282,7 +282,7 @@ Poseidon created a storm that killed Maarin's family. The date, location, reason
 
 ### Maarin's first Dark Prophecy leads to Filius
 
-Shortly after returning from Yuletown, Maarin received her third confirmed Dark Prophecy vision (her first two remain separately recorded — see [[Maarin]]). It showed Filius being killed by a cloaked golden-scythe wielder roughly ten years into a possible future, followed by Gaia's awakening, a primordial war against every pantheon, the collapse of the Material Plane, and an unidentified observer erasing and restarting the cosmos. The vision led the party to Filius, who is presently alive. See [[Maarin's Third Dark Prophecy|Maarins-First-Dark-Prophecy]].
+Shortly after returning from Yuletown, Maarin received her third confirmed Dark Prophecy vision (her first two remain separately recorded — see [Maarin](Maarin)). It showed Filius being killed by a cloaked golden-scythe wielder roughly ten years into a possible future, followed by Gaia's awakening, a primordial war against every pantheon, the collapse of the Material Plane, and an unidentified observer erasing and restarting the cosmos. The vision led the party to Filius, who is presently alive. See [Maarin's Third Dark Prophecy](Maarins-First-Dark-Prophecy).
 
 ### Maarin foresees Okeanikos and the party rescues his egg
 
@@ -291,15 +291,15 @@ Maarin later received a prophecy of the coming birth of Okeanikos, a child of Ec
 ### Maarin petitions Nereus after Okeanikos hatches
 
 After Okeanikos hatched at
-[[Lavawyn Point|Sunlit-Chain#lavawyn-point-and-the-hidden-temple]], Maarin
+[Lavawyn Point](Sunlit-Chain#lavawyn-point-and-the-hidden-temple), Maarin
 sacrificed fifty pounds of meat and prayed to Nereus. She apologized for
 giving his shield to Tenor while
 protecting refugees from
-[[Palmara Reef|Sunlit-Chain#palmara-reef-and-the-lava-haze]] and for the
+[Palmara Reef](Sunlit-Chain#palmara-reef-and-the-lava-haze) and for the
 explosion of his temple,
 thanked him for caring for Okeanikos, and invited the unaffiliated sea god to
 consider joining the New Gods. Nereus's answer remains unrecorded. See
-[[Maarin's Petition to Nereus|Maarins-Petition-to-Nereus]].
+[Maarin's Petition to Nereus](Maarins-Petition-to-Nereus).
 
 Okeanikos's birth coincided with a lava comet launched from Volcaris. The
 comet produced an active Lava Haze around Palmara Reef: a sitting mixture of
@@ -326,7 +326,7 @@ Eris killed Aristea with *death knell* during the Battle for Tradegulf, conceale
 ### Demidius sacrifices the Key of Daedalus
 
 Demidius found a field of narcissus and
-[[sacrificed the Key of Daedalus to Persephone|Sacrifice-of-the-Key-of-Daedalus]].
+[sacrificed the Key of Daedalus to Persephone](Sacrifice-of-the-Key-of-Daedalus).
 He confessed his love for Aristea, renounced any attempt to steal her soul or
 force Persephone's hand, left the Key in the earth, and asked the Queen of the
 Underworld to return Aristea to the living. He then walked away without looking
@@ -336,7 +336,7 @@ back.
 
 Persephone accepted Demidius's sacrifice and returned Aristea to life in a
 kobold body. She took the surname **Enontië**, “reincarnated” in High Elvish,
-and is now known as [[Aristea Enontië|Aristea-Enontie]]. She is permanently
+and is now known as [Aristea Enontië](Aristea-Enontie). She is permanently
 enlarged and should be treated as comparable in height to the other player
 characters. Her exact post-return mechanics and any conditions attached to
 Persephone's mercy remain unrecorded.
@@ -346,7 +346,7 @@ Persephone's mercy remain unrecorded.
 Aristea Enontië returned to ravaged Tradegulf and reunited with Demidius and
 Philomela Thorne. Around them, survivors distributed food, treated the wounded,
 and built temporary shelters; Amparo assisted the recovery effort. See
-[[Aristea’s Reincarnation|Aristeas-Reincarnation]].
+[Aristea’s Reincarnation](Aristeas-Reincarnation).
 
 ### Demidius receives the Glasses of Beaumont
 
@@ -363,7 +363,7 @@ alignment-revealing artifact exposed the apparent Oros as Lawful Evil, and
 Demidius briefly perceived a kobold beneath the disguise. When confronted,
 the false Oros attempted and failed to dominate Aristea Enontië.
 
-The [[Battle Beneath the Champions' Garrison|Battle-Beneath-the-Champions-Garrison]]
+The [Battle Beneath the Champions' Garrison](Battle-Beneath-the-Champions-Garrison)
 revealed the infiltrator as an unnamed kobold mortal god of Fel. The party
 defeated him, a Fel clone or abomination, a shield guardian, and the remaining
 defenses. Amparo restored the party when only three heroes remained standing,

@@ -1,6 +1,6 @@
 # Tulip's Top 10 Recipes
 
-[[Tulip]], head chef and healer of the [[Matcha Frappuccino]], keeps food
+[Tulip](Tulip), head chef and healer of the [Matcha Frappuccino](Matcha-Frappuccino), keeps food
 practical enough for a working galley and joyful enough to make a hard voyage
 feel like home. These are ten of his best-known dishes.
 
@@ -165,9 +165,9 @@ with matcha.
 
 ## Related pages
 
-- [[Tulip]]
-- [[Wedding of Tulip and Alley]]
-- [[Alley]]
-- [[Matcha Frappuccino]]
-- [[Stormspire Festival Diversion]]
+- [Tulip](Tulip)
+- [Wedding of Tulip and Alley](Wedding-of-Tulip-and-Alley)
+- [Alley](Alley)
+- [Matcha Frappuccino](Matcha-Frappuccino)
+- [Stormspire Festival Diversion](Stormspire-Festival-Diversion)
 

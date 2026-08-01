@@ -3,7 +3,7 @@
 ![Hermes' Earrings of Arcane Refrain](images/magic-items/hermes-earrings-of-arcane-refrain.png)
 
 The **Hermes' Earrings of Arcane Refrain** are a unique major artifact worn by
-[[Demidius Thorne]]. Their magic teaches him to hear the hidden variations
+[Demidius Thorne](Demidius-Thorne). Their magic teaches him to hear the hidden variations
 within every spell and the persuasive refrains within every conversation.
 
 ## Confirmed powers
@@ -42,6 +42,6 @@ requirements, and destruction method have not yet been supplied.
 
 ## Related pages
 
-- [[Demidius's Artifacts and Magic Items|Demidius-Magic-Items]]
-- [[Demidius Thorne]]
-- [[Artifacts]]
+- [Demidius's Artifacts and Magic Items](Demidius-Magic-Items)
+- [Demidius Thorne](Demidius-Thorne)
+- [Artifacts](Artifacts)

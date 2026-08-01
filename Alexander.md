@@ -4,7 +4,7 @@
 
 > This campaign portrait preserves Alexander's established red, white, and gold winged design. The original supplied reference remains archived at [images/alexander-reference.png](images/alexander-reference.png).
 
-Alexander is a lawful neutral **primordial silver dragon**, the **Lord of the Earth**, and one of the four primary gods of the [[Lords of Order|Gods and Divine Factions#Lords of Order]]. His mortal avatar served as Emperor of Lodingen for hundreds of years.
+Alexander is a lawful neutral **primordial silver dragon**, the **Lord of the Earth**, and one of the four primary gods of the [Lords of Order](Gods-and-Divine-Factions#Lords-of-Order). His mortal avatar served as Emperor of Lodingen for hundreds of years.
 
 ## Divine profile
 
@@ -26,9 +26,9 @@ Alexander acted in the mortal world through an avatar who stood as **Emperor of 
 
 ## Death during the Culling
 
-Alexander was killed during [[The Culling]] and cannot be resurrected for **fifty years**. He was one of two Lords of Order champions killed when the New Gods raided Lodingen; the other casualty has not yet been identified. The record does not yet establish who struck the killing blow, why resurrection is barred for fifty years, or what happens to his divine offices and Lodingen legacy during his absence.
+Alexander was killed during [The Culling](The-Culling) and cannot be resurrected for **fifty years**. He was one of two Lords of Order champions killed when the New Gods raided Lodingen; the other casualty has not yet been identified. The record does not yet establish who struck the killing blow, why resurrection is barred for fifty years, or what happens to his divine offices and Lodingen legacy during his absence.
 
-[[Aelwyn]], an officer aboard the *[[Matcha Frappuccino]]*, killed the daughter of the Iron Tyrant while attacking a lethal slave-labor operation on Ironclaw Isle. The daughter was a quarter-godling of Alexander and the heir of one of his demigods. Alexander cursed Aelwyn in retaliation. The curse's precise powers, symptoms, duration, and removal conditions have not yet been recorded.
+[Aelwyn](Aelwyn), an officer aboard the *[Matcha Frappuccino](Matcha-Frappuccino)*, killed the daughter of the Iron Tyrant while attacking a lethal slave-labor operation on Ironclaw Isle. The daughter was a quarter-godling of Alexander and the heir of one of his demigods. Alexander cursed Aelwyn in retaliation. The curse's precise powers, symptoms, duration, and removal conditions have not yet been recorded.
 
 ## Appearance
 
@@ -52,7 +52,7 @@ The supplied reference confirms the visual design of Alexander's mortal avatar. 
 
 ## Related pages
 
-- [[Gods and Divine Factions]]
-- [[Lords of Order|Gods and Divine Factions#Lords of Order]]
-- [[Dawnrunner]]
-- [[Aelwyn]]
+- [Gods and Divine Factions](Gods-and-Divine-Factions)
+- [Lords of Order](Gods-and-Divine-Factions#Lords-of-Order)
+- [Dawnrunner](Dawnrunner)
+- [Aelwyn](Aelwyn)

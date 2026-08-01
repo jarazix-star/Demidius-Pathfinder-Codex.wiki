@@ -6,8 +6,8 @@
 hilt, blade profile, runes, and ornamentation have not been described.*
 
 The **Ember Blade** is a named sword made from green obsidian rumored to have
-come from [[Volcaris|Sunlit-Chain#lavawyn-point-and-the-temple]]. [[Ulaa]], the
-spiritual leader of the freed Sounon grippli and a cleric of [[Hermes]], stole
+come from [Volcaris](Sunlit-Chain#lavawyn-point-and-the-temple). [Ulaa](Ulaa), the
+spiritual leader of the freed Sounon grippli and a cleric of [Hermes](Hermes), stole
 it years before the campaign at Hermes's direction.
 
 | Field | Known information |
@@ -41,8 +41,8 @@ recorded.
 
 ## Related pages
 
-- [[Ulaa]]
-- [[Hermes]]
-- [[Sounon]]
-- [[Sunlit Chain]]
-- [[Artifacts]]
+- [Ulaa](Ulaa)
+- [Hermes](Hermes)
+- [Sounon](Sounon)
+- [Sunlit Chain](Sunlit-Chain)
+- [Artifacts](Artifacts)

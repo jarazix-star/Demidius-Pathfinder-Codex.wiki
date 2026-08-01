@@ -26,5 +26,5 @@ Calypso was a divine nymph who detained Odysseus on Ogygia and offered him immor
 
 ## Related pages
 
-- [[Greek Mythology]]
-- [[Gods and Divine Factions]]
+- [Greek Mythology](Greek-Mythology)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)

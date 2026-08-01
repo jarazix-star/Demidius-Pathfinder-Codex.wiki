@@ -17,7 +17,7 @@ The Deck is the inverse of Demidius's normal doctrine. His usual methods reduce 
 
 ## Related pages
 
-- [[Artifacts]]
-- [[Strategic Assets]]
-- [[Risk Management Engine]]
-- [[Probability Engine]]
+- [Artifacts](Artifacts)
+- [Strategic Assets](Strategic-Assets)
+- [Risk Management Engine](Risk-Management-Engine)
+- [Probability Engine](Probability-Engine)

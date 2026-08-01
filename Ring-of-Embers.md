@@ -11,4 +11,4 @@ specialization.
 
 Ownership and any further limitations remain unrecorded.
 
-See also [[Artifacts]] and [[Recovered Artifacts and Magic Items]].
+See also [Artifacts](Artifacts) and [Recovered Artifacts and Magic Items](Recovered-Artifacts-and-Magic-Items).

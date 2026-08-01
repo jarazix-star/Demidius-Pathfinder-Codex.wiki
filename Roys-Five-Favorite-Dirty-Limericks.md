@@ -57,7 +57,7 @@ Roy insists the fifth one isn't about him. No one on the crew believes that, and
 > While the bosun just lists  
 > How many have "studied" the fold.
 
-([[Demidius Thorne]] — golden rose-and-thorn tattoos. He pretends not to hear this one.)
+([Demidius Thorne](Demidius-Thorne) — golden rose-and-thorn tattoos. He pretends not to hear this one.)
 
 ## 7. The Navigator's Tail
 
@@ -67,7 +67,7 @@ Roy insists the fifth one isn't about him. No one on the crew believes that, and
 > With that kobold-form twist—  
 > The charts needed… *personal* dry.
 
-([[Aristea of the Shifting Tides|Aristea]] / [[Aristea Enontië|Aristea-Enontie]] — navigator, mage, and cohort. Roy claims the rhyme is "purely meteorological.")
+([Aristea of the Shifting Tides](Aristea) / [Aristea Enontië](Aristea-Enontie) — navigator, mage, and cohort. Roy claims the rhyme is "purely meteorological.")
 
 ## 8. The Bosun's Bill
 
@@ -77,7 +77,7 @@ Roy insists the fifth one isn't about him. No one on the crew believes that, and
 > Got thoroughly "cleared"—  
 > And paid her with more than just frilly.
 
-([[Lilly]] — bosun, logistics, and the reason Zujuck still has a job.)
+([Lilly](Lilly) — bosun, logistics, and the reason Zujuck still has a job.)
 
 ## 9. The Lookout's Toast
 
@@ -87,7 +87,7 @@ Roy insists the fifth one isn't about him. No one on the crew believes that, and
 > Where he can't wander in—  
 > And "toast" till the lanterns decline.
 
-([[Zujuck]] — lookout; alcohol becomes water in his proximity. The extradimensional speakeasy is not a rumor when Roy's mid-verse.)
+([Zujuck](Zujuck) — lookout; alcohol becomes water in his proximity. The extradimensional speakeasy is not a rumor when Roy's mid-verse.)
 
 ## 10. Pete's Mystery Box
 
@@ -97,7 +97,7 @@ Roy insists the fifth one isn't about him. No one on the crew believes that, and
 > Blushed red to the ear—  
 > And wouldn't show shipmates the key.
 
-([[Pete]] — gnome shopkeeper, mystery-box merchant, and best friend to anyone with coin and curiosity. Demidius remains his best customer; Roy does not ask why.)
+([Pete](Pete) — gnome shopkeeper, mystery-box merchant, and best friend to anyone with coin and curiosity. Demidius remains his best customer; Roy does not ask why.)
 
 ## 11. Fritz the Oysterman
 
@@ -123,11 +123,11 @@ Roy will swear on Hestia's hearth that numbers six through ten are affectionate.
 
 ## Related pages
 
-- [[Roy]]
-- [[Party Roster]]
-- [[Dawnrunner]]
-- [[Demidius Thorne]]
-- [[Aristea Enontië|Aristea-Enontie]]
-- [[Lilly]]
-- [[Zujuck]]
-- [[Pete]]
+- [Roy](Roy)
+- [Party Roster](Party-Roster)
+- [Dawnrunner](Dawnrunner)
+- [Demidius Thorne](Demidius-Thorne)
+- [Aristea Enontië](Aristea-Enontie)
+- [Lilly](Lilly)
+- [Zujuck](Zujuck)
+- [Pete](Pete)

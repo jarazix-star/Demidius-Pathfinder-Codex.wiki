@@ -16,7 +16,7 @@ The `Bloodlines` sheet defines the general save DC as character level plus a mod
 | Mortal god | Character level + 25 |
 | Additional unlabeled tier | Character level + 30 |
 
-The progression grants more flaws and powers at different levels according to divine fraction. See [[Godling Bloodlines]].
+The progression grants more flaws and powers at different levels according to divine fraction. See [Godling Bloodlines](Godling-Bloodlines).
 
 ## Demidius's character-specific DC
 
@@ -48,11 +48,11 @@ Source: sleeping in the inherited demiplane. Triggered only in relation to the o
 
 ## Flaws recorded for other individuals
 
-Not every recorded Fatal Flaw belongs to Demidius. **[[Aurellion|Grave-Regent]]**, the Grave Regent, carries a flaw that compels him to always give family a chance — the confirmed cause of his offer to spare the party once he recognized Demidius as his brother during [[The Assault on the Silent Court|The-Assault-on-the-Silent-Court]]. It has not been matched to a numbered entry in the [[Fatal Flaw Catalog]].
+Not every recorded Fatal Flaw belongs to Demidius. **[Aurellion](Grave-Regent)**, the Grave Regent, carries a flaw that compels him to always give family a chance — the confirmed cause of his offer to spare the party once he recognized Demidius as his brother during [The Assault on the Silent Court](The-Assault-on-the-Silent-Court). It has not been matched to a numbered entry in the [Fatal Flaw Catalog](Fatal-Flaw-Catalog).
 
 ## Full selection table
 
-The campaign workbook contains 100 numbered options. See the [[Fatal Flaw Catalog]] for their mechanical effects.
+The campaign workbook contains 100 numbered options. See the [Fatal Flaw Catalog](Fatal-Flaw-Catalog) for their mechanical effects.
 
 ## Operational doctrine
 
@@ -68,9 +68,9 @@ The campaign workbook contains 100 numbered options. See the [[Fatal Flaw Catalo
 
 ## Related pages
 
-- [[Fatal Flaw Catalog]]
-- [[Godling Bloodlines]]
-- [[Campaign Rules]]
-- [[Risk Management Engine]]
-- [[Inherited Demiplane]]
-- [[Artifacts]]
+- [Fatal Flaw Catalog](Fatal-Flaw-Catalog)
+- [Godling Bloodlines](Godling-Bloodlines)
+- [Campaign Rules](Campaign-Rules)
+- [Risk Management Engine](Risk-Management-Engine)
+- [Inherited Demiplane](Inherited-Demiplane)
+- [Artifacts](Artifacts)

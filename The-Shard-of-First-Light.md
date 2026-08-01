@@ -3,7 +3,7 @@
 ![The Shard of First Light](images/artifacts/auction/shard-of-first-light.png)
 
 **The Shard of First Light** sold for **750,000 gp** at the
-[[Grand Artifact Auction]].
+[Grand Artifact Auction](Grand-Artifact-Auction).
 
 It is an artifact of primordial creation, born before time began. It grants
 vision into unformed realms. Legends say it cracked during the dawn of
@@ -19,6 +19,6 @@ not a definitive physical description.
 
 ## Related pages
 
-- [[Auction Artifact Catalog]]
-- [[Grand Artifact Auction]]
-- [[Artifacts]]
+- [Auction Artifact Catalog](Auction-Artifact-Catalog)
+- [Grand Artifact Auction](Grand-Artifact-Auction)
+- [Artifacts](Artifacts)

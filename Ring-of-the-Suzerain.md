@@ -17,7 +17,7 @@ Evasion, Ring of Freedom of Movement, and Ring of the Ecclesiarch.
 | Classification | Unique major artifact |
 | Slot | Ring |
 | Price | Unknown |
-| Current bearer | [[Demidius Thorne]] |
+| Current bearer | [Demidius Thorne](Demidius-Thorne) |
 
 ## Confirmed powers
 
@@ -55,6 +55,6 @@ table.
 
 ## Related pages
 
-- [[Demidius's Artifacts and Magic Items|Demidius-Magic-Items]]
-- [[Demidius Thorne]]
-- [[Artifacts]]
+- [Demidius's Artifacts and Magic Items](Demidius-Magic-Items)
+- [Demidius Thorne](Demidius-Thorne)
+- [Artifacts](Artifacts)

@@ -26,5 +26,5 @@ Phusis personified nature's power of birth, growth, and becoming. Orphic and phi
 
 ## Related pages
 
-- [[Greek Mythology]]
-- [[Gods and Divine Factions]]
+- [Greek Mythology](Greek-Mythology)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)

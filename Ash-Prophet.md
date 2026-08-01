@@ -3,7 +3,7 @@
 ![The Ash Prophet amid the cinders of a ruined Lodingen shrine](images/people/ash-prophet.png)
 
 The **Ash Prophet** is a former citizen of Lodingen, the empire shown on
-the [[Zatera]] world map, and a fire-focused
+the [Zatera](Zatera) world map, and a fire-focused
 wizard shaped by that empire's tradition of **Ena**, whom he knew as
 **Echidna, the Ravager and Mother of Monsters**. His faith collapsed when that
 Ena was killed by Sea Serpent Declan at Lavawyn Point thirty-eight years ago.
@@ -28,7 +28,7 @@ domains of **Freedom, Destruction, Fire, and Chaos**. She was the Ravager: a
 divine destroyer who would burn the corrupted world away so that an unspoiled
 world could be reborn from its ashes like a phoenix.
 
-This is not the same profile as the post-Arrival minor goddess [[Ena]] recorded
+This is not the same profile as the post-Arrival minor goddess [Ena](Ena) recorded
 elsewhere in the campaign, who is chaotic good and associated with Healing,
 Phoenix, Industry, Home, Cooperation, and Liberation. Whether the two Enas are
 different divine beings, successive forms, competing traditions, or something
@@ -37,8 +37,8 @@ more complicated has not been established.
 ## The death of his goddess
 
 The Lodingen Ena was killed by
-[[Sea Serpent Declan|Council-of-Seven#sea-serpent-declan]] at her hidden temple
-on [[Lavawyn Point|Sunlit-Chain#lavawyn-point-and-the-hidden-temple]]
+[Sea Serpent Declan](Council-of-Seven#sea-serpent-declan) at her hidden temple
+on [Lavawyn Point](Sunlit-Chain#lavawyn-point-and-the-hidden-temple)
 thirty-eight years ago. The event confirmed the temple's existence to the
 wider world, and volcanic activity increased after her death. The Ash Prophet
 lost his faith in the aftermath: the promised cleansing fire had not come,
@@ -79,12 +79,12 @@ specialization, mythic abilities, and current allies remain unknown.
 
 ## Related pages
 
-- [[Ena]]
-- [[Echidna]]
-- [[Gods and Divine Factions]]
-- [[Zatera]]
-- [[Okeanikos]]
-- [[Amparo Decoris Ignatius]]
-- [[Binky]]
-- [[Lavawyn Point|Sunlit-Chain#lavawyn-point-and-the-hidden-temple]]
-- [[Sea Serpent Declan|Council-of-Seven#sea-serpent-declan]]
+- [Ena](Ena)
+- [Echidna](Echidna)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)
+- [Zatera](Zatera)
+- [Okeanikos](Okeanikos)
+- [Amparo Decoris Ignatius](Amparo-Decoris-Ignatius)
+- [Binky](Binky)
+- [Lavawyn Point](Sunlit-Chain#lavawyn-point-and-the-hidden-temple)
+- [Sea Serpent Declan](Council-of-Seven#sea-serpent-declan)

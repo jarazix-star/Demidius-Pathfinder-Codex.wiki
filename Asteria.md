@@ -26,5 +26,5 @@ Asteria was a Titan goddess associated with stars, night divination, and prophet
 
 ## Related pages
 
-- [[Greek Mythology]]
-- [[Gods and Divine Factions]]
+- [Greek Mythology](Greek-Mythology)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)

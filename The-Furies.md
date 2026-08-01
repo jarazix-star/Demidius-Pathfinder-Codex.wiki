@@ -26,5 +26,5 @@ The Erinyes, later commonly numbered as Alecto, Megaera, and Tisiphone, pursued 
 
 ## Related pages
 
-- [[Greek Mythology]]
-- [[Gods and Divine Factions]]
+- [Greek Mythology](Greek-Mythology)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)

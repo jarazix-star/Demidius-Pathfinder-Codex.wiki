@@ -16,7 +16,7 @@ Amphitrite was a Nereid or Oceanid who became queen of the sea and wife of Posei
 | Alignment | CG |
 | Domains or status | Water, Nobility, Animal |
 
-*[[The Mother's Lament|The-Mothers-Lament]]* accuses Amphitrite of cursing Scylla and transforming her into a monster. The book presents this as part of the gods' persecution of Keto's children. This is a confirmed claim within the banned artifact; Amphitrite's response and the account's contested status remain unrecorded.
+*[The Mother's Lament](The-Mothers-Lament)* accuses Amphitrite of cursing Scylla and transforming her into a monster. The book presents this as part of the gods' persecution of Keto's children. This is a confirmed claim within the banned artifact; Amphitrite's response and the account's contested status remain unrecorded.
 
 > Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
 
@@ -28,6 +28,6 @@ Amphitrite was a Nereid or Oceanid who became queen of the sea and wife of Posei
 
 ## Related pages
 
-- [[Greek Mythology]]
-- [[Gods and Divine Factions]]
-- [[The Mother's Lament|The-Mothers-Lament]]
+- [Greek Mythology](Greek-Mythology)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)
+- [The Mother's Lament](The-Mothers-Lament)

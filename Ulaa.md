@@ -6,8 +6,8 @@
 spiritual leader. His clothing and personal ornaments have not otherwise been
 described.*
 
-Ulaa was one of the grippli found on [[Sounon]] at the beginning of the
-campaign. He served as their spiritual leader and as a cleric of [[Hermes]].
+Ulaa was one of the grippli found on [Sounon](Sounon) at the beginning of the
+campaign. He served as their spiritual leader and as a cleric of [Hermes](Hermes).
 His present whereabouts are unknown.
 
 | Field | Known information |
@@ -19,7 +19,7 @@ His present whereabouts are unknown.
 | Status | Whereabouts unknown |
 | Last known decision | Departed the party's ship with most of the grippli |
 | Intended destination | Another village or island; identity unrecorded |
-| Parting gift | [[The Ember Blade|Ember-Blade]] |
+| Parting gift | [The Ember Blade](Ember-Blade) |
 
 ## The grippli relocation
 
@@ -28,9 +28,9 @@ party might also endanger his people. He therefore asked that the party not be
 involved in their relocation. Ulaa and most of the grippli purchased passage
 aboard another vessel bound for a different village or island.
 
-[[Pete]]—a male gnome, not a grippli—remained aboard the party's ship. Six
+[Pete](Pete)—a male gnome, not a grippli—remained aboard the party's ship. Six
 grippli also chose to remain, and those six continue to be counted among
-[[Demidius's|Demidius Thorne]] followers.
+[Demidius's](Demidius-Thorne) followers.
 
 ## The last sighting
 
@@ -42,9 +42,9 @@ or whether he survived.
 ## The Ember Blade
 
 Before leaving, Ulaa thanked the party for everything they had done for the
-grippli. He gave them the [[The Ember Blade|Ember-Blade]], a green-obsidian
+grippli. He gave them the [The Ember Blade](Ember-Blade), a green-obsidian
 sword that Hermes had directed him to steal years earlier. The blade's stone
-is rumored to have come from [[Volcaris|Sunlit-Chain#lavawyn-point-and-the-temple]],
+is rumored to have come from [Volcaris](Sunlit-Chain#lavawyn-point-and-the-temple),
 but its powers, former owner, and current bearer remain unrecorded.
 
 ## Open questions
@@ -57,9 +57,9 @@ but its powers, former owner, and current bearer remain unrecorded.
 
 ## Related pages
 
-- [[Awakening on Sounon]]
-- [[Sounon]]
-- [[Pete]]
-- [[Bix]]
-- [[Hermes]]
-- [[The Ember Blade|Ember-Blade]]
+- [Awakening on Sounon](Awakening-on-Sounon)
+- [Sounon](Sounon)
+- [Pete](Pete)
+- [Bix](Bix)
+- [Hermes](Hermes)
+- [The Ember Blade](Ember-Blade)

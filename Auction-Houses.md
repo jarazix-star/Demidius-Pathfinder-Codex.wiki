@@ -2,13 +2,13 @@
 
 > **No art yet.**
 
-[[Aristea]] identified four auction houses operating in the area: the **[[Grand Artifact Auction|Grand-Artifact-Auction]]** at [[Arverdon Palace]] (recorded on its own dedicated page), and three others recorded here — the **Epinsel Institute of Magic**, the **Royal Academy of Music & Arts**, and the **Jester's Chalice**.
+[Aristea](Aristea) identified four auction houses operating in the area: the **[Grand Artifact Auction](Grand-Artifact-Auction)** at [Arverdon Palace](Arverdon-Palace) (recorded on its own dedicated page), and three others recorded here — the **Epinsel Institute of Magic**, the **Royal Academy of Music & Arts**, and the **Jester's Chalice**.
 
 ## Comparison
 
 | House | Frequency | Commission | Minimum value | If stolen |
 |---|---|---|---|---|
-| [[Grand Artifact Auction\|Grand-Artifact-Auction]] (Arverdon Palace) | Once a year | 30% | 100,000 gp | Doubles the minimum-bid payment already given |
+| [Grand Artifact Auction\](Grand-Artifact-Auction) (Arverdon Palace) | Once a year | 30% | 100,000 gp | Doubles the minimum-bid payment already given |
 | Epinsel Institute of Magic | Weekly, monthly, quarterly | 20% | 10,000 gp (weekly/monthly); 25,000 gp (quarterly) | No guarantee, but waives commission on the seller's next 3 sales, up to the stolen item's value |
 | Royal Academy of Music & Arts | Monthly | 20% | Not recorded | Guarantees 40% of market value |
 | Jester's Chalice | Monthly, yearly | 10% | None | No guarantee, but the house typically places a bounty of up to 500,000 gp on the thief |
@@ -33,7 +33,7 @@ Runs **monthly and yearly** auctions. Items must be submitted at least **one wee
 
 ## Related pages
 
-- [[Grand Artifact Auction|Grand-Artifact-Auction]]
-- [[Arverdon Palace]]
-- [[Aristea]]
-- [[Strategic Assets]]
+- [Grand Artifact Auction](Grand-Artifact-Auction)
+- [Arverdon Palace](Arverdon-Palace)
+- [Aristea](Aristea)
+- [Strategic Assets](Strategic-Assets)

@@ -6,7 +6,7 @@ Maarin is an 18th-level mistsoul undine warpriest and captain of the *Matcha Fra
 
 Maarin began with a different divine bloodline as a one-quarter godling. Through later boons she gained the strength of a demigod and was adopted by Persephone.
 
-Maarin was among the confirmed characters shipwrecked on [[Sounon]] at the
+Maarin was among the confirmed characters shipwrecked on [Sounon](Sounon) at the
 campaign's beginning. The entire shipwrecked group had spent ten years in
 magical stasis before awakening.
 
@@ -33,7 +33,7 @@ magical stasis before awakening.
 | Combat role | Main damage dealer |
 | Signature tactics | Area-cleaving attacks combined with Vital Strike |
 | Shipboard position | Captain of the *Matcha Frappuccino*; formerly captain of the *Pumpkin Spice* |
-| First mate | [[Amparo Decoris Ignatius]] |
+| First mate | [Amparo Decoris Ignatius](Amparo-Decoris-Ignatius) |
 | Divine role | Champion of Persephone |
 | Starting divine fraction | One-quarter godling |
 | Original bloodline | Different from Persephone; identity not yet recorded |
@@ -44,7 +44,7 @@ magical stasis before awakening.
 | Life goal | Take revenge and kill Poseidon |
 | Current location | Usually somewhere near the party |
 | Signature equipment | An intelligent sword that wants to kill lightning creatures, especially weather gods |
-| Cohort | [[Okeanikos]], a child of Echidna rescued by the party before his birth |
+| Cohort | [Okeanikos](Okeanikos), a child of Echidna rescued by the party before his birth |
 | Relationship to Okeanikos | Rescuer, leader, object of worship, and chosen sister |
 | Sense Motive | Preternatural — strong enough that ordinary deception can't reliably fool her |
 
@@ -89,7 +89,7 @@ Animals and vermin are drawn to Maarin. The current record establishes attractio
 
 ## The storm and Maarin's vengeance
 
-Maarin's family was killed by a storm created by [[Poseidon]]. The record does not yet establish when the disaster occurred, why Poseidon created the storm, or whether her family was its intended target.
+Maarin's family was killed by a storm created by [Poseidon](Poseidon). The record does not yet establish when the disaster occurred, why Poseidon created the storm, or whether her family was its intended target.
 
 Revenge against Poseidon is one of Maarin's defining life goals. She intends not merely to defeat or punish him, but to kill him. This makes her conflict with Poseidon a personal objective distinct from the Dawnrunner group's wider allegiance to the New Gods.
 
@@ -97,9 +97,9 @@ Maarin's extreme command of weather gives the conflict a strong thematic symmetr
 
 ## Captain of the Matcha Frappuccino
 
-Maarin commands the *Matcha Frappuccino*, the Dawnrunner's sister ship. Before either galleon was built, Maarin captained the *Pumpkin Spice*, which carried both allied crews, with [[Aelwyn]] serving as bosun. Aelwyn remained Maarin's bosun when the *Matcha Frappuccino* entered service. [[Amparo Decoris Ignatius]] serves as first mate. The sister galleons place Maarin and Demidius in parallel captaincies within the allied fleet and give Maarin responsibility for a command separate from the Dawnrunner.
+Maarin commands the *Matcha Frappuccino*, the Dawnrunner's sister ship. Before either galleon was built, Maarin captained the *Pumpkin Spice*, which carried both allied crews, with [Aelwyn](Aelwyn) serving as bosun. Aelwyn remained Maarin's bosun when the *Matcha Frappuccino* entered service. [Amparo Decoris Ignatius](Amparo-Decoris-Ignatius) serves as first mate. The sister galleons place Maarin and Demidius in parallel captaincies within the allied fleet and give Maarin responsibility for a command separate from the Dawnrunner.
 
-The *Matcha Frappuccino* has nine named officers: Maarin, [[Okeanikos]], [[Alley]], [[Amparo Decoris Ignatius]], [[Tulip]], [[Valax]], Aelwyn, Razin, and [[Filius]]. Aelwyn is the bosun. Alley is a female goblin rogue, worshiper of Hermes, and Maarin's spymaster; she recently married Tulip. Tulip is the male gnome unicorn-bloodline sorcerer who serves as head chef and healer, and is both a demigod of Aphrodite and Demidius's half-brother. Filius is a very ancient male Oread, mortal god of the World Tree, Mystic Theurge, and current shipboard healer. The vessel also has a substantial recorded crew, magical upgrade suite, and siege battery. Exact duties for several officers and the ship's current mission remain to be documented. See [[Matcha Frappuccino]].
+The *Matcha Frappuccino* has nine named officers: Maarin, [Okeanikos](Okeanikos), [Alley](Alley), [Amparo Decoris Ignatius](Amparo-Decoris-Ignatius), [Tulip](Tulip), [Valax](Valax), Aelwyn, Razin, and [Filius](Filius). Aelwyn is the bosun. Alley is a female goblin rogue, worshiper of Hermes, and Maarin's spymaster; she recently married Tulip. Tulip is the male gnome unicorn-bloodline sorcerer who serves as head chef and healer, and is both a demigod of Aphrodite and Demidius's half-brother. Filius is a very ancient male Oread, mortal god of the World Tree, Mystic Theurge, and current shipboard healer. The vessel also has a substantial recorded crew, magical upgrade suite, and siege battery. Exact duties for several officers and the ship's current mission remain to be documented. See [Matcha Frappuccino](Matcha-Frappuccino).
 
 ## Four Dark Prophecies, in order
 
@@ -107,7 +107,7 @@ Maarin's **Dark Prophecy** Fatal Flaw has produced (at least) four confirmed vis
 
 ### Second: Okeanikos
 
-Maarin received a vision foretelling the birth of [[Okeanikos]], a child of Echidna, while he was still contained within an egg. Because whoever recovered the egg would exert great influence over what he became, the party hunted for it and rescued him before another power could claim it. See [[Maarin's Second Dark Prophecy|Maarins-Second-Dark-Prophecy]].
+Maarin received a vision foretelling the birth of [Okeanikos](Okeanikos), a child of Echidna, while he was still contained within an egg. Because whoever recovered the egg would exert great influence over what he became, the party hunted for it and rescued him before another power could claim it. See [Maarin's Second Dark Prophecy](Maarins-Second-Dark-Prophecy).
 
 Maarin took Okeanikos as her cohort. He later became a worshiper of Maarin and came to think of her as his sister. Maarin is therefore simultaneously his rescuer, cohort leader, object of worship, and chosen sister. The wording of the prophecy, the rival seekers, and the exact mechanism by which possession of the egg shaped Okeanikos remain unrecorded.
 
@@ -115,21 +115,21 @@ Maarin took Okeanikos as her cohort. He later became a worshiper of Maarin and c
 
 Shortly after returning from Yuletown, Maarin experienced this vision from the Dark Prophecy Fatal Flaw. She saw a future ten years ahead in which a cloaked figure with a golden scythe killed a stone-covered man carrying a staff resembling a branch of Yggdrasil. The death awakened Gaia, unleashed serpentine-limbed giants and the Primordials against every pantheon, destabilized the Material Plane, and ended with a galaxy-eyed observer erasing and restarting creation.
 
-The prophecy led the party to [[Filius]], identifying him with the stone-covered victim. Filius is currently alive aboard the *Matcha Frappuccino*, so the catastrophic sequence remains a warned future rather than completed history. See [[Maarin's Third Dark Prophecy|Maarins-First-Dark-Prophecy]] (the page keeps its original file name for link stability).
+The prophecy led the party to [Filius](Filius), identifying him with the stone-covered victim. Filius is currently alive aboard the *Matcha Frappuccino*, so the catastrophic sequence remains a warned future rather than completed history. See [Maarin's Third Dark Prophecy](Maarins-First-Dark-Prophecy) (the page keeps its original file name for link stability).
 
 ### Fourth: penance at the Necropolis
 
-Maarin received a vision of a future in which the group did not go to the Necropolis, leading to many deaths including [[Prince Luis|Prince-Luis]], though the Prince's men eventually rallied and defeated most of the undead while several of their leaders escaped. Shortly after the vision, [[Hermes]] and [[Persephone]] cursed [[Siopi]] and [[Demidius Thorne]] directly, making clear that eliminating the Necropolis was their **penance**. See [[Maarin's Fourth Dark Prophecy|Maarins-Fourth-Dark-Prophecy]] for the full account — this is what motivated the [[Necropolis Expedition|Necropolis-Expedition]].
+Maarin received a vision of a future in which the group did not go to the Necropolis, leading to many deaths including [Prince Luis](Prince-Luis), though the Prince's men eventually rallied and defeated most of the undead while several of their leaders escaped. Shortly after the vision, [Hermes](Hermes) and [Persephone](Persephone) cursed [Siopi](Siopi) and [Demidius Thorne](Demidius-Thorne) directly, making clear that eliminating the Necropolis was their **penance**. See [Maarin's Fourth Dark Prophecy](Maarins-Fourth-Dark-Prophecy) for the full account — this is what motivated the [Necropolis Expedition](Necropolis-Expedition).
 
 ### Petition to Nereus
 
-After Okeanikos hatched on [[Volcaris|Sunlit-Chain]], Maarin sacrificed fifty pounds of
-meat to [[Nereus]]. She apologized for giving the sea god's shield to
-[[Tenor]] while protecting refugees from the Palmara Reef eruption, apologized
+After Okeanikos hatched on [Volcaris](Sunlit-Chain), Maarin sacrificed fifty pounds of
+meat to [Nereus](Nereus). She apologized for giving the sea god's shield to
+[Tenor](Tenor) while protecting refugees from the Palmara Reef eruption, apologized
 for the explosion of Nereus's temple, and thanked him for caring for
 Okeanikos. She then invited the unaffiliated god to consider joining the New
 Gods. Nereus's answer remains unrecorded. See
-[[Maarin's Petition to Nereus|Maarins-Petition-to-Nereus]].
+[Maarin's Petition to Nereus](Maarins-Petition-to-Nereus).
 
 ## Group role
 
@@ -173,9 +173,9 @@ Poseidon in revenge for the destruction of her family.
 
 ## Saving Stormspire
 
-Before the mission to [[Stormspire]], Maarin commanded one of the two newly
-completed galleons during [[Queen Lidda Beaumont]]'s operation at [[Misthold]].
-After the party freed [[Odysseus]] and the divine prisoners, Maarin stopped
+Before the mission to [Stormspire](Stormspire), Maarin commanded one of the two newly
+completed galleons during [Queen Lidda Beaumont](Queen-Lidda-Beaumont)'s operation at [Misthold](Misthold).
+After the party freed [Odysseus](Odysseus) and the divine prisoners, Maarin stopped
 pursuit by creating a catastrophic tsunami. It destroyed more than seventy
 ships of the line and killed countless thousands.
 
@@ -183,17 +183,17 @@ At Stormspire, Odysseus sabotaged the floating city's flight so it would crash
 into the settlement below and eliminate an enemy of Nysia and the New Gods.
 Maarin used her extreme weather control to arrest the city's fall and save the
 people Odysseus had chosen to sacrifice. The same operation secured the final
-component needed to complete the [[Scepter of Keto]].
+component needed to complete the [Scepter of Keto](Scepter-of-Keto).
 
 ## The storm at Tradegulf
 
-Maarin had an active storm during the [[Battle for Tradegulf]]. Immediately after Declan died and [[The Culling]] began, the world shook, the ocean split open, the heavens broke, and Maarin's storm faded. The record confirms that the storm ended at the Culling's onset but does not yet establish its purpose, scale, mechanics, or why the divine upheaval caused or coincided with its collapse.
+Maarin had an active storm during the [Battle for Tradegulf](Battle-for-Tradegulf). Immediately after Declan died and [The Culling](The-Culling) began, the world shook, the ocean split open, the heavens broke, and Maarin's storm faded. The record confirms that the storm ended at the Culling's onset but does not yet establish its purpose, scale, mechanics, or why the divine upheaval caused or coincided with its collapse.
 
 ## Proposal after the Battle for Tradegulf
 
-After killing Declan during the battle in which Aristea died, Maarin assessed the resulting leadership crisis in the Sunlit Chain. Declan had been one of the [[seven Pirate Kings and Queens|Council of Seven]] of the Isles of Berres. At that time six remained. Bloody Anne has since died during the Culling, leaving five named living rulers: Smokey Roberts, Bluebeard the Valiant, Rosalind Galeheart, Wavelord Santiago, and Morrigan “the Burner” Crossfire. Although Maarin believes the party has the best claim through the killing blow, possession of Declan's Wayfinder, and its origin in the Isles of Berres, she does not believe the heroes can hold the territory against the surviving council members. The Storm King, a separate and powerful storm giant, is an additional regional threat.
+After killing Declan during the battle in which Aristea died, Maarin assessed the resulting leadership crisis in the Sunlit Chain. Declan had been one of the [seven Pirate Kings and Queens](Council-of-Seven) of the Isles of Berres. At that time six remained. Bloody Anne has since died during the Culling, leaving five named living rulers: Smokey Roberts, Bluebeard the Valiant, Rosalind Galeheart, Wavelord Santiago, and Morrigan “the Burner” Crossfire. Although Maarin believes the party has the best claim through the killing blow, possession of Declan's Wayfinder, and its origin in the Isles of Berres, she does not believe the heroes can hold the territory against the surviving council members. The Storm King, a separate and powerful storm giant, is an additional regional threat.
 
-Maarin proposed abdicating the claim in favor of [[Dame Mathilda]], a level-50 paladin of Apollo who refused godhood, possesses the Sword of Helios, and has a unique blood-and-ability connection to the Sunlit Chain. Her plan would make Aelwyn Mathilda's second and use the Chain as a base for a Nysian invasion supported by the [[Scepter of Keto]] and [[Key of Daedalus]]. The party supported the proposal, and Mathilda agreed. The formal transfer, installation, Aelwyn's appointment, and invasion remain pending or unrecorded.
+Maarin proposed abdicating the claim in favor of [Dame Mathilda](Dame-Mathilda), a level-50 paladin of Apollo who refused godhood, possesses the Sword of Helios, and has a unique blood-and-ability connection to the Sunlit Chain. Her plan would make Aelwyn Mathilda's second and use the Chain as a base for a Nysian invasion supported by the [Scepter of Keto](Scepter-of-Keto) and [Key of Daedalus](Key-of-Daedalus). The party supported the proposal, and Mathilda agreed. The formal transfer, installation, Aelwyn's appointment, and invasion remain pending or unrecorded.
 
 ## Open character details
 
@@ -225,7 +225,7 @@ telepathically exposed the deception, pursued the revealed kobold mortal god
 of Fel with Okeanikos, and teleported into the garrison basement. Maarin fell
 there, but Demidius and Amparo reached and revived her before her final breath.
 The party won, and Maarin received **3 Boons**. See
-[[Battle Beneath the Champions' Garrison|Battle-Beneath-the-Champions-Garrison]].
+[Battle Beneath the Champions' Garrison](Battle-Beneath-the-Champions-Garrison).
 
 ## Magical girl transformation
 
@@ -235,59 +235,59 @@ transformation preserves her mistsoul-undine identity and formidable build
 while clothing her in black-and-gold floral armor, pink divine light, and
 underworld mist.
 
-See [[Maarin's Magical Girl Transformation|Maarins-Magical-Girl-Transformation]].
+See [Maarin's Magical Girl Transformation](Maarins-Magical-Girl-Transformation).
 
 ## Desperate to help Siopi
 
-After [[Siopi]] recovered her erased family (see [[Terra Obscura]]), she became obsessed with the mapmaker's ink and would not stop studying it, eventually opening a gate to a Nightmare Realm that fractured her mind into multiple personalities. Both Maarin and [[Demidius Thorne]] urged Siopi to stop. Demidius pulled back and did not push hard — not because of this incident, but because of a much older betrayal, when Siopi had nearly killed him during a pre-Tradegulf side quest. Maarin, who carried no such history, remained **desperate to help Siopi** regardless. See [[Siopi]] for the full account of both incidents.
+After [Siopi](Siopi) recovered her erased family (see [Terra Obscura](Terra-Obscura)), she became obsessed with the mapmaker's ink and would not stop studying it, eventually opening a gate to a Nightmare Realm that fractured her mind into multiple personalities. Both Maarin and [Demidius Thorne](Demidius-Thorne) urged Siopi to stop. Demidius pulled back and did not push hard — not because of this incident, but because of a much older betrayal, when Siopi had nearly killed him during a pre-Tradegulf side quest. Maarin, who carried no such history, remained **desperate to help Siopi** regardless. See [Siopi](Siopi) for the full account of both incidents.
 
 ## Opinion of the Maker's Knot
 
-Maarin was openly dismissive of the [[Maker's Knot|Makers-Knot]]'s claim to represent Hermes: "Why? They kind of suck and they don't even know who Fiz is. Fakers." — pointing to their failure to recognize [[Fizz]], an actual avatar of Hermes, as proof of their illegitimacy.
+Maarin was openly dismissive of the [Maker's Knot](Makers-Knot)'s claim to represent Hermes: "Why? They kind of suck and they don't even know who Fiz is. Fakers." — pointing to their failure to recognize [Fizz](Fizz), an actual avatar of Hermes, as proof of their illegitimacy.
 
 ## Paranoia at the Silent Court: the ritual that resurrected Aurellion
 
-After the Grave Regent died and became a Haunt (see [[Grave Regent|Grave-Regent]]), Maarin grew **paranoid** and wanted him destroyed immediately through ritual. Demidius argued he was just a haunt and the party had bigger problems; Maarin would not be swayed. She had [[Okeanikos]] attempt a ritual to destroy the Haunt — Aurellion disrupted it himself, and it failed. A second, longer ritual also failed.
+After the Grave Regent died and became a Haunt (see [Grave Regent](Grave-Regent)), Maarin grew **paranoid** and wanted him destroyed immediately through ritual. Demidius argued he was just a haunt and the party had bigger problems; Maarin would not be swayed. She had [Okeanikos](Okeanikos) attempt a ritual to destroy the Haunt — Aurellion disrupted it himself, and it failed. A second, longer ritual also failed.
 
-On the third attempt, Demidius was simply away playing chess with Aurellion — not a deliberate distraction, just where the two of them happened to be — and this was the only attempt Aurellion didn't personally disrupt. The ritual botched supremely: instead of destroying the Haunt, it **accidentally brought Aurellion back to life**. Demidius chose to let his resurrected brother leave rather than kill him or hand him over. See [[Aurellion's Resurrection|Aurellions-Resurrection]] for the full account.
+On the third attempt, Demidius was simply away playing chess with Aurellion — not a deliberate distraction, just where the two of them happened to be — and this was the only attempt Aurellion didn't personally disrupt. The ritual botched supremely: instead of destroying the Haunt, it **accidentally brought Aurellion back to life**. Demidius chose to let his resurrected brother leave rather than kill him or hand him over. See [Aurellion's Resurrection](Aurellions-Resurrection) for the full account.
 
 Maarin learned what happened only afterward, and **took it as a great betrayal** — after two failed rituals and real effort spent trying to destroy the threat, Demidius let their enemy walk free with supplies and a secret in hand.
 
 ## After the Necropolis fell: a second hunt
 
-Maarin did not let it end there. After the Necropolis Expedition concluded, she **hunted Aurellion down herself and believed she had killed him this time.** He had not actually died: [[Aphrodite]] again showed Demidius the truth, that Aurellion had survived Maarin's hunt and remained under her protection. Demidius then deliberately had his own memory of that knowledge removed and stored in gems (see [[Grave Regent|Grave-Regent]]).
+Maarin did not let it end there. After the Necropolis Expedition concluded, she **hunted Aurellion down herself and believed she had killed him this time.** He had not actually died: [Aphrodite](Aphrodite) again showed Demidius the truth, that Aurellion had survived Maarin's hunt and remained under her protection. Demidius then deliberately had his own memory of that knowledge removed and stored in gems (see [Grave Regent](Grave-Regent)).
 
 **Confirmed: Maarin does not know.** She still believes she killed Aurellion. The memory removal specifically exists to keep it that way — Maarin's **Sense Motive operates at preternatural levels**, strong enough that ordinary deception or force of will would not reliably keep the truth from her. Demidius genuinely not knowing was the only dependable way to protect the secret. This is a newly confirmed character trait for Maarin, distinct from anything previously recorded about her combat abilities or divine powers.
 
 ## Naming Demidius in connection with Terra Obscura
 
-After the Crown closed [[Terra Obscura]], Maarin separately revealed Demidius's name in connection with the operation — alongside [[Roy]]'s own revelation of Demidius as [[Court of Roses|the Black Rose]], this contributed to the Merchant Guild placing a 250,000 gp bounty on Demidius's head. At the time, Maarin's relationship with Demidius was, at best, contentious — she had previously threatened to kill him. Why she made this revelation, and the full history behind that contentious relationship and threat, have not been recorded.
+After the Crown closed [Terra Obscura](Terra-Obscura), Maarin separately revealed Demidius's name in connection with the operation — alongside [Roy](Roy)'s own revelation of Demidius as [Court of Roses](the-Black-Rose), this contributed to the Merchant Guild placing a 250,000 gp bounty on Demidius's head. At the time, Maarin's relationship with Demidius was, at best, contentious — she had previously threatened to kill him. Why she made this revelation, and the full history behind that contentious relationship and threat, have not been recorded.
 
 ## Related pages
 
-- [[Maarin's Divine Anchor|Maarins-Divine-Anchor]]
-- [[Divine Anchoring]]
+- [Maarin's Divine Anchor](Maarins-Divine-Anchor)
+- [Divine Anchoring](Divine-Anchoring)
 
-- [[Maarin's Magical Girl Transformation|Maarins-Magical-Girl-Transformation]]
-- [[Maarin's Artifacts and Signature Items|Maarin-Artifacts]]
-- [[Party Roster]]
-- [[Matcha Frappuccino]]
-- [[Amparo Decoris Ignatius]]
-- [[Godling Bloodlines]]
-- [[Boons]]
-- [[Gods and Divine Factions]]
-- [[Demidius Thorne]]
-- [[Maarin's Petition to Nereus|Maarins-Petition-to-Nereus]]
-- [[Maarin's Second Dark Prophecy|Maarins-Second-Dark-Prophecy]]
-- [[Maarin's Third Dark Prophecy|Maarins-First-Dark-Prophecy]]
-- [[Maarin's Fourth Dark Prophecy|Maarins-Fourth-Dark-Prophecy]]
-- [[Necropolis Expedition|Necropolis-Expedition]]
-- [[The Party's Assault on the Necropolis|The-Partys-Assault-on-the-Necropolis]]
-- [[Prince Luis|Prince-Luis]]
-- [[Court of Roses]]
-- [[Terra Obscura]]
-- [[Maker's Knot|Makers-Knot]]
-- [[Raid on the Maker's Knot|Raid-on-the-Makers-Knot]]
-- [[Fizz]]
-- [[Aurellion's Resurrection|Aurellions-Resurrection]]
-- [[Grave Regent]]
+- [Maarin's Magical Girl Transformation](Maarins-Magical-Girl-Transformation)
+- [Maarin's Artifacts and Signature Items](Maarin-Artifacts)
+- [Party Roster](Party-Roster)
+- [Matcha Frappuccino](Matcha-Frappuccino)
+- [Amparo Decoris Ignatius](Amparo-Decoris-Ignatius)
+- [Godling Bloodlines](Godling-Bloodlines)
+- [Boons](Boons)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)
+- [Demidius Thorne](Demidius-Thorne)
+- [Maarin's Petition to Nereus](Maarins-Petition-to-Nereus)
+- [Maarin's Second Dark Prophecy](Maarins-Second-Dark-Prophecy)
+- [Maarin's Third Dark Prophecy](Maarins-First-Dark-Prophecy)
+- [Maarin's Fourth Dark Prophecy](Maarins-Fourth-Dark-Prophecy)
+- [Necropolis Expedition](Necropolis-Expedition)
+- [The Party's Assault on the Necropolis](The-Partys-Assault-on-the-Necropolis)
+- [Prince Luis](Prince-Luis)
+- [Court of Roses](Court-of-Roses)
+- [Terra Obscura](Terra-Obscura)
+- [Maker's Knot](Makers-Knot)
+- [Raid on the Maker's Knot](Raid-on-the-Makers-Knot)
+- [Fizz](Fizz)
+- [Aurellion's Resurrection](Aurellions-Resurrection)
+- [Grave Regent](Grave-Regent)

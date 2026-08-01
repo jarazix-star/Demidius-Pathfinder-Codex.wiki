@@ -19,7 +19,7 @@ Zeus escaped being swallowed by Kronos, freed his siblings, and led the Olympian
 | Alignment | LN |
 | Domains or status | Nobility, Air, Law, Strength |
 
-*[[The Mother's Lament|The-Mothers-Lament]]* says Zeus transformed Charybdis into the great monster imprisoned beneath a whirlpool after Poseidon used her power to break continents and sink islands. The Olympian Council later banned the book partly from fear that it would reduce Zeus's worship. These are confirmed claims and censorship motives recorded by the artifact; Zeus's response remains unrecorded.
+*[The Mother's Lament](The-Mothers-Lament)* says Zeus transformed Charybdis into the great monster imprisoned beneath a whirlpool after Poseidon used her power to break continents and sink islands. The Olympian Council later banned the book partly from fear that it would reduce Zeus's worship. These are confirmed claims and censorship motives recorded by the artifact; Zeus's response remains unrecorded.
 
 > Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
 
@@ -31,7 +31,7 @@ Zeus escaped being swallowed by Kronos, freed his siblings, and led the Olympian
 
 ## Related pages
 
-- [[The Mother's Lament|The-Mothers-Lament]]
+- [The Mother's Lament](The-Mothers-Lament)
 
-- [[Greek Mythology]]
-- [[Gods and Divine Factions]]
+- [Greek Mythology](Greek-Mythology)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)

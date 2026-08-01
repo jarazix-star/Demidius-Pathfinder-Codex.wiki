@@ -2,9 +2,9 @@
 
 ![Map of the Sunlit Chain](images/locations/sunlit-chain-map.png)
 
-The **Sunlit Chain** is an island domain within the [[Isles of Berres]] and the former territory of Sea Serpent Declan, one of the [[Seven Pirate Kings|Council of Seven]]. It includes [[Sounon]], where the campaign began and where Demidius's and Maarin's crews intend to establish their shared home.
+The **Sunlit Chain** is an island domain within the [Isles of Berres](Isles-of-Berres) and the former territory of Sea Serpent Declan, one of the [Seven Pirate Kings](Council-of-Seven). It includes [Sounon](Sounon), where the campaign began and where Demidius's and Maarin's crews intend to establish their shared home.
 
-Declan's death at the Battle for Tradegulf left the Chain without its Pirate Lord. The heroes possess his Wayfinder and have the strongest known succession claim. [[Maarin]] and the party proposed transferring that claim to [[Dame Mathilda]], and Mathilda agreed.
+Declan's death at the Battle for Tradegulf left the Chain without its Pirate Lord. The heroes possess his Wayfinder and have the strongest known succession claim. [Maarin](Maarin) and the party proposed transferring that claim to [Dame Mathilda](Dame-Mathilda), and Mathilda agreed.
 
 ## Political status
 
@@ -76,7 +76,7 @@ These names give geographic support to Maarin's belief that Mathilda's Apollo-li
 - Raven's Cove
 - Vaelwyn and Vaelwyn Rock
 - White Cay
-- [[Stormspire]] — the floating city ruled by [[The Storm King]]
+- [Stormspire](Stormspire) — the floating city ruled by [The Storm King](The-Storm-King)
 - Seadrake Fall
 - Apolen
 - Solen
@@ -84,7 +84,7 @@ These names give geographic support to Maarin's belief that Mathilda's Apollo-li
 
 ### Eastern waters
 
-- [[Palmara Reef|Sunlit-Chain#palmara-reef-and-the-lava-haze]]
+- [Palmara Reef](Sunlit-Chain#palmara-reef-and-the-lava-haze)
 - Lavawyn Point
 - Volcaris
 - Shadowtide Isle
@@ -93,7 +93,7 @@ These names give geographic support to Maarin's belief that Mathilda's Apollo-li
 
 ### Palmara Reef and the Lava Haze
 
-During [[Okeanikos]]'s birth at Lavawyn Point, a **lava comet** launched from
+During [Okeanikos](Okeanikos)'s birth at Lavawyn Point, a **lava comet** launched from
 Volcaris. Its interaction with the sea created a dangerous **Lava Haze** that
 remains active around Palmara Reef.
 
@@ -116,28 +116,28 @@ island. Further reliable geographical detail requires a successful Knowledge
 (geography) inquiry rather than speculation.
 
 Despite that reputation, pilgrims crossed Lavawyn Point to pray at a hidden
-temple of [[Echidna]]. According to one historical tradition, the sanctuary
+temple of [Echidna](Echidna). According to one historical tradition, the sanctuary
 began as a temple of Echidna in Lodingen. Demigods cleared it centuries ago,
 rededicated it to the Olympians, and the gods began using it to test their
-champions. The [[Sundering of Ena's Revenge|Zatera]] later separated the land
+champions. The [Sundering of Ena's Revenge](Zatera) later separated the land
 holding the temple from Lodingen and left it as an island in the
-[[Isles of Berres]].
+[Isles of Berres](Isles-of-Berres).
 
-After the [[Dogs of War|Gods-and-Divine-Factions#dogs-of-war]] raised
-[[Polemosland|Polemos]] from the sea and occupied the original Isle of
+After the [Dogs of War](Gods-and-Divine-Factions#dogs-of-war) raised
+[Polemosland](Polemos) from the sea and occupied the original Isle of
 Monsters, Echidna reportedly reclaimed the Lavawyn sanctuary as her resting
 place. It remained dedicated to her for roughly a century. Pilgrims believed
 that Echidna sometimes manifested on the Material Plane to bless those who
 completed the journey.
 
 This history does not fully agree with an exceptionally successful inquiry
-that recalled the site as originally dedicated to [[Nereus]]. The record
+that recalled the site as originally dedicated to [Nereus](Nereus). The record
 therefore preserves **competing temple traditions**: the Echidna-Lodingen
 foundation and a Nereus dedication. The latter may describe an unrecorded phase
 of the temple's Olympian use, but that explanation has not been confirmed.
 
 The temple's existence became known to the wider world **thirty-eight years
-ago**, when [[Sea Serpent Declan|Council-of-Seven#sea-serpent-declan]] sailed
+ago**, when [Sea Serpent Declan](Council-of-Seven#sea-serpent-declan) sailed
 there. Pilgrims said Echidna appeared before his crew could enter. She was
 already sweating and physically weak, yet repeatedly exposed herself to attack
 while stopping intruders from reaching the sanctuary. Declan exploited those
@@ -162,7 +162,7 @@ holds that when someone approaches, one guardian animates and asks:
 The correct response, whether the inscription is a warning, test, or
 instruction, and the consequences of answering incorrectly remain unrecorded.
 
-The party later recovered [[Okeanikos]]'s egg from inside the sealed temple.
+The party later recovered [Okeanikos](Okeanikos)'s egg from inside the sealed temple.
 What divine intervention permitted their entrance, whether their patronage
 satisfied the seal, and how the temple's later explosion relates to those
 older divine tests remain unresolved.
@@ -178,15 +178,15 @@ Echidna raised an army of naturally violent monsters. The less-known account
 says that only the Chimera independently chose aggression; several other
 children acted in self-defense or were raised and weaponized by other gods.
 Echidna generally gave birth and left her children to choose their own lives.
-See [[Echidna#births-independence-and-the-monster-myth]].
+See [Echidna#births-independence-and-the-monster-myth](Echidna#births-independence-and-the-monster-myth).
 
 Rumors place **Seabreaker**, the lost shield Nereus granted to
-[[Calico Bill|Council-of-Seven#calico-bill]], at the temple after Bill fell to
-[[Sea Serpent Declan|Council-of-Seven#sea-serpent-declan]]. A separate
+[Calico Bill](Council-of-Seven#calico-bill), at the temple after Bill fell to
+[Sea Serpent Declan](Council-of-Seven#sea-serpent-declan). A separate
 tradition connects the temple's later
 Echidna cult to **Rhos Aias**, the Shield of Ajax, whose eight pieces were
 entrusted to Echidna and her children. The relation between the two shields,
-if any, remains unknown. See [[Shard of the Shield of Ajax]].
+if any, remains unknown. See [Shard of the Shield of Ajax](Shard-of-the-Shield-of-Ajax).
 
 ### Southern waters
 
@@ -199,14 +199,14 @@ Some landmasses continue beyond the edges of the supplied map. The listed names 
 
 ## Navigation and strategic value
 
-The Chain contains numerous small islands, rocks, reefs, coves, passes, and visible landmarks. This density may make landmark navigation and line-of-sight island hopping more practical here than in open portions of the [[Shipbreaker Sea|Campaign Setting#The Shipbreaker Sea]]. It also creates opportunities for hidden anchorages, ambushes, fortified passages, outpost lanes, and competing local cultures.
+The Chain contains numerous small islands, rocks, reefs, coves, passes, and visible landmarks. This density may make landmark navigation and line-of-sight island hopping more practical here than in open portions of the [Shipbreaker Sea](Campaign-Setting#The-Shipbreaker-Sea). It also creates opportunities for hidden anchorages, ambushes, fortified passages, outpost lanes, and competing local cultures.
 
 Declan's Wayfinder remains strategically decisive. The map provides landmarks, but Poseidon's curse still disables ordinary compasses and hides the stars and moon each night.
 
 ## Sounon within the Chain
 
 Sounon lies near the center of the mapped region, northwest of Caldoran and
-west of [[Palmara Reef|Sunlit-Chain#palmara-reef-and-the-lava-haze]] and
+west of [Palmara Reef](Sunlit-Chain#palmara-reef-and-the-lava-haze) and
 Volcaris. Coralblane Pass runs southeast from the waters below Sounon toward
 Caldoran. The island's central position makes it a plausible shared base for
 operations throughout the Chain, but its harbor capacity, defenses, supply
@@ -217,7 +217,7 @@ network, and reliable routes remain undeveloped in the record.
 - The Sunlit Chain's capital and Declan's former seat.
 - Which mapped settlements remain inhabited after the Battle for Tradegulf.
 - Political loyalties among Caldoran, Windmere, Ironclaw Isle, Volcara Isle, and the smaller communities.
-- The current location of the Wayfinder associated with [[Sly]], Declan's deceased second-in-command.
+- The current location of the Wayfinder associated with [Sly](Sly), Declan's deceased second-in-command.
 - The current fleets, garrisons, laws, taxes, and tribute obligations of the Chain.
 - The history and powers of the solar landmarks.
 - Whether Aelwyn has any connection to the mapped locations Vaelwyn and Vaelwyn Rock, or whether the similar names are coincidental.
@@ -226,13 +226,13 @@ network, and reliable routes remain undeveloped in the record.
 
 ## Related pages
 
-- [[Sounon]]
-- [[Council of Seven]]
-- [[Dame Mathilda]]
-- [[Maarin]]
-- [[Campaign Setting]]
-- [[Campaign Timeline]]
-- [[Strategic Assets]]
-- [[People and Places]]
-- [[Succession of the Sunlit Chain]]
-- [[Events and Timeline]]
+- [Sounon](Sounon)
+- [Council of Seven](Council-of-Seven)
+- [Dame Mathilda](Dame-Mathilda)
+- [Maarin](Maarin)
+- [Campaign Setting](Campaign-Setting)
+- [Campaign Timeline](Campaign-Timeline)
+- [Strategic Assets](Strategic-Assets)
+- [People and Places](People-and-Places)
+- [Succession of the Sunlit Chain](Succession-of-the-Sunlit-Chain)
+- [Events and Timeline](Events-and-Timeline)

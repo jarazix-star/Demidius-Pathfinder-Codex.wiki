@@ -9,14 +9,14 @@ known only by name or ownership are explicitly marked as incomplete.
 ## Eyebrow Piercing of Confidence
 
 The full mechanics are maintained on the
-[[Eyebrow Piercing of Confidence]] page. In addition to its mental-ability
+[Eyebrow Piercing of Confidence](Eyebrow-Piercing-of-Confidence) page. In addition to its mental-ability
 bonuses and Fatal Flaw drawback, twice per day its wearer may spend one Mythic
 Power as a swift action to give the next spell cast within one round **+5 to
 its save DC**.
 
 ## Pete's ioun-stone resonance
 
-[[Pete]] can produce resonant effects in ioun stones:
+[Pete](Pete) can produce resonant effects in ioun stones:
 
 | Stone | Resonance chance |
 |---|---:|
@@ -28,7 +28,7 @@ A result of 100 can produce up to three resonant effects. A creator normally
 chooses whether resonance is set or random; Pete's shop stock uses random
 resonance.
 
-## [[Gorgon Artifact Set]]
+## [Gorgon Artifact Set](Gorgon-Artifact-Set)
 
 ### Crown of the First Gorgon
 
@@ -62,10 +62,10 @@ for a cohort.
 The records also name the **Unblinking Idol Mask**, but do not preserve enough
 of its mechanics to define it safely.
 
-## [[Obsidian Crown]]
+## [Obsidian Crown](Obsidian-Crown)
 
 - Head slot; a jagged crown of black and green obsidian, said to have been
-  gifted by [[Hades]] to the first ruler of the Drow.
+  gifted by [Hades](Hades) to the first ruler of the Drow.
 - +20 competence bonus on Diplomacy and Intimidate, plus another +1 per caster
   level to Intimidate.
 - Exceeding an Intimidate DC by 20 causes fear rather than merely shaken;
@@ -77,12 +77,12 @@ of its mechanics to define it safely.
 
 ## Shroud of the Last Light
 
-Believed carried by **[[Seraphel]]**, the Fallen General — a minor artifact that is, in fact, her own funeral shroud, cursed when she was raised as a Wight.
+Believed carried by **[Seraphel](Seraphel)**, the Fallen General — a minor artifact that is, in fact, her own funeral shroud, cursed when she was raised as a Wight.
 
 - Lets the wearer see souls through all forms of concealment, including *nondetection* and *mindblank*.
 - Casts **Mythic Enervation** as a mass spell, three times per day.
 
-## [[Thousand Wick Lantern|Thousand-Wick-Lantern]]
+## [Thousand Wick Lantern](Thousand-Wick-Lantern)
 
 - Discerns the true name or a secret of any being the wielder can connect it
   to — usually by burning a belonging of the target inside the Lantern, or by
@@ -91,14 +91,14 @@ Believed carried by **[[Seraphel]]**, the Fallen General — a minor artifact th
 - Has been used in the past to summon and control countless fey, demons,
   elementals, and other outsiders.
 - Rumored to have been created and used by the architect of the Abyssal War
-  to force the demons of [[Tartarus]] to cooperate, and to summon them out of
+  to force the demons of [Tartarus](Tartarus) to cooperate, and to summon them out of
   Tartarus to wage war on the material plane.
 
 ## Healing demiplane
 
 Anyone who sleeps in this demiplane becomes fully healed. The first such rest
 also permanently grants **50 maximum hit points**. The cost is a
-[[Loyalty|Fatal-Flaws]] Fatal Flaw toward the demiplane's owner.
+[Loyalty](Fatal-Flaws) Fatal Flaw toward the demiplane's owner.
 
 ## Saena's Mirror
 
@@ -115,16 +115,16 @@ before strict mechanical implementation.
 | Recipient | Recorded acquisition |
 |---|---|
 | Kamryn | Thousand-Wick Lantern |
-| [[Persephone]]'s Temple | Gauntlet of Strife, which becomes a scimitar |
-| [[Hades]]'s Temple | Netherworld Cauldron |
-| [[Filius]] | Artifact ioun stone |
-| [[Pete]] | Gloves associated with toughness |
+| [Persephone](Persephone)'s Temple | Gauntlet of Strife, which becomes a scimitar |
+| [Hades](Hades)'s Temple | Netherworld Cauldron |
+| [Filius](Filius) | Artifact ioun stone |
+| [Pete](Pete) | Gloves associated with toughness |
 | Razin | Autobiography, later a Ring of Mythic Maximize Damage |
-| [[Valax]] | Artifact bow; also holds four of the eight known pieces of the [[Shard of the Shield of Ajax|Shard-of-the-Shield-of-Ajax]] |
-| [[Zujuck]] | Demiplane |
-| [[Alley]] | Spine Blade |
-| [[Aelwyn]] | Demiplane |
-| [[Demidius Thorne|Demidius-Thorne]] | Final demiplane |
+| [Valax](Valax) | Artifact bow; also holds four of the eight known pieces of the [Shard of the Shield of Ajax](Shard-of-the-Shield-of-Ajax) |
+| [Zujuck](Zujuck) | Demiplane |
+| [Alley](Alley) | Spine Blade |
+| [Aelwyn](Aelwyn) | Demiplane |
+| [Demidius Thorne](Demidius-Thorne) | Final demiplane |
 
 These records establish acquisition or custody at that point in the story, not
 unrecorded mechanics.
@@ -133,23 +133,23 @@ unrecorded mechanics.
 
 | Item | Confirmed information |
 |---|---|
-| [[Echo Blade]] | +5 sword; preserves more than thirty former wielders' souls and memories; ignores voluntary attack penalties such as Power Attack; their arguments impose -10 Perception |
-| [[Tiara of the Ancients]] | Wisdom, knowledge, and love; a catchphrase-powered magical-girl transformation grants mind-affecting immunity and other unrevealed powers; claimed by [[Maarin]] |
-| [[Ring of Embers]] | +3 damage per fire-damage die; elemental casting becomes fire-only, while force, sonic, and non-elemental magic remain possible |
+| [Echo Blade](Echo-Blade) | +5 sword; preserves more than thirty former wielders' souls and memories; ignores voluntary attack penalties such as Power Attack; their arguments impose -10 Perception |
+| [Tiara of the Ancients](Tiara-of-the-Ancients) | Wisdom, knowledge, and love; a catchphrase-powered magical-girl transformation grants mind-affecting immunity and other unrevealed powers; claimed by [Maarin](Maarin) |
+| [Ring of Embers](Ring-of-Embers) | +3 damage per fire-damage die; elemental casting becomes fire-only, while force, sonic, and non-elemental magic remain possible |
 | [Halfhead's Halfblade](Halfheads-Halfblade) | Exceptionally powerful dogslicer feared by canines, though not by horses |
 
 ## Other item leads
 
 - **Fleet-Footed Sandals:** quickened *haste* once per day at CL 15.
-- **[[Rhopalon]]:** a greatclub containing lion teeth and skull fragments, retained
+- **[Rhopalon](Rhopalon):** a greatclub containing lion teeth and skull fragments, retained
   for auction.
-- **[[Mirror of True Divination]]:** appears in the treasure log, but its complete
+- **[Mirror of True Divination](Mirror-of-True-Divination):** appears in the treasure log, but its complete
   properties remain unknown.
 
 ## Related pages
 
-- [[Artifacts]]
-- [[Auction Artifact Catalog]]
-- [[Grand Artifact Auction]]
-- [[Strategic Assets]]
-- [[Fatal Flaws]]
+- [Artifacts](Artifacts)
+- [Auction Artifact Catalog](Auction-Artifact-Catalog)
+- [Grand Artifact Auction](Grand-Artifact-Auction)
+- [Strategic Assets](Strategic-Assets)
+- [Fatal Flaws](Fatal-Flaws)

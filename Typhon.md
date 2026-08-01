@@ -26,5 +26,5 @@ Typhon, a gigantic storm-monster born of Gaia and Tartarus in a common account, 
 
 ## Related pages
 
-- [[Greek Mythology]]
-- [[Gods and Divine Factions]]
+- [Greek Mythology](Greek-Mythology)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)

@@ -2,7 +2,7 @@
 
 ## The journey as worship
 
-Among Hermes's followers in [[Tradegulf]], pilgrimage is woven into ordinary religious practice. Most travel to [[Glistria]] for services, either by a half-day walk or a two-hour ferry crossing. Because Hermes governs roads, travelers, and safe passage, the journey to the temple is considered part of the service rather than merely the means of reaching it.
+Among Hermes's followers in [Tradegulf](Tradegulf), pilgrimage is woven into ordinary religious practice. Most travel to [Glistria](Glistria) for services, either by a half-day walk or a two-hour ferry crossing. Because Hermes governs roads, travelers, and safe passage, the journey to the temple is considered part of the service rather than merely the means of reaching it.
 
 ![Hermes, god of trickery, travel, community, liberation, and luck](images/deities/hermes-arrival-v2.png)
 
@@ -20,11 +20,11 @@ Hermes was the quick-witted son of Zeus and Maia, famous from infancy for steali
 | Alignment | CG |
 | Domains or status | Trickery, Travel, Community, Liberation, Luck |
 
-Hermes has a gnome avatar named [[Fizz]]. Fizz is in a relationship with [[Pete]], the gnome shopkeeper, artificer, and Dawnrunner petty officer. Fizz's powers, divine duties, and degree of independence from Hermes have not yet been recorded.
+Hermes has a gnome avatar named [Fizz](Fizz). Fizz is in a relationship with [Pete](Pete), the gnome shopkeeper, artificer, and Dawnrunner petty officer. Fizz's powers, divine duties, and degree of independence from Hermes have not yet been recorded.
 
-[[Ulaa]], the spiritual leader of the grippli freed on Sounon, is a cleric of
+[Ulaa](Ulaa), the spiritual leader of the grippli freed on Sounon, is a cleric of
 Hermes. Years before leaving the party, Ulaa stole the green-obsidian
-[[Ember Blade]] at Hermes's direction. Why Hermes wanted the blade taken and
+[Ember Blade](Ember-Blade) at Hermes's direction. Why Hermes wanted the blade taken and
 who possessed it beforehand remain unknown.
 
 > Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
@@ -37,14 +37,14 @@ who possessed it beforehand remain unknown.
 
 ## Related pages
 
-- [[Tradegulf]]
-- [[Glistria]]
-- [[Demidius's Address to the Senate of Tradegulf|Address-to-the-Senate-of-Tradegulf]]
-- [[Demidius, Mayor of Tradegulf|Demidius-Mayor-of-Tradegulf]]
+- [Tradegulf](Tradegulf)
+- [Glistria](Glistria)
+- [Demidius's Address to the Senate of Tradegulf](Address-to-the-Senate-of-Tradegulf)
+- [Demidius, Mayor of Tradegulf](Demidius-Mayor-of-Tradegulf)
 
-- [[Greek Mythology]]
-- [[Gods and Divine Factions]]
-- [[Fizz]]
-- [[Pete]]
-- [[Ulaa]]
-- [[The Ember Blade|Ember-Blade]]
+- [Greek Mythology](Greek-Mythology)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)
+- [Fizz](Fizz)
+- [Pete](Pete)
+- [Ulaa](Ulaa)
+- [The Ember Blade](Ember-Blade)

@@ -2,9 +2,9 @@
 
 ![Demidius addressing the Crafter's Bow in damaged Tradegulf](images/events/demidius-speech-to-crafters-bow.png)
 
-Just after the [[Grand Artifact Auction]], [[Demidius Thorne]] addressed the
-[[The Crafter's Bow|Crafter's-Bow]] amid Tradegulf's worsening civic and
-economic crisis. [[Maarin]] accompanied him and stood beside him during the
+Just after the [Grand Artifact Auction](Grand-Artifact-Auction), [Demidius Thorne](Demidius-Thorne) addressed the
+[The Crafter's Bow](Crafter's-Bow) amid Tradegulf's worsening civic and
+economic crisis. [Maarin](Maarin) accompanied him and stood beside him during the
 address, giving him a notably disapproving look. He did not defend the fallen
 guilds. Instead, he challenged the faction to abandon indiscriminate looting
 and become guardians of honest labor, open roads, workshops, markets,
@@ -12,7 +12,7 @@ caravans, and docks.
 
 Although the rank-and-file members did not know it, the exchange made clear to
 Demidius and Maarin that the Crafter's Bow's leaders were members or agents of
-the [[Maker's Knot|Makers-Knot]].
+the [Maker's Knot](Makers-Knot).
 
 ## The speech
 
@@ -67,7 +67,7 @@ Demidius asked the Crafter's Bow to:
 - help rebuild the city and restore the conditions in which people could work,
   build, trade, and eat.
 
-He grounded that purpose in [[Hermes]], describing the god as lord of roads,
+He grounded that purpose in [Hermes](Hermes), describing the god as lord of roads,
 trade, travelers, and clever hands. In Demidius's argument, overcoming
 barriers is sacred; becoming another barrier through fear or tribute is not.
 
@@ -88,7 +88,7 @@ but not yet given every volunteer the judgment needed to apply that new
 purpose proportionately.
 
 Demidius recruited volunteers to assist at the city's temples. He then worked
-with [[Amparo Decoris Ignatius]] to build homes, feed people, and provide
+with [Amparo Decoris Ignatius](Amparo-Decoris-Ignatius) to build homes, feed people, and provide
 direct relief throughout Tradegulf. He continued giving daily speeches,
 repeatedly warning the newly organized protectors not to slide back into an
 unruly mob.
@@ -104,14 +104,14 @@ or developed a lasting command structure.
 
 ## Related pages
 
-- [[Demidius's Address to the Senate of Tradegulf|Address-to-the-Senate-of-Tradegulf]]
-- [[Demidius, Mayor of Tradegulf|Demidius-Mayor-of-Tradegulf]]
+- [Demidius's Address to the Senate of Tradegulf](Address-to-the-Senate-of-Tradegulf)
+- [Demidius, Mayor of Tradegulf](Demidius-Mayor-of-Tradegulf)
 
-- [[The Crafter's Bow|Crafter's-Bow]]
-- [[Grand Artifact Auction]]
-- [[Old Nysian Power Vacuum|Old-Nysian-Power-Vacuum]]
-- [[Tradegulf]]
-- [[Hermes]]
-- [[Makers Knot|Makers-Knot]]
-- [[Demidius Thorne]]
-- [[Events and Timeline]]
+- [The Crafter's Bow](Crafter's-Bow)
+- [Grand Artifact Auction](Grand-Artifact-Auction)
+- [Old Nysian Power Vacuum](Old-Nysian-Power-Vacuum)
+- [Tradegulf](Tradegulf)
+- [Hermes](Hermes)
+- [Makers Knot](Makers-Knot)
+- [Demidius Thorne](Demidius-Thorne)
+- [Events and Timeline](Events-and-Timeline)

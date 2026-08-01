@@ -2,8 +2,8 @@
 
 ![Canonical crew quarters aboard the Dawnrunner](images/dawnrunner/crew-quarters/dawnrunner-crew-quarters-canonical.jpg)
 
-The crew quarters aboard the *[[Dawnrunner]]* provide organized sleeping space
-for the sailors, specialists, and [[Thorne Knights|Dawnrunner#uniforms-heraldry-and-thorne-knights]] who keep the enormous
+The crew quarters aboard the *[Dawnrunner](Dawnrunner)* provide organized sleeping space
+for the sailors, specialists, and [Thorne Knights](Dawnrunner#uniforms-heraldry-and-thorne-knights) who keep the enormous
 three-deck galleon operating. Built-in bunks line a long central passage, with
 individual sea chests placed beneath the lower berths for clothing and personal
 equipment.
@@ -34,9 +34,9 @@ but the bunks, passage, lighting, and shipwide colors remain consistent.
 
 ## Related pages
 
-- [[Dawnrunner]]
-- [[Dawnrunner Ship Design|Dawnrunner-Ship-Design]]
-- [[Dawnrunner crew|Dawnrunner#command]]
-- [[Thorne Knights|Dawnrunner#uniforms-heraldry-and-thorne-knights]]
-- [[Dawnrunner — Captain's Quarters|Dawnrunner-Captains-Quarters]]
-- [[Dawnrunner Cargo Hold|Dawnrunner-Cargo-Hold]]
+- [Dawnrunner](Dawnrunner)
+- [Dawnrunner Ship Design](Dawnrunner-Ship-Design)
+- [Dawnrunner crew](Dawnrunner#command)
+- [Thorne Knights](Dawnrunner#uniforms-heraldry-and-thorne-knights)
+- [Dawnrunner — Captain's Quarters](Dawnrunner-Captains-Quarters)
+- [Dawnrunner Cargo Hold](Dawnrunner-Cargo-Hold)

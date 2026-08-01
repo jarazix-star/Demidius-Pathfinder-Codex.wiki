@@ -2,7 +2,7 @@
 
 ![Interpretive Dawnrunner crew reference for Zephyra Coralshade](images/zephyra-coralshade-reference-sheet.png)
 
-**Zephyra Coralshade** is a sea elf petty officer and siege engineer aboard the *[[Dawnrunner]]*. She supports Demidius's newer hiring practices and Pete's suggestions, and proposes turning the Dawnrunner into a luxury passenger vessel with a built-in free-passage program for people in need.
+**Zephyra Coralshade** is a sea elf petty officer and siege engineer aboard the *[Dawnrunner](Dawnrunner)*. She supports Demidius's newer hiring practices and Pete's suggestions, and proposes turning the Dawnrunner into a luxury passenger vessel with a built-in free-passage program for people in need.
 
 ## Crew profile
 
@@ -37,6 +37,6 @@ Only Zephyra's sea elf ancestry and female identity are recorded. The reference 
 
 ## Related pages
 
-- [[Dawnrunner]]
-- [[Demidius Thorne]]
-- [[Strategic Assets]]
+- [Dawnrunner](Dawnrunner)
+- [Demidius Thorne](Demidius-Thorne)
+- [Strategic Assets](Strategic-Assets)

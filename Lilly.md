@@ -15,7 +15,7 @@ Zujuck believes Lilly is responsible for turning alcohol into water around him.
 | Divine status | Demigod of Hermes |
 | Worship | Hermes |
 | Shipboard position | Bosun and logistics leader of the Dawnrunner |
-| Family | Sister of [[Zujuck]] |
+| Family | Sister of [Zujuck](Zujuck) |
 | Sibling role | Tries to keep Zujuck's impulses under control |
 
 ## Appearance
@@ -38,7 +38,7 @@ Lilly is a demigod of Hermes and worships him. Zujuck also worships Hermes. The 
 
 Alcohol becomes water in proximity to Zujuck. Zujuck believes Lilly causes the transformation. The record does not yet establish whether Lilly encourages this belief, whether she knows the true cause, or whether her divine powers have any actual connection to the effect.
 
-During a bar crawl the party took through Tradegulf under the [[Court of Roses]] alias (see [[Terra Obscura]]), Zujuck's effect repeatedly ruined rounds across three or four bars. Lilly spent the night quietly paying off the affected waitresses to smooth things over. This incident later became part of the evidence used to identify [[Demidius Thorne]] as the Black Rose; his resulting 35,000 gp fine came on top of Lilly's own restitution payments.
+During a bar crawl the party took through Tradegulf under the [Court of Roses](Court-of-Roses) alias (see [Terra Obscura](Terra-Obscura)), Zujuck's effect repeatedly ruined rounds across three or four bars. Lilly spent the night quietly paying off the affected waitresses to smooth things over. This incident later became part of the evidence used to identify [Demidius Thorne](Demidius-Thorne) as the Black Rose; his resulting 35,000 gp fine came on top of Lilly's own restitution payments.
 
 ## Open character details
 
@@ -53,10 +53,10 @@ During a bar crawl the party took through Tradegulf under the [[Court of Roses]]
 
 ## Related pages
 
-- [[Zujuck]]
-- [[Party Roster]]
-- [[Demidius Thorne]]
-- [[Strategic Assets]]
-- [[People and Places]]
-- [[Court of Roses]]
-- [[Terra Obscura]]
+- [Zujuck](Zujuck)
+- [Party Roster](Party-Roster)
+- [Demidius Thorne](Demidius-Thorne)
+- [Strategic Assets](Strategic-Assets)
+- [People and Places](People-and-Places)
+- [Court of Roses](Court-of-Roses)
+- [Terra Obscura](Terra-Obscura)

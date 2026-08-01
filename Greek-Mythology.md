@@ -8,35 +8,35 @@ Campaign-original gods and powers are intentionally excluded. Monsters and perso
 
 ## New Gods
 
-[[Apollo]] | [[Artemis]] | [[Hermes]] | [[Persephone]] | [[Hades]] | [[Hestia]] | [[Athena]] | [[Triton]] | [[Leto]] | [[Eleos]]
+[Apollo](Apollo) | [Artemis](Artemis) | [Hermes](Hermes) | [Persephone](Persephone) | [Hades](Hades) | [Hestia](Hestia) | [Athena](Athena) | [Triton](Triton) | [Leto](Leto) | [Eleos](Eleos)
 
 ## Lords of Order
 
-[[Zeus]] | [[Hera]] | [[Demeter]] | [[Nike]] | [[Rhea]] | [[Hypnos]] | [[Styx]] | [[Anteros]]
+[Zeus](Zeus) | [Hera](Hera) | [Demeter](Demeter) | [Nike](Nike) | [Rhea](Rhea) | [Hypnos](Hypnos) | [Styx](Styx) | [Anteros](Anteros)
 
 ## Neutral Immortal Alliance
 
-[[Poseidon]] | [[Amphitrite]] | [[Hephaestus]] | [[Aphrodite]]
+[Poseidon](Poseidon) | [Amphitrite](Amphitrite) | [Hephaestus](Hephaestus) | [Aphrodite](Aphrodite)
 
 ## Titans — the Golden Court
 
-[[Kronos]] | [[Atlas]] | [[Prometheus]] | [[Calypso]] | [[Oceanus]] | [[Mnemosyne]] | [[Iapetus]] | [[Asteria]] | [[Themis]] | [[Eos]]
+[Kronos](Kronos) | [Atlas](Atlas) | [Prometheus](Prometheus) | [Calypso](Calypso) | [Oceanus](Oceanus) | [Mnemosyne](Mnemosyne) | [Iapetus](Iapetus) | [Asteria](Asteria) | [Themis](Themis) | [Eos](Eos)
 
 ## Dogs of War
 
-[[Ares]] | [[Eris]] | [[Enyo]] | [[Typhon]] | [[Hecate]] | [[Aite]] | [[Eros]] | [[Phobos]] | [[Deimos]] | [[Polemos]]
+[Ares](Ares) | [Eris](Eris) | [Enyo](Enyo) | [Typhon](Typhon) | [Hecate](Hecate) | [Aite](Aite) | [Eros](Eros) | [Phobos](Phobos) | [Deimos](Deimos) | [Polemos](Polemos)
 
 ## Primordials and undecided powers
 
-[[Nyx]] | [[Gaia]] | [[Aether]] | [[Hemera]] | [[Tartarus]] | [[Ouranos]] | [[Chronos]] | [[Ananke]] | [[Erebus]] | [[Hydros]] | [[Phusis]] | [[Pontus]] | [[Tethys]] | [[Thanatos]] | [[Morpheus]] | [[The Fates]] | [[Dionysus]]
+[Nyx](Nyx) | [Gaia](Gaia) | [Aether](Aether) | [Hemera](Hemera) | [Tartarus](Tartarus) | [Ouranos](Ouranos) | [Chronos](Chronos) | [Ananke](Ananke) | [Erebus](Erebus) | [Hydros](Hydros) | [Phusis](Phusis) | [Pontus](Pontus) | [Tethys](Tethys) | [Thanatos](Thanatos) | [Morpheus](Morpheus) | [The Fates](The-Fates) | [Dionysus](Dionysus)
 
 ## Minor gods
 
-[[Asclepius]] | [[Muses]] | [[Harpocrates]] | [[The Furies]] | [[Galatea]] | [[Peitho]]
+[Asclepius](Asclepius) | [Muses](Muses) | [Harpocrates](Harpocrates) | [The Furies](The-Furies) | [Galatea](Galatea) | [Peitho](Peitho)
 
 ## Other figures
 
-[Eros (Primordial)](Eros-Primordial) | [[Keto]] | [[Echidna]] | [[Nereus]]
+[Eros (Primordial)](Eros-Primordial) | [Keto](Keto) | [Echidna](Echidna) | [Nereus](Nereus)
 
 ## Editorial rule
 
@@ -44,7 +44,7 @@ Traditional mythology is context rather than binding campaign canon. The campaig
 
 ## Related pages
 
-- [[Gods and Divine Factions]]
-- [[Campaign Timeline]]
-- [[Notable Figures]]
-- [[The Mother's Lament|The-Mothers-Lament]]
+- [Gods and Divine Factions](Gods-and-Divine-Factions)
+- [Campaign Timeline](Campaign-Timeline)
+- [Notable Figures](Notable-Figures)
+- [The Mother's Lament](The-Mothers-Lament)

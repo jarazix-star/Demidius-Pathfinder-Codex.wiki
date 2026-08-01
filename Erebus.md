@@ -26,5 +26,5 @@ Erebus personified deep darkness and was one of the first beings to emerge from 
 
 ## Related pages
 
-- [[Greek Mythology]]
-- [[Gods and Divine Factions]]
+- [Greek Mythology](Greek-Mythology)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)

@@ -26,10 +26,10 @@ Hypnos personified sleep and dwelt at the edge of the world with his twin brothe
 
 ## Associated figures
 
-**[[Drowsy Dread|Drowsy-Dread]]** is a level-30 mortal god associated with Hypnos and Hecate, recorded as plotting to put a city to sleep and gate in an invasion force.
+**[Drowsy Dread](Drowsy-Dread)** is a level-30 mortal god associated with Hypnos and Hecate, recorded as plotting to put a city to sleep and gate in an invasion force.
 
 ## Related pages
 
-- [[Drowsy Dread|Drowsy-Dread]]
-- [[Greek Mythology]]
-- [[Gods and Divine Factions]]
+- [Drowsy Dread](Drowsy-Dread)
+- [Greek Mythology](Greek-Mythology)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)

@@ -2,15 +2,15 @@
 
 > **No art yet.**
 
-**The Assault on the Silent Court** was the party's final push against **[[Aurellion|Grave-Regent]]**, the Grave Regent, following directly from **[[The Party's Assault on the Necropolis|The-Partys-Assault-on-the-Necropolis]]**. This is part of the still-unfinished "full story" of Aurellion's defeat that the user has said they will write out in full — treat this page as an in-progress account, not a completed one.
+**The Assault on the Silent Court** was the party's final push against **[Aurellion](Grave-Regent)**, the Grave Regent, following directly from **[The Party's Assault on the Necropolis](The-Partys-Assault-on-the-Necropolis)**. This is part of the still-unfinished "full story" of Aurellion's defeat that the user has said they will write out in full — treat this page as an in-progress account, not a completed one.
 
 ## The planetar falls
 
-On arriving at the [[Silent Court]], the party was hit almost immediately by **long-range cannons**, which nearly instantly killed the **planetar** Demidius had summoned via Greater Planar Ally during the preceding battle, and wounded several party members. This resolves the open question of whether the planetar remained available afterward — it did not.
+On arriving at the [Silent Court](Silent-Court), the party was hit almost immediately by **long-range cannons**, which nearly instantly killed the **planetar** Demidius had summoned via Greater Planar Ally during the preceding battle, and wounded several party members. This resolves the open question of whether the planetar remained available afterward — it did not.
 
 ## The run to the keep
 
-The party made a run for Aurellion's keep. At the keep walls, they faced **ghouls** and **the general** — very likely **[[Seraphel]]**, continuing the fight from [[The Party's Assault on the Necropolis|The-Partys-Assault-on-the-Necropolis]], where she had escaped rather than being defeated.
+The party made a run for Aurellion's keep. At the keep walls, they faced **ghouls** and **the general** — very likely **[Seraphel](Seraphel)**, continuing the fight from [The Party's Assault on the Necropolis](The-Partys-Assault-on-the-Necropolis), where she had escaped rather than being defeated.
 
 ## Choosing to go inside
 
@@ -24,15 +24,15 @@ Moving in, the party ended up caught between two fronts at once — the general 
 
 Confronted directly, Aurellion offered to let the party live. In that moment, he recognized **Demidius as his brother**. This page does not establish whether Demidius recognized Aurellion in return — only that Aurellion recognized him.
 
-That offer traces to a confirmed **Fatal Flaw**: Aurellion must always give family a chance. See [[Grave Regent|Grave-Regent]] for the flaw itself and [[Fatal Flaws]] for the system it belongs to.
+That offer traces to a confirmed **Fatal Flaw**: Aurellion must always give family a chance. See [Grave Regent](Grave-Regent) for the flaw itself and [Fatal Flaws](Fatal-Flaws) for the system it belongs to.
 
 ## An artifact book, not the standard rite
 
-Aurellion fought with **powerful enchantment magic**. His lichdom did not come from the standard ritual — he became a Lich through an **artifact book** instead. Whether this book is connected to any other artifact-book recorded elsewhere in the campaign (for instance, the Hastur book tied to [[Terra Obscura]]'s destruction) has not been established; treat any connection as speculation until confirmed directly.
+Aurellion fought with **powerful enchantment magic**. His lichdom did not come from the standard ritual — he became a Lich through an **artifact book** instead. Whether this book is connected to any other artifact-book recorded elsewhere in the campaign (for instance, the Hastur book tied to [Terra Obscura](Terra-Obscura)'s destruction) has not been established; treat any connection as speculation until confirmed directly.
 
 ## Aphrodite's quest, and the demigod she wanted "fixed"
 
-Before any of the above — as the party first entered the Necropolis — [[Aphrodite]] gave Demidius a quest: kill one of her demigods, because he had "become ugly" through undeath. Aurellion, also a demigod of Aphrodite, is separately confirmed to hide his own undeath behind a continuous glamour that makes him appear exactly as he did in life (see [[Grave Regent|Grave-Regent]]).
+Before any of the above — as the party first entered the Necropolis — [Aphrodite](Aphrodite) gave Demidius a quest: kill one of her demigods, because he had "become ugly" through undeath. Aurellion, also a demigod of Aphrodite, is separately confirmed to hide his own undeath behind a continuous glamour that makes him appear exactly as he did in life (see [Grave Regent](Grave-Regent)).
 
 The juxtaposition is stark enough to flag directly: **this page treats Aurellion as the likely target of Aphrodite's quest, though the user has not stated the connection outright.** If correct, Aphrodite sent Demidius, unknowingly, after his own brother — and the same glamour that keeps Aurellion presentable is what would hide him from the quest meant to remove him.
 
@@ -44,25 +44,25 @@ Instead, they realized his **soul-tome was nearly full** and pushed more souls i
 
 Freed across the Necropolis, those liberated undead — no longer bound to Aurellion's control — turned on the undead still gripped by evil still in the fight. The result was **chaos** throughout the Necropolis, undead fighting undead, in the immediate aftermath of Aurellion's fall.
 
-This resolves the moment-by-moment confrontation itself. How Aurellion came to end up alive again afterward is now told on **[[Aurellion's Resurrection|Aurellions-Resurrection]]** — the direct continuation of this page.
+This resolves the moment-by-moment confrontation itself. How Aurellion came to end up alive again afterward is now told on **[Aurellion's Resurrection](Aurellions-Resurrection)** — the direct continuation of this page.
 
 ## Dying words: a warning about the queen
 
-As he died, Aurellion said it was too bad he would not be there **to save the queen** — a line that left Demidius deeply worried. **Confirmed: he meant [[Queen Lidda Beaumont]]**, consistent with his pattern of secretly defending her throughout the Culling (see [[Grave Regent|Grave-Regent]]). Tracked as an open threat on [[Strategic Assets]].
+As he died, Aurellion said it was too bad he would not be there **to save the queen** — a line that left Demidius deeply worried. **Confirmed: he meant [Queen Lidda Beaumont](Queen-Lidda-Beaumont)**, consistent with his pattern of secretly defending her throughout the Culling (see [Grave Regent](Grave-Regent)). Tracked as an open threat on [Strategic Assets](Strategic-Assets).
 
 ## Speak with Dead, empowered — and a Haunt
 
 Troubled by the warning, Demidius cast **Speak with Dead** to press Aurellion further. Something about the Necropolis itself **empowered the spell** beyond its normal function: rather than a brief, limited exchange, **Aurellion became a Haunt**. He began speaking with Demidius directly. When Demidius ignored him, he grew angry and caused minor trouble, moving small objects.
 
-What became of the Haunt, and how the "alive under Aphrodite's protection" and "died and became a Haunt" facts both turned out to be true, is told on **[[Aurellion's Resurrection|Aurellions-Resurrection]]**.
+What became of the Haunt, and how the "alive under Aphrodite's protection" and "died and became a Haunt" facts both turned out to be true, is told on **[Aurellion's Resurrection](Aurellions-Resurrection)**.
 
 ## Why it matters
 
-- Confirms the planetar from [[The Party's Assault on the Necropolis|The-Partys-Assault-on-the-Necropolis]] did not survive the assault.
+- Confirms the planetar from [The Party's Assault on the Necropolis](The-Partys-Assault-on-the-Necropolis) did not survive the assault.
 - Strengthens (without confirming outright) Seraphel's identification as "the general" defeated at the keep before the party moved on to Aurellion.
 - Resolves how Aurellion became a Lich: an artifact book, not the standard rite — though the book's origin is unrecorded.
 - Resolves how the party actually beat Aurellion: overfilling his soul-tome, not outdueling him, made possible by his own restraint toward Demidius.
-- Explains the freeing of every soul trapped in the tome, and the resulting chaos of freed-vs-controlled undead fighting across the Necropolis — likely context for [[Battle for the Bone Market|Battle-for-the-Bone-Market]] shortly after.
+- Explains the freeing of every soul trapped in the tome, and the resulting chaos of freed-vs-controlled undead fighting across the Necropolis — likely context for [Battle for the Bone Market](Battle-for-the-Bone-Market) shortly after.
 - Reveals Aurellion's Fatal Flaw (must always give family a chance) and the moment he recognized Demidius as his brother.
 - Surfaces a likely, unconfirmed dramatic irony: Aphrodite's quest to kill an "ugly," undead demigod of hers may point at Aurellion himself.
 - Introduces a major unresolved threat: Aurellion's dying warning that he would not be there to save "the queen."
@@ -78,20 +78,20 @@ What became of the Haunt, and how the "alive under Aphrodite's protection" and "
 - Whether Aphrodite's "ugly, undead demigod" quest target is actually confirmed to be Aurellion, or a different figure entirely.
 - The artifact book's origin, its current location, and whether it connects to any other artifact-book recorded elsewhere in the campaign.
 - What became of the freed souls and the freed undead once the immediate chaos settled.
-- What threat Aurellion foresaw for Queen Beaumont, and whether it is still coming — see [[Aurellion's Resurrection|Aurellions-Resurrection]] for what happened next.
+- What threat Aurellion foresaw for Queen Beaumont, and whether it is still coming — see [Aurellion's Resurrection](Aurellions-Resurrection) for what happened next.
 - What empowers spells within the Necropolis, and whether that property is unique to the Silent Court.
 
 ## Related pages
 
-- [[The Party's Assault on the Necropolis|The-Partys-Assault-on-the-Necropolis]]
-- [[Silent Court]]
-- [[Aurellion|Grave-Regent]]
-- [[Seraphel]]
-- [[Necropolis Expedition|Necropolis-Expedition]]
-- [[Demidius Thorne]]
-- [[Queen Lidda Beaumont]]
-- [[Strategic Assets]]
-- [[Aurellion's Resurrection|Aurellions-Resurrection]]
+- [The Party's Assault on the Necropolis](The-Partys-Assault-on-the-Necropolis)
+- [Silent Court](Silent-Court)
+- [Aurellion](Grave-Regent)
+- [Seraphel](Seraphel)
+- [Necropolis Expedition](Necropolis-Expedition)
+- [Demidius Thorne](Demidius-Thorne)
+- [Queen Lidda Beaumont](Queen-Lidda-Beaumont)
+- [Strategic Assets](Strategic-Assets)
+- [Aurellion's Resurrection](Aurellions-Resurrection)
 
 ## Source
 

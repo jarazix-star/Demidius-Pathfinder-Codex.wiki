@@ -2,7 +2,7 @@
 
 ![Vornix Drazgul, Dawnrunner quartermaster](images/characters/vornix-drazgul-quartermaster-v2.png)
 
-**Vornix Drazgul** is the male kobold quartermaster and a petty officer aboard the *[[Dawnrunner]]*. He was personally hired by [[Demidius Thorne]] and has developed a forceful proposal for using the ship against corrupt commercial interests without enriching its crew through theft.
+**Vornix Drazgul** is the male kobold quartermaster and a petty officer aboard the *[Dawnrunner](Dawnrunner)*. He was personally hired by [Demidius Thorne](Demidius-Thorne) and has developed a forceful proposal for using the ship against corrupt commercial interests without enriching its crew through theft.
 
 ## Crew profile
 
@@ -34,7 +34,7 @@ Vornix calls Demidius the **“great, scaleless, pink lizard.”** This is his d
 
 ## The Maker's Knot proposal
 
-Vornix believes Demidius and the Dawnrunner should make an agreement to work with the [[Maker's Knot|Makers Knot]]. His proposed operation has several connected parts:
+Vornix believes Demidius and the Dawnrunner should make an agreement to work with the [Maker's Knot](Makers-Knot). His proposed operation has several connected parts:
 
 1. Identify corrupt businesses and warehouses whose practices harm their workers or communities.
 2. Raid those enterprises and seize their goods.
@@ -72,7 +72,7 @@ The reference sheet establishes Vornix's bronze-brown scales, amber eyes, brass-
 
 ## Related pages
 
-- [[Dawnrunner]]
-- [[Demidius Thorne]]
-- [[Maker's Knot|Makers Knot]]
-- [[Strategic Assets]]
+- [Dawnrunner](Dawnrunner)
+- [Demidius Thorne](Demidius-Thorne)
+- [Maker's Knot](Makers-Knot)
+- [Strategic Assets](Strategic-Assets)

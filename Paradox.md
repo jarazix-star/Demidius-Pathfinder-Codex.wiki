@@ -4,12 +4,12 @@
 
 **Alear “Paradox” Vorex** was a male former party member, sailor, thief, and
 silver-tongued pirate. His mother was **Drazila Vorex**, his maternal
-grandfather was the Hellknight captain **Korin Vorex**, and [[Siopi]] was his
-sibling and former party mate. Paradox's adventuring life ended in death, but his soul was reincarnated as **[[Bix]]**, the grippli officer now serving aboard the Dawnrunner. This is confirmed — though [[Demidius Thorne]] does not know it. Siopi remains deceased with no such reincarnation recorded.
+grandfather was the Hellknight captain **Korin Vorex**, and [Siopi](Siopi) was his
+sibling and former party mate. Paradox's adventuring life ended in death, but his soul was reincarnated as **[Bix](Bix)**, the grippli officer now serving aboard the Dawnrunner. This is confirmed — though [Demidius Thorne](Demidius-Thorne) does not know it. Siopi remains deceased with no such reincarnation recorded.
 
 Paradox's father was
-[[Smokey Roberts|Council-of-Seven#smokey-roberts]], a demigod of [[Athena]].
-Paradox and [[Demidius Thorne]] were products of the Godclaw's attempt to raise
+[Smokey Roberts](Council-of-Seven#smokey-roberts), a demigod of [Athena](Athena).
+Paradox and [Demidius Thorne](Demidius-Thorne) were products of the Godclaw's attempt to raise
 a new god of war. An older version of Paradox's backstory named a man called
 **Thalin** as his father, but the GM later replaced that detail with Smokey
 Roberts; Thalin is not part of the current canon.
@@ -46,10 +46,10 @@ He wears dark layered clothing and asymmetrical armor accented with purple, mage
 ## Childhood under the Godclaw
 
 Paradox was born **Alear Vorex** and raised under the control of the
-[[Hellknight Order of the Godclaw]], where he endured continual examinations,
+[Hellknight Order of the Godclaw](Hellknight-Order-of-the-Godclaw), where he endured continual examinations,
 needles, and invasive tests. The order intended to exploit the divine blood he
-inherited from [[Smokey Roberts|Council-of-Seven#smokey-roberts]] and
-[[Athena]].
+inherited from [Smokey Roberts](Council-of-Seven#smokey-roberts) and
+[Athena](Athena).
 
 His mother, **Drazila Vorex**, was the daughter of **Korin Vorex**, a legendary
 Hellknight captain who commanded the iron dreadnought *Indomitable*. The vessel
@@ -91,7 +91,7 @@ one. The record does not establish whether any wife knew about the other six.
 
 ## The seven marriages
 
-The following information records the supplied ten-year family report. References to an unnamed Pirate King do not establish which member of the [[Council of Seven]] is involved.
+The following information records the supplied ten-year family report. References to an unnamed Pirate King do not establish which member of the [Council of Seven](Council-of-Seven) is involved.
 
 | Kingdom or region | Wife | Ancestry and occupation | Relationship and personality | Children connected to Paradox | Activity during the last ten years |
 |---|---|---|---|---|---|
@@ -110,21 +110,21 @@ The report identifies six biological children of Paradox and two adopted childre
 ## Siopi, the kraken, and Sounon
 
 Paradox's wandering life changed when he received a letter from someone
-claiming to be his sibling, [[Siopi]], who was searching for their father,
+claiming to be his sibling, [Siopi](Siopi), who was searching for their father,
 Smokey Roberts. The letter forced Paradox to confront the family and origins he had
 spent his life fleeing. He eventually found Siopi and traveled with them aboard
 another vessel. The gods were not kind to the reunited siblings: a kraken
 destroyed their ship.
 
-Paradox and Siopi later found themselves on [[Sounon]] with the rest of the
+Paradox and Siopi later found themselves on [Sounon](Sounon) with the rest of the
 shipwrecked group at the beginning of the current campaign. Every member of the
 group had spent ten years in magical stasis before awakening. This stasis
 accounts for Paradox's ten-year absence from the lives of his wives and
 children, although the power responsible for it and the exact connection
 between the kraken attack, the stasis, and Sounon remain unresolved.
 
-The confirmed shipwrecked group also included [[Maarin]], [[Kaelen Thorne]],
-[[Alley]], and [[Tulip]], with additional survivors not yet recalled.
+The confirmed shipwrecked group also included [Maarin](Maarin), [Kaelen Thorne](Kaelen-Thorne),
+[Alley](Alley), and [Tulip](Tulip), with additional survivors not yet recalled.
 
 ### Sounon: disguise, bluff, and the Temple of Poseidon
 
@@ -132,18 +132,18 @@ During the opening arc Paradox used magic to **hide his distinctive eyes and
 hair** because a **bounty hunter** with the party appeared to be hunting him
 for one of his wives (who had a child about ten years old). He accidentally
 **bluffed** that the survivors were worshipers of the sea god, which caused the
-kuo-toa to take them to the **[[Temple of Poseidon]]**.
+kuo-toa to take them to the **[Temple of Poseidon](Temple-of-Poseidon)**.
 
 Inside the temple arc he proposed holding ghouls at bay with a **large holy
 symbol of Poseidon** while the party seized what proved a **fake** claw. The
-party later recovered the true **[[Claw of Keto]]**. When undead overran the
+party later recovered the true **[Claw of Keto](Claw-of-Keto)**. When undead overran the
 group, the survivors fled as ghouls **consumed Paradox**. Full narrative:
-[[Awakening on Sounon]].
+[Awakening on Sounon](Awakening-on-Sounon).
 
 ## Death and legacy
 
 Paradox is confirmed deceased. The best current account places his loss on
-[[Sounon]] when ghouls overran the party during the Temple of Poseidon /
+[Sounon](Sounon) when ghouls overran the party during the Temple of Poseidon /
 Claw of Keto events. Exact date and any later resurrection attempts remain
 incompletely recorded. His death leaves seven reported wives, six reported
 biological children, and two adopted nephew figures distributed across
@@ -179,10 +179,10 @@ It is not yet known which members of his extended family know he is dead, whethe
 
 ## Related pages
 
-- [[Bix]]
-- [[Demidius Thorne]]
-- [[Siopi]]
-- [[Smokey Roberts|Council-of-Seven#smokey-roberts]]
-- [[Athena]]
-- [[Hellknight Order of the Godclaw]]
-- [[People and Places]]
+- [Bix](Bix)
+- [Demidius Thorne](Demidius-Thorne)
+- [Siopi](Siopi)
+- [Smokey Roberts](Council-of-Seven#smokey-roberts)
+- [Athena](Athena)
+- [Hellknight Order of the Godclaw](Hellknight-Order-of-the-Godclaw)
+- [People and Places](People-and-Places)

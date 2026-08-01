@@ -2,7 +2,7 @@
 
 ![Fizz, gnome avatar of Hermes, in his portal-linked Glistria workshop](images/characters/fizz-avatar-of-hermes-v3-gnome.png)
 
-**Fizz** is an avatar of [[Hermes]] and is in a relationship with [[Pete]], the gnome shopkeeper, artificer, and petty officer of the *[[Dawnrunner]]*.
+**Fizz** is an avatar of [Hermes](Hermes) and is in a relationship with [Pete](Pete), the gnome shopkeeper, artificer, and petty officer of the *[Dawnrunner](Dawnrunner)*.
 
 ## Recorded information
 
@@ -17,7 +17,7 @@
 | Powers and divine duties | Not yet recorded |
 | Current location | Not yet recorded |
 
-The record does not yet establish whether Fizz is an independent incarnation, a projected aspect, or another kind of divine avatar. It also does not establish whether Fizz has any role in Pete's artificing, mystery-box trade, Glistria shop, or portals to the *Dawnrunner* and *[[Matcha Frappuccino]]*.
+The record does not yet establish whether Fizz is an independent incarnation, a projected aspect, or another kind of divine avatar. It also does not establish whether Fizz has any role in Pete's artificing, mystery-box trade, Glistria shop, or portals to the *Dawnrunner* and *[Matcha Frappuccino](Matcha-Frappuccino)*.
 
 ## Appearance
 
@@ -29,12 +29,12 @@ The portrait establishes Fizz as a distinctly gnomish separate person associated
 
 ## Charity founded in Tradegulf
 
-During a downtime action, Fizz teamed up with [[Tulip]], [[Alley]], [[Valax]], and [[Pete]] to found a charity in [[Tradegulf]] giving away free food, hot meals, tents, and bedrolls to anyone who needs them.
+During a downtime action, Fizz teamed up with [Tulip](Tulip), [Alley](Alley), [Valax](Valax), and [Pete](Pete) to found a charity in [Tradegulf](Tradegulf) giving away free food, hot meals, tents, and bedrolls to anyone who needs them.
 
 ## Related pages
 
-- [[Pete]]
-- [[Hermes]]
-- [[Dawnrunner]]
-- [[Tradegulf]]
-- [[Glistria]]
+- [Pete](Pete)
+- [Hermes](Hermes)
+- [Dawnrunner](Dawnrunner)
+- [Tradegulf](Tradegulf)
+- [Glistria](Glistria)
