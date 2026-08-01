@@ -1,6 +1,6 @@
 # The Party's Assault on the Necropolis
 
-> **No art yet.**
+![The party's assault on the Necropolis](images/events/partys-assault-on-necropolis.png)
 
 **The Party's Assault on the Necropolis** was the party's own front in the wider [Necropolis Expedition](Necropolis-Expedition), fought in parallel with the [Battle of the Feeding Pits](Battle-of-the-Feeding-Pits). It corresponds to the "party-aligned force" row already recorded on that page — roughly 250 committed, roughly 200 survived.
 
