@@ -56,7 +56,7 @@ prepared in anticipation of [The Culling](The-Culling). The weapons and armor fr
 contract were being stored in **[Praxius's Tower](Praxius-Tower)** when it
 exploded, and were lost.
 
-These ledgers explain why the rank and file of the [Crafter's Bow](Crafters-Bow) could
+These ledgers explain why the rank and file of the [Crafter's Bow](Crafter's-Bow) could
 believe they were resisting corruption while their leadership served the
 Maker's Knot.
 

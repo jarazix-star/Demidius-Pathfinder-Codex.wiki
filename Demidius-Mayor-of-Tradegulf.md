@@ -39,7 +39,7 @@ His authority also creates tension with entrenched interests. The Senate has emp
 ## Sequence
 
 1. The old guild and legal systems collapsed, leaving a power vacuum.
-2. Demidius addressed the [Crafter's Bow](Crafters-Bow) and redirected many of its members toward protection and relief work.
+2. Demidius addressed the [Crafter's Bow](Crafter's-Bow) and redirected many of its members toward protection and relief work.
 3. He continued daily speeches and coordinated rebuilding with Amparo and other allies.
 4. He delivered his [Address to the Senate of Tradegulf](Address-to-the-Senate-of-Tradegulf).
 5. The Senate appointed Demidius Mayor of Tradegulf.

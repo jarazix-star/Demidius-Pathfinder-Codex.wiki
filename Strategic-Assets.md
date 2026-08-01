@@ -79,7 +79,7 @@ Bix is Demidius's longest-serving follower and therefore represents unusual cont
 
 ## Qarvel's hunting and recovery proposal
 
-[Qarvel Drah'kar](Qarvel-Drahkar) proposes two related revenue activities: hunting large sea game for merchant goods and hunting pirates. Pirate goods would be directed to struggling communities, while the Dawnrunner would retain a 10% acquisition fee. The proposal is not yet approved. Its implementation would require ecological limits, legal target identification, original-owner claims, transparent valuation, and a precise definition of the acquisition-fee basis.
+[Qarvel Drah'kar](Qarvel-Drah'kar) proposes two related revenue activities: hunting large sea game for merchant goods and hunting pirates. Pirate goods would be directed to struggling communities, while the Dawnrunner would retain a 10% acquisition fee. The proposal is not yet approved. Its implementation would require ecological limits, legal target identification, original-owner claims, transparent valuation, and a precise definition of the acquisition-fee basis.
 
 ## Zephyra's paired-fare passage proposal
 

@@ -261,7 +261,7 @@ Maarin did not let it end there. After the Necropolis Expedition concluded, she 
 
 ## Naming Demidius in connection with Terra Obscura
 
-After the Crown closed [Terra Obscura](Terra-Obscura), Maarin separately revealed Demidius's name in connection with the operation — alongside [Roy](Roy)'s own revelation of Demidius as [Court of Roses](the-Black-Rose), this contributed to the Merchant Guild placing a 250,000 gp bounty on Demidius's head. At the time, Maarin's relationship with Demidius was, at best, contentious — she had previously threatened to kill him. Why she made this revelation, and the full history behind that contentious relationship and threat, have not been recorded.
+After the Crown closed [Terra Obscura](Terra-Obscura), Maarin separately revealed Demidius's name in connection with the operation — alongside [Roy](Roy)'s own revelation of Demidius as [Court of Roses](Court-of-Roses), this contributed to the Merchant Guild placing a 250,000 gp bounty on Demidius's head. At the time, Maarin's relationship with Demidius was, at best, contentious — she had previously threatened to kill him. Why she made this revelation, and the full history behind that contentious relationship and threat, have not been recorded.
 
 ## Related pages
 

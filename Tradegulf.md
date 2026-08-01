@@ -49,7 +49,7 @@ neighborhood.
 
 The [Champions](Champions) seized Tradegulf's garrison and expanded into surrounding
 neighborhoods, roads, and the ferry connection to Glistria. The
-[Crafter's Bow](Crafters-Bow) and [Cobras](Cobras) also operate in the Tradegulf-Glistria
+[Crafter's Bow](Crafter's-Bow) and [Cobras](Cobras) also operate in the Tradegulf-Glistria
 corridor.
 
 ## Relief and reconstruction

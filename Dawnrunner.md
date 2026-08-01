@@ -188,7 +188,7 @@ aboard until that reconciliation is complete.
 | [Crystal, the Vengeful Bride](Crystal) | Elite; missing and believed dead | — | Kidnapped during the Culling; death unconfirmed | — | Artemis |
 | [Gideon](Gideon) | Elite; archer-bard; missing and believed dead | 20 | Male bard; probably blond; kidnapped during the Culling; death unconfirmed | Plays his bowstring like a harp | Apollo |
 | [Vornix Drazgul](Vornix-Drazgul) | Quartermaster; petty officer; advocate for charitable anti-corruption operations | Not recorded | Male kobold; bronze-brown scales, amber eyes, brass-capped horn, three brass tail rings | Not recorded | Not recorded |
-| [Qarvel Drah'kar](Qarvel-Drahkar) | Petty officer; siege engineer; proposes sea-game commerce and community-focused counter-piracy | Not recorded | Male sea elf | Not recorded | Not recorded |
+| [Qarvel Drah'kar](Qarvel-Drah'kar) | Petty officer; siege engineer; proposes sea-game commerce and community-focused counter-piracy | Not recorded | Male sea elf | Not recorded | Not recorded |
 | [Zephyra Coralshade](Zephyra-Coralshade) | Petty officer; siege engineer; proposes paired-fare luxury passage | Not recorded | Female sea elf | Not recorded | Not recorded |
 
 Pete is the Dawnrunner's shopkeeper, a male gnome, and a skilled artificer who sells mystery boxes in every port; Demidius is his best customer. Pete owns a shop in [Glistria](Glistria) with portals to both the *Dawnrunner* and the *[Matcha Frappuccino](Matcha-Frappuccino)*. He is in a relationship with [Fizz](Fizz), an avatar of [Hermes](Hermes). The portals' mechanics and security remain unrecorded.

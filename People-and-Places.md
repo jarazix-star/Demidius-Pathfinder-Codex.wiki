@@ -27,7 +27,7 @@ longer verified notes remain below.
 - [Binky](Binky)
 - [Bix](Bix)
 - [Lilly](Lilly)
-- [Qarvel Drah'kar](Qarvel-Drahkar)
+- [Qarvel Drah'kar](Qarvel-Drah'kar)
 - [Vornix Drazgul](Vornix-Drazgul)
 - [Zephyra Coralshade](Zephyra-Coralshade)
 - [Zujuck](Zujuck)
@@ -79,7 +79,7 @@ longer verified notes remain below.
 ### Organizations, peoples, and vessels
 
 - [Champions](Champions)
-- [Crafter's Bow](Crafters-Bow)
+- [Crafter's Bow](Crafter's-Bow)
 - [Dawnrunner](Dawnrunner)
 - [Matcha Frappuccino](Matcha-Frappuccino)
 - [New Gods](Gods-and-Divine-Factions#new-gods)
@@ -299,7 +299,7 @@ A male kobold quartermaster and petty officer hired by Demidius for the Dawnrunn
 
 ### Qarvel Drah'kar
 
-A male sea elf petty officer and siege engineer hired by Demidius. Qarvel proposes hunting large sea game for trade and hunting pirates, with recovered goods benefiting struggling communities after a 10% Dawnrunner acquisition fee. See [Qarvel Drah'kar](Qarvel-Drahkar).
+A male sea elf petty officer and siege engineer hired by Demidius. Qarvel proposes hunting large sea game for trade and hunting pirates, with recovered goods benefiting struggling communities after a 10% Dawnrunner acquisition fee. See [Qarvel Drah'kar](Qarvel-Drah'kar).
 
 ### Zephyra Coralshade
 
@@ -382,7 +382,7 @@ The seat from which [Queen Lidda Beaumont](Queen-Lidda-Beaumont) rules Nysia. Th
 
 ### Old Nysia
 
-The historical Nysian region shown on the supplied map. Major labeled sites include [Tradegulf](Tradegulf), [Glistria](Glistria), [Arverdon Palace](Arverdon-Palace), Greyridge, Griton, Weirworth, Basilia, Greenport, Kettleton, Hapborough, Certair, Fetil, and Heabury. The destruction of the guild and legal infrastructure has created the [Old Nysian Power Vacuum](Old-Nysian-Power-Vacuum), in which the [Champions](Champions), [Crafter's Bow](Crafters-Bow), and [Cobras](Cobras) are competing to shape the region's recovery. Its relationship to Nysia's current territory in 150 P.A. remains unrecorded. See [Old Nysia](Old-Nysia).
+The historical Nysian region shown on the supplied map. Major labeled sites include [Tradegulf](Tradegulf), [Glistria](Glistria), [Arverdon Palace](Arverdon-Palace), Greyridge, Griton, Weirworth, Basilia, Greenport, Kettleton, Hapborough, Certair, Fetil, and Heabury. The destruction of the guild and legal infrastructure has created the [Old Nysian Power Vacuum](Old-Nysian-Power-Vacuum), in which the [Champions](Champions), [Crafter's Bow](Crafter's-Bow), and [Cobras](Cobras) are competing to shape the region's recovery. Its relationship to Nysia's current territory in 150 P.A. remains unrecorded. See [Old Nysia](Old-Nysia).
 
 ### Glistria
 

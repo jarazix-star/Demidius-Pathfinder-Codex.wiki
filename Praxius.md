@@ -35,7 +35,7 @@ Praxius keeps his own private tower, separate from Aurellion's [Silent Court](Si
 
 ## The Silent Court exposure
 
-Ledgers recovered from the Silent Court exposed the network Praxius leads. The exposure explained why the rank and file of the [Crafter's Bow](Crafters-Bow) could sincerely believe they were fighting corruption while their own leadership secretly served the [Makers Knot](Makers-Knot) — Praxius's network runs through exactly the kind of "legitimate" commercial and civic institutions (the Merchant Guild, the Senate, the magistracy) that a reform movement like the Crafter's Bow would otherwise trust.
+Ledgers recovered from the Silent Court exposed the network Praxius leads. The exposure explained why the rank and file of the [Crafter's Bow](Crafter's-Bow) could sincerely believe they were fighting corruption while their own leadership secretly served the [Makers Knot](Makers-Knot) — Praxius's network runs through exactly the kind of "legitimate" commercial and civic institutions (the Merchant Guild, the Senate, the magistracy) that a reform movement like the Crafter's Bow would otherwise trust.
 
 His identification as the Merchant Guild's silent fourth owner means he had a public-facing legitimate business interest concealing his role atop the Ivory Ladder and the slave network beneath it.
 
@@ -63,7 +63,7 @@ Recorded in `DISCORD_CAMPAIGN_DUMP_EXTRACTION_2026-07-28.md` (downtime-actions-a
 ## Related pages
 
 - [Maker's Knot](Makers-Knot)
-- [Crafter's Bow](Crafters-Bow)
+- [Crafter's Bow](Crafter's-Bow)
 - [Old Nysian Power Vacuum](Old-Nysian-Power-Vacuum)
 - [Demidius, Mayor of Tradegulf](Demidius-Mayor-of-Tradegulf)
 - [Vornix Drazgul](Vornix-Drazgul)

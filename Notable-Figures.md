@@ -83,7 +83,7 @@ A male kobold quartermaster and petty officer aboard the Dawnrunner, personally 
 
 ### Qarvel Drah'kar
 
-A male sea elf, siege engineer, and one of Demidius's newer petty officers. Qarvel proposes hunting large sea game for merchant goods and pursuing pirates. Goods recovered from pirates would support struggling communities, with the Dawnrunner retaining a 10% acquisition fee. See [Qarvel Drah'kar](Qarvel-Drahkar).
+A male sea elf, siege engineer, and one of Demidius's newer petty officers. Qarvel proposes hunting large sea game for merchant goods and pursuing pirates. Goods recovered from pirates would support struggling communities, with the Dawnrunner retaining a 10% acquisition fee. See [Qarvel Drah'kar](Qarvel-Drah'kar).
 
 ### Zephyra Coralshade
 

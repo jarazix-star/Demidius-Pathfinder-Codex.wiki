@@ -12,7 +12,7 @@ that merely resemble objects.
 |---|---|---|
 | [Eyebrow Piercing of Confidence](Eyebrow-Piercing-of-Confidence) | Legendary luck bonuses to Intelligence, Wisdom, and Charisma | Active; raises Fatal Flaw DCs by 5 |
 | [Ring of the Suzerain](Ring-of-the-Suzerain) | Evasion, freedom of movement, ecclesiastical authority, and expanded Leadership | Active consolidated ring artifact |
-| [Hermes's Boots of Speed](Hermess-Boots-of-Speed) | Striding/springing + winged boots; free-action quickened *haste* (CL 15) 3/day; +5 spell DC 1/day | Active divine gift |
+| [Hermes's Boots of Speed](Hermes's-Boots-of-Speed) | Striding/springing + winged boots; free-action quickened *haste* (CL 15) 3/day; +5 spell DC 1/day | Active divine gift |
 | [Hermes' Earrings of Arcane Refrain](Hermes-Earrings-of-Arcane-Refrain) | Grants three metamagic feats and four utility feats | Active; worn by [Demidius Thorne](Demidius-Thorne) |
 | [Captain's Hat of the Dawnrunner](Captains-Hat-of-the-Dawnrunner) | Fleet communications and Profession (sailor) luck bonuses | Active core artifact |
 | [Glasses of Beaumont](Glasses-of-Beaumont) | Alignment revelation and *true seeing* | Active gift from [Queen Lidda Beaumont](Queen-Lidda-Beaumont) |

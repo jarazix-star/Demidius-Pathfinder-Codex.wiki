@@ -63,7 +63,7 @@ unconfirmed, so they are listed separately from confirmed-current personnel.
 | [Crystal, the Vengeful Bride](Crystal) | Petty officer; Elite; missing and believed dead | Kidnapped during the Culling; death unconfirmed; worships Artemis |
 | [Gideon](Gideon) | Level 20 bard; petty officer; Elite; archer; missing and believed dead | Kidnapped during the Culling; death unconfirmed; male; probably blond; worships Apollo; plays his bowstring like a harp |
 | [Vornix Drazgul](Vornix-Drazgul) | Quartermaster; petty officer | Male kobold hired by Demidius; proposes charitable anti-corruption operations with the Maker's Knot |
-| [Qarvel Drah'kar](Qarvel-Drahkar) | Petty officer; siege engineer | Male sea elf; proposes sea-game commerce and pirate hunting with a 10% acquisition fee |
+| [Qarvel Drah'kar](Qarvel-Drah'kar) | Petty officer; siege engineer | Male sea elf; proposes sea-game commerce and pirate hunting with a 10% acquisition fee |
 | [Zephyra Coralshade](Zephyra-Coralshade) | Petty officer; siege engineer | Female sea elf; proposes paired-fare luxury passage with one free passenger per paying passenger |
 | [Rickard](Rickard) | Dawnrunner crew member; paladin | Neutral good; worships Hermes; rank and duties not yet recorded |
 

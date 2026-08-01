@@ -31,7 +31,7 @@ visually iconic equipment whose magical properties have not yet been recorded.
 | [Eyebrow Piercing of Confidence](Eyebrow-Piercing-of-Confidence) | Legendary item | Raises mental ability scores through luck | Raises Fatal Flaw DCs by 5 |
 | [Gloves of Sense Vitals](Gloves-of-Sense-Vitals) | Aristea's minor artifact | Grants +5d6 sneak attack damage | Hero Lab equipment changes are restricted while polymorphed |
 | [Ring of the Suzerain](Ring-of-the-Suzerain) | Demidius's consolidated ring artifact | Evasion, freedom of movement, divine authority, and expanded Leadership | Some authority and follower benefits require table adjudication |
-| [Hermes's Boots of Speed](Hermess-Boots-of-Speed) | Gift from Hermes | Boots of striding and springing + winged boots; free-action quickened *haste* (CL 15) 3/day; +5 spell DC 1/day | Scarce encounter-defining uses |
+| [Hermes's Boots of Speed](Hermes's-Boots-of-Speed) | Gift from Hermes | Boots of striding and springing + winged boots; free-action quickened *haste* (CL 15) 3/day; +5 spell DC 1/day | Scarce encounter-defining uses |
 | [Hermes' Earrings of Arcane Refrain](Hermes-Earrings-of-Arcane-Refrain) | Gift associated with Hermes | Grants three metamagic feats and four utility feats | Active worn item |
 | [Captain's Hat of the Dawnrunner](Captains-Hat-of-the-Dawnrunner) | Core Demidius artifact | Fleet communication and Profession (sailor) luck bonuses | Requires Demidius to wear it; own-ship and fleet bonuses differ |
 | [Key of Daedalus](Key-of-Daedalus) | Campaign artifact; sacrificed to Persephone | Universal unlocking and planar corridors | No longer held by Demidius; Permanent Paranoia remains |
