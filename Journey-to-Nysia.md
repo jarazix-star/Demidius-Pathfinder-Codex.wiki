@@ -1,6 +1,6 @@
 # The Journey to Nysia
 
-> **No art yet.**
+![The Journey to Nysia](images/events/journey-to-nysia.png)
 
 After the party completed the [Sunken Temple of Sarpedon](Sunken-Temple-of-Sarpedon), one of the people freed from petrification turned out to be an **archmage**. At the time, the whole party was traveling aboard a single ship — the *[Pumpkin Spice](Pumpkin-Spice)* — and the archmage's arrival set off the chain of events that carried the crews away from the Isles of Berres, across the sea to the continent of [Nysia](Nysia), and ultimately into [Tradegulf](Tradegulf), where the *[Dawnrunner](Dawnrunner)* and *[Matcha Frappuccino](Matcha-Frappuccino)* were built.
 

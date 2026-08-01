@@ -16,9 +16,15 @@
 | Favored statistics | Intelligence, Dexterity |
 | Combat role | Assassin |
 | Primary methods | Magic rather than technology; almost exclusively *scorching ray* |
+| Confirmed appearance | Wore her hair up; tattoos on her back; simple ombré flame dress flowing into red tones |
+| Personal token | Friendship bracelet shared with her father |
 | Post-Arrival faction | Minor gods |
 | Family | Half-sister of [Amparo Decoris Ignatius](Amparo-Decoris-Ignatius) through their shared father |
 | Blessed follower | [Binky](Binky) |
+
+## Confirmed appearance
+
+Ena wore her hair up and dressed in a simple flowing ombré flame dress whose lighter upper tones deepened into reds. She had tattoos on her back and wore a friendship bracelet shared with her father. The bracelet's materials and pattern, the tattoo designs, and the identity and appearance of their father have not yet been recorded.
 
 ## Family with Amparo
 

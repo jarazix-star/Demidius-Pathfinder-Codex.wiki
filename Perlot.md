@@ -1,6 +1,6 @@
 # Perlot
 
-> **No art yet.**
+![Perlot](images/deities/perlot.png)
 
 **Perlot** is a lawful-good minor god of **Law, War, and Community**, whose favored weapon is the longsword. He is the father of **[Prince Luis](Prince-Luis)** with **[Queen Lidda Beaumont](Queen-Lidda-Beaumont)**, and is tied to her signature weapon through a moment neither has fully explained.
 
