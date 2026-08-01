@@ -1,6 +1,6 @@
 # Razin
 
-> **No art yet.**
+![Razin within his magical bubble](images/people/razin.png)
 
 **Razin** is an ifrit caster and one of the nine named officers of the *[Matcha Frappuccino](Matcha-Frappuccino)*, serving under [Maarin](Maarin). He is considered so gorgeous that he lives in a bubble.
 

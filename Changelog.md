@@ -6,7 +6,13 @@ Reverse-chronological record of substantive changes to this wiki: new pages, cam
 
 ---
 
+## 2026-08-01
+
+- **Valax replacement canonical artwork.** Replaced the incorrect male archer portrait with the approved corrected land-combat depiction: Valax is a female hobgoblin, former enslaved pit fighter, and *Matcha Frappuccino* officer wielding her falcata and one intact shield formed from five visibly welded sections. Her artifact bow remains her separate at-sea loadout and is absent from this scene. Updated `images/people/valax.png`.
+
 ## 2026-07-31
+
+- **Razin canonical artwork.** Added the approved portrait of the extraordinarily beautiful ifrit caster and *Matcha Frappuccino* officer inside one transparent magical bubble. A revision replaced the first candidate's Demidius-like dark curls with a more distinct lean ifrit identity, copper-bronze skin, molten-amber eyes, and ember-copper hair. The bubble's protective, private, or figurative function remains unresolved. Added `images/people/razin.png`.
 
 - **Six previously reviewed artworks formally approved; five page assets reconciled.** Recorded the user's approval of `Divine-Anchoring.md`, `Maarins-Divine-Anchor.md`, `Address-to-the-Senate-of-Tradegulf.md`, `Raid-on-the-Makers-Knot.md`, `Leo.md`, and `Misthold-Bloodline-Tournament.md`. Leo was already correctly installed. Replaced the three reused or mismatched images on Divine Anchoring, Maarin's Divine Anchor, and the Senate address with their distinct approved scenes; added the approved raid art where the page still said “No art yet”; and replaced the Misthold tournament binary with the lively, well-lit arena of Demidius-like bloodline variations in different garb. Added `images/events/divine-anchoring.png`, `images/events/maarins-divine-anchor.png`, `images/events/address-to-senate-of-tradegulf.png`, and `images/events/raid-on-makers-knot.png`; updated `images/events/misthold-bloodline-tournament.png`.
 
