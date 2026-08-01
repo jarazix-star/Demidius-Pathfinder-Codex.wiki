@@ -1,6 +1,6 @@
 # Pumpkin Spice
 
-> **No art yet.**
+![The Pumpkin Spice](images/ships/pumpkin-spice.png)
 
 The *Pumpkin Spice* was a sailing ship the party bought early in the campaign — before either the *[Dawnrunner](Dawnrunner)* or the *[Matcha Frappuccino](Matcha-Frappuccino)* existed — and the single ship both allied crews shared. [Maarin](Maarin) captained her, with [Aelwyn](Aelwyn) serving as bosun.
 
