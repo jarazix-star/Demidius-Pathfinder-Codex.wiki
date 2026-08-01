@@ -20,6 +20,10 @@ Hades was the eldest son of Kronos and Rhea and received the Underworld when he 
 
 > Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
 
+## Church's contempt for letting Aurellion go
+
+Hades's church now holds [[Demidius Thorne]] in contempt for letting **[[Aurellion|Grave-Regent]]** — the Grave Regent, accidentally resurrected rather than destroyed — walk free after the [[Necropolis Expedition|Necropolis-Expedition]], rather than finishing him off. Notably, the church holds no ill will toward [[Maarin]] or [[Okeanikos]], who actually performed the resurrection ritual; the blame is specifically for Demidius's choice to let him leave. See [[Aurellion's Resurrection|Aurellions-Resurrection]] for the full event.
+
 ## Artwork and mythology sources
 
 - Campaign portrait: original generated artwork created for *The Arrival* wiki.
@@ -35,3 +39,5 @@ Hades was the eldest son of Kronos and Rhea and received the Underworld when he 
 - [[Terra Obscura]]
 - [[The Attack on the Warehouse|The-Attack-on-the-Warehouse]]
 - [[Siopi]]
+- [[Aurellion's Resurrection|Aurellions-Resurrection]]
+- [[Grave Regent]]

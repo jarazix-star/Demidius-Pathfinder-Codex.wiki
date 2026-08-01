@@ -22,6 +22,7 @@ every visible sign of undeath and present him as he appeared while living.*
 | Status during the Necropolis raid | A **Lich** |
 | How he became a Lich | An **artifact book**, not the standard ritual |
 | Fatal Flaw | Must always give family a chance |
+| Secret role | Repeatedly defeated the queen's enemies and saved her during the Culling; possibly funded the Nysian government |
 | Demidius's knowledge | Not established — see open questions |
 
 > **Full story still pending in places.** The user has now confirmed the major shape of it: Aurellion led the Necropolis and its **[[Silent Council]]** as a **Lich**, and the Necropolis Expedition appears to be the event that "removed" that Lich — the event the wider world (and presumably Demidius) takes as his death. Some detail beyond this remains for the user to write out; treat unconfirmed specifics as open questions below rather than invented narrative.
@@ -68,9 +69,17 @@ That same book was also his undoing: it functioned as a **soul-tome**, and it wa
 
 Separately, as the party entered the Necropolis, [[Aphrodite]] gave [[Demidius Thorne]] a quest to kill one of her demigods — one who had "become ugly" through undeath. Aurellion's glamour (see Appearance, above) exists specifically to hide the fact that he is undead. The overlap is strong enough to flag: **this page treats Aurellion as the likely, though unconfirmed, target of that quest.** If correct, Aphrodite unknowingly sent Demidius after his own brother. See [[The Assault on the Silent Court|The-Assault-on-the-Silent-Court]] for the fuller discussion.
 
+## A secret patriot: defender and funder of the crown
+
+Aurellion **repeatedly defeated enemies of [[Queen Lidda Beaumont]]** and **saved her on many occasions during [[The Culling]]**. He may also have been the one who **funded the entire government** of Nysia. None of this was public — the world (and, per his own dying warning below, quite possibly the Crown itself) believed him dead.
+
+This complicates rather than simplifies him: he ruled the Necropolis as a Lich, commanded ghouls and a slave trade through [[Praxius]]'s forges, and stood against the party as a named enemy — by most measures **evil**. At the same time, he was a **patriot** who protected his queen and country from the shadows, and someone who, confronted with his own brother, chose family over his own survival (see Recognition and Fatal Flaw, below). This page does not attempt to resolve that contradiction; both halves are recorded as confirmed.
+
+This also reframes his earlier-recorded role dominating rival-pantheon invaders into a defensive line for Nysia (see Leader of the Necropolis, below): that was not an isolated strategic choice, but part of a consistent, secret pattern of shielding the kingdom he outwardly appeared to threaten. It sharpens the dramatic irony of the [[Necropolis Expedition|Necropolis-Expedition]] itself — a Crown-adjacent effort that ended up **removing one of the Crown's own secret pillars of survival**, entirely without anyone involved realizing it at the time.
+
 ## Death, a warning about the queen, and a Haunt
 
-As Aurellion died, he said it was too bad he would not be there **to save the queen** — a line that worried Demidius deeply. Which queen he meant is not confirmed; the strongest current candidate is **[[Queen Lidda Beaumont]]**, given her established prominence, but this page does not assert that identification directly. See [[Queen Lidda Beaumont]] and [[Strategic Assets]] for this warning tracked as an open threat.
+As Aurellion died, he said it was too bad he would not be there **to save the queen** — a line that worried Demidius deeply. **Confirmed: he meant [[Queen Lidda Beaumont]]**, consistent with his pattern of secretly defending her throughout the Culling (see A secret patriot, above). See [[Queen Lidda Beaumont]] and [[Strategic Assets]] for this warning tracked as an open threat.
 
 Troubled by the warning, Demidius cast **Speak with Dead** to question him further. Something about the Necropolis itself **empowered the spell** beyond its normal function — instead of a brief, limited exchange, **Aurellion became a Haunt**. He began speaking with Demidius directly; when Demidius ignored him, he grew angry and caused minor trouble, moving small objects.
 
@@ -96,7 +105,9 @@ Similarly, [[Demidius's Plan to Save Tradegulf|Demidius-Plan-to-Save-Tradegulf]]
 - What relationship, if any, his rule over dominated former invaders has to his current "protection" by Aphrodite.
 - Whether Aurellion is confirmed as the target of Aphrodite's "kill my ugly, undead demigod" quest to Demidius, or whether that is a different figure entirely.
 - What became of the freed souls and the freed undead once the immediate post-battle chaos settled.
-- Which queen Aurellion meant with his dying warning, what threat he foresaw, and whether it is still coming.
+- What threat Aurellion foresaw for Queen Beaumont with his dying warning, and whether it is still coming — including whether the Crown or Beaumont herself has any idea her secret protector is gone.
+- How Aurellion actually funded the government and defeated the queen's enemies without being detected, and over how long a period.
+- Whether the Crown, or anyone else, will notice a change now that Aurellion's secret protection and funding have ended.
 - What empowers Speak with Dead (and possibly other spells) within the Necropolis, and whether that property is unique to the Silent Court or wider.
 - How Demidius's ongoing exchange with the Haunt concludes, and whether the Haunt can be laid to rest, bargained with, or is a lasting fixture of the Silent Court.
 - How a Haunt manifesting at Aurellion's death site relates to his separately established survival under Aphrodite's protection.

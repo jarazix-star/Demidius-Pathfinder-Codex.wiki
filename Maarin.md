@@ -244,6 +244,14 @@ After [[Siopi]] recovered her erased family (see [[Terra Obscura]]), she became 
 
 Maarin was openly dismissive of the [[Maker's Knot|Makers-Knot]]'s claim to represent Hermes: "Why? They kind of suck and they don't even know who Fiz is. Fakers." — pointing to their failure to recognize [[Fizz]], an actual avatar of Hermes, as proof of their illegitimacy.
 
+## Paranoia at the Silent Court: the ritual that resurrected Aurellion
+
+After the Grave Regent died and became a Haunt (see [[Grave Regent|Grave-Regent]]), Maarin grew **paranoid** and wanted him destroyed immediately through ritual. Demidius argued he was just a haunt and the party had bigger problems; Maarin would not be swayed. She had [[Okeanikos]] attempt a ritual to destroy the Haunt — Aurellion disrupted it himself, and it failed. A second, longer ritual also failed.
+
+On the third attempt, Demidius distracted Aurellion with a game of chess while Maarin and Okeanikos tried again. The ritual finally completed — but instead of destroying the Haunt, it **accidentally brought Aurellion back to life**. Demidius chose to let his resurrected brother leave rather than kill him or hand him over. See [[Aurellion's Resurrection|Aurellions-Resurrection]] for the full account.
+
+Maarin learned what happened only afterward, and **took it as a great betrayal** — after two failed rituals and real effort spent trying to destroy the threat, Demidius let their enemy walk free with supplies and a secret in hand. Whether this rift with Demidius has been addressed is unrecorded.
+
 ## Naming Demidius in connection with Terra Obscura
 
 After the Crown closed [[Terra Obscura]], Maarin separately revealed Demidius's name in connection with the operation — alongside [[Roy]]'s own revelation of Demidius as [[Court of Roses|the Black Rose]], this contributed to the Merchant Guild placing a 250,000 gp bounty on Demidius's head. At the time, Maarin's relationship with Demidius was, at best, contentious — she had previously threatened to kill him. Why she made this revelation, and the full history behind that contentious relationship and threat, have not been recorded.
@@ -274,3 +282,5 @@ After the Crown closed [[Terra Obscura]], Maarin separately revealed Demidius's 
 - [[Maker's Knot|Makers-Knot]]
 - [[Raid on the Maker's Knot|Raid-on-the-Makers-Knot]]
 - [[Fizz]]
+- [[Aurellion's Resurrection|Aurellions-Resurrection]]
+- [[Grave Regent]]

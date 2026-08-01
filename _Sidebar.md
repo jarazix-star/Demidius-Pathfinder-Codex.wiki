@@ -143,6 +143,7 @@
 - [[Battle of the Feeding Pits|Battle-of-the-Feeding-Pits]]
 - [[The Party's Assault on the Necropolis|The-Partys-Assault-on-the-Necropolis]]
 - [[The Assault on the Silent Court|The-Assault-on-the-Silent-Court]]
+- [[Aurellion's Resurrection|Aurellions-Resurrection]]
 - [[The Attack on the Warehouse|The-Attack-on-the-Warehouse]]
 - [[Leo]]
 - [[Vorun]]

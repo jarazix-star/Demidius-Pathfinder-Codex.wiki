@@ -35,6 +35,10 @@ surname **Enontië**, meaning “reincarnated,” and is known as
 mercy have not yet been recorded. See
 [[One Spring of My Own|Sacrifice-of-the-Key-of-Daedalus]].
 
+## Church's contempt for letting Aurellion go
+
+Persephone's church now holds [[Demidius Thorne]] in contempt for letting **[[Aurellion|Grave-Regent]]** — the Grave Regent, accidentally resurrected rather than destroyed — walk free after the [[Necropolis Expedition|Necropolis-Expedition]], rather than finishing him off. Notably, the church holds no ill will toward [[Maarin]] or [[Okeanikos]], who actually performed the resurrection ritual; the blame is specifically for Demidius's choice to let him leave. See [[Aurellion's Resurrection|Aurellions-Resurrection]] for the full event.
+
 ## Artwork and mythology sources
 
 - Campaign portrait: original generated artwork created for *The Arrival* wiki.
@@ -53,3 +57,5 @@ mercy have not yet been recorded. See
 - [[Aristea Enontië|Aristea-Enontie]]
 - [[Demidius Thorne]]
 - [[One Spring of My Own|Sacrifice-of-the-Key-of-Daedalus]]
+- [[Aurellion's Resurrection|Aurellions-Resurrection]]
+- [[Grave Regent]]

@@ -1,6 +1,11 @@
 # The Forges
 
-> **No art yet.**
+![One foundry complex within the Forges](images/locations/the-forges.png)
+
+*Canonical location vignette: seemingly respected necromancers work the upper
+foundry while conscious slaves and Praxius's chimeric miners labor in the
+hidden underbelly below. This establishes one representative complex, not the
+Forges' unresolved full layout.*
 
 **The Forges** are the industrial heart of the Necropolis, run by **[[Praxius]]**, the Flesh Artisan, as head of its forges under the **[[Silent Council]]**. The forge area itself consists of many buildings that serve as residences for a mix of undead and living slaves.
 

@@ -142,10 +142,16 @@ Okeanikos fought beside Maarin during the
 and helped her make short work of the false Oros's remaining henchmen after
 the kobold fled. He received **2 Boons** when the party completed the trial.
 
+## Ritual to destroy the Grave Regent's Haunt
+
+At Maarin's insistence, Okeanikos attempted a ritual to destroy the Haunt left behind by [[Aurellion|Grave-Regent]]'s death — Aurellion disrupted the first attempt himself, and a second, longer ritual also failed. A third attempt, with Demidius distracting Aurellion elsewhere in the manor, finally completed — but accidentally **resurrected Aurellion to life** rather than destroying him. See [[Aurellion's Resurrection|Aurellions-Resurrection]] for the full account.
+
 ## Related pages
 
 - [[Okeanikos's Artifacts and Signature Items|Okeanikos-Artifacts]]
 - [[Maarin]]
+- [[Aurellion's Resurrection|Aurellions-Resurrection]]
+- [[Grave Regent]]
 - [[Party Roster]]
 - [[Demidius Thorne]]
 - [[Aristea]]

@@ -54,9 +54,9 @@ The coming Culling will be the **fourth** on record, and the fourth that Beaumon
 
 Beaumont personally responded when her forces were summoned by the alarms the party triggered while trying to steal the reality-altering artifact from [[Terra Obscura]]'s archmage mapmaker. Rather than flee past her, the party — operating as the [[Court of Roses]] — chose to tell her directly what they'd learned and hand over their research. She took the danger seriously: her forces took over Terra Obscura, the mapmaker and his artifact were never seen again, and she personally closed the guild. See [[Terra Obscura]] for the full account.
 
-## Aurellion's dying warning
+## A secret protector, unknown to her
 
-As **[[Aurellion|Grave-Regent]]**, the Grave Regent, died at the end of **[[The Assault on the Silent Court|The-Assault-on-the-Silent-Court]]**, he said it was too bad he would not be there to save the queen — a line that deeply worried Demidius. The user has not confirmed which queen he meant; this page treats Beaumont as the strongest candidate given her established prominence, but the identification is not certain. Tracked as an open threat on [[Strategic Assets]].
+**[[Aurellion|Grave-Regent]]**, the Grave Regent, repeatedly defeated Beaumont's enemies and saved her personally on multiple occasions during [[The Culling]] — entirely in secret, and possibly while also funding her government outright. As he died at the end of **[[The Assault on the Silent Court|The-Assault-on-the-Silent-Court]]**, he said it was too bad he would not be there to save the queen, a line that deeply worried Demidius. **Confirmed: Beaumont is who he meant.** Whether Beaumont herself has ever known of Aurellion's protection is unrecorded. See [[Aurellion's Resurrection|Aurellions-Resurrection]] for what happened to Aurellion afterward, and [[Strategic Assets]] for this warning tracked as an open threat.
 
 ## Information still needed
 
@@ -81,6 +81,7 @@ As **[[Aurellion|Grave-Regent]]**, the Grave Regent, died at the end of **[[The 
 - [[Campaign Guide]]
 - [[Grave Regent]]
 - [[The Assault on the Silent Court|The-Assault-on-the-Silent-Court]]
+- [[Aurellion's Resurrection|Aurellions-Resurrection]]
 - [[Strategic Assets]]
 - [[Ares]]
 - [[Perlot]]

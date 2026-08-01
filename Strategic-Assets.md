@@ -133,7 +133,8 @@ The Deck is deliberately excluded from normal procedure. It remains untouched an
 - Confirm the Scepter of Keto's current custody, activation, range, and ship or fleet capacity now that it is fully assembled.
 - Track the Merchant Guild's 250,000 gp bounty on Demidius (exposed as the Black Rose of the [[Court of Roses]]) and the Court of Roses's blacklisting in Tradegulf — both active threats until confirmed otherwise.
 - Monitor the open [[Nightmare]] gate in Tradegulf's warehouse: Nysia's ward against Nightmare Creatures is breached, and nothing is currently known to have come through, but the door remains open.
-- Investigate Aurellion's dying warning that he would not be there to save "the queen" — likely (unconfirmed) [[Queen Lidda Beaumont]]. See [[Grave Regent]] and [[The Assault on the Silent Court|The-Assault-on-the-Silent-Court]].
+- Investigate the threat behind Aurellion's dying warning that he would not be there to save Queen Lidda Beaumont — confirmed as Beaumont, threat itself still unidentified. See [[Grave Regent]] and [[Aurellion's Resurrection|Aurellions-Resurrection]].
+- Determine what the secret Aurellion gave Demidius actually unlocks in his vault, and what became of the spells he tore from his own library before leaving. See [[Aurellion's Resurrection|Aurellions-Resurrection]].
 
 ## Related pages
 
@@ -151,6 +152,7 @@ The Deck is deliberately excluded from normal procedure. It remains untouched an
 - [[Grave Regent]]
 - [[Queen Lidda Beaumont]]
 - [[The Assault on the Silent Court|The-Assault-on-the-Silent-Court]]
+- [[Aurellion's Resurrection|Aurellions-Resurrection]]
 - [[Sunlit Chain]]
 - [[Old Nysia]]
 - [[Kiss from a Rose]]

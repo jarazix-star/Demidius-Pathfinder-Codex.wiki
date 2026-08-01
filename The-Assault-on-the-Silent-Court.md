@@ -44,17 +44,17 @@ Instead, they realized his **soul-tome was nearly full** and pushed more souls i
 
 Freed across the Necropolis, those liberated undead — no longer bound to Aurellion's control — turned on the undead still gripped by evil still in the fight. The result was **chaos** throughout the Necropolis, undead fighting undead, in the immediate aftermath of Aurellion's fall.
 
-This resolves the moment-by-moment confrontation itself. What still isn't told is how Aurellion survived being brought down this way and ended up alive and hidden under Aphrodite's protection afterward — that connecting piece remains to come from the user.
+This resolves the moment-by-moment confrontation itself. How Aurellion came to end up alive again afterward is now told on **[[Aurellion's Resurrection|Aurellions-Resurrection]]** — the direct continuation of this page.
 
 ## Dying words: a warning about the queen
 
-As he died, Aurellion said it was too bad he would not be there **to save the queen** — a line that left Demidius deeply worried. Which queen he meant is unconfirmed; the strongest candidate is **[[Queen Lidda Beaumont]]**, given her established prominence in the campaign, but this page does not assert that identification directly. Tracked as an open threat on [[Strategic Assets]].
+As he died, Aurellion said it was too bad he would not be there **to save the queen** — a line that left Demidius deeply worried. **Confirmed: he meant [[Queen Lidda Beaumont]]**, consistent with his pattern of secretly defending her throughout the Culling (see [[Grave Regent|Grave-Regent]]). Tracked as an open threat on [[Strategic Assets]].
 
 ## Speak with Dead, empowered — and a Haunt
 
 Troubled by the warning, Demidius cast **Speak with Dead** to press Aurellion further. Something about the Necropolis itself **empowered the spell** beyond its normal function: rather than a brief, limited exchange, **Aurellion became a Haunt**. He began speaking with Demidius directly. When Demidius ignored him, he grew angry and caused minor trouble, moving small objects.
 
-This exchange had not concluded as of the last account received. This page does not assert how, or whether, it resolves, nor exactly how a Haunt forming at Aurellion's death site relates to his separately established survival, alive, under Aphrodite's protection — see [[Grave Regent|Grave-Regent]] for the fuller discussion of that open tension.
+What became of the Haunt, and how the "alive under Aphrodite's protection" and "died and became a Haunt" facts both turned out to be true, is told on **[[Aurellion's Resurrection|Aurellions-Resurrection]]**.
 
 ## Why it matters
 
@@ -77,11 +77,9 @@ This exchange had not concluded as of the last account received. This page does 
 - Whether Demidius recognized Aurellion as his brother in turn, or only learned this from Aurellion's own recognition.
 - Whether Aphrodite's "ugly, undead demigod" quest target is actually confirmed to be Aurellion, or a different figure entirely.
 - The artifact book's origin, its current location, and whether it connects to any other artifact-book recorded elsewhere in the campaign.
-- How Aurellion survived being brought down by the overfilled tome, to end up alive and hidden under Aphrodite's protection.
 - What became of the freed souls and the freed undead once the immediate chaos settled.
-- Which queen Aurellion meant, what threat he foresaw, and whether it is still coming.
+- What threat Aurellion foresaw for Queen Beaumont, and whether it is still coming — see [[Aurellion's Resurrection|Aurellions-Resurrection]] for what happened next.
 - What empowers spells within the Necropolis, and whether that property is unique to the Silent Court.
-- How Demidius's ongoing exchange with the Haunt concludes.
 
 ## Related pages
 
@@ -93,6 +91,7 @@ This exchange had not concluded as of the last account received. This page does 
 - [[Demidius Thorne]]
 - [[Queen Lidda Beaumont]]
 - [[Strategic Assets]]
+- [[Aurellion's Resurrection|Aurellions-Resurrection]]
 
 ## Source
 

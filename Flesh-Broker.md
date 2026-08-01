@@ -1,6 +1,10 @@
 # The Flesh Broker
 
-> **No art yet.**
+![The Flesh Broker in his anatomical workshop-showroom](images/people/flesh-broker.png)
+
+*Canonical portrait: a cold vampire merchant-anatomist combines precise
+fleshcraft with contract-driven commerce, while incomplete golems and the
+apparatus of the slave trade remain present but restrained and non-graphic.*
 
 **The Flesh Broker** is a vampire necromancer specializing in **flesh golems**, and a significant figure in the **[[Bone Market]]**. He runs many aspects of the Necropolis's **slave trade**.
 

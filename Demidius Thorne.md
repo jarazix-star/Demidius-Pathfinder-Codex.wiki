@@ -140,9 +140,11 @@ Demidius currently has two confirmed brothers within his own circle: **[[Tulip]]
 
 A third brother has a strong role in the wider campaign: **[[Aurellion|Grave-Regent]]**, called the **Grave Regent**, a human demigod of Aphrodite thought dead and secretly protected by [[Aphrodite]]. Whether the Grave Regent is the same "deceased brother" who formerly owned Demidius's inherited demiplane has not been confirmed; see [[Grave Regent]] for what is currently known.
 
-### Aphrodite's quest: a demigod who "became ugly"
+### Aphrodite's quest, completed
 
-As the party entered the Necropolis, Aphrodite gave Demidius a quest: kill one of her demigods, who had "become ugly" through undeath. Aurellion, also a demigod of Aphrodite, is separately confirmed to conceal his own undeath behind a continuous glamour. The overlap is strong enough to flag directly, though the user has not confirmed it outright: **Aurellion is the likely, unconfirmed target of this quest**, which would mean Aphrodite unknowingly sent Demidius after his own brother. During the confrontation that followed, Aurellion recognized Demidius as his brother and offered to let the party live rather than fight to the end — see [[Grave Regent|Grave-Regent]] and [[The Assault on the Silent Court|The-Assault-on-the-Silent-Court]] for the full account.
+As the party entered the Necropolis, Aphrodite gave Demidius a quest: kill one of her demigods, who had "become ugly" through undeath. Aurellion, also a demigod of Aphrodite, concealed his own undeath behind a continuous glamour. During the confrontation that followed, Aurellion recognized Demidius as his brother and offered to let the party live rather than fight to the end — and was accidentally resurrected to life, rather than destroyed, after his death (see [[Aurellion's Resurrection|Aurellions-Resurrection]]). **Aphrodite was satisfied by this outcome, and Demidius felt the quest complete** — the strongest evidence yet that Aurellion was its target all along, since his undeath (not necessarily his life) was what the quest was really about. Full account: [[Grave Regent|Grave-Regent]], [[The Assault on the Silent Court|The-Assault-on-the-Silent-Court]], and [[Aurellion's Resurrection|Aurellions-Resurrection]].
+
+Letting Aurellion walk free cost Demidius standing with two churches: **Persephone's and Hades's churches now hold him in contempt** for it, though — ironically — not the [[Maarin]] and [[Okeanikos]] who actually performed the resurrection ritual; the blame falls on Demidius specifically for not finishing Aurellion off. It also earned him a parting gift: **the secret to unlock Aurellion's vault**, unused as of the last account. See [[Aurellion's Resurrection|Aurellions-Resurrection]] for the full event.
 
 Siopi donated half of the money required to open [[Kiss from a Rose]], Demidius's hostel in a suburb of [[Glistria]]. Simulacra of Demidius and [[Aristea]] now operate it in humble clothing.
 
@@ -275,6 +277,7 @@ These are operational constraints requiring prearranged extraction authority, in
 - [[Necropolis Expedition]]
 - [[The Party's Assault on the Necropolis|The-Partys-Assault-on-the-Necropolis]]
 - [[Battle of the Feeding Pits|Battle-of-the-Feeding-Pits]]
+- [[Aurellion's Resurrection|Aurellions-Resurrection]]
 - [[Maarin's Fourth Dark Prophecy|Maarins-Fourth-Dark-Prophecy]]
 - [[The Attack on the Warehouse|The-Attack-on-the-Warehouse]]
 - [[Court of Roses]]

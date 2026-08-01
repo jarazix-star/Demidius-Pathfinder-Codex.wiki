@@ -195,6 +195,10 @@ Ash Prophet's visions are not treated as confirmed prophecy.
 
 "Demigod of [a god]" is a **blood-strength designation**, not a strict statement of biology. A person is called a god's child when they carry that god's divine blood at demigod strength, regardless of who their biological mother or father actually was. In practice this means a demigod can effectively have **two parents of the same sex**: the biological one who raised or bore them, and the god credited as the source of their divine blood. The two roles can coincide in the same person — [[Demidius Thorne]]'s mother [[Philomela Thorne]] is both his biological mother and his Aphrodite-blood conduit — but they don't have to. Other demigods of the same god can trace that blood through an entirely different, unrelated biological parent. This is why [[Tulip]] and **[[Aurellion|Grave-Regent]]** are both demigods of Aphrodite and Demidius's brothers through her without being Philomela's biological children: they are siblings through the shared divine parent, Aphrodite, not through a shared mortal one.
 
+## A divine code: hospitality, and never kill kin
+
+Among the gods' most fundamental rules: **hospitality**, and that **you do not kill kin**. This was framed explicitly around Demidius's choice to let his resurrected brother **[[Aurellion|Grave-Regent]]** walk free rather than kill him — see [[Aurellion's Resurrection|Aurellions-Resurrection]] for the full event. The user immediately qualified the framing, however: it assumes Demidius could have done anything other than die had he raised a hand against his vastly stronger brother, so whether the outcome reflects principle, self-preservation, or both remains deliberately unresolved.
+
 ## Gods tied directly to the party
 
 ### Hermes
@@ -274,3 +278,5 @@ The original `Gods` sheet is historical. Current faction membership should be up
 - [[Notable Figures]]
 - [[Godling Bloodlines]]
 - [[Divine Progression Engine]]
+- [[Aurellion's Resurrection|Aurellions-Resurrection]]
+- [[Grave Regent]]

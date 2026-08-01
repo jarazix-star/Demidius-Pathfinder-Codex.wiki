@@ -13,6 +13,8 @@ and several named outcomes are established.
 
 **The Necropolis itself was led by [[Aurellion|Grave-Regent]], the Grave Regent** — a human demigod of Aphrodite and third, secret brother of [[Demidius Thorne]], publicly thought dead and covertly protected by [[Aphrodite]]. At the time of this expedition, Aurellion was a **Lich**, ruling the Necropolis through its **[[Silent Council]]** alongside **[[Praxius]]** (the Drow Flesh Artisan, head of the forges), **[[Vorun]]** (the Ravenous King, ghoul champion of [[Pik]]), and **[[Seraphel]]** (the Fallen General, a Wight and Oracle of Bones). Most of the Council besides Aurellion himself began as servants of rival pantheons that had invaded during previous Cullings, whom Aurellion had defeated and dominated into defending Nysia rather than attacking it. The full story connecting his leadership to this expedition's casualties and outcome has not yet been written; do not assume the party or any allied force knew whose domain — or whose brother — they were entering.
 
+**A sharper irony, confirmed after the fact:** Aurellion had also repeatedly defeated enemies of [[Queen Lidda Beaumont]] and saved her personally during the Culling, and may have secretly funded the Nysian government outright. The expedition — mounted at the Crown's own direction — ended up removing one of the Crown's own hidden pillars of survival, without anyone involved realizing it. See [[Grave Regent|Grave-Regent]] and [[Aurellion's Resurrection|Aurellions-Resurrection]] for the full account of his death and its aftermath.
+
 [[Kamryn]], leader of Persephone's force here, later revealed that Vorun is a Suzerain and Champion of Pik, the Lord of Hunger and patron god of ghouls — a plausible, unconfirmed connection to why part of Hermes's force below was transformed into ghouls rather than simply killed.
 
 The expedition opened with the **[[Battle of the Feeding Pits|Battle-of-the-Feeding-Pits]]**, where Hermes's and Persephone's forces engaged 5,000 ghouls and ghasts held there — 2,500 of which were killed, at heavy cost to both allied forces, and where Leo died fighting Vorun personally. See that page for the full account.
@@ -90,4 +92,6 @@ The following details remain open for later campaign evidence:
 - [[The Attack on the Warehouse|The-Attack-on-the-Warehouse]]
 - [[Pik]]
 - [[Battle of the Feeding Pits|Battle-of-the-Feeding-Pits]]
+- [[Aurellion's Resurrection|Aurellions-Resurrection]]
+- [[Queen Lidda Beaumont]]
 - [[The Party's Assault on the Necropolis|The-Partys-Assault-on-the-Necropolis]]
