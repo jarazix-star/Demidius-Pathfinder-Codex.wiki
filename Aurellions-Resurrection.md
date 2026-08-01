@@ -12,13 +12,13 @@ She had **[[Okeanikos]]** begin a ritual to destroy it. The **Haunt regent disru
 
 Demidius again urged the party to move on. Maarin again refused, and tried a second, **longer ritual**. It failed as well.
 
-## The chess distraction, and a third attempt
+## The third attempt: away playing chess, not running interference
 
-For the third attempt, Demidius changed tactics: rather than argue further, he went **upstairs in the manor** to **play chess and talk** with his ghostly brother — deliberately distracting him while Maarin and Okeanikos tried again below. This time, with Aurellion's attention held, the **ritual completed without interruption**.
+For the third attempt, Demidius was simply **upstairs in the manor, playing chess and talking** with his ghostly brother — not as a deliberate tactic to keep Aurellion occupied while the ritual ran, just where the two of them happened to be. This was the **only one of the three attempts Aurellion did not personally disrupt**.
 
 ## A horrible mistake: resurrection, not destruction
 
-The ritual did not destroy the Haunt. Instead, by mistake, it **brought the Grave Regent back to life**.
+Even undisturbed, the ritual did not go as intended — it **botched supremely**. Instead of destroying the Haunt, it, by mistake, **brought the Grave Regent back to life**.
 
 Neither Demidius nor Aurellion said anything for a while. They simply **finished the chess game**. Then Demidius looked at his brother and understood what had already happened during the fight itself: Aurellion had already spared his life, and the lives of his friends, once — by pulling his punches (see [[The Assault on the Silent Court|The-Assault-on-the-Silent-Court]]).
 

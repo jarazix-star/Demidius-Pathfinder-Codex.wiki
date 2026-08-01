@@ -248,7 +248,7 @@ Maarin was openly dismissive of the [[Maker's Knot|Makers-Knot]]'s claim to repr
 
 After the Grave Regent died and became a Haunt (see [[Grave Regent|Grave-Regent]]), Maarin grew **paranoid** and wanted him destroyed immediately through ritual. Demidius argued he was just a haunt and the party had bigger problems; Maarin would not be swayed. She had [[Okeanikos]] attempt a ritual to destroy the Haunt — Aurellion disrupted it himself, and it failed. A second, longer ritual also failed.
 
-On the third attempt, Demidius distracted Aurellion with a game of chess while Maarin and Okeanikos tried again. The ritual finally completed — but instead of destroying the Haunt, it **accidentally brought Aurellion back to life**. Demidius chose to let his resurrected brother leave rather than kill him or hand him over. See [[Aurellion's Resurrection|Aurellions-Resurrection]] for the full account.
+On the third attempt, Demidius was simply away playing chess with Aurellion — not a deliberate distraction, just where the two of them happened to be — and this was the only attempt Aurellion didn't personally disrupt. The ritual botched supremely: instead of destroying the Haunt, it **accidentally brought Aurellion back to life**. Demidius chose to let his resurrected brother leave rather than kill him or hand him over. See [[Aurellion's Resurrection|Aurellions-Resurrection]] for the full account.
 
 Maarin learned what happened only afterward, and **took it as a great betrayal** — after two failed rituals and real effort spent trying to destroy the threat, Demidius let their enemy walk free with supplies and a secret in hand. Whether this rift with Demidius has been addressed is unrecorded.
 
