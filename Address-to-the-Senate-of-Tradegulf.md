@@ -1,6 +1,6 @@
 ﻿# Demidius's Address to the Senate of Tradegulf
 
-![Demidius addresses the Senate of Tradegulf](images/events/aristea-tradegulf-rebuilding-night.png)
+![Demidius addresses the Senate of Tradegulf](images/events/address-to-senate-of-tradegulf.png)
 
 > "A city does not starve only for lack of grain. It starves when no one believes the road is safe, the market is honest, or the roof will still be there next month."
 
@@ -87,4 +87,3 @@ I am ready when you are.
 - [Amparo Decoris Ignatius](Amparo-Decoris-Ignatius)
 - [Hermes](Hermes)
 - [Events and Timeline](Events-and-Timeline)
-

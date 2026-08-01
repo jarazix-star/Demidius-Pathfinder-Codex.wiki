@@ -1,6 +1,6 @@
 ﻿# Maarin's Divine Anchor
 
-![Maarin before the temple of Persephone](images/events/maarins-petition-to-nereus.png)
+![Maarin establishes her Divine Anchor](images/events/maarins-divine-anchor.png)
 
 Maarin has bound herself to the Divine Source within the [Temple of Persephone](Persephone) in [Tradegulf](Tradegulf). The connection gives her a divine anchor against hostile [Realm Magic](Campaign-Rules) and formally places her within the temple's leadership.
 
@@ -30,4 +30,3 @@ This bond was established after the battle beneath the Champions' garrison, when
 - [Events and Timeline](Events-and-Timeline)
 - [Campaign Rules](Campaign-Rules)
 - [Gods and Divine Factions](Gods-and-Divine-Factions)
-

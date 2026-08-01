@@ -1,6 +1,6 @@
 ﻿# Divine Anchoring
 
-![False Oros revealed below the Champions' garrison](images/events/false-oros-revealed.png)
+![The party establishes protection through Divine Anchoring](images/events/divine-anchoring.png)
 
 > **Timeline:** Immediately after the [Battle Beneath the Champions' Garrison](Battle-Beneath-the-Champions-Garrison)
 
@@ -40,4 +40,3 @@ Do not describe Divine Anchoring as a settled, one-time event from the Champions
 - [Maarin](Maarin)
 - [Maarin's Divine Anchor](Maarins-Divine-Anchor)
 - [Amparo Decoris Ignatius](Amparo-Decoris-Ignatius)
-

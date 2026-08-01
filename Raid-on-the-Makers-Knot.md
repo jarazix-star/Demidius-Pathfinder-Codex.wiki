@@ -1,6 +1,6 @@
 # Raid on the Maker's Knot
 
-> **No art yet.**
+![The raid on the Maker's Knot](images/events/raid-on-makers-knot.png)
 
 The **Raid on the Maker's Knot** was the Crown-sanctioned assault that took down the Maker's Knot's Tradegulf operation, following the scouting mission that confirmed it was running slaves to the Necropolis (see [Maker's Knot](Makers-Knot) and [Necropolis Expedition](Necropolis-Expedition)). It directly opened the route to the Necropolis Expedition that followed.
 
