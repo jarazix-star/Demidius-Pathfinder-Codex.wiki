@@ -20,9 +20,11 @@ Hades was the eldest son of Kronos and Rhea and received the Underworld when he 
 
 > Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
 
-## Church's contempt for letting Aurellion go
+## Contempt for letting Aurellion go, since forgiven
 
-Hades's church now holds [[Demidius Thorne]] in contempt for letting **[[Aurellion|Grave-Regent]]** — the Grave Regent, accidentally resurrected rather than destroyed — walk free after the [[Necropolis Expedition|Necropolis-Expedition]], rather than finishing him off. Notably, the church holds no ill will toward [[Maarin]] or [[Okeanikos]], who actually performed the resurrection ritual; the blame is specifically for Demidius's choice to let him leave. See [[Aurellion's Resurrection|Aurellions-Resurrection]] for the full event.
+Hades's church held [[Demidius Thorne]] in contempt for letting **[[Aurellion|Grave-Regent]]** — the Grave Regent, accidentally resurrected rather than destroyed — walk free after the [[Necropolis Expedition|Necropolis-Expedition]], rather than finishing him off. Notably, the church held no ill will toward [[Maarin]] or [[Okeanikos]], who actually performed the resurrection ritual; the blame was specifically for Demidius's choice to let him leave. See [[Aurellion's Resurrection|Aurellions-Resurrection]] for the full event.
+
+The church has since **forgiven** Demidius, after he donated the **[[Obsidian Crown]]** to them. The user referred to this item as "the obsidian bracelet"; this page treats that as very likely the same previously-recorded Obsidian Crown — a head-slot artifact, not a bracelet — rather than a distinct item, but flags the naming discrepancy rather than silently resolving it.
 
 ## Artwork and mythology sources
 

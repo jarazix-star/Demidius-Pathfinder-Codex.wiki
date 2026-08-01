@@ -50,16 +50,18 @@ This is the strongest evidence yet that **Aurellion was indeed the target of tha
 
 It later came out that Aurellion had **repeatedly defeated enemies of [[Queen Lidda Beaumont]]** and **saved her personally on many occasions during [[The Culling]]**, and may have secretly **funded the entire Nysian government**. This was never public. By most measures he was evil — a Lich ruling an army of undead, connected to Praxius's forges and their slave trade — but he was also a genuine **patriot** who protected the kingdom that had no idea it depended on him, and a man who chose family over his own survival the moment he recognized Demidius. See [[Grave Regent|Grave-Regent]] for the fuller discussion. **Confirmed: Beaumont is who Aurellion meant** in his dying warning on [[The Assault on the Silent Court|The-Assault-on-the-Silent-Court]].
 
-## New enmity: Persephone's and Hades's churches
+## New enmity, since eased: Persephone's and Hades's churches
 
-Despite Aphrodite's satisfaction, **Persephone's and Hades's churches now hate Demidius** over this outcome — an undead enemy leader was allowed to walk away alive rather than being destroyed for good. Notably, and **ironically**, neither church holds any ill will toward **those who actually performed the resurrection** (Maarin and Okeanikos) — the blame falls on Demidius specifically, for letting Aurellion go free afterward rather than finishing him off. See [[Persephone]] and [[Hades]].
+Despite Aphrodite's satisfaction, **Persephone's and Hades's churches hated Demidius** over this outcome at first — an undead enemy leader was allowed to walk away alive rather than being destroyed for good. Notably, and **ironically**, neither church held any ill will toward **those who actually performed the resurrection** (Maarin and Okeanikos) — the blame fell on Demidius specifically, for letting Aurellion go free afterward rather than finishing him off.
+
+Both grudges have since eased. **Persephone's church** softened in light of Demidius's earlier sacrifice of the **[[Key of Daedalus]]** to her (see [[Persephone]]). **Hades's church** has fully **forgiven** him after he donated the **[[Obsidian Crown]]** — called "the obsidian bracelet" by the user, treated here as very likely the same recorded item rather than a distinct one — to their church (see [[Hades]] and [[Obsidian Crown]]).
 
 ## Why it matters
 
 - Resolves the long-open question of how Aurellion survived to end up "alive and hidden" — he wasn't hidden by Aphrodite directly at this point; he was accidentally resurrected by Maarin's ritual and then deliberately let go by Demidius.
 - Effectively confirms Aurellion as the target of Aphrodite's quest to Demidius.
 - Introduces two new unresolved assets: the secret to Aurellion's vault, and the spells he tore from his own library.
-- Creates a lasting rift between Demidius and Maarin, and new standing enmity from Persephone's and Hades's churches — while Aphrodite is pleased.
+- Creates a lasting rift between Demidius and Maarin, and new enmity from Persephone's and Hades's churches — since eased through the Key of Daedalus sacrifice and the Obsidian Crown donation, respectively — while Aphrodite is pleased throughout.
 - States a fundamental divine rule (hospitality; never kill kin) as campaign canon, while explicitly flagging the user's own caveat that self-preservation may have been the real deciding factor.
 
 ## Open questions
@@ -68,7 +70,8 @@ Despite Aphrodite's satisfaction, **Persephone's and Hades's churches now hate D
 - What the secret to Aurellion's vault actually unlocks, and whether Demidius has used it.
 - Which spells Aurellion tore from his library and gave or kept for himself.
 - Whether Maarin's sense of betrayal has been addressed, or remains a standing rift with Demidius.
-- The exact scope of Persephone's and Hades's churches' new hostility toward Demidius, and whether it is likely to have concrete consequences.
+- Whether any residual tension remains with Persephone's or Hades's churches beyond the eased grudges recorded here.
+- Whether "the obsidian bracelet" is genuinely the same item as the recorded Obsidian Crown, or a distinct artifact.
 - Whether Aurellion and Demidius remain in any kind of contact after parting.
 - Whether the Haunt is fully gone now that Aurellion is alive again, or whether some part of that manifestation persists.
 
@@ -86,6 +89,8 @@ Despite Aphrodite's satisfaction, **Persephone's and Hades's churches now hate D
 - [[Strategic Assets]]
 - [[Gods and Divine Factions]]
 - [[Necropolis Expedition|Necropolis-Expedition]]
+- [[Key of Daedalus]]
+- [[Obsidian Crown]]
 
 ## Source
 

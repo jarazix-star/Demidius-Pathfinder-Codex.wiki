@@ -35,9 +35,11 @@ surname **Enontië**, meaning “reincarnated,” and is known as
 mercy have not yet been recorded. See
 [[One Spring of My Own|Sacrifice-of-the-Key-of-Daedalus]].
 
-## Church's contempt for letting Aurellion go
+## Contempt for letting Aurellion go, since lessened
 
-Persephone's church now holds [[Demidius Thorne]] in contempt for letting **[[Aurellion|Grave-Regent]]** — the Grave Regent, accidentally resurrected rather than destroyed — walk free after the [[Necropolis Expedition|Necropolis-Expedition]], rather than finishing him off. Notably, the church holds no ill will toward [[Maarin]] or [[Okeanikos]], who actually performed the resurrection ritual; the blame is specifically for Demidius's choice to let him leave. See [[Aurellion's Resurrection|Aurellions-Resurrection]] for the full event.
+Persephone's church held [[Demidius Thorne]] in contempt for letting **[[Aurellion|Grave-Regent]]** — the Grave Regent, accidentally resurrected rather than destroyed — walk free after the [[Necropolis Expedition|Necropolis-Expedition]], rather than finishing him off. Notably, the church held no ill will toward [[Maarin]] or [[Okeanikos]], who actually performed the resurrection ritual; the blame was specifically for Demidius's choice to let him leave. See [[Aurellion's Resurrection|Aurellions-Resurrection]] for the full event.
+
+That grudge has since **lessened**, in light of Demidius's earlier sacrifice of the [[Key of Daedalus]] to Persephone (see The offering in the narcissus, above) — an existing, well-established act of devotion that appears to carry ongoing weight with her church.
 
 ## Artwork and mythology sources
 
