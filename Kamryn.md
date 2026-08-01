@@ -1,6 +1,11 @@
 # Kamryn
 
-> **No art yet.**
+![Kamryn rallying Persephone's survivors at the Feeding Pits](images/people/kamryn.png)
+
+*Canonical event portrait: the fully helmeted commander plants Persephone's
+standard as the shattered curse-anchor fades and the survivors reform. His
+ancestry, class, face, and exact method of removing the Cursed Terrain remain
+deliberately unresolved.*
 
 **Kamryn** led [[Persephone]]'s force during the [[Necropolis Expedition|Necropolis-Expedition]], in which roughly 400 of the 1,000 troops under his command survived. He died during the expedition and was successfully resurrected.
 
