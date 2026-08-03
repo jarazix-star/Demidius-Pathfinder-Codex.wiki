@@ -6,6 +6,26 @@ Reverse-chronological record of substantive changes to this wiki: new pages, cam
 
 ---
 
+## 2026-08-03
+
+- **Ena canonical artwork replaced.** Adopted the user-supplied half-orc
+  spellcaster and phoenix scene as Ena's new portrait, then applied the same
+  lower-center identity treatment used throughout the deity series: Ena's
+  name, unrecorded paternal lineage, full divine portfolio, and a gold phoenix
+  sigil. The portrait itself was not regenerated, cropped, resized, or
+  restyled.
+
+## 2026-08-02
+
+- **Deity portrait identity treatments.** Used Aetherion's existing art as the
+  visual template and added individualized lower-center typography and sigils
+  to the other 77 active god portraits. Every image names the deity depicted,
+  gives that deity's own lineage or clearly marks it unrecorded, states the
+  recorded/traditional divine portfolio, and uses a deity-specific gold line
+  emblem. The portraits themselves were not regenerated, cropped, resized, or
+  restyled; the modifications are confined to the lower title region.
+  Aetherion remained byte-for-byte unchanged.
+
 ## 2026-08-01
 
 - **Maarin's Third Dark Prophecy artwork corrected.** Replaced the unrelated post-prophecy officer council illustration with canonical vision artwork matching the established second- and fourth-prophecy composition: Maarin kneels at the edge of the vision while Filius falls beneath the golden scythe, Gaia awakens, serpentine giants rise, and the galaxy-eyed observer waits beyond the breaking Material Plane. Added `images/events/maarins-third-dark-prophecy.png`; preserved the old council asset without using it on this page.
