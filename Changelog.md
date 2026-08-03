@@ -8,6 +8,13 @@ Reverse-chronological record of substantive changes to this wiki: new pages, cam
 
 ## 2026-08-03
 
+- **Perlot deity treatment correction.** Added Perlot, who had been omitted
+  from the initial title-card batch, with his own name, explicitly unrecorded
+  lineage, established Law/War/Community portfolio, and gold longsword sigil.
+  This completes 78 compositor-managed gods plus unchanged Aetherion: all 79
+  active deity portraits. The underlying Perlot illustration was not
+  regenerated, cropped, resized, or restyled.
+
 - **Ena canonical artwork replaced.** Adopted the user-supplied half-orc
   spellcaster and phoenix scene as Ena's new portrait, then applied the same
   lower-center identity treatment used throughout the deity series: Ena's
