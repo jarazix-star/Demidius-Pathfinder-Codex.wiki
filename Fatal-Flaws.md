@@ -36,7 +36,7 @@ After entering a fight, Demidius must save to voluntarily stop. Establish party 
 
 ### FF-03 — Misjudging Intentions
 
-Demidius takes −20 when judging the intentions of women or effeminate men. Important conclusions require independent verification. This is a character-specific flaw not represented verbatim in the numbered catalog.
+Demidius takes −20 on Sense Motive checks when the subject is a woman. Important conclusions require independent verification. This is a character-specific flaw outside the workbook's numbered table and is available in Hero Lab's supplemental campaign choices.
 
 ### FF-04 — Paranoia
 
@@ -52,7 +52,9 @@ Not every recorded Fatal Flaw belongs to Demidius. **[Aurellion](Grave-Regent)**
 
 ## Full selection table
 
-The campaign workbook contains 100 numbered options. See the [Fatal Flaw Catalog](Fatal-Flaw-Catalog) for their mechanical effects.
+The campaign workbook contains 100 numbered options. Hero Lab also includes the
+campaign-specific Paranoia and Misjudging Intentions choices. See the
+[Fatal Flaw Catalog](Fatal-Flaw-Catalog) for their mechanical effects.
 
 ## Operational doctrine
 

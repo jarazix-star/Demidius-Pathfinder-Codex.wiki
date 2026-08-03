@@ -8,6 +8,30 @@ Reverse-chronological record of substantive changes to this wiki: new pages, cam
 
 ## 2026-08-03
 
+- **Hero Lab Fatal Flaw choices and canon reconciliation.** Added Paranoia and
+  Misjudging Intentions as supplemental Hero Lab Godling choices 101 and 102.
+  Misjudging Intentions is now consistently recorded as a −20 penalty to Sense
+  Motive when the subject is a woman. The authoritative workbook table remains
+  unchanged at 100 entries.
+
+- **Party-adjacent NPC art expansion and artifact upgrade.** Rebuilt Achilles
+  as a mythic Dogs of War champion at Misthold; added Queen Lidda Beaumont's
+  decapitation of Ares as a dedicated event illustration without replacing her
+  clean identity reference; added full multi-angle character sheets for Alley
+  and Tulip; and gave Queen Beaumont's red-tasseled longsword the project's
+  standalone reliquary-style artifact treatment. Alley's established design is
+  unchanged, while Tulip is intentionally slimmer and more handsome without
+  losing his unicorn-bloodline chef-healer identity. The former Alley, Tulip,
+  and Queen reference assets remain available for identity continuity.
+
+- **Smokey Roberts canonical artwork replaced.** Replaced the generic
+  realistic pirate-at-a-war-table portrait with the approved visual canon:
+  Smokey is an older, gray-streaked and fully bearded paternal likeness of
+  Demidius, unmistakably dressed and armed as a Pirate King aboard his
+  flagship. The new illustration uses bold Hades-inspired graphic contours,
+  angular painterly shading, jewel-tone storm light, and restrained Athena
+  symbolism. Updated `Smokey-Roberts.md` to record the established appearance.
+
 - **Perlot deity treatment correction.** Added Perlot, who had been omitted
   from the initial title-card batch, with his own name, explicitly unrecorded
   lineage, established Law/War/Community portfolio, and gold longsword sigil.

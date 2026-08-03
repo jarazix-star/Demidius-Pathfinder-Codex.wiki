@@ -1,6 +1,9 @@
 # Queen Lidda Beaumont of Nysia
 
-![Queen Lidda Beaumont visual reference](images/queen-lidda-beaumont-reference.png)
+![Queen Lidda Beaumont decapitates Ares outside Tradegulf](images/events/queen-lidda-beaumont-slayer-of-war.png)
+
+*Queen Lidda Beaumont becomes the Slayer of War with a single strike outside
+Tradegulf.*
 
 Queen Lidda Beaumont is the ruler of Nysia, the Slayer of War, and a minor goddess of Dueling associated with the War subdomain. Immediately after the deaths at the [Battle for Tradegulf](Battle-for-Tradegulf) triggered [The Culling](The-Culling) early, she killed Ares outside Tradegulf and became one of the clearest examples of the campaign's changing divine order.
 
@@ -35,6 +38,8 @@ They found him imprisoned at [Misthold](Misthold) during a great gathering hoste
 Rosalind Galeheart's lands and rescued him with the [Key of Daedalus](Key-of-Daedalus).
 
 ## Appearance
+
+![Queen Lidda Beaumont visual reference](images/queen-lidda-beaumont-reference.png)
 
 Beaumont's visual reference depicts a short, youthful-looking queen with warm brown skin, curly metallic golden-and-silver hair, pointed ears, golden eyes, and large bare feet. She wears an ornate gold crown set with purple gemstones and brilliant white-and-gold plate armor over dark mail, accompanied by a white cloak lined in pale lavender.
 

@@ -1,6 +1,6 @@
 # Alley
 
-![Alley visual reference](images/alley-reference.png)
+![Alley full character reference sheet](images/alley-reference-sheet.png)
 
 Alley is a female goblin rogue, worshiper of Hermes, and spymaster serving [Maarin](Maarin) aboard the *Matcha Frappuccino*. She recently married the love of her life, [Tulip](Tulip).
 

@@ -1,13 +1,20 @@
 # Smokey Roberts
 
-![Interpretive portrait of Smokey Roberts at a pirate lord's war table](images/people/smokey-roberts.png)
-
-*Interpretive portrait: Smokey Roberts's precise appearance has not been
-established in the campaign record.*
+![Smokey Roberts, the bearded Pirate King, aboard his flagship](images/people/smokey-roberts.png)
 
 **Smokey Roberts** is a pirate lord, a demigod of [Athena](Athena), and the father of
 an extraordinary number of children. His known children include
 [Demidius Thorne](Demidius-Thorne), [Siopi](Siopi), and [Alear “Paradox” Vorex](Paradox).
+
+## Appearance
+
+Smokey is an older, weathered paternal likeness of Demidius: warm olive-tan
+skin, strong dark brows, high cheekbones, a straight nose, defined jaw and
+cleft chin, and long dark wavy-curly hair now streaked with gray. A substantial
+dark-and-silver beard frames the resemblance. He presents unmistakably as a
+Pirate King in a black tricorn, crimson headscarf, ornate black-and-gold
+captain's coat, open ivory shirt, sea boots, rings, cutlass, and flintlock. A
+restrained bronze owl motif acknowledges his descent from Athena.
 
 ## Culling status
 
@@ -28,7 +35,7 @@ into a new god of war. Demidius and Paradox were both products of that scheme.
 
 ## Open questions
 
-Smokey's class, level, appearance, fleet, exact territory, goals, relationship
+Smokey's class, level, fleet, exact territory, goals, relationship
 with Athena, and knowledge of Tenor's rite remain unconfirmed.
 
 ## Related pages

@@ -1,9 +1,10 @@
 # Achilles
 
-![Interpretive portrait of Achilles at the Misthold games](images/people/achilles.png)
+![Achilles, champion of the Dogs of War, at Misthold](images/people/achilles.png)
 
-*Interpretive portrait: Achilles's precise appearance and equipment have not
-yet been established.*
+*Canonical-style interpretive portrait: Achilles is shown as the mythic
+champion of the Dogs of War at Misthold. His precise equipment remains
+unrecorded.*
 
 **Achilles** is the great champion of the
 [Dogs of War](Gods-and-Divine-Factions#The-Dogs-of-War) and is regarded as

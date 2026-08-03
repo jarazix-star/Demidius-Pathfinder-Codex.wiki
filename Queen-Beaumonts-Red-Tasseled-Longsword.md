@@ -2,6 +2,8 @@
 
 ![Queen Beaumont's red-tasseled longsword](images/artifacts/queen-beaumont-red-tasseled-longsword.png)
 
+*Artifact portrait of Beaumont and Perlot's unmistakable shared blade.*
+
 This full-length longsword is the confirmed battle weapon of
 [Queen Lidda Beaumont](Queen-Lidda-Beaumont). It has an ornate gold guard, a red-wrapped hilt, a
 red gemstone, and several long crimson tassels. Its proper name has not yet

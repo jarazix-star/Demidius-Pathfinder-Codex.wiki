@@ -109,6 +109,16 @@ This catalog summarizes the 100-option campaign table in `Godling Campaign Homeb
 | 99 | Zealot | Will save not to attack someone who insults your god or goddess. |
 | 100 | Player Choice | Choose a custom humorous flaw with the GM. |
 
+## Campaign-specific supplemental choices
+
+These choices exist outside the authoritative 100-entry workbook table and are
+available in the project-authored Hero Lab Godling chooser.
+
+| Hero Lab # | Fatal Flaw | Mechanical effect |
+|---:|---|---|
+| 101 | Paranoia | On a failed Fatal Flaw save, must act on paranoid impulses such as spying or taking excessive precautions. |
+| 102 | Misjudging Intentions | −20 to Sense Motive checks when the subject is a woman. |
+
 ## Interpretation cautions
 
 ### Recorded Dark Prophecy manifestation
