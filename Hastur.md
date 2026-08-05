@@ -1,6 +1,8 @@
 # Hastur
 
-> **No canonical portrait yet.** A Demidius-style character LoRA is currently in training; Hastur's campaign portrait is deferred until that process is complete. Only his symbol, the Yellow Sign, is illustrated below.
+![Hastur, the Yellow King - King in Yellow on the shores of Lake Hali](images/deities/hastur-king-in-yellow.png)
+
+*Campaign portrait of Hastur as the King in Yellow. Face and form follow traditional Pathfinder/mythic description (skeletal figure in tattered yellow robes); treated as interpretive campaign art, not a player-facing identity lock. The Yellow Sign matches the page symbol below.*
 
 **Hastur**, also known as **the Yellow King**, is one of the outsider entities who crossed into Zatera alongside [Fel](Fel) at [the Arrival](Gods-and-Divine-Factions#the-arrival). He is not part of the Greek-derived pantheon and holds no seat among the New Gods, Lords of Order, Neutral Immortal Alliance, Titans, Dogs of War, or Primordials. He is an entity of the Outer Realms in his own right.
 
