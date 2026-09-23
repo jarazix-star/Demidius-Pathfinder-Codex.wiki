@@ -21,11 +21,14 @@ paladin of Apollo who refused godhood and bears the Sword of Helios. Her power
 and divine connection to sunlight made her uniquely suited to hold the Sunlit
 Chain against rival lords.
 
-[Aelwyn](Aelwyn) was proposed as Mathilda's second because she is a well-known local
-folk hero. **Dame Mathilda has accepted the party's proposal.**
+[Aelwyn](Aelwyn) was initially proposed as Mathilda's second because she is a
+well-known local folk hero. **Dame Mathilda accepted the party's succession
+proposal.** Demidius later persuaded Mathilda to appoint him as her second
+instead of Aelwyn.
 
-The formal transfer, the disposition of Declan's compass, Aelwyn's final
-office, and the reaction of the other pirate lords remain to be recorded.
+The formal transfer, the disposition of Declan's compass, implementation of
+Demidius's appointment, and the reaction of the other pirate lords remain to
+be recorded.
 
 ## Strategic note
 

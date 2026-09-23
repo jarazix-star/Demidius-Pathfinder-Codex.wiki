@@ -197,7 +197,7 @@ Declan's second-in-command. Eris killed Sly with *death knell* during the [Battl
 
 ### Aelwyn
 
-An officer aboard the *Matcha Frappuccino* and a well-known folk hero in the region around the Sunlit Chain. Maarin proposes Aelwyn as Dame Mathilda's second to provide local credibility. Aelwyn's ancestry, class, level, exact office, and history remain unrecorded.
+An officer aboard the *Matcha Frappuccino* and a well-known folk hero in the region around the Sunlit Chain. Maarin initially proposed Aelwyn as Dame Mathilda's second to provide local credibility, but Demidius later persuaded Mathilda to appoint him instead. Aelwyn's ancestry, class, level, exact office, and history remain unrecorded.
 
 ### Pirate Lords of the Isles of Berres
 

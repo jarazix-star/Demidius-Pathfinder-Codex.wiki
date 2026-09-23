@@ -14,7 +14,10 @@ Reverse-chronological record of substantive changes to this wiki: new pages, cam
   pointer, moved the Necropolis expedition before Misthold, added the War in
   the Isles endpoint, and corrected the Oros record: Fel's kobold mortal-god
   minion impersonated Oros, while the party later found and resurrected the
-  real Oros whom Maarin serves as second.
+  real Oros whom Maarin serves as second. Reconciled the related Sunlit Chain
+  pages to preserve Aelwyn as the initial nominee while recording Demidius as
+  Mathilda's appointed second. Corrected the Filius vision to Maarin's third
+  confirmed Dark Prophecy; her actual first remains unrecorded.
 
 ## 2026-08-03
 

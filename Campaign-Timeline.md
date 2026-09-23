@@ -355,9 +355,9 @@ location afterward remains unrecorded.
 
 ### Dame Mathilda accepts the Sunlit Chain proposal
 
-Maarin advised the party not to claim the Sunlit Chain directly because the surviving Pirate Lords—among them Wavelord Santiago and Smokey Roberts—are currently too powerful for the heroes to resist. The Storm King, a separate storm-giant power, presents an additional threat. She proposed abdicating the claim, giving Declan's Wayfinder to [Dame Mathilda](Dame-Mathilda), and installing the level-50 paladin of Apollo as the Chain's new lord. The party supported the proposal, and Mathilda agreed. Aelwyn is intended to serve as Mathilda's second and provide local credibility as a regional folk hero.
+Maarin advised the party not to claim the Sunlit Chain directly because the surviving Pirate Lords—among them Wavelord Santiago and Smokey Roberts—are currently too powerful for the heroes to resist. The Storm King, a separate storm-giant power, presents an additional threat. She proposed abdicating the claim, giving Declan's Wayfinder to [Dame Mathilda](Dame-Mathilda), and installing the level-50 paladin of Apollo as the Chain's new lord. The party supported the proposal, and Mathilda agreed. Aelwyn was initially proposed as Mathilda's second to provide local credibility as a regional folk hero, but Demidius later persuaded Mathilda to appoint him instead.
 
-The accepted succession plan would create a stronger base for a future Nysian invasion using the Scepter and the [Key of Daedalus](Key-of-Daedalus). The formal abdication, Wayfinder transfer, Mathilda's installation, Aelwyn's appointment, and the invasion remain pending or unrecorded.
+The accepted succession plan would create a stronger base for a future Nysian invasion using the Scepter and the [Key of Daedalus](Key-of-Daedalus). The formal abdication, Wayfinder transfer, Mathilda's installation, implementation of Demidius's appointment, and the invasion remain pending or unrecorded.
 
 ### Demidius inherits his brother's demiplane
 
@@ -367,7 +367,7 @@ After his brother's death, Demidius inherited a private demiplane with adjustabl
 
 Poseidon created a storm that killed Maarin's family. The date, location, reason for the storm, and whether the family was deliberately targeted remain unrecorded. Maarin made revenge and the eventual killing of Poseidon one of her defining life goals.
 
-### Maarin's first Dark Prophecy leads to Filius
+### Maarin's third Dark Prophecy leads to Filius
 
 Shortly after returning from Yuletown, Maarin received her third confirmed Dark Prophecy vision (her first two remain separately recorded — see [Maarin](Maarin)). It showed Filius being killed by a cloaked golden-scythe wielder roughly ten years into a possible future, followed by Gaia's awakening, a primordial war against every pantheon, the collapse of the Material Plane, and an unidentified observer erasing and restarting the cosmos. The vision led the party to Filius, who is presently alive. See [Maarin's Third Dark Prophecy](Maarins-First-Dark-Prophecy).
 
@@ -470,7 +470,7 @@ Fel who had shapechanged into Oros.
 
 - When did Demidius's brother die and the inheritance occur?
 - When did Maarin receive the prophecy, where was Okeanikos's egg found, and who else sought it?
-- When did the party visit Yuletown, how did the first Dark Prophecy direct them to Filius, and where was he found?
+- When did the party visit Yuletown, how did the third Dark Prophecy direct them to Filius, and where was he found?
 - Was the Key acquired before or after the demiplane?
 - When did Hermes grant each divine gift?
 - When and why did Beaumont present the glasses?

@@ -17,7 +17,7 @@
 | Connection to the Sunlit Chain | Her blood and abilities uniquely tie her to it |
 | Intended office | Lord of the Sunlit Chain |
 | Current status of proposal | Accepted by Mathilda; formal transfer and installation remain pending or unrecorded |
-| Proposed second | Aelwyn |
+| Appointed second | Demidius (after Aelwyn was initially proposed) |
 
 ## Refusal of godhood
 
@@ -44,10 +44,10 @@ The proposed plan is:
 1. Formally surrender the party's claim to the Sunlit Chain.
 2. Give Declan's Wayfinder to Dame Mathilda.
 3. Install Mathilda as Lord of the Sunlit Chain, following her acceptance.
-4. Install Aelwyn as her second, using Aelwyn's reputation as a local folk hero to strengthen Mathilda's credibility.
+4. Appoint a second. Aelwyn was initially proposed because of her reputation as a local folk hero, but Demidius later persuaded Mathilda to appoint him instead.
 5. Use the resulting alliance as a launching point for an invasion of Nysia, supported by the Scepter and the [Key of Daedalus](Key-of-Daedalus).
 
-Mathilda agreed to Maarin and the party's proposal. The record does not yet confirm the formal abdication, transfer of Declan's Wayfinder, Mathilda's installation, Aelwyn's appointment, or the beginning of the invasion.
+Mathilda agreed to Maarin and the party's proposal and later appointed Demidius as her second in place of the initially proposed Aelwyn. The record does not yet confirm the formal abdication, transfer of Declan's Wayfinder, Mathilda's installation, implementation of Demidius's appointment, or the beginning of the invasion.
 
 ## Strategic reasoning
 
@@ -75,7 +75,7 @@ Their domains, forces, alliances, motives, and relationships to Declan are not y
 - The nature of the Sunlit Chain and the authority conveyed by Declan's Wayfinder.
 - The identity, powers, and origin of the Scepter.
 - When and how the party will formally transfer its claim and Declan's Wayfinder.
-- When Mathilda will be installed and whether Aelwyn will formally become her second.
+- When Mathilda will be installed and when Demidius's appointment as her second will be formally implemented.
 
 ## Related pages
 

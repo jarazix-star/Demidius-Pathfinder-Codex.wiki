@@ -16,10 +16,10 @@ Declan's death at the Battle for Tradegulf left the Chain without its Pirate Lor
 | Succession token | Declan's Wayfinder, held by the heroes |
 | Party claim | Based on Maarin killing Declan, possession of his Wayfinder, and the party's Berresian origin |
 | Accepted successor | Dame Mathilda; formal installation remains pending or unrecorded |
-| Proposed second | Aelwyn |
+| Appointed second | Demidius (after Aelwyn was initially proposed) |
 | Strategic purpose | Shared home region and possible base for a future invasion of Nysia |
 
-Mathilda has accepted the succession proposal. The formal transfer of the claim and Wayfinder, Mathilda's installation, appointment of Aelwyn, and invasion plan remain pending or unrecorded; no new lordship has yet been formally established.
+Mathilda has accepted the succession proposal. Aelwyn was initially proposed as her second, but Demidius later persuaded Mathilda to appoint him instead. The formal transfer of the claim and Wayfinder, Mathilda's installation, implementation of Demidius's appointment, and invasion plan remain pending or unrecorded; no new lordship has yet been formally established.
 
 ## Major mapped islands and settlements
 

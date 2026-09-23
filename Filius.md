@@ -42,9 +42,9 @@ The campaign record has not yet defined the World Tree itself, Filius's route to
 
 A pre-Tradegulf side quest saw the party recover a **Seed of the World Tree**, which the New Gods used to form their own realm. Whether this connects to Filius's own status as the World Tree's mortal god has not been confirmed, but the parallel is strong enough to flag. See [Siopi](Siopi) for the side quest itself, recorded there because of an unrelated, darker event that also occurred during it.
 
-## Maarin's first Dark Prophecy
+## Maarin's third Dark Prophecy
 
-[Maarin](Maarin) found Filius because her first vision from the Dark Prophecy Fatal Flaw showed a stone-covered man wielding a staff that appeared to be made from a branch of Yggdrasil. A cloaked figure with a golden scythe killed the man, triggering Gaia's awakening, a primordial war against every pantheon, the collapse of the Material Plane, and the erasure and recreation of the cosmos by an unidentified observer outside reality.
+[Maarin](Maarin) found Filius because her third confirmed vision from the Dark Prophecy Fatal Flaw showed a stone-covered man wielding a staff that appeared to be made from a branch of Yggdrasil. A cloaked figure with a golden scythe killed the man, triggering Gaia's awakening, a primordial war against every pantheon, the collapse of the Material Plane, and the erasure and recreation of the cosmos by an unidentified observer outside reality. Maarin's actual first Dark Prophecy has not yet been recorded.
 
 The vision's stone-covered man is identified with Filius because it led the party to him. Filius remains alive, so his prophesied death and its consequences have not occurred. The vision does not establish that his actual staff is literally a branch of Yggdrasil. See [Maarin's Third Dark Prophecy](Maarins-First-Dark-Prophecy).
 

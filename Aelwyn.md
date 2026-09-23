@@ -2,7 +2,7 @@
 
 ![Aelwyn character reference sheet](images/aelwyn-reference-sheet.png)
 
-Aelwyn is the bosun of [Maarin](Maarin)'s crew aboard the *[Matcha Frappuccino](Matcha-Frappuccino)*. She previously served as bosun of the *Pumpkin Spice*, the ship that carried both allied crews before the *Matcha Frappuccino* and *[Dawnrunner](Dawnrunner)* were built. Maarin captained the *Pumpkin Spice*. Aelwyn is also a well-known folk hero in the Sunlit Chain region, making her Maarin's proposed choice to serve as [Dame Mathilda](Dame-Mathilda)'s second. Mathilda has accepted the succession proposal, but Aelwyn's appointment remains pending or unrecorded.
+Aelwyn is the bosun of [Maarin](Maarin)'s crew aboard the *[Matcha Frappuccino](Matcha-Frappuccino)*. She previously served as bosun of the *Pumpkin Spice*, the ship that carried both allied crews before the *Matcha Frappuccino* and *[Dawnrunner](Dawnrunner)* were built. Maarin captained the *Pumpkin Spice*. Aelwyn is also a well-known folk hero in the Sunlit Chain region. That reputation made her Maarin's initial choice to serve as [Dame Mathilda](Dame-Mathilda)'s second, but Demidius later persuaded Mathilda to appoint him instead.
 
 ## Identity and family
 
@@ -20,7 +20,7 @@ The Sunken Enclave has placed a bounty on Aelwyn's head because of the killings 
 
 ## Current role and political significance
 
-Aelwyn remains bosun of the *Matcha Frappuccino*, continuing the shipboard office she held under Maarin aboard the earlier *Pumpkin Spice*. Following Declan's death, Maarin proposed Aelwyn as Dame Mathilda's second because Aelwyn's regional reputation could lend local credibility to Mathilda's succession as Lord of the Sunlit Chain. Mathilda accepted the larger succession proposal, but Aelwyn's appointment has not yet been confirmed or enacted.
+Aelwyn remains bosun of the *Matcha Frappuccino*, continuing the shipboard office she held under Maarin aboard the earlier *Pumpkin Spice*. Following Declan's death, Maarin initially proposed Aelwyn as Dame Mathilda's second because Aelwyn's regional reputation could lend local credibility to Mathilda's succession as Lord of the Sunlit Chain. Mathilda accepted the larger succession proposal, but Demidius later persuaded her to appoint him as her second instead.
 
 ## Reaction to Okeanikos and Galatea
 
