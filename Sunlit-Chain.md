@@ -235,4 +235,4 @@ network, and reliable routes remain undeveloped in the record.
 - [Strategic Assets](Strategic-Assets)
 - [People and Places](People-and-Places)
 - [Succession of the Sunlit Chain](Succession-of-the-Sunlit-Chain)
-- [Events and Timeline](Events-and-Timeline)
+- [Campaign Timeline](Campaign-Timeline)

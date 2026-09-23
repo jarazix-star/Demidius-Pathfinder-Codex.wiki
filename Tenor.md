@@ -92,6 +92,6 @@ the precise limits of his magic-perceiving eye remain unknown.
 - [Council of Seven](Council-of-Seven)
 - [Nyssa](Nyssa)
 - [Tenor's Bloodline Rite](Tenors-Bloodline-Rite)
-- [Events and Timeline](Events-and-Timeline)
+- [Campaign Timeline](Campaign-Timeline)
 - [Amparo Decoris Ignatius](Amparo-Decoris-Ignatius)
 - [Kiss from a Rose](Kiss-from-a-Rose)

@@ -124,5 +124,5 @@ has directly shaped at least one major campaign event.
 - [Gods and Divine Factions](Gods-and-Divine-Factions)
 - [Campaign Setting](Campaign-Setting)
 - [Campaign Timeline](Campaign-Timeline)
-- [Events and Timeline](Events-and-Timeline)
+- [Campaign Timeline](Campaign-Timeline)
 - [Zatera](Zatera)

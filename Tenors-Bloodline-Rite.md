@@ -34,7 +34,7 @@ dies from a cause other than a sibling.
 
 ## Related pages
 
-- [Events and Timeline](Events-and-Timeline)
+- [Campaign Timeline](Campaign-Timeline)
 - [Tenor](Tenor)
 - [Smokey Roberts](Smokey-Roberts)
 - [Siopi](Siopi)

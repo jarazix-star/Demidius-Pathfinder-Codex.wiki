@@ -81,4 +81,4 @@ long after Declan's fall Demidius departed.
 - [Pat](Pat)
 - [Amparo Decoris Ignatius](Amparo-Decoris-Ignatius)
 - [Rescue of Philomela Thorne](Rescue-of-Philomela-Thorne)
-- [Events and Timeline](Events-and-Timeline)
+- [Campaign Timeline](Campaign-Timeline)

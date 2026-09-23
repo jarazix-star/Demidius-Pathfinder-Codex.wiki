@@ -1,4 +1,4 @@
-﻿# Divine Anchoring
+# Divine Anchoring
 
 ![The party establishes protection through Divine Anchoring](images/events/divine-anchoring.png)
 
@@ -33,7 +33,7 @@ Do not describe Divine Anchoring as a settled, one-time event from the Champions
 ## Related pages
 
 - [Battle Beneath the Champions' Garrison](Battle-Beneath-the-Champions-Garrison)
-- [Events and Timeline](Events-and-Timeline)
+- [Campaign Timeline](Campaign-Timeline)
 - [Campaign Rules](Campaign-Rules)
 - [Gods and Divine Factions](Gods-and-Divine-Factions)
 - [Demidius Thorne](Demidius-Thorne)

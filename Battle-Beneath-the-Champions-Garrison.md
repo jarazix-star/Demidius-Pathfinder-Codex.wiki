@@ -65,7 +65,7 @@ These **Boons** are the campaign reward currency described on [Boons](Boons), no
 ## Unresolved questions
 
 - What is the kobold mortal god's name?
-- What happened to the real Oros of the Blossom?
+- How and where had the false Oros concealed the real Oros before the party found and resurrected him?
 - How long had the false Oros controlled the Champions?
 - Which of the assembled Champions sided with the party?
 - What exactly was the Fel clone or abomination?
@@ -77,7 +77,7 @@ These **Boons** are the campaign reward currency described on [Boons](Boons), no
 - [Maarin's Divine Anchor](Maarins-Divine-Anchor)
 - [Demidius and Aristea's Engagement](Demidius-and-Aristeas-Engagement)
 
-- [Events and Timeline](Events-and-Timeline)
+- [Campaign Timeline](Campaign-Timeline)
 - [Campaign Timeline](Campaign-Timeline)
 - [Champions](Champions)
 - [Lords of Order](Gods-and-Divine-Factions#Lords-of-Order)
@@ -92,4 +92,3 @@ These **Boons** are the campaign reward currency described on [Boons](Boons), no
 ## Personal aftermath
 
 In the days after the victory, Demidius decided he would no longer trust fate to leave time for the life he wanted. He proposed to Aristea, beginning the next chapter of their long relationship. See [Demidius and Aristea's Engagement](Demidius-and-Aristeas-Engagement).
-

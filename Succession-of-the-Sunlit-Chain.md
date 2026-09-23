@@ -35,7 +35,7 @@ it to Persephone, so any current plan requires a replacement for its role.
 
 ## Related pages
 
-- [Events and Timeline](Events-and-Timeline)
+- [Campaign Timeline](Campaign-Timeline)
 - [Sunlit Chain](Sunlit-Chain)
 - [Dame Mathilda](Dame-Mathilda)
 - [Aelwyn](Aelwyn)

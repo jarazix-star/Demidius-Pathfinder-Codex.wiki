@@ -15,7 +15,7 @@ This wiki is the reader-facing guide to **The Arrival**. It separates establishe
 | Demidius as a character | [Demidius Thorne](Demidius-Thorne) |
 | The adventuring group | [Party Roster](Party-Roster) |
 | The campaign's present situation | [Campaign Guide](Campaign-Guide) |
-| Events and the story in chronological order | [Events and Timeline](Events-and-Timeline) |
+| Events and the story in chronological order | [Campaign Timeline](Campaign-Timeline) |
 | The world and calendar | [Campaign Setting](Campaign-Setting) and [Zatera](Zatera) |
 | The Isles of Berres and its mapped regions | [Isles of Berres](Isles-of-Berres) |
 | The world map of Zatera | [Zatera](Zatera) |
@@ -43,8 +43,7 @@ incarnation remains preserved separately as [Aristea of the Shifting Tides](Aris
 
 ## Campaign reference
 
-- [Events and Timeline](Events-and-Timeline)
-- [Campaign Timeline](Campaign-Timeline) — retained detailed chronology
+- [Campaign Timeline](Campaign-Timeline)
 - [Party Roster](Party-Roster)
 - [Notable Figures](Notable-Figures)
 - [Strategic Assets](Strategic-Assets)

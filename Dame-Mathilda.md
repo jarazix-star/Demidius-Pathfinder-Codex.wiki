@@ -90,4 +90,4 @@ Their domains, forces, alliances, motives, and relationships to Declan are not y
 - [Sunlit Chain](Sunlit-Chain)
 - [Old Nysia](Old-Nysia)
 - [Succession of the Sunlit Chain](Succession-of-the-Sunlit-Chain)
-- [Events and Timeline](Events-and-Timeline)
+- [Campaign Timeline](Campaign-Timeline)

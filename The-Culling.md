@@ -118,7 +118,7 @@ unrecorded.
 - [Tenor](Tenor)
 - [Gideon](Gideon)
 - [Crystal](Crystal)
-- [Events and Timeline](Events-and-Timeline)
+- [Campaign Timeline](Campaign-Timeline)
 - [Silent Council](Silent-Council)
 - [Maker's Knot](Makers-Knot)
 - [Praxius's Tower](Praxius-Tower)

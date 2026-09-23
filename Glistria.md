@@ -112,5 +112,5 @@ Glistria lies on the road and river corridor east of Tradegulf and near [Arverdo
 - [Campaign Setting](Campaign-Setting)
 - [People and Places](People-and-Places)
 - [Kiss from a Rose](Kiss-from-a-Rose)
-- [Events and Timeline](Events-and-Timeline)
+- [Campaign Timeline](Campaign-Timeline)
 - [Terra Obscura](Terra-Obscura)

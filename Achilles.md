@@ -17,7 +17,7 @@ during the Misthold escape remain unrecorded.
 
 ## Related pages
 
-- [Events and Timeline](Events-and-Timeline)
+- [Campaign Timeline](Campaign-Timeline)
 - [Quest to Rescue Odysseus](Quest-to-Rescue-Odysseus)
 - [Rescue of the Champions and Blessed](Rescue-of-the-Champions-and-Blessed)
 - [Gods and Divine Factions](Gods-and-Divine-Factions)

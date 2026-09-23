@@ -1,4 +1,4 @@
-﻿# Demidius, Mayor of Tradegulf
+# Demidius, Mayor of Tradegulf
 
 ![Rebuilding efforts in Tradegulf](images/events/aristea-tradegulf-rebuilding-day.png)
 
@@ -65,5 +65,5 @@ Rebuild Tradegulf without a tax base, restore its docks and markets, establish a
 - [Amparo Decoris Ignatius](Amparo-Decoris-Ignatius)
 - [Aristea Enontie](Aristea-Enontie)
 - [Old Nysian Power Vacuum](Old-Nysian-Power-Vacuum)
-- [Events and Timeline](Events-and-Timeline)
+- [Campaign Timeline](Campaign-Timeline)
 

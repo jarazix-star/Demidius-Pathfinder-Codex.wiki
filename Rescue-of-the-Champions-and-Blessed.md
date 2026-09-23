@@ -49,5 +49,5 @@ with Bluebeard.
 - [Escape from Misthold](Escape-from-Misthold)
 - [Key of Daedalus](Key-of-Daedalus)
 - [Party Roster](Party-Roster)
-- [Events and Timeline](Events-and-Timeline)
+- [Campaign Timeline](Campaign-Timeline)
 - [Campaign Timeline](Campaign-Timeline)

@@ -128,6 +128,6 @@ remain unrecorded.
 - [Odysseus](Odysseus)
 - [The Culling](The-Culling)
 - [People and Places](People-and-Places)
-- [Events and Timeline](Events-and-Timeline)
+- [Campaign Timeline](Campaign-Timeline)
 - [Court of Roses](Court-of-Roses)
 - [Terra Obscura](Terra-Obscura)

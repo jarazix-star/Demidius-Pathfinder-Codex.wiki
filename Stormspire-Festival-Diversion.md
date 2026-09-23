@@ -50,5 +50,5 @@ diversions with one of Odysseus's most ruthless plans.
 - [Odysseus](Odysseus)
 - [The Storm King](The-Storm-King)
 - [Scepter of Keto](Scepter-of-Keto)
-- [Events and Timeline](Events-and-Timeline)
+- [Campaign Timeline](Campaign-Timeline)
 - [Campaign Timeline](Campaign-Timeline)

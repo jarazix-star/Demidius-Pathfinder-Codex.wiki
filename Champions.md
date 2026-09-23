@@ -28,8 +28,8 @@ During the [Battle Beneath the Champions' Garrison](Battle-Beneath-the-Champions
 the party discovered that the figure presenting himself as Oros was Lawful
 Evil and magically disguised. Demidius stripped away the disguise, revealing
 an unnamed kobold mortal god of Fel. The infiltrator and the garrison's hidden
-defenses were defeated. The real Oros's fate and the length of the infiltration
-remain unknown.
+defenses were defeated. The party later found and resurrected the real Oros.
+The length of the infiltration remains unknown.
 
 The victory completed Demidius's third trial for [Hermes](Hermes) and Amparo's third
 trial for [Hestia](Hestia). Because both gods' Champion offices were vacant,
@@ -65,7 +65,7 @@ instruction has been recorded.
 ## Open questions
 
 - Who is Oros's fellow Culling survivor?
-- What happened to the real Oros, and who now leads the Champions?
+- How did the restored Oros reorganize the Champions after the infiltration?
 - What was the name of the kobold mortal god of Fel?
 - What laws do the Champions enforce, and who receives judgment authority?
 - How are protection payments assessed and spent?

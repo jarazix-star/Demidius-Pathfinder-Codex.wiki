@@ -93,7 +93,9 @@ additional godly powers drawn from Hermes's domains. Those powers have not yet
 been identified. Under the campaign's mythic formula, the two powers add two
 Mythic Tiers and four Mythic Power relative to his pre-Champion state.
 
-The false Oros's personal name and the real Oros's fate remain unknown.
+The false Oros's personal name remains unknown. The party later found and
+resurrected the real Oros, and Maarin subsequently agreed to serve as his
+second.
 
 ## Early life in Lodingen
 

@@ -1,4 +1,4 @@
-﻿# Demidius's Address to the Senate of Tradegulf
+# Demidius's Address to the Senate of Tradegulf
 
 ![Demidius addresses the Senate of Tradegulf](images/events/address-to-senate-of-tradegulf.png)
 
@@ -86,4 +86,4 @@ I am ready when you are.
 - [Demidius's Speech to the Crafter's Bow](Demidius-Speech-to-the-Crafters-Bow)
 - [Amparo Decoris Ignatius](Amparo-Decoris-Ignatius)
 - [Hermes](Hermes)
-- [Events and Timeline](Events-and-Timeline)
+- [Campaign Timeline](Campaign-Timeline)

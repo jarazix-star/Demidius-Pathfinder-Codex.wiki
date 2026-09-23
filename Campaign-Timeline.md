@@ -1,15 +1,99 @@
 # The Arrival — Campaign Timeline
 
-> This detailed chronology is now cataloged and cross-linked from
-> [Events and Timeline](Events-and-Timeline).
+This is the canonical campaign chronology. The player's September 2026 master
+arc outline controls event placement; older event pages supply detail but do
+not override this sequence.
 
 ![Demidius, Maarin, Amparo, and Roy planning the rescue of Aristea's soul from Tartarus](images/scenes/party-planar-rescue-map.png)
 
 *Interpretive present-day scene: Aristea is represented by her portrait within the supernatural map rather than appearing alive at the table.*
 
-This chronology separates dated events from verified milestones whose exact campaign dates have not yet been recorded.
+Exact dates remain open where the campaign record supplies only relative order.
 
-## Dated events
+## Canonical arc order
+
+### Arc I — The Beginning: Sounon Isles
+
+The survivors awaken after ten years of magical stasis, liberate Sounon's
+enslaved grippli, recover the first part of the Scepter of Keto chain, receive
+the stone-man prophecy that later identifies Filius, and lose Paradox during
+the ghoul attack. See [Awakening on Sounon](Awakening-on-Sounon).
+
+### Arc II — Volcaris
+
+The party receives the Destroyer prophecy, meets Tenor and Nyssa, finds
+Okeanikos's egg, witnesses his hatching at Lavawyn Point, and becomes entangled
+with *[The Mother's Lament](The-Mothers-Lament)*.
+
+### Arc III — Temple of Sarpedon
+
+The party recovers the Scepter's connector piece, brings Filius into the
+active story, and suffers [Nyssa's Betrayal](Nyssas-Betrayal).
+
+### Arc IV — Portal to Old Nysia
+
+After the [Journey to Nysia](Journey-to-Nysia), the party confronts
+[Terra Obscura](Terra-Obscura), the [Maker's Knot](Makers-Knot), and the
+[Necropolis Expedition](Necropolis-Expedition). The Necropolis expedition
+belongs here—before the Key of Daedalus, Queen Beaumont's mission, Misthold,
+and the later rebuilding of Tradegulf. The Silent Court and Aurellion aftermath
+also belongs to this Old Nysian arc.
+
+### Arc V — Queen Beaumont's Mission
+
+The *Dawnrunner* and *Matcha Frappuccino* enter service, Queen Lidda Beaumont
+commissions the recovery of Odysseus, and [Tulip and Alley marry](Wedding-of-Tulip-and-Alley)
+immediately before the operation.
+
+### Arc VI — Misthold
+
+The party enters the great games, finds Odysseus, witnesses the battle among
+Smokey Roberts's children, frees the divine prisoners, escapes behind Maarin's
+catastrophic wave, and survives [Gideon's Sunshot](Gideons-Sunshot).
+
+### Arc VII — Stormspire
+
+Smokey Roberts intensifies the wayfinding crisis, the party trades with the
+storm giants and stages the festival diversion, Odysseus secures the final
+Scepter component, and Maarin prevents the sabotaged city from crushing the
+settlement below.
+
+### Arc VIII — Return to Nysia
+
+The crews park the ships in Volcaris and return to Nysia by teleportation.
+
+### Arc IX — Declan Invades Nysia
+
+Declan attacks through the Underworld or Crossroads. The party defends
+Tradegulf; Eris manipulates the death limit and triggers the Culling early;
+Aristea and Tenor die; Eris claims Amparo; Queen Beaumont kills Ares.
+
+### Arc X — Aftermath and Rebuilding Tradegulf
+
+The Grand Artifact Auction, Demidius's address to the Crafter's Bow,
+[Rebuilding Tradegulf](Rebuilding-Tradegulf), and Demidius's selection as mayor
+precede the exposure of the false Oros. Demidius becomes Champion of Hermes,
+Amparo becomes Champion of Hestia, Aristea returns, and Dame Mathilda accepts
+the Sunlit Chain. Aelwyn was proposed as Mathilda's second before Demidius
+persuaded her to appoint him instead.
+
+The party then found the real Oros and resurrected him. Therefore Maarin's
+later agreement to become Oros's second refers to the restored true Oros, not
+the kobold impostor. That decision leads into the war in the Isles.
+
+### Arc XI — War in the Isles
+
+Maarin, Roy, and Amparo return toward Volcaris; Pyros nearly destroys the
+expedition and both ships; the war moves into the Obsidian Key, the former
+territory of the Burner; Demidius helps take the Temple of Pyros; Dom joins
+Demidius as a son; and the party learns that the Ash Prophet was allied with
+[Fel](Fel).
+
+**Current campaign endpoint:** the Temple of Pyros has been taken in the
+Obsidian Key, Dom has attached himself to Demidius as a father figure, and the
+Ash Prophet's alliance with Fel has been exposed.
+
+## Dated anchors
 
 ### 0 P.A. — The Arrival
 
@@ -78,7 +162,10 @@ The Culling has since claimed major figures across the setting. [Alexander](Alex
 
 The New Gods also raided Lodingen, killing two of the ten Lords of Order champions stationed there. Alexander is one confirmed casualty; the second remains unidentified. See the [current casualty ledger](The-Culling#current-major-casualty-ledger).
 
-## Verified milestones — date not yet recorded
+## Expanded event records
+
+The records below preserve established detail. Their placement in this section
+does not supersede the canonical arc order above.
 
 ### The Olympian Council bans The Mother's Lament
 
@@ -372,8 +459,12 @@ and Roy turned the shield guardian against the Fel clone.
 The victory completed Demidius's third trial for Hermes and Amparo's third
 trial for Hestia. With both Champion offices vacant, Demidius became Champion
 of Hermes and Amparo became Champion of Hestia. Roy and Maarin each received
-three Boons; Aristea Enontië and Okeanikos each received two. The real Oros's
-fate remains unknown.
+three Boons; Aristea Enontië and Okeanikos each received two.
+
+The party subsequently found the real Oros and resurrected him. Maarin later
+agreed to serve as the restored Oros's second, helping launch the war in the
+Isles. The defeated impostor remains an unnamed kobold mortal god and minion of
+Fel who had shapechanged into Oros.
 
 ## Open chronology questions
 
@@ -390,10 +481,11 @@ fate remains unknown.
 - What date did the Battle for Tradegulf occur, and what forces fought there?
 - Exact date of the Court of Roses' Terra Obscura operation, and whether it came before or after the other guild takedowns credited to the same alias.
 - When will the party formally transfer its claim and Declan's Wayfinder to Dame Mathilda, and when will she be installed?
+- What is the personal name of the kobold mortal god of Fel who impersonated Oros?
 
 ## Related pages
 
-- [Events and Timeline](Events-and-Timeline)
+- [Events and Timeline compatibility page](Events-and-Timeline)
 - [Campaign Guide](Campaign-Guide)
 - [Notable Figures](Notable-Figures)
 - [People and Places](People-and-Places)

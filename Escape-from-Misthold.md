@@ -81,4 +81,4 @@ response remain unrecorded.
 - [Scepter of Keto](Scepter-of-Keto)
 - [Gideon's Sunshot](Gideons-Sunshot)
 - [Odysseus](Odysseus)
-- [Events and Timeline](Events-and-Timeline)
+- [Campaign Timeline](Campaign-Timeline)

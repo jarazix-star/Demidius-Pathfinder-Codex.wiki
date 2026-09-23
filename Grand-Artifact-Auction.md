@@ -128,6 +128,6 @@ campaign concerns.
 - [Demidius's Speech to the Crafter's Bow](Demidius-Speech-to-the-Crafters-Bow)
 - [Artifacts](Artifacts)
 - [Strategic Assets](Strategic-Assets)
-- [Events and Timeline](Events-and-Timeline)
+- [Campaign Timeline](Campaign-Timeline)
 - [Auction Houses](Auction-Houses)
 - [Aristea](Aristea)

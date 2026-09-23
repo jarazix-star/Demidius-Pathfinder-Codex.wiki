@@ -101,7 +101,7 @@ At a critical moment **ghouls overran the party**. The survivors **fled while th
 - [Claw of Keto](Claw-of-Keto)
 - [Scepter of Keto](Scepter-of-Keto)
 - [Campaign Timeline](Campaign-Timeline)
-- [Events and Timeline](Events-and-Timeline)
+- [Campaign Timeline](Campaign-Timeline)
 - [Party Roster](Party-Roster)
 - [Paradox](Paradox)
 - [Maarin](Maarin)

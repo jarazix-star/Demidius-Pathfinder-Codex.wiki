@@ -228,5 +228,5 @@ Persephone's mercy have not yet been recorded.
 - [Key of Daedalus](Key-of-Daedalus)
 - [Battle for Tradegulf](Battle-for-Tradegulf)
 - [The Culling](The-Culling)
-- [Events and Timeline](Events-and-Timeline)
+- [Campaign Timeline](Campaign-Timeline)
 - [Campaign Timeline](Campaign-Timeline)

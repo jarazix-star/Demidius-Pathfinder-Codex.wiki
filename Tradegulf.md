@@ -98,7 +98,7 @@ Nysian authority. Control of the city could influence:
 - [Arverdon Palace](Arverdon-Palace)
 - [Grand Artifact Auction](Grand-Artifact-Auction)
 - [The Culling](The-Culling)
-- [Events and Timeline](Events-and-Timeline)
+- [Campaign Timeline](Campaign-Timeline)
 - [The Journey to Nysia](Journey-to-Nysia)
 - [Pumpkin Spice](Pumpkin-Spice)
 - [Maker's Knot](Makers-Knot)

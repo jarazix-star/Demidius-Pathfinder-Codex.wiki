@@ -1,4 +1,4 @@
-﻿# Demidius and Aristea's Engagement
+# Demidius and Aristea's Engagement
 
 ![Demidius asks Aristea to marry him](images/events/demidius-aristea-proposal.png)
 
@@ -41,7 +41,7 @@ The engagement joins two lives already deeply entwined with the [Dawnrunner](Daw
 - [Demidius's Romantic History](Demidius-Romantic-History)
 - [Aristea's Reincarnation](Aristeas-Reincarnation)
 - [Battle Beneath the Champions Garrison](Battle-Beneath-the-Champions-Garrison)
-- [Events and Timeline](Events-and-Timeline)
+- [Campaign Timeline](Campaign-Timeline)
 
 ![Aristea answers years of waiting with a well-earned slap](images/events/demidius-aristea-slap.png)
 

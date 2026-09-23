@@ -53,5 +53,5 @@ sailing skill.
 - [Odysseus](Odysseus)
 - [Dawnrunner](Dawnrunner)
 - [Scepter of Keto](Scepter-of-Keto)
-- [Events and Timeline](Events-and-Timeline)
+- [Campaign Timeline](Campaign-Timeline)
 - [Campaign Timeline](Campaign-Timeline)

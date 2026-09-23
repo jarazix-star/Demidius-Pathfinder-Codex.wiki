@@ -67,5 +67,5 @@ These details should remain open until the campaign record provides them.
 - [Key of Daedalus](Key-of-Daedalus)
 - [Battle for Tradegulf](Battle-for-Tradegulf)
 - [The Culling](The-Culling)
-- [Events and Timeline](Events-and-Timeline)
+- [Campaign Timeline](Campaign-Timeline)
 - [Campaign Timeline](Campaign-Timeline)

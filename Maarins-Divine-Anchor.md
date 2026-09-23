@@ -1,4 +1,4 @@
-﻿# Maarin's Divine Anchor
+# Maarin's Divine Anchor
 
 ![Maarin establishes her Divine Anchor](images/events/maarins-divine-anchor.png)
 
@@ -27,6 +27,6 @@ This bond was established after the battle beneath the Champions' garrison, when
 - [Tradegulf](Tradegulf)
 - [Divine Anchoring](Divine-Anchoring)
 - [Battle Beneath the Champions' Garrison](Battle-Beneath-the-Champions-Garrison)
-- [Events and Timeline](Events-and-Timeline)
+- [Campaign Timeline](Campaign-Timeline)
 - [Campaign Rules](Campaign-Rules)
 - [Gods and Divine Factions](Gods-and-Divine-Factions)

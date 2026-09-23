@@ -95,4 +95,4 @@ Not yet recorded:
 - [Amparo Decoris Ignatius](Amparo-Decoris-Ignatius)
 - [Persephone](Persephone)
 - [Battle for Tradegulf](Battle-for-Tradegulf)
-- [Events and Timeline](Events-and-Timeline)
+- [Campaign Timeline](Campaign-Timeline)

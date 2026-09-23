@@ -114,4 +114,4 @@ or developed a lasting command structure.
 - [Hermes](Hermes)
 - [Makers Knot](Makers-Knot)
 - [Demidius Thorne](Demidius-Thorne)
-- [Events and Timeline](Events-and-Timeline)
+- [Campaign Timeline](Campaign-Timeline)

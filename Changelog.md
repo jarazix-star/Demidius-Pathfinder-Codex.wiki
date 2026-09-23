@@ -6,6 +6,16 @@ Reverse-chronological record of substantive changes to this wiki: new pages, cam
 
 ---
 
+## 2026-09-23
+
+- **Campaign timeline consolidated and corrected.** Made `Campaign Timeline`
+  the canonical eleven-arc chronology, redirected wiki navigation away from
+  the duplicate event index, retained `Events and Timeline` as a compatibility
+  pointer, moved the Necropolis expedition before Misthold, added the War in
+  the Isles endpoint, and corrected the Oros record: Fel's kobold mortal-god
+  minion impersonated Oros, while the party later found and resurrected the
+  real Oros whom Maarin serves as second.
+
 ## 2026-08-03
 
 - **Hero Lab Fatal Flaw choices and canon reconciliation.** Added Paranoia and

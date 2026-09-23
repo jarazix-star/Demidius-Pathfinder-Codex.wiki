@@ -38,4 +38,4 @@ confirmed descriptions are preserved from the auction record.
 - [Artifacts and Divine Gifts](Artifacts)
 - [Grand Artifact Auction](Grand-Artifact-Auction)
 - [Arverdon Palace](Arverdon-Palace)
-- [Events and Timeline](Events-and-Timeline)
+- [Campaign Timeline](Campaign-Timeline)

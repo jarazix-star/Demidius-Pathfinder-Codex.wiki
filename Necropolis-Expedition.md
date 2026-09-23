@@ -72,7 +72,7 @@ The following details remain open for later campaign evidence:
 - [Leo](Leo)
 - [Prince Luis](Prince-Luis)
 - [The Culling](The-Culling)
-- [Events and Timeline](Events-and-Timeline)
+- [Campaign Timeline](Campaign-Timeline)
 - [Hermes](Hermes)
 - [Persephone](Persephone)
 - [Hades](Hades)

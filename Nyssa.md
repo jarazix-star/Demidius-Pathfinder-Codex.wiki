@@ -82,4 +82,4 @@ This battle was the crew's last confirmed sighting of Nyssa. Her present locatio
 - [Scepter of Keto](Scepter-of-Keto)
 - [The Arrival and the Isles of Berres](Campaign-Setting)
 - [Nyssa's Betrayal](Nyssas-Betrayal)
-- [Events and Timeline](Events-and-Timeline)
+- [Campaign Timeline](Campaign-Timeline)

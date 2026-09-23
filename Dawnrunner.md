@@ -277,7 +277,7 @@ The workbook spells Lilly as “Lily” and Zujuck as “Zujuc.” This wiki ret
 - [Dawnrunner Officer and Guest Quarters](Dawnrunner-Officer-and-Guest-Quarters)
 - [Party Roster](Party-Roster)
 - [Strategic Assets](Strategic-Assets)
-- [Events and Timeline](Events-and-Timeline)
+- [Campaign Timeline](Campaign-Timeline)
 - [Campaign Guide](Campaign-Guide)
 - [Matcha Frappuccino](Matcha-Frappuccino)
 - [Pumpkin Spice](Pumpkin-Spice)

@@ -59,4 +59,4 @@ Reconstruction is underway in some visible form — Aristea's ongoing physical r
 - [Grave Regent](Grave-Regent)
 - [Aurellion's Resurrection](Aurellions-Resurrection)
 - [Aphrodite](Aphrodite)
-- [Events and Timeline](Events-and-Timeline)
+- [Campaign Timeline](Campaign-Timeline)

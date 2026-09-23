@@ -35,7 +35,7 @@ Mother's Lament remain unresolved.
 
 ## Related pages
 
-- [Events and Timeline](Events-and-Timeline)
+- [Campaign Timeline](Campaign-Timeline)
 - [Nyssa](Nyssa)
 - [Demidius's Romances](Demidius-Romantic-History)
 - [Tenor](Tenor)
