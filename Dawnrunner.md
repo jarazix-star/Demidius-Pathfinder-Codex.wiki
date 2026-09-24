@@ -168,33 +168,35 @@ The workbook lists the following quarter-share petty officers. The eight
 GM-authored recruits from Alecia through Jenqa are confirmed as having joined
 the Dawnrunner at the time of the source record, but their **current ship and
 status have not yet been reconfirmed**. They must not be counted as presently
-aboard until that reconciliation is complete.
+aboard until that reconciliation is complete. The roster is ordered from
+highest to lowest recorded level; entries without a recorded level follow
+alphabetically.
 
 | Crew member | Recorded position or specialty | Level | Ancestry or status | Alignment | Deity |
 |---|---|---:|---|---|---|
-| [Pete](Pete) | Shopkeeper; skilled artificer and mystery-box merchant | — | Male gnome | — | Owns a portal-linked shop in Glistria; partner of Fizz, an avatar of Hermes |
-| [Bix](Bix) | Officer | — | Grippli godling | CG | Hermes |
-| [Lilly](Lilly) | Bosun and logistics | — | Demigod | — | Hermes |
+| [Gideon](Gideon) | Elite; archer-bard; missing and believed dead | 20 | Male bard; probably blond; kidnapped during the Culling; death unconfirmed | Plays his bowstring like a harp | Apollo |
 | [Zujuck](Zujuck) | Lookout | 15 | Demigod; air bloodline | CN | Hermes |
-| [Alecia](Alecia) | Healer; recorded recruit, current assignment unconfirmed | 9 | Human paladin | LG | Apollo |
 | [Unni](Unni) | Bard and musician; recorded recruit, current assignment unconfirmed | 10 | Half-elf | LG | Apollo |
-| [Erika](Erika) | Cook; recorded recruit, current assignment unconfirmed | 6 | Half-elf sorcerer | NG | Hestia |
+| [Jenqa the Green Revenger](Jenqa-the-Green-Revenger) | Counter-piracy; recorded recruit, current assignment unconfirmed | 10 | Goblin | LG/LN | Athena |
+| [Alecia](Alecia) | Healer; recorded recruit, current assignment unconfirmed | 9 | Human paladin | LG | Apollo |
 | [Shas](Shas) | Security and escort; recorded recruit, current assignment unconfirmed | 8 | Lizardfolk fighter | NG | Hermes |
-| [Zel](Zel) | Healer; recorded recruit, current assignment unconfirmed | 7 | Sylph oracle | NG | Hermes |
 | [Matthias](Matthias) | Siege engineer; recorded recruit, current assignment unconfirmed | 7 | Human hunter | LN | Artemis |
 | [Rurd](Rurd) | Engineer; recorded recruit, current assignment unconfirmed | 7 | Gnome wizard | LG | Hephaestus |
-| [Jenqa the Green Revenger](Jenqa-the-Green-Revenger) | Counter-piracy; recorded recruit, current assignment unconfirmed | 10 | Goblin | LG/LN | Athena |
+| [Zel](Zel) | Healer; recorded recruit, current assignment unconfirmed | 7 | Sylph oracle | NG | Hermes |
+| [Erika](Erika) | Cook; recorded recruit, current assignment unconfirmed | 6 | Half-elf sorcerer | NG | Hestia |
 | [Binky](Binky) | Siege engineer and cannon specialist | — | Goblin alchemist | — | Ena |
+| [Bix](Bix) | Officer | — | Grippli godling | CG | Hermes |
 | [Crystal, the Vengeful Bride](Crystal) | Elite; missing and believed dead | — | Kidnapped during the Culling; death unconfirmed | — | Artemis |
-| [Gideon](Gideon) | Elite; archer-bard; missing and believed dead | 20 | Male bard; probably blond; kidnapped during the Culling; death unconfirmed | Plays his bowstring like a harp | Apollo |
-| [Vornix Drazgul](Vornix-Drazgul) | Quartermaster; petty officer; advocate for charitable anti-corruption operations | Not recorded | Male kobold; bronze-brown scales, amber eyes, brass-capped horn, three brass tail rings | Not recorded | Not recorded |
+| [Lilly](Lilly) | Bosun and logistics | — | Demigod | — | Hermes |
+| [Pete](Pete) | Shopkeeper; skilled artificer and mystery-box merchant | — | Male gnome | — | Owns a portal-linked shop in Glistria; partner of Fizz, an avatar of Hermes |
 | [Qarvel Drah'kar](Qarvel-Drah'kar) | Petty officer; siege engineer; proposes sea-game commerce and community-focused counter-piracy | Not recorded | Male sea elf | Not recorded | Not recorded |
+| [Richard](Rickard) | Security; named petty officer | Not recorded | Paladin; ancestry not recorded | NG | Hermes |
+| [Vornix Drazgul](Vornix-Drazgul) | Quartermaster; petty officer; advocate for charitable anti-corruption operations | Not recorded | Male kobold; bronze-brown scales, amber eyes, brass-capped horn, three brass tail rings | Not recorded | Not recorded |
 | [Zephyra Coralshade](Zephyra-Coralshade) | Petty officer; siege engineer; proposes paired-fare luxury passage | Not recorded | Female sea elf | Not recorded | Not recorded |
-| [Rickard](Rickard) | Crew member; rank and duties not recorded | Not recorded | Paladin; ancestry not recorded | NG | Hermes |
 
 Pete is the Dawnrunner's shopkeeper, a male gnome, and a skilled artificer who sells mystery boxes in every port; Demidius is his best customer. Pete owns a shop in [Glistria](Glistria) with portals to both the *Dawnrunner* and the *[Matcha Frappuccino](Matcha-Frappuccino)*. He is in a relationship with [Fizz](Fizz), an avatar of [Hermes](Hermes). The portals' mechanics and security remain unrecorded.
 
-Crystal and Gideon are confirmed named petty officers who worked as Elites aboard the Dawnrunner. Both were kidnapped during [The Culling](The-Culling) and are now missing and believed dead, although neither death has been confirmed. Their kidnappers, the circumstances and location of the abduction, and their ultimate fates remain unrecorded. Crystal is known as **the Vengeful Bride**, although the origin and meaning of that epithet remain unrecorded. Gideon is a level 20 male bard and archer, probably blond, who plays his bowstring like a harp. Vornix Drazgul, Qarvel Drah'kar, and Zephyra Coralshade were confirmed separately by the user as petty officers hired by Demidius. Vornix is the ship's quartermaster, while Qarvel and Zephyra serve as siege engineers. Their shares, levels, classes, and possible correspondence to unnamed workbook entries remain unrecorded. [Rickard](Rickard) has now joined the crew and is confirmed as a neutral-good paladin of Hermes. The workbook also contains an incomplete entry for an unnamed paladin of Hermes; Rickard matches that class and deity, but the record does not explicitly establish that he is the same person.
+Crystal and Gideon are confirmed named petty officers who worked as Elites aboard the Dawnrunner. Both were kidnapped during [The Culling](The-Culling) and are now missing and believed dead, although neither death has been confirmed. Their kidnappers, the circumstances and location of the abduction, and their ultimate fates remain unrecorded. Crystal is known as **the Vengeful Bride**, although the origin and meaning of that epithet remain unrecorded. Gideon is a level 20 male bard and archer, probably blond, who plays his bowstring like a harp. Vornix Drazgul, Qarvel Drah'kar, and Zephyra Coralshade were confirmed separately by the user as petty officers hired by Demidius. Vornix is the ship's quartermaster, while Qarvel and Zephyra serve as siege engineers. Their shares, levels, classes, and possible correspondence to unnamed workbook entries remain unrecorded. [Richard](Rickard) serves as security and is confirmed as a neutral-good paladin of Hermes. The workbook also contains an incomplete entry for an unnamed paladin of Hermes; Richard matches that class and deity, but the record does not explicitly establish that he is the same person.
 
 ## Additional crew
 
