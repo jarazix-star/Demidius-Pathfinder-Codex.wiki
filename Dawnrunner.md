@@ -190,6 +190,7 @@ aboard until that reconciliation is complete.
 | [Vornix Drazgul](Vornix-Drazgul) | Quartermaster; petty officer; advocate for charitable anti-corruption operations | Not recorded | Male kobold; bronze-brown scales, amber eyes, brass-capped horn, three brass tail rings | Not recorded | Not recorded |
 | [Qarvel Drah'kar](Qarvel-Drah'kar) | Petty officer; siege engineer; proposes sea-game commerce and community-focused counter-piracy | Not recorded | Male sea elf | Not recorded | Not recorded |
 | [Zephyra Coralshade](Zephyra-Coralshade) | Petty officer; siege engineer; proposes paired-fare luxury passage | Not recorded | Female sea elf | Not recorded | Not recorded |
+| [Rickard](Rickard) | Crew member; rank and duties not recorded | Not recorded | Paladin; ancestry not recorded | NG | Hermes |
 
 Pete is the Dawnrunner's shopkeeper, a male gnome, and a skilled artificer who sells mystery boxes in every port; Demidius is his best customer. Pete owns a shop in [Glistria](Glistria) with portals to both the *Dawnrunner* and the *[Matcha Frappuccino](Matcha-Frappuccino)*. He is in a relationship with [Fizz](Fizz), an avatar of [Hermes](Hermes). The portals' mechanics and security remain unrecorded.
 
@@ -198,9 +199,6 @@ Crystal and Gideon are confirmed named petty officers who worked as Elites aboar
 ## Additional crew
 
 The crew sheet records fourteen additional one-eighth-share petty officers and fifteen general crew members of approximately 3rd level. Their names and duties are not recorded in this workbook.
-
-[Rickard](Rickard), a neutral-good paladin of Hermes, is an additional confirmed crew
-member. His rank, duties, level, and crew share have not yet been recorded.
 
 ## Shipboard conduct rules
 
