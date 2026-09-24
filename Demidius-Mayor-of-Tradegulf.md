@@ -48,6 +48,16 @@ His authority also creates tension with entrenched interests. The Senate has emp
 
 Rebuild Tradegulf without a tax base, restore its docks and markets, establish a legitimate guard force, and prevent the city's recovery from being captured by gangs, corrupt merchants, or the remnants of the [Makers Knot](Makers-Knot).
 
+## First Senate assignment
+
+The Senate assigned Demidius his first task as Provisional Mayor: hunt down the
+**Children of Nysia** and eliminate their guildmaster, the **Mistress**. The
+Senate says Tradegulf and Glistria's merchants will return once the CoNs are
+removed and confidence in fair government is restored. Public reports complicate
+the assignment: the CoNs allegedly replaced the Cobras, adopted Hermes as
+patron, target the very wealthy, and distribute food and supplies to homeless
+and unemployed residents. See [Post-Culling Intelligence and Rumors](Post-Culling-Intelligence-and-Rumors).
+
 ---
 
 ## Related pages
@@ -66,4 +76,4 @@ Rebuild Tradegulf without a tax base, restore its docks and markets, establish a
 - [Aristea Enontie](Aristea-Enontie)
 - [Old Nysian Power Vacuum](Old-Nysian-Power-Vacuum)
 - [Campaign Timeline](Campaign-Timeline)
-
+- [Post-Culling Intelligence and Rumors](Post-Culling-Intelligence-and-Rumors)

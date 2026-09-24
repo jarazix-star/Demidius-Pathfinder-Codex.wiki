@@ -135,8 +135,22 @@ unrecorded mechanics.
 |---|---|
 | [Echo Blade](Echo-Blade) | +5 sword; preserves more than thirty former wielders' souls and memories; ignores voluntary attack penalties such as Power Attack; their arguments impose -10 Perception |
 | [Tiara of the Ancients](Tiara-of-the-Ancients) | Wisdom, knowledge, and love; a catchphrase-powered magical-girl transformation grants mind-affecting immunity and other unrevealed powers; claimed by [Maarin](Maarin) |
+| [Sapphire of Stubbornness](Sapphire-of-Stubbornness) | Uses Will in place of all saves; permits running in heavy armor and ignores armor speed limits; -10 feet to all speeds and -10 on physical skill checks |
+| [Gamester's Coin](Gamesters-Coin) | Mandatory flip on every skill check: heads grants +25 untyped, tails imposes -25 |
+| [Nebula's Embrace](Nebulas-Embrace) | Catchphrase-powered magical-girl transformation; augments protection and healing; grants Merciful and locks for one week if the augmented magic damages a living humanoid enemy |
 | [Ring of Embers](Ring-of-Embers) | +3 damage per fire-damage die; elemental casting becomes fire-only, while force, sonic, and non-elemental magic remain possible |
 | [Halfhead's Halfblade](Halfheads-Halfblade) | Exceptionally powerful dogslicer feared by canines, though not by horses |
+
+### Recovered from named combatants
+
+| Former holder | Recovered item | Supplied properties |
+|---|---|---|
+| Declan | [Heart of Echidna](Heart-of-Echidna) | Major artifact; complete mechanics unrecorded |
+| Declan | [Heart of the Damned](Heart-of-the-Damned) | Major artifact; -5 on saves against curses; doubles maximum hit points |
+| [Sly](Sly) | [Sword of Eris](Sword-of-Eris) | +5 transforming major artifact; Mythic Bane, Bane (living), Bane (outsider), Unholy; Unbreakable, Foe-Biting, and Extra Legendary Power twice |
+| [Sly](Sly) | [Wanderer's Scarf](Wanderers-Scarf) | Head-slot minor artifact; Mythic Dodge, Mobility, Spring Attack, +10 feet movement, and walking on air and water |
+| Tremble | [Focusing Wand](Focusing-Wand) | Major artifact; +1 damage per spell-damage die and one additional prepared spell or spell cast per spell level |
+| Olive | [The Iron Tyrant](The-Iron-Tyrant-Artifact) | Cursed adamantine plate major artifact; further mechanics unrecorded |
 
 ## Other item leads
 

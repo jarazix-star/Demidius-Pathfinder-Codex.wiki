@@ -1,5 +1,118 @@
 # Changelog
 
+## 2026-09-23 - Campaign and artwork publication
+
+- Prepared all campaign corrections and 27 illustrated new pages for
+  user-authorized publication alongside the main repository.
+- Earlier unpublished checkpoints below describe the history of this release.
+
+## 2026-09-23 - New-page art complete
+
+- Installed Wanderer's Scarf, Focusing Wand, Iron Tyrant armor, and the amulet.
+- All 27 new pages now have dedicated generated or user-supplied art.
+- Nothing published; person art remains subject to individual approval.
+
+## 2026-09-23 - Hades-style Oros selected
+
+- Sword of Eris now uses its approved individual artifact portrait.
+- Heart of the Damned now uses its approved physical-heart portrait.
+- Heart of Echidna now uses its approved purple gem-heart and organic-valve art.
+- Nebula's Embrace now uses its approved individual wand portrait.
+- Gamester's Coin now uses its approved individual artifact portrait.
+- Sapphire of Stubbornness now uses its approved individual artifact portrait.
+- Post-Culling Intelligence and Rumors now uses its approved dossier illustration.
+- Maarin's Prismatic Bullet Prophecy now uses its approved vision illustration.
+- Aevum Succession Crisis now uses its approved empty-throne illustration.
+- Nysian Succession Crisis now uses its approved representative protest scene.
+- Fall of the Trazac Barrier now uses its approved collapse illustration.
+- Children of Nysia now uses the approved representative guild relief-work scene.
+- Installed the approved main-room aftermath on Defeat of the Ash Prophet,
+  including Aristea's corrected single tail.
+- Added the user-confirmed Ash Prophet main-room scene: four adventurers,
+  an unnamed dead wizard, portal access and a prismatic-wall-blocked doorway.
+- Temple of Pyroth now uses its approved fortified char-black temple art;
+  description updated with the user's architecture and abundant braziers.
+- Obsidian Key now uses the approved lively Magorga pirate-haven illustration.
+- Hamlet's jeweled Hades-style revision approved and installed; original retained.
+- Theseus's Hades-style revision also approved and installed; original retained.
+- Dom's Hades-style revision also approved and installed; original retained.
+- Oros now uses the selected Hades-style portrait; original art retained.
+  Matching Dom, Theseus, and Hamlet revisions require individual approval.
+- Nothing published.
+
+## 2026-09-23 - Plane of the Apocalypse art approved
+
+- Installed the approved landscape of lava, boiling seas, and elementals in
+  place of the borrowed Culling image. Nothing published.
+
+## 2026-09-23 - Theseus portrait approved
+
+- Replaced the borrowed context image on Theseus's page with his approved
+  portrait. Changes remain local and unpublished.
+
+## 2026-09-23 - Theseus divine affiliations clarified
+
+- Recorded the user's clarification: mortal god of Aphrodite and champion of
+  Poseidon, probably human. Portrait review is pending; nothing published.
+
+## 2026-09-23 - Oros portrait approved
+
+- Installed Oros's approved stealth-focused fey portrait and recorded his
+  appearance and exceptional stealth. No species or level has been confirmed.
+- Changes remain local and unpublished.
+
+## 2026-09-23 - Hamlet portrait approved
+
+- Replaced Hamlet Boarsk's borrowed context image with his approved portrait.
+  Art remains unpublished pending completion of the sequential review.
+
+## 2026-09-23 - Philomela's identity and attack revealed
+
+### Approved Pyroth art
+
+- Dom's portrait is now also approved and installed: reflective blue and red
+  scales, jewel-red eyes, and a smile showing pointed dragon teeth.
+
+- Dom appearance clarified: human form, strong build, looks about nineteen,
+  with small reflective blue and red scales as skin. First art draft pending review.
+
+- Installed the user-approved red Great Wyrm portrait with molten light beneath
+  his scales. Replaced the borrowed Ash Prophet illustration on Pyroth's page.
+- Art review remains sequential; Dom is next, pending appearance details.
+
+- Added the subsequent aftermath: hours of horrified screaming and laughter,
+  then odd calm; the portrait of Aphrodite prominently displayed with both
+  Demidius's and Philomela's blood; and his obsessive attention to teaching
+  Dom and showing Aristea his love. Updated the previously unknown disposition
+  of the painting. These observations establish no additional diagnosis or
+  game mechanic. Changes remain local.
+
+- Outcome confirmed: Demidius's *heal* contingency saved him from the otherwise
+  fatal attack; Aristea killed Philomela with a bloody sneak attack. Integrated
+  the supplied aftermath illustration and resolved the previously open outcome.
+
+- Recorded Philomela as a Hellknight assassin assigned to kill Demidius if he
+  became too powerful. Aphrodite enchanted her to free and care for him; after
+  Aphrodite's death ended that control, she moved to kill him.
+- Corrected claims of biological motherhood and bloodline transmission through
+  Philomela, preserved the childhood history, and left the attack's outcome open.
+- Added the dedicated event page and the supplied attack illustration.
+
+## 2026-09-23 - Apollo restored; Theseus pursuit and island clash recorded
+
+- Extended the current endpoint after Pyroth's defeat: Demidius used the Horn
+  of Resnik to resurrect Apollo, Theseus's fleet pursued the party, and boons
+  recovered the lost *Dawnrunner* with its captured tow.
+- Added dedicated pages for Theseus and the island confrontation.
+- Recorded Oros's warning to the New Gods, Poseidon's injury and retreat, and
+  Aphrodite's permanent destruction.
+- Updated the Horn of Resnik, Apollo, Pyroth, Oros, Poseidon, Aphrodite, the
+  Culling, the campaign timeline, the post-Culling dossier, and navigation.
+- Added the supplied canonical illustration and account of Demidius painting
+  the gods' battle, falling into rapture when Aphrodite appeared, painting her,
+  and collapsing in horror when his grandmother died. Corrected the remaining
+  “great-grandmother” wording to **grandmother**.
+
 Reverse-chronological record of substantive changes to this wiki: new pages, campaign updates, artwork, corrections, and structural fixes. Entries are grouped by date and summarize that day's commits.
 
 **Maintenance rule:** whenever a wiki page is added, rewritten, corrected, or given new art, add a same-day entry below in the same edit pass. See `CHANGE_POLICY.md` §16 in the Project directory.
@@ -7,6 +120,17 @@ Reverse-chronological record of substantive changes to this wiki: new pages, cam
 ---
 
 ## 2026-09-23
+
+- **Post-Culling intelligence and dedicated pages.** Added a comprehensive
+  evidence-labeled dossier for the user's unordered current-era notes and
+  created dedicated pages for Dom, Hamlet Boarsk, Pyroth, the Plane of the
+  Apocalypse, the Obsidian Key, the Temple of Pyroth, the Ash Prophet's defeat,
+  the Children of Nysia, Oros, the Trazac and succession crises, Maarin's
+  prismatic-bullet prophecy, and ten newly detailed artifacts. Corrected the
+  mistaken spelling “Pyros” to **Pyroth**, recorded the escaped Ash Prophet
+  clone and Dom's rescue, and documented the party-wide immunity ritual using
+  Hamlet's amulet. Reconciled Prince Luis's Necropolis death with his later
+  restoration.
 
 - **Campaign timeline consolidated and corrected.** Made `Campaign Timeline`
   the canonical eleven-arc chronology, redirected wiki navigation away from

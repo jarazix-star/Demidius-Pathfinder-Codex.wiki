@@ -220,7 +220,7 @@ Smokey. Demidius's backstory describes Roberts as distant and mysterious.
 
 ### Philomela Thorne
 
-Demidius's radiant and enigmatic mother. She fled Lodingen with him to escape the Godclaw's war-god project, found refuge among the [Tagata Fetu](Tagata-Fetu) on [Motu Leilani](Motu-Leilani), revealed his descent from Aphrodite, and later sent him toward his scattered siblings after Fetu’mana's vision. Her knowledge of the project's true purpose remains unrecorded. See [Philomela Thorne](Philomela-Thorne).
+The radiant and enigmatic woman who raised Demidius under Aphrodite's enchantment, later revealed as a Hellknight assassin. She fled Lodingen with him to escape the Godclaw's war-god project, found refuge among the [Tagata Fetu](Tagata-Fetu) on [Motu Leilani](Motu-Leilani), revealed his descent from Aphrodite, and later sent him toward his scattered siblings after Fetu’mana's vision. Her knowledge of the project's true purpose remains unrecorded. See [Philomela Thorne](Philomela-Thorne).
 
 ### Fetu’mana
 

@@ -258,6 +258,22 @@ individual pages for [Alecia](Alecia), [Unni](Unni), [Erika](Erika), [Shas](Shas
 full Dawnrunner-format visual reference sheet. Those records establish that
 they were recruited, not that all eight remain assigned to the Dawnrunner now.
 
+## Recovery during the flight from Theseus
+
+### Aphrodite's bloodied portrait
+
+After Philomela's attack, Demidius displayed his painting of Aphrodite in a
+prominent place aboard ship. The portrait bears both his blood and Philomela's.
+Its exact display location has not been specified. See
+[Philomela's Attack on Demidius](Philomelas-Attack-on-Demidius).
+
+After Pyroth's defeat, Theseus and his fleet pursued the party. The party used
+boons both to escape and to bring away the lost *Dawnrunner* together with a
+captured ship it was towing. The record does not yet identify why the
+*Dawnrunner* was separated, the captured ship, the boons spent, or the ships'
+current condition after the escape. See
+[Flight from Theseus and the Fall of Aphrodite](Flight-from-Theseus-and-the-Fall-of-Aphrodite).
+
 ## Source and reconciliation note
 
 Source: `Dawnrunner.xlsx`, especially the **Crew**, **Named Crew**, **Backgrounds**, and **Stats and Assets** sheets.

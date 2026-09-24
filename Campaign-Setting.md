@@ -26,7 +26,7 @@ The precise chronology and causes of these transformations have not yet been rec
 
 ## [Isles of Berres](Isles-of-Berres)
 
-[Motu Leilani](Motu-Leilani), the Heavenly Island, is a secluded island deep within the Isles and the childhood home of [Demidius Thorne](Demidius-Thorne). Its people, the kobold [Tagata Fetu](Tagata-Fetu), sheltered Demidius and [Philomela Thorne](Philomela-Thorne) after their escape from Lodingen; mother and son were the community's only known non-kobold residents. Its precise location and navigation route remain unrecorded.
+[Motu Leilani](Motu-Leilani), the Heavenly Island, is a secluded island deep within the Isles and the childhood home of [Demidius Thorne](Demidius-Thorne). Its people, the kobold [Tagata Fetu](Tagata-Fetu), sheltered Demidius and [Philomela Thorne](Philomela-Thorne) after their escape from Lodingen; Philomela and Demidius were the community's only known non-kobold residents. Its precise location and navigation route remain unrecorded.
 
 See [Isles of Berres](Isles-of-Berres) for the regional map index linking the [Sunlit Chain](Sunlit-Chain), [Sounon](Sounon), [Misthold](Misthold), and [Stormspire](Stormspire).
 

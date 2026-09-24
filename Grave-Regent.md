@@ -34,7 +34,7 @@ The Grave Regent resembles Demidius — the family resemblance is close enough t
 
 ## A human demigod, unlike his siblings
 
-Aurellion being fully **human** is notable set against the rest of Demidius's confirmed family: Demidius himself and their mother [Philomela Thorne](Philomela-Thorne) are both musetouched aasimar. This confirms that Philomela is **not** Aurellion's biological mother, and by the same logic not Tulip's either — sharing both a sibling bond with Demidius and demigod-of-Aphrodite status does not require sharing Philomela as a mortal parent. "Demigod of Aphrodite" is a blood-strength designation, not strict biology (see [Gods and Divine Factions](Gods-and-Divine-Factions)): a demigod can effectively have two parents of the same sex, a biological one and the god credited as the source of their divine blood. Those roles coincide in Philomela for Demidius, but Aurellion and Tulip each have their own separate, unrecorded biological mothers. All three are brothers through their shared divine parent, Aphrodite. See the corrected discussion on [Tulip](Tulip)'s page.
+Demidius, Tulip, and Aurellion share Aphrodite's divine bloodline; that bond does not establish a shared biological mother. Philomela was later revealed to be a Hellknight assassin who raised Demidius under Aphrodite's enchantment. She is not his biological mother, and the earlier claim that his bloodline passed through her is superseded. His biological mother's identity remains unrecorded.
 
 ## Presumed dead, actually protected
 

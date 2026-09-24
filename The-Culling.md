@@ -53,8 +53,10 @@ This ledger records the major Culling losses currently confirmed by the campaign
 | Bloody Anne | Killed; currently dead |
 | Morgan the Runner | Killed; currently dead |
 | Darkness | Killed |
-| [Apollo](Apollo) | Dead temporarily |
+| [Apollo](Apollo) | Died; later resurrected by Demidius using the Horn of Resnik |
 | [Artemis](Artemis) | Dead temporarily |
+| [Aphrodite](Aphrodite) | Smote and permanently erased from existence during the island clash after Theseus's pursuit |
+| [Poseidon](Poseidon) | Wounded during the same clash and fled |
 | Smokey Roberts's territory / Berres mainland | Approximately **90% of the population killed** by a plague inflicted by Apollo upon Apollo's death |
 | Black Beard's vice admiral | Dead; **2** failed resurrection attempts |
 | War Lord Santiago's vice admiral | Dead; **3** failed resurrection attempts |
@@ -74,7 +76,7 @@ The Necropolis expedition produced another confirmed concentration of losses:
 | Persephone's force | **400 of 1,000 survived**; Kamryn died and was resurrected |
 | Hades's force | **500 of 1,000 survived**; Ezra died and refused resurrection |
 | Hermes's force | **100 of 250 remained**, transformed into ghouls; Leo died and could not be resurrected |
-| Prince Luis's force | **100 of 500 survived**; Prince Luis died and could not be resurrected |
+| Prince Luis's force | **100 of 500 survived**; Prince Luis died and was later restored through Demidius's expensive ritual |
 | The party's force | **200 of 250 survived** |
 
 [Pete](Pete) died during the expedition but was restored by Hermes away from the
@@ -106,6 +108,18 @@ believed dead, but neither death has been confirmed. Their kidnappers, the
 date and location of the abduction, its motive, and their ultimate fates remain
 unrecorded.
 
+## Post-Culling intelligence
+
+The expanding conflict has produced a large body of current intelligence whose
+exact internal order remains unresolved: foreign invasions, the destruction of
+Ithaca, the fall of Trazac's barrier, Old Nysian political violence, artifacts,
+the Obsidian Key campaign, and competing reports about a free-for-all involving
+Achilles and several major Culling participants. These reports are preserved
+with their evidence labels in [Post-Culling Intelligence and Rumors](Post-Culling-Intelligence-and-Rumors).
+
+The next confirmed ordered sequence is recorded in
+[Flight from Theseus and the Fall of Aphrodite](Flight-from-Theseus-and-the-Fall-of-Aphrodite).
+
 ## Related pages
 
 - [Grave Regent](Grave-Regent)
@@ -122,3 +136,5 @@ unrecorded.
 - [Silent Council](Silent-Council)
 - [Maker's Knot](Makers-Knot)
 - [Praxius's Tower](Praxius-Tower)
+- [Post-Culling Intelligence and Rumors](Post-Culling-Intelligence-and-Rumors)
+- [Flight from Theseus and the Fall of Aphrodite](Flight-from-Theseus-and-the-Fall-of-Aphrodite)

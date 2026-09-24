@@ -18,6 +18,11 @@ Poseidon received dominion over the sea after the defeat of Kronos and wielded t
 
 The banned artifact *[The Mother's Lament](The-Mothers-Lament)* accuses Poseidon of raping Medusa and of sexually assaulting Gaia while she slept. It further claims he used his daughter Charybdis to expand his sea domain and then allowed Zeus to punish her for those actions. The Olympian Council feared the book would reduce Poseidon's worship. These are confirmed accusations within the artifact; their status as universally accepted history remains disputed or unrecorded.
 
+After the party escaped Theseus and beached on an island, Poseidon came to
+defend Culling-eligible demigods accompanying Theseus from the New Gods. The
+confrontation went badly for him: Poseidon was wounded and fled. His current
+location and condition remain unrecorded.
+
 > Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
 
 ## Artwork and mythology sources
@@ -31,3 +36,5 @@ The banned artifact *[The Mother's Lament](The-Mothers-Lament)* accuses Poseidon
 - [Greek Mythology](Greek-Mythology)
 - [Gods and Divine Factions](Gods-and-Divine-Factions)
 - [The Mother's Lament](The-Mothers-Lament)
+- [Theseus](Theseus)
+- [Flight from Theseus and the Fall of Aphrodite](Flight-from-Theseus-and-the-Fall-of-Aphrodite)

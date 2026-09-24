@@ -19,7 +19,7 @@ promised successor he calls **the Destroyer**.
 | Death of his goddess | Slain by Sea Serpent Declan at Lavawyn Point thirty-eight years ago |
 | Favored magic | Fire spells, especially *scorching ray* |
 | Present belief | The Destroyer will be born and replace the dead Ena |
-| Current status | Alive unless later campaign events establish otherwise |
+| Current status | Defeated by the party; one clone escaped |
 
 ## Ena the Ravager
 
@@ -75,7 +75,18 @@ triad and interpreted that child as a singular Destroyer.
 The Ash Prophet is a wizard who favors fire magic. His signature spell is
 *scorching ray*, chosen in conscious imitation of the former goddess whose use
 of that spell defined his faith. His exact level, spellbook, school
-specialization, mythic abilities, and current allies remain unknown.
+specialization, mythic abilities, and remaining allies remain unknown.
+
+## Defeat, clone, and experiments
+
+The party defeated the Ash Prophet during the war in the Isles, although one
+of his clones escaped. In the aftermath, the party accidentally killed one of
+his experiments and saved another. The survivor, [Dom](Dom), is the Prophet's
+son and also carries genes from [Fel](Fel). Dom appears human except for small
+blue and red scales and regards Demidius as his father and emperor.
+
+The party also hired [Hamlet Boarsk](Hamlet-Boarsk), one of the Prophet's
+followers. See [Defeat of the Ash Prophet](Defeat-of-the-Ash-Prophet).
 
 ## Related pages
 
@@ -88,3 +99,6 @@ specialization, mythic abilities, and current allies remain unknown.
 - [Binky](Binky)
 - [Lavawyn Point](Sunlit-Chain#lavawyn-point-and-the-hidden-temple)
 - [Sea Serpent Declan](Council-of-Seven#sea-serpent-declan)
+- [Defeat of the Ash Prophet](Defeat-of-the-Ash-Prophet)
+- [Dom](Dom)
+- [Hamlet Boarsk](Hamlet-Boarsk)

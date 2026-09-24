@@ -15,10 +15,11 @@ Aphrodite governed desire, beauty, sexuality, and attraction; one famous traditi
 | Post-Arrival faction or grouping | Neutral Immortal Alliance |
 | Alignment | CN |
 | Domains or status | Charm, Chaos, Flotsam, Glory |
+| Current status | Permanently destroyed; faded from existence |
 
 ## Campaign family
 
-Three of Aphrodite's demigod children are confirmed brothers of one another: [Demidius Thorne](Demidius-Thorne) (musetouched aasimar, through his mother [Philomela Thorne](Philomela-Thorne)), [Tulip](Tulip) (gnome), and **[Aurellion](Grave-Regent)**, called the Grave Regent (human). Demidius's own lineage runs through Philomela — not through his father, a demigod of Athena — but Philomela is confirmed **not** to be Tulip's or Aurellion's mother; their differing ancestries rule it out. "Demigod of Aphrodite" is a blood-strength designation rather than strict biology (see [Gods and Divine Factions](Gods-and-Divine-Factions)): a demigod can effectively have two parents of the same sex, a biological one and the god credited as the source of their divine blood. All three brothers are siblings through Aphrodite herself, their shared divine parent, rather than through any single mortal mother. Demidius commands the Dawnrunner, while Tulip serves as head chef and healer aboard the *Matcha Frappuccino*.
+Demidius, [Tulip](Tulip), and [Aurellion](Grave-Regent) are confirmed brothers through Aphrodite's divine bloodline. Aphrodite is Demidius's grandmother. The earlier claim that Philomela was his biological mother and bloodline conduit was superseded by her revelation as a Hellknight assassin. His biological mother remains unidentified. See [Philomela Thorne](Philomela-Thorne).
 
 Aphrodite is also secretly protecting Aurellion, who is widely believed dead. Why she conceals his survival, and from whom, has not been recorded. He is said to resemble Demidius closely, but with far greater personal investment in his own appearance.
 
@@ -26,7 +27,26 @@ As the party entered the Necropolis, Aphrodite gave Demidius a quest: kill one o
 
 After the Necropolis Expedition concluded, **[Maarin](Maarin) hunted Aurellion down again and believed she had killed him this time.** He survived once more, and **Aphrodite personally showed Demidius the truth** of it. Demidius then had his own memory of that knowledge deliberately removed and stored in gems — necessary specifically because Maarin's Sense Motive operates at preternatural levels, meaning genuine ignorance was the only reliable way to keep the secret from her. Maarin still believes she killed Aurellion. See [Grave Regent](Grave-Regent) for the fuller account, including why Demidius avoids saying Aurellion's name aloud even in private and what the masquerade mask he intends to give Aphrodite is really for.
 
+## Permanent destruction
+
+After the party escaped [Theseus](Theseus) and beached on an island, Aphrodite
+came with Poseidon to defend Culling-eligible demigods accompanying Theseus
+from the New Gods. Aphrodite was smote and faded from existence. The supplied
+account is explicit that she is gone for all time, not merely awaiting divine
+resurrection. During the battle, her grandson Demidius was painting the gods at
+war. Her arrival filled him with a great rapture and he began painting her.
+When she died, he collapsed in horror and grief. Who dealt the final blow
+remains unrecorded. The scene and Demidius's painting are preserved on
+[Flight from Theseus and the Fall of Aphrodite](Flight-from-Theseus-and-the-Fall-of-Aphrodite).
+
 > Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
+
+## Philomela's enchantment
+
+Aphrodite had enchanted Philomela, a Hellknight assassin, to free Demidius and
+care for him. When Aphrodite died, her control ended and Philomela moved to kill
+him. This revelation supersedes the belief that Philomela was his biological
+mother. See [Philomela's Attack on Demidius](Philomelas-Attack-on-Demidius).
 
 ## Artwork and mythology sources
 
@@ -45,3 +65,4 @@ After the Necropolis Expedition concluded, **[Maarin](Maarin) hunted Aurellion d
 - [The Assault on the Silent Court](The-Assault-on-the-Silent-Court)
 - [Aurellion's Resurrection](Aurellions-Resurrection)
 - [Maarin](Maarin)
+- [Flight from Theseus and the Fall of Aphrodite](Flight-from-Theseus-and-the-Fall-of-Aphrodite)

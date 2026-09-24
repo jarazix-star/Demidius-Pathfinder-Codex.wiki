@@ -29,7 +29,7 @@ The rapier remains a thematic backup weapon. Personal weapon damage is not the s
 | Class identity | Oracle (Spirit Guide) and divine spellcaster |
 | Campaign role | Captain, face, controller, Suzerain, and party enabler |
 | Divine relationships | Demigod of Aphrodite; Champion of Hermes after three completed Hermes trials |
-| Parents | [Philomela Thorne](Philomela-Thorne), mother; [Smokey Roberts](Council-of-Seven#smokey-roberts), father |
+| Parents | [Philomela Thorne](Philomela-Thorne), presumed mother and caregiver; [Smokey Roberts](Council-of-Seven#smokey-roberts), father |
 | Siblings | Deceased siblings [Siopi](Siopi) and [Paradox](Paradox); [Tulip](Tulip), [Aelwyn](Aelwyn), another deceased brother, and others not yet identified |
 | Birthplace | Lodingen |
 | Childhood home | [Motu Leilani](Motu-Leilani) |
@@ -99,7 +99,7 @@ second.
 
 ## Early life in Lodingen
 
-Demidius was born in Lodingen, though his memories of that time are faint and fragmented. He remembers stern figures in ornate armor monitoring his meals, moods, and dreams and subjecting him to endless tests as if he were a rare specimen. His mother, [Philomela Thorne](Philomela-Thorne), seemed distant and shadowlike until the day she spirited him away. Demidius still remembers the fear on her face as they fled.
+Demidius was born in Lodingen, though his memories of that time are faint and fragmented. He remembers stern figures in ornate armor monitoring his meals, moods, and dreams and subjecting him to endless tests as if he were a rare specimen. The woman he believed was his mother, [Philomela Thorne](Philomela-Thorne), seemed distant and shadowlike until the day she spirited him away. Demidius still remembers the fear on her face as they fled.
 
 Philomela later told him that they had escaped the [Hellknight Order of the Godclaw](Hellknight-Order-of-the-Godclaw).
 
@@ -109,12 +109,12 @@ of war loyal to the order. It targeted Demidius's father,
 demigod of [Athena](Athena), then used attractive women to produce children through
 him for the project. Demidius is a confirmed result. A later account also
 identifies [Paradox](Paradox) as another result and child of Smokey Roberts. Whether
-Smokey, Philomela, the other women, or Athena knew the program's true purpose
+Smokey, the other women, or Athena knew the program's true purpose
 remains unrecorded.
 
 ## Motu Leilani
 
-Mother and son fled deep into the Isles of Berres and found sanctuary on [Motu Leilani](Motu-Leilani), the Heavenly Island. The secluded island was home to the kobold [Tagata Fetu](Tagata-Fetu), the People of the Stars. Demidius and Philomela were the community's only known non-kobold residents. There they finally became close, and Philomela revealed that [Aphrodite](Aphrodite) was Demidius's great-grandmother and that her divine blood flowed in his veins.
+Philomela and Demidius fled deep into the Isles of Berres and found sanctuary on [Motu Leilani](Motu-Leilani), the Heavenly Island. The secluded island was home to the kobold [Tagata Fetu](Tagata-Fetu), the People of the Stars. Demidius and Philomela were the community's only known non-kobold residents. There they finally became close, and Philomela revealed that [Aphrodite](Aphrodite) was Demidius's grandmother and that her divine blood flowed in his veins.
 
 The Tagata Fetu taught Demidius spirit and tribal magic through juju chants and dances. His natural aptitude led many to believe he would inherit the oracle's mantle from [Fetu’mana](Fetumana), the tribe's kobold lorekeeper and “Star Spirit.” Fetu’mana instead received a vision that Demidius's destiny lay beyond Motu Leilani in a search for his scattered siblings.
 
@@ -126,7 +126,7 @@ He has wandered the Isles ever since, relying on charm and wit more often than h
 
 ## Family
 
-[Philomela Thorne](Philomela-Thorne) is Demidius's mother.
+[Philomela Thorne](Philomela-Thorne) raised Demidius, who believed she was his mother; she was later revealed as a Hellknight assassin.
 [Smokey Roberts](Council-of-Seven#smokey-roberts) is his father and a demigod
 of Athena. [Siopi](Siopi) and [Paradox](Paradox) are Smokey's children and therefore
 Demidius's half-siblings. Siopi is deceased. Siopi was
@@ -229,6 +229,31 @@ Tradegulf. See [Aristea’s Reincarnation](Aristeas-Reincarnation).
 ### Blood of the Lernaean Hydra
 
 Demidius possesses two doses of [Blood of the Lernaean Hydra](Blood-of-the-Lernaean-Hydra), an extraordinarily lethal campaign poison. The larger account identifies ten vials, although the relationship between vials and doses and the custody of the remainder remain unknown. Its use requires GM clarification and extreme contamination precautions.
+
+## Current campaign endpoint
+
+After the party defeated Pyroth, Demidius used the [Horn of Resnik](Horn-of-Resnik)
+to resurrect Apollo. Theseus's fleet then pursued the party, which spent boons
+to escape and recover the lost *Dawnrunner* and its captured tow. The resulting
+island confrontation ended with Poseidon fleeing wounded and Demidius's
+grandmother Aphrodite permanently erased from existence. As the gods fought,
+Demidius painted the scene. Aphrodite's arrival filled him with rapture and he
+painted her; at her death, he collapsed in horror and grief. See
+[Flight from Theseus and the Fall of Aphrodite](Flight-from-Theseus-and-the-Fall-of-Aphrodite).
+
+### The revelation about Philomela
+
+Philomela was the woman who raised Demidius and whom he believed to be his mother. She was actually a Hellknight assassin assigned to kill him if he became too powerful. Aphrodite enchanted her to free Demidius and care for him. When Aphrodite died, that control ended and Philomela moved to kill him. The attack would have killed Demidius, but his *heal* contingency saved him. Aristea then killed Philomela with a bloody sneak attack. Demidius's biological mother remains unidentified.
+
+See [Philomela's Attack on Demidius](Philomelas-Attack-on-Demidius).
+
+### After the attack
+
+After the attack, Demidius screamed and laughed in abject horror for hours.
+He has since been oddly calm. He placed his painting of Aphrodite, stained
+with his own blood and Philomela's, in a prominent place aboard the ship.
+He has been spending extra time with Dom and Aristea, obsessively teaching
+Dom and showing Aristea his love.
 
 ## Current optimization priorities
 

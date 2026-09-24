@@ -1,5 +1,15 @@
 # Aristea Enontië
 
+## Intervention after Aphrodite's death
+
+When Philomela attacked Demidius after Aphrodite's destruction, his *heal*
+contingency saved him from a fatal blow. Aristea killed Philomela with a bloody
+sneak attack. See [Philomela's Attack on Demidius](Philomelas-Attack-on-Demidius).
+
+After hours of screaming and laughing in horror, Demidius became oddly calm.
+He has since been spending extra time with Aristea and has become obsessive
+about showing her his love.
+
 ![Definitive appearance of Aristea Enontië](images/characters/aristea-enontie-definitive-reference.png)
 
 *Aristea returned through Persephone's mercy in a new body. Different scales;
@@ -130,4 +140,3 @@ rays. She helped complete the trial and received **2 Boons**.
 ## Engagement to Demidius
 
 Days after the [Battle Beneath the Champions Garrison](Battle-Beneath-the-Champions-Garrison), [Demidius Thorne](Demidius-Thorne) proposed. Aristea first slapped him for the years he had made her wait, then accepted with: “About time. Yes.” See [Demidius and Aristea's Engagement](Demidius-and-Aristeas-Engagement).
-

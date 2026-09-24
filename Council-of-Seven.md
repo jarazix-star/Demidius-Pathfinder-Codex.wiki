@@ -95,6 +95,14 @@ The attack killed everyone aboard Bluebeard's flagship except Bluebeard
 himself. The flagship's resulting condition, the fate of the two escorting
 ships, and Bluebeard's response remain unrecorded.
 
+Hamlet Boarsk later claimed that Bluebeard was originally a one-eighth godling
+of a minor sea god, captured a demigod of Hermes, and paid a ritualist to
+transfer the captive's bloodline to him. Hamlet says Bluebeard then killed both
+the captive and the ritualist, but spared Hamlet after almost twenty years of
+service on condition that he leave and keep silent. This remains Hamlet's
+attributed intelligence rather than independently verified fact. See
+[Post-Culling Intelligence and Rumors](Post-Culling-Intelligence-and-Rumors#bluebeard-and-the-burner).
+
 ## Rosalind Galeheart
 
 **Rosalind Galeheart**, the **Rose of the Sea**, is a charismatic captain who commands the wind and inspires extraordinary daring in her crews. Stories equate her beauty with Aphrodite, sometimes claiming that she is the goddess reborn, but Rosalind dismisses that comparison. Her true past remains obscure.
@@ -130,6 +138,12 @@ When Santiago demanded that the council bow, Rosalind fired a dark arrow that de
 The Prathian Empire invaded the Isles of Berres through Morrigan's territory. She volunteered to command her own fleet and ships contributed by the other Pirate Kings, then spent months constructing layered defenses. Every one of the fifteen islands on which the empire attempted to land or resupply burned.
 
 The campaign ended with both fleets aflame: approximately three hundred Prathian vessels and two hundred pirate ships were destroyed. Only Morrigan's own vessel and a small number of elite ships survived. Even vessels enchanted against fire burned. Many pirates wanted Morrigan stripped of her title for destroying their fleet and island resources, but no one dared challenge someone capable of burning fire-immune ships.
+
+Later intelligence identifies the Burner's current capital as **Torgus** on
+Burner's Isle and the former capital as **Blackflag Reach**, a fortified city
+and keep. Hamlet claims he served Morrigan as Bluebeard's double agent. The
+Obsidian Key's pirate traffic reportedly operated under a twenty-five-percent
+tribute and first-claim arrangement for Morrigan. See [Post-Culling Intelligence and Rumors](Post-Culling-Intelligence-and-Rumors).
 
 ## Former rulers and displaced seats
 

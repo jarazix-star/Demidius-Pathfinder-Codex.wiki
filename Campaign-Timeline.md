@@ -83,15 +83,40 @@ the kobold impostor. That decision leads into the war in the Isles.
 
 ### Arc XI — War in the Isles
 
-Maarin, Roy, and Amparo return toward Volcaris; Pyros nearly destroys the
-expedition and both ships; the war moves into the Obsidian Key, the former
-territory of the Burner; Demidius helps take the Temple of Pyros; Dom joins
-Demidius as a son; and the party learns that the Ash Prophet was allied with
-[Fel](Fel).
+Maarin, Roy, and Amparo return toward Volcaris; [Pyroth](Pyroth) nearly destroys
+the expedition and both ships; the war moves into the [Obsidian Key](Obsidian-Key),
+the former territory of the Burner; Demidius helps take the [Temple of Pyroth](Temple-of-Pyroth);
+the party [defeats the Ash Prophet](Defeat-of-the-Ash-Prophet), although one
+clone escapes; one experiment is killed accidentally and [Dom](Dom) is saved;
+[Hamlet Boarsk](Hamlet-Boarsk) is hired; and the party learns that the Ash
+Prophet was allied with [Fel](Fel). Hamlet's amulet is then used in a ritual
+that makes the group immune to Pyroth's power, and the party defeats Pyroth.
 
-**Current campaign endpoint:** the Temple of Pyros has been taken in the
-Obsidian Key, Dom has attached himself to Demidius as a father figure, and the
-Ash Prophet's alliance with Fel has been exposed.
+Before departing, Demidius uses the [Horn of Resnik](Horn-of-Resnik) to
+resurrect [Apollo](Apollo). [Theseus](Theseus) and his fleet then pursue the
+party. Boons allow the party to escape and recover the lost *Dawnrunner* with
+a captured ship in tow. After the party warns Oros, he directs them to safety
+and alerts the New Gods to nearby Culling-eligible demigods. The ensuing
+[island confrontation](Flight-from-Theseus-and-the-Fall-of-Aphrodite) leaves
+[Poseidon](Poseidon) wounded and fleeing and [Aphrodite](Aphrodite) permanently
+erased from existence. Demidius paints the gods' battle, is overcome with
+rapture when Aphrodite appears, paints her, and collapses in horror when his
+grandmother dies.
+
+**Current campaign endpoint:** the party has beached on an unnamed island
+after escaping Theseus. Poseidon has fled wounded, and Aphrodite is gone for
+all time.
+
+Immediately afterward, [Philomela moved to kill Demidius](Philomelas-Attack-on-Demidius).
+She was revealed as a Hellknight assassin assigned to kill him if he became
+too powerful, rather than his biological mother. Aphrodite's enchantment had
+made her free and care for him; the goddess's death ended that control.
+Demidius's *heal* contingency saved him from the otherwise fatal attack.
+Aristea then killed Philomela with a bloody sneak attack. Demidius screamed
+and laughed in horror for hours, then became oddly calm. He prominently
+displayed his painting of Aphrodite, stained with his and Philomela's blood,
+aboard ship. He now spends extra time teaching Dom and showing Aristea his
+love, with an obsessive intensity. This is the latest confirmed endpoint.
 
 ## Dated anchors
 
@@ -158,7 +183,7 @@ The heavens proclaimed Lidda Beaumont **Queen of Nysia, Slayer of War, and Minor
 
 ### Current Culling losses — dates not yet recorded
 
-The Culling has since claimed major figures across the setting. [Alexander](Alexander) was killed and cannot be resurrected for fifty years. [Apollo](Apollo) and [Artemis](Artemis) are temporarily dead. Bloody Anne, Morgan the Runner, Darkness, several vice admirals, and the New Iron Tyrant are also recorded dead. [Smokey Roberts](Smokey-Roberts) was killed but successfully resurrected. Apollo's death inflicted a plague that killed approximately ninety percent of the population in Smokey Roberts's territory on the Berres mainland.
+The Culling has since claimed major figures across the setting. [Alexander](Alexander) was killed and cannot be resurrected for fifty years. [Apollo](Apollo) died and was later resurrected by Demidius with the Horn of Resnik; [Artemis](Artemis) remains temporarily dead. Bloody Anne, Morgan the Runner, Darkness, several vice admirals, and the New Iron Tyrant are also recorded dead. [Smokey Roberts](Smokey-Roberts) was killed but successfully resurrected. Apollo's death inflicted a plague that killed approximately ninety percent of the population in Smokey Roberts's territory on the Berres mainland. Later, [Aphrodite](Aphrodite) was permanently erased from existence and [Poseidon](Poseidon) fled wounded after the island clash following Theseus's pursuit.
 
 The New Gods also raided Lodingen, killing two of the ten Lords of Order champions stationed there. Alexander is one confirmed casualty; the second remains unidentified. See the [current casualty ledger](The-Culling#current-major-casualty-ledger).
 
@@ -174,7 +199,7 @@ After the fall of the Titans, the Olympian Council banned *[The Mother's Lament]
 ### Philomela escapes Lodingen with Demidius
 
 During Demidius's childhood, armored figures monitored and tested him in
-Lodingen. [Philomela Thorne](Philomela-Thorne) fled with her son and later identified their
+Lodingen. [Philomela Thorne](Philomela-Thorne) fled with Demidius and later identified their
 pursuers as the [Hellknight Order of the Godclaw](Hellknight-Order-of-the-Godclaw). The order was attempting
 to elevate an Athena-descended demigod into a new god of war loyal to the
 Godclaw. It targeted [Smokey Roberts](Council-of-Seven#smokey-roberts), a
@@ -188,7 +213,7 @@ non-kobold residents.
 
 ### Paradox escapes the Godclaw
 
-Paradox was raised and invasively tested by the Godclaw. His mother, the daughter of a Godclaw captain, conspired with Lodingen rebels for months before escaping with Paradox aboard a smuggling ship. Her father intercepted and destroyed the ship without knowing they were aboard. Paradox survived through an unexplained natural affinity for the sea and was rescued by smugglers led by a wayang shadow master, who taught him shadow magic. His mother's fate remains unconfirmed.
+Paradox was raised and invasively tested by the Godclaw. The woman he believed was his mother, the daughter of a Godclaw captain, conspired with Lodingen rebels for months before escaping with Paradox aboard a smuggling ship. Her father intercepted and destroyed the ship without knowing they were aboard. Paradox survived through an unexplained natural affinity for the sea and was rescued by smugglers led by a wayang shadow master, who taught him shadow magic. His mother's fate remains unconfirmed.
 
 ### Paradox and Siopi are lost to the kraken
 
@@ -466,6 +491,16 @@ agreed to serve as the restored Oros's second, helping launch the war in the
 Isles. The defeated impostor remains an unnamed kobold mortal god and minion of
 Fel who had shapechanged into Oros.
 
+## Post-Culling intelligence — relative order unresolved
+
+The current-era record also includes ocean-raiding artifacts, the partially
+claimed Plane of the Apocalypse and Pyroth, Magorga and the Obsidian Key,
+political killings and a special election in Old Nysia, the Children of Nysia,
+the fall of Trazac's barrier, invasions and wars beyond the Isles, Maarin's new
+vision of Smokey Roberts forging thirteen prismatic bullets, and Hamlet Boarsk's
+debrief. These entries occurred after the Culling began, but their complete
+order has not been supplied. See [Post-Culling Intelligence and Rumors](Post-Culling-Intelligence-and-Rumors).
+
 ## Open chronology questions
 
 - When did Demidius's brother die and the inheritance occur?
@@ -482,6 +517,7 @@ Fel who had shapechanged into Oros.
 - Exact date of the Court of Roses' Terra Obscura operation, and whether it came before or after the other guild takedowns credited to the same alias.
 - When will the party formally transfer its claim and Declan's Wayfinder to Dame Mathilda, and when will she be installed?
 - What is the personal name of the kobold mortal god of Fel who impersonated Oros?
+- What is the exact sequence of the events and reports in the post-Culling dossier?
 
 ## Related pages
 
@@ -490,3 +526,4 @@ Fel who had shapechanged into Oros.
 - [Notable Figures](Notable-Figures)
 - [People and Places](People-and-Places)
 - [Demidius Thorne](Demidius-Thorne)
+- [Post-Culling Intelligence and Rumors](Post-Culling-Intelligence-and-Rumors)

@@ -17,13 +17,13 @@ the Dawnrunner. His doctrine emphasizes certainty, magical defense removal,
 action-economy control, party enablement, influence, and infrastructure rather
 than personal weapon damage.
 
-Demidius was born in Lodingen to [Philomela Thorne](Philomela-Thorne) and
+Demidius was born in Lodingen and raised by [Philomela Thorne](Philomela-Thorne), whom he believed to be his mother. His father is
 [Smokey Roberts](Council-of-Seven#smokey-roberts). Smokey is a demigod of
 [Athena](Athena) whom the [Hellknight Order of the Godclaw](Hellknight-Order-of-the-Godclaw) targeted as the
 paternal source for an attempted new god of war loyal to the order. Demidius is
 a confirmed result, as is [Paradox](Paradox); both are children of Smokey Roberts.
 Philomela rescued Demidius from the Godclaw and raised him among the kobold
-[Tagata Fetu](Tagata-Fetu) on [Motu Leilani](Motu-Leilani), where mother and son were the community's
+[Tagata Fetu](Tagata-Fetu) on [Motu Leilani](Motu-Leilani), where Philomela and Demidius were the community's
 only known non-kobold residents. He left ten years ago after the kobold
 lorekeeper [Fetu’mana](Fetumana) foresaw that he must seek his scattered
 siblings, including [Siopi](Siopi) and Paradox. See [Demidius Thorne](Demidius-Thorne).

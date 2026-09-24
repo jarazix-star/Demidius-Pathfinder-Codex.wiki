@@ -4,8 +4,10 @@
 
 *Philomela at her island home: a musetouched aasimar and demigod of Aphrodite whose divine beauty is carried without courtly display.*
 
-> **Relationship:** Mother of [Demidius Thorne](Demidius-Thorne)  
+> **Relationship:** Raised and posed as mother of [Demidius Thorne](Demidius-Thorne)
 > **Ancestry:** Musetouched aasimar
+>
+> **Current status:** Killed by Aristea after attacking Demidius
 >
 > **Divine status:** Demigod of [Aphrodite](Aphrodite)
 >
@@ -14,7 +16,7 @@
 > **Known refuge:** [Motu Leilani](Motu-Leilani)  
 > **Description:** Radiant, enigmatic, and fiercely protective
 
-Philomela Thorne is Demidius's mother, a musetouched aasimar, and a demigod of Aphrodite. She is exceptionally beautiful but lives and dresses simply as an islander rather than presenting herself through divine or courtly grandeur. During Demidius's early childhood in Lodingen she seemed distant, but both were being watched and tested by stern armored figures. She eventually spirited Demidius away, and he remembers the fear on her face during their escape.
+Philomela Thorne is the woman Demidius believed to be his mother, a musetouched aasimar, and a demigod of Aphrodite. She is exceptionally beautiful but lives and dresses simply as an islander rather than presenting herself through divine or courtly grandeur. During Demidius's early childhood in Lodingen she seemed distant, but both were being watched and tested by stern armored figures. She eventually spirited Demidius away, and he remembers the fear on her face during their escape.
 
 Philomela later told Demidius that they had fled the
 [Hellknight Order of the Godclaw](Hellknight-Order-of-the-Godclaw). The order had targeted
@@ -26,7 +28,13 @@ knew the operation's true purpose remains unrecorded.
 
 She carried Demidius deep into the Isles of Berres aboard a craft she later concealed and found sanctuary among the kobold [Tagata Fetu](Tagata-Fetu) on Motu Leilani. She and Demidius were the community's only known non-kobold residents.
 
-On the island, mother and son became close. Philomela revealed that [Aphrodite](Aphrodite) was Demidius's great-grandmother and that divine blood flowed through him. When [Fetu’mana](Fetumana) foresaw that Demidius must seek his scattered siblings, Philomela revealed the hidden craft and entrusted him with what she knew of some of his kin.
+On the island, Philomela and Demidius became close. Philomela revealed that [Aphrodite](Aphrodite) was Demidius's grandmother and that divine blood flowed through him. When [Fetu’mana](Fetumana) foresaw that Demidius must seek his scattered siblings, Philomela revealed the hidden craft and entrusted him with what she knew of some of his kin.
+
+## Assassin revealed after Aphrodite's death
+
+Philomela was the woman who raised Demidius and whom he believed to be his mother. She was actually a Hellknight assassin assigned to kill him if he became too powerful. Aphrodite enchanted her to free Demidius and care for him. When Aphrodite died, that control ended and Philomela moved to kill him. The attack would have killed Demidius, but his *heal* contingency saved him. Aristea then killed Philomela with a bloody sneak attack. Demidius's biological mother remains unidentified.
+
+See [Philomela's Attack on Demidius](Philomelas-Attack-on-Demidius).
 
 ## Rescue after Tradegulf
 
@@ -46,9 +54,9 @@ Her class, level, specific divine abilities, present location after the rescue,
 full knowledge of the Godclaw project, and current relationship with Smokey
 Roberts remain unrecorded.
 
-## Demidius's Aphrodite lineage — not shared by his other Aphrodite-line brothers
+## Corrected family relationship
 
-Demidius's own connection to Aphrodite runs through Philomela rather than his father (a demigod of Athena instead). Demidius has two other confirmed brothers who are also demigods of Aphrodite — [Tulip](Tulip) (gnome) and **[Aurellion](Grave-Regent)**, the Grave Regent (human) — but **Philomela is confirmed not to be their mother**; their differing ancestries (gnome, human, versus Philomela's own musetouched aasimar) rule it out. "Demigod of Aphrodite" is a blood-strength designation, not a strict statement of biology (see [Gods and Divine Factions](Gods-and-Divine-Factions)): a demigod can effectively have two parents of the same sex, the biological one and the god credited as the source of their divine blood. Those two roles coincide in Philomela, who is both Demidius's biological mother and his Aphrodite conduit, but Tulip and Aurellion each have their own separate, unrecorded biological mothers. All three are "brothers" through their shared divine parent, Aphrodite, not through Philomela specifically. This is separate from Demidius's paternal half-siblings ([Siopi](Siopi), [Paradox](Paradox), [Aelwyn](Aelwyn)) through Smokey Roberts, none of whom carry Aphrodite blood.
+Demidius, Tulip, and Aurellion share Aphrodite's divine bloodline; that bond does not establish a shared biological mother. Philomela was later revealed to be a Hellknight assassin who raised Demidius under Aphrodite's enchantment. She is not his biological mother, and the earlier claim that his bloodline passed through her is superseded. His biological mother's identity remains unrecorded.
 
 ## Related pages
 

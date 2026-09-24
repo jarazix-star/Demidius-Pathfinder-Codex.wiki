@@ -60,6 +60,13 @@ Dedicated research stubs also preserve the [Tiara of the Ancients](Tiara-of-the-
 [Ring of Embers](Ring-of-Embers), [Halfhead's Halfblade](Halfheads-Halfblade), [Rhopalon](Rhopalon),
 and unresolved [Mirror of True Divination](Mirror-of-True-Divination).
 
+The later post-Culling recovery adds dedicated records for the [Sapphire of Stubbornness](Sapphire-of-Stubbornness),
+[Gamester's Coin](Gamesters-Coin), [Nebula's Embrace](Nebulas-Embrace),
+[Heart of Echidna](Heart-of-Echidna), [Heart of the Damned](Heart-of-the-Damned),
+[Sword of Eris](Sword-of-Eris), [Wanderer's Scarf](Wanderers-Scarf),
+[Focusing Wand](Focusing-Wand), [The Iron Tyrant](The-Iron-Tyrant-Artifact),
+and Hamlet's [Amulet of Singular Godly Immunity](Amulet-of-Singular-Godly-Immunity).
+
 The catalog distinguishes complete mechanics from names preserved only for
 future investigation.
 

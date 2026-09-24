@@ -20,7 +20,7 @@ confirmed descriptions are preserved from the auction record.
 | [Fate's Sword](Fates-Sword) | 450,000 gp and 1,500,000 gp | Two halves of the former Scissors of the Fates |
 | [Echo Blade](Echo-Blade) | 200,000 gp | +5 sword; ignores Power Attack-style attack penalties; 30+ arguing soul-memory echoes impose −10 Perception |
 | [Halfhead's Halfblade](Halfheads-Halfblade) | 250,000 gp | Name transcription-sensitive |
-| [Horn of Resnik](Horn-of-Resnik) | 450,000 gp | Properties unknown |
+| [Horn of Resnik](Horn-of-Resnik) | 450,000 gp | Used by Demidius to resurrect Apollo |
 | [Grimoire of Honesty](Grimoire-of-Honesty) | 700,000 gp | Properties unknown |
 | [Aethereal Crown](Aethereal-Crown) | 650,000 gp | Properties unknown |
 | [Ichor of Virility](Ichor-of-Virility) | 2,300,000 gp | Properties unknown |

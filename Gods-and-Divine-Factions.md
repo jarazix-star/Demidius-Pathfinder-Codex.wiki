@@ -194,7 +194,7 @@ Ash Prophet's visions are not treated as confirmed prophecy.
 
 ## Demigod blood vs. biological parentage
 
-"Demigod of [a god]" is a **blood-strength designation**, not a strict statement of biology. A person is called a god's child when they carry that god's divine blood at demigod strength, regardless of who their biological mother or father actually was. In practice this means a demigod can effectively have **two parents of the same sex**: the biological one who raised or bore them, and the god credited as the source of their divine blood. The two roles can coincide in the same person — [Demidius Thorne](Demidius-Thorne)'s mother [Philomela Thorne](Philomela-Thorne) is both his biological mother and his Aphrodite-blood conduit — but they don't have to. Other demigods of the same god can trace that blood through an entirely different, unrelated biological parent. This is why [Tulip](Tulip) and **[Aurellion](Grave-Regent)** are both demigods of Aphrodite and Demidius's brothers through her without being Philomela's biological children: they are siblings through the shared divine parent, Aphrodite, not through a shared mortal one.
+"Demigod of [a god]" is a blood-strength designation, separate from biological parentage. Demidius, Tulip, and Aurellion are brothers through Aphrodite. Philomela is no longer a valid example of a biological parent also transmitting that bloodline: she was revealed to be a Hellknight assassin who raised Demidius under Aphrodite's enchantment. His biological mother remains unidentified.
 
 ## A divine code: hospitality, and never kill kin
 
@@ -236,6 +236,8 @@ Eris is a chaotic-evil member of the Dogs of War with the domains of Discord, De
 Aphrodite belongs to the Neutral Immortal Alliance and holds the domains of Charm, Chaos, Flotsam, and Glory. Her favored weapon is the dagger and Charisma is her defining favored statistic.
 
 - [Demidius Thorne](Demidius-Thorne) and [Tulip](Tulip) are half-brothers and both are demigods of Aphrodite.
+- Aphrodite was later smote during the island confrontation after Theseus's
+  pursuit and permanently faded from existence.
 
 ### Persephone
 
@@ -251,6 +253,8 @@ Poseidon is a chaotic-neutral member of the Neutral Immortal Alliance with the d
 - Poseidon created the storm that killed Maarin's family.
 - The record does not yet establish whether the family was deliberately targeted.
 - Revenge against Poseidon and ultimately killing him are among Maarin's defining life goals.
+- Poseidon was wounded and fled during the island confrontation after Theseus's
+  pursuit.
 - This personal enmity does not yet establish the Dawnrunner group's relationship with every other member of the Neutral Immortal Alliance.
 
 ### Echidna

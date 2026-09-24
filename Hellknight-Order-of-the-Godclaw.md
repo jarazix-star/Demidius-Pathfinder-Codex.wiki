@@ -17,7 +17,11 @@ The Godclaw was attempting to raise a demigod descended from [Athena](Athena) in
 children of Smokey Roberts. Project status is not presently established for
 [Siopi](Siopi), [Aelwyn](Aelwyn), or Smokey's other children.
 
-The record does not establish whether Smokey, [Philomela Thorne](Philomela-Thorne), the other women involved, or Athena knew the program's true purpose. The order's selection criteria, apotheosis method, means of controlling the proposed god, leadership, location, resources, relationship to Lodingen, and current pursuit status remain unrecorded.
+The record does not establish whether Smokey, the other women involved, or Athena knew the program's true purpose. The order's selection criteria, apotheosis method, means of controlling the proposed god, leadership, location, resources, relationship to Lodingen, and current pursuit status remain unrecorded.
+
+## Philomela's assignment
+
+Philomela was the woman who raised Demidius and whom he believed to be his mother. She was actually a Hellknight assassin assigned to kill him if he became too powerful. Aphrodite enchanted her to free Demidius and care for him. When Aphrodite died, that control ended and Philomela moved to kill him. The attack would have killed Demidius, but his *heal* contingency saved him. Aristea then killed Philomela with a bloody sneak attack. Demidius's biological mother remains unidentified.
 
 ## Related pages
 

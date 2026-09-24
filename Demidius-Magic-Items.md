@@ -17,6 +17,7 @@ that merely resemble objects.
 | [Captain's Hat of the Dawnrunner](Captains-Hat-of-the-Dawnrunner) | Fleet communications and Profession (sailor) luck bonuses | Active core artifact |
 | [Glasses of Beaumont](Glasses-of-Beaumont) | Alignment revelation and *true seeing* | Active gift from [Queen Lidda Beaumont](Queen-Lidda-Beaumont) |
 | [Deck of Many Things](Deck-of-Many-Things) | Reality-altering draws | Held but untouched |
+| [Horn of Resnik](Horn-of-Resnik) | Resurrected the dead Apollo | Used after Pyroth's defeat; whether consumed remains unrecorded |
 
 ## Former artifact
 

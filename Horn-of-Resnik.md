@@ -5,8 +5,13 @@
 The **Horn of Resnik** sold for **450,000 gp** at the
 [Grand Artifact Auction](Grand-Artifact-Auction).
 
-The identity of Resnik, the horn's origin, powers, drawbacks, seller, buyer,
-and current owner remain unknown.
+Demidius possessed the horn by the end of the Pyroth campaign. Before the party
+departed, he used it to resurrect the dead Apollo. This confirms that the horn
+can restore at least a dead god under the circumstances of that use.
+
+The identity of Resnik, the horn's origin, exact activation requirements,
+limits, drawbacks, seller, and whether the resurrection consumed or altered
+the horn remain unknown.
 
 The portrait is an interpretive catalog visualization and does not establish
 its material, culture, musical properties, or battlefield function.
@@ -16,3 +21,5 @@ its material, culture, musical properties, or battlefield function.
 - [Auction Artifact Catalog](Auction-Artifact-Catalog)
 - [Grand Artifact Auction](Grand-Artifact-Auction)
 - [Artifacts](Artifacts)
+- [Apollo](Apollo)
+- [Flight from Theseus and the Fall of Aphrodite](Flight-from-Theseus-and-the-Fall-of-Aphrodite)

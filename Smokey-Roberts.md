@@ -29,6 +29,13 @@ Smokey Roberts was killed during [The Culling](The-Culling) but was **successful
 - His strength was one reason the party judged itself unable to hold Declan's
   former territory directly.
 
+Maarin's newest supplied post-Culling Dark Prophecy showed Smokey mining lethal
+prismatic ore in sealed suits, smelting it while his body wasted and erupted in
+lesions, and forging thirteen bullets that glowed with ominous green light. In
+the vision he appeared to age at least fifty years. The prophecy does not yet
+establish when or where this occurs, what the ore is, or what the bullets do.
+See [Post-Culling Intelligence and Rumors](Post-Culling-Intelligence-and-Rumors#maarins-new-dark-prophecy).
+
 The [Hellknight Order of the Godclaw](Hellknight-Order-of-the-Godclaw) used attractive women to produce
 children by Smokey, intending to raise one of his Athena-blooded descendants
 into a new god of war. Demidius and Paradox were both products of that scheme.

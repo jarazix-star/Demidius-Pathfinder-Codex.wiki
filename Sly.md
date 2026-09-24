@@ -17,6 +17,12 @@ the **Sword of Eris**, a +5 weapon with the Foe-Biting, Unholy, Mythic Bane,
 and Bane (living) properties. His known mythic techniques included Mythic
 Whirlwind Attack and Mythic Vital Strike.
 
+The later recovery record identifies the [Sword of Eris](Sword-of-Eris) as a
++5 transforming major artifact with Bane (outsider), Unbreakable, and two
+Extra Legendary Power abilities in addition to the properties above. Sly also
+carried the [Wanderer's Scarf](Wanderers-Scarf), a minor artifact that grants
+advanced mobility and walking on air and water.
+
 The record still does not establish every circumstance under which the sword
 was given to him or what became of it after his death.
 

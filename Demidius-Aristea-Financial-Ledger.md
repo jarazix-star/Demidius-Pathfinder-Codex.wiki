@@ -125,7 +125,7 @@ A tracked accounting of shared and personal finances between [Demidius Thorne](D
 > **Notes**
 >
 > - Shared income and purchases are split **66% Demidius / 33% Aristea**.
-> - The **Horn of Resnik** is financed on credit and tracked separately from current holdings.
+> - The **Horn of Resnik** was in Demidius's possession and is financed on credit; its debt is tracked separately from the partnership's unencumbered holdings. Demidius later used it to resurrect Apollo, and whether that use consumed or altered it remains unrecorded.
 > - Because the requested split totals **99%**, small rounding discrepancies remain unallocated rather than redistributed.
 
 ## Related pages

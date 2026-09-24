@@ -15,13 +15,13 @@ Apollo, a son of Zeus and Leto and twin of Artemis, became the god of prophecy, 
 | Post-Arrival faction or grouping | New Gods |
 | Alignment | LG |
 | Domains or status | Sun, Healing, Strength, Good |
-| Current status | Temporarily dead during the Culling |
+| Current status | Resurrected by Demidius using the Horn of Resnik |
 
 > Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
 
-## Death-plague
+## Death, plague, and restoration
 
-Apollo is temporarily dead during [The Culling](The-Culling). Upon his death, he inflicted a plague on Smokey Roberts's territory on the Berres mainland. Approximately **90% of the population there died**. The cause of Apollo's death, the intended target and purpose of the plague, its duration, and the conditions of Apollo's expected return remain unrecorded.
+Apollo died during [The Culling](The-Culling). Upon his death, he inflicted a plague on Smokey Roberts's territory on the Berres mainland. Approximately **90% of the population there died**. Before departing after Pyroth's defeat, [Demidius](Demidius-Thorne) used the [Horn of Resnik](Horn-of-Resnik) to resurrect Apollo. The cause of Apollo's original death, the intended target and purpose of the plague, its duration, and the restoration's effect on the horn remain unrecorded.
 
 ## Artwork and mythology sources
 
@@ -33,3 +33,5 @@ Apollo is temporarily dead during [The Culling](The-Culling). Upon his death, he
 
 - [Greek Mythology](Greek-Mythology)
 - [Gods and Divine Factions](Gods-and-Divine-Factions)
+- [Horn of Resnik](Horn-of-Resnik)
+- [Flight from Theseus and the Fall of Aphrodite](Flight-from-Theseus-and-the-Fall-of-Aphrodite)
