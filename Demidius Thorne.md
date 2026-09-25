@@ -8,9 +8,9 @@ purple eyebrow piercing.
 
 Demidius Thorne is an 18th-level Charisma-centered oracle, mythic controller, captain of the Dawnrunner, party face, Suzerain, demigod of Aphrodite, and Champion of Hermes. His build is designed around **certainty and leverage**. Where another character may end an encounter through damage, Demidius makes sure that character gets the opportunity to do so.
 
-## The 100 — personal guard in formation
+## [Hekaton](Hekaton) — personal guard in formation
 
-Demidius is building a personal guard called **"the 100"**. Its members
+Demidius is building a personal guard called **[Hekaton](Hekaton)**, formerly “the 100.” Its members
 are followers, so joining the guard has no hiring cost. Demidius must still
 feed and arm them, but no cost or payment for those needs has been set or
 recorded. Current strength and any overlap with the 60 hired officer-level

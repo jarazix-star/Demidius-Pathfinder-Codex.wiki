@@ -45,6 +45,7 @@
 - [Party Roster](Party-Roster)
 - [Kaelen Thorne](Kaelen-Thorne)
 - [Dawnrunner](Dawnrunner)
+- [Hekaton](Hekaton)
 - [Dawnrunner — Ship Design](Dawnrunner-Ship-Design)
 - [Dawnrunner's Arcane Workshop](Dawnrunner-Arcane-Workshop)
 - [Dawnrunner's Captain's Quarters](Dawnrunner-Captains-Quarters)

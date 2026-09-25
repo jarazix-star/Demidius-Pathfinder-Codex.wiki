@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-09-25 - Create Hekaton page
+
+- Named Demidius's personal guard Hekaton, created its page, and linked it
+  from the timeline, character, finance, strategic assets, and sidebar.
+- Recorded the selected blackened bronze hoplite armor direction. Group art is
+  under review; no armor statistics or provisioning costs were inferred.
+
 ## 2026-09-25 - Clarify the 100 as followers
 
 - Recorded that the 100 require no hiring payment; food and equipment costs

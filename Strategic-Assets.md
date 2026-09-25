@@ -25,9 +25,9 @@ These assets change what the party can attempt at campaign scale. Their value in
 | [Blood of the Lernaean Hydra](Blood-of-the-Lernaean-Hydra) | Unique campaign poison | Opening save versus death followed by extreme Constitution damage | Demidius holds 2 doses; account identifies 10 vials | Catastrophic contamination and unresolved adjudication details |
 | [The Mother's Lament](The-Mothers-Lament) | Banned campaign artifact | Religious history capable of shifting worship and divine legitimacy | Existence confirmed; custody and powers unknown | Olympian suppression, legal exposure, divine retaliation, textual manipulation |
 
-## The 100 — personal guard in formation
+## [Hekaton](Hekaton) — personal guard in formation
 
-Demidius is building a personal guard called **"the 100"**. Its members
+Demidius is building a personal guard called **[Hekaton](Hekaton)**, formerly “the 100.” Its members
 are followers, so joining the guard has no hiring cost. Demidius must still
 feed and arm them, but no cost or payment for those needs has been set or
 recorded. Current strength and any overlap with the 60 hired officer-level
