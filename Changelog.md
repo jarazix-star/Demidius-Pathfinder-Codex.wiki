@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-09-25 - Publish Hekaton visual identity
+
+- Replaced the Hekaton page's temporary Demidius-heraldry image with the
+  corrected Hekaton battle illustration and added three supporting scenes.
+- Recorded the order's own Hermes glyph, winged open-faced helmets,
+  darkened-bronze/navy/purple palette, mixed ancestries, and varied naval
+  combat roles without treating illustrated scenes as campaign events.
+
 ## 2026-09-25 - Refine Hekaton armor direction
 
 - Confirmed the winged open-faced helmet design and marked the armor palette
