@@ -102,8 +102,10 @@ Demidius her second after Aelwyn was proposed. Mathilda gives him **250,000 gp**
 for recruitment. He hires **60 officer-level adventurers**, brings around
 **30** through the Apocalypse domain, and spends most of the fund recruiting
 rank-and-file soldiers for her army while keeping Hamlet on the payroll.
-Demidius is building his personal guard, **“the 100”**; its current strength
-and overlap with those recruits are unrecorded. Maarin agrees to become the
+Demidius is building his personal guard, **“the 100,”** from followers who
+require no hiring payment. Food and arms will cost money, but no amount has
+been set. Its current strength and overlap with those recruits are unrecorded.
+Maarin agrees to become the
 restored Oros's second and brings the war to the Isles.
 
 ### Arc XI — War in the Isles

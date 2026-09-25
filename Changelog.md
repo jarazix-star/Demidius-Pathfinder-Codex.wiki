@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-09-25 - Clarify the 100 as followers
+
+- Recorded that the 100 require no hiring payment; food and equipment costs
+  remain unset. No invented expense was added to the ledger.
+
 ## 2026-09-25 - Record recruitment grant, payroll, and resurrection loan
 
 - Added Mathilda's 250,000 gp grant to Demidius's ledger column, recorded

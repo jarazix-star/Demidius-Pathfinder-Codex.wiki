@@ -23,6 +23,10 @@ by that payment, other recruitment costs, and the grant's remaining balance
 have not yet been recorded. The grant belongs to Demidius's column below and
 is not split as partnership income.
 
+Demidius's personal guard, **“the 100,”** consists of followers who require
+no hiring payment. Feeding and arming them will cost money, but no amount has
+been set or recorded. No expense for them is deducted below.
+
 ## Partnership Split
 
 - **Demidius:** 66%
@@ -162,6 +166,7 @@ not establish either character's verified current cash balance.
 > - The **Horn of Resnik** was in Demidius's possession and is financed on credit; its debt is tracked separately from the partnership's unencumbered holdings. Demidius later used it to resurrect Apollo, and whether that use consumed or altered it remains unrecorded.
 > - Because the requested split totals **99%**, small rounding discrepancies remain unallocated rather than redistributed.
 > - The combined gold subtotal includes Mathilda's grant and deducts Hamlet's known 15,000g payment, but excludes the unpriced rank-and-file recruiting and other unknown grant spending. It is **not a verified present cash balance**.
+> - “The 100” have no follower hiring cost. Their food and equipment costs are unknown and are not included in this subtotal.
 > - Aristea's 100,000g loan is deducted from cash and tracked separately as a receivable, not treated as a shared expense.
 
 ## Related pages
