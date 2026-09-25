@@ -11,18 +11,17 @@ A tracked accounting of shared and personal finances between [Demidius Thorne](D
 
 **Confirmed timing note:** the Obsidian Bracelet's later gift to Hades's church (see [Obsidian Bracelet](Obsidian-Bracelet) and [Aurellion's Resurrection](Aurellions-Resurrection)) happened **well before** the other financial events tracked in this ledger — the ledger's own "Obsidian Bracelet" line only records its acquisition cost, not the timeline of what Demidius did with it afterward.
 
-## Mathilda's recruitment fund (tracked separately)
+## Mathilda's recruitment fund
 
 After Demidius persuaded Dame Mathilda to appoint him as her second, she gave
 him **250,000 gp** to help recruit. With this funding he hired **60 officer-level
 adventurers**, around **30** of whom he brought through the Apocalypse domain.
 Most of the money went toward hiring rank-and-file soldiers for Mathilda's
 army; Demidius is also using the fund to keep Hamlet Boarsk on the payroll.
-The exact spending breakdown, remaining balance, and Hamlet's pay rate are
-not yet recorded.
-
-This recruitment funding is recorded separately from the personal and shared
-balances below; it is not treated as distributable partnership income.
+Hamlet has been paid **15,000 gp** from Demidius's funds. The period covered
+by that payment, other recruitment costs, and the grant's remaining balance
+have not yet been recorded. The grant belongs to Demidius's column below and
+is not split as partnership income.
 
 ## Partnership Split
 
@@ -77,6 +76,7 @@ balances below; it is not treated as distributable partnership income.
 | Character | Source | Amount |
 |:----------|:-------|-------:|
 | **Demidius** | Loot from recent adventures | +296,000g |
+| **Demidius** | Dame Mathilda's recruitment grant | +250,000g |
 | **Aristea** | Loot from recent adventures | +172,000g |
 
 ---
@@ -92,11 +92,28 @@ balances below; it is not treated as distributable partnership income.
 | Shielding Item | -15,000g |
 | Spell Components | -20,000g |
 | Charity Donations | -40,000g |
-| **Total Personal Expenses** | **-185,000g** |
+| Hamlet's pay | -15,000g |
+| **Total Personal Expenses** | **-200,000g** |
 
 ---
 
-## Current Holdings (Before Outstanding Debt)
+### Aristea — cash loan
+
+| Cash movement | Amount |
+|:--------------|-------:|
+| Loan to the group's resurrection fund | -100,000g |
+
+This loan reduces Aristea's cash but remains a **100,000 gp receivable** until
+repayment or forgiveness is recorded. No repayment terms are yet recorded.
+
+---
+
+## Recorded Holdings (Before Outstanding Debt and Unpriced Recruiting)
+
+These subtotals reflect the amounts recorded in this ledger. Mathilda's grant
+is included under Demidius, but much of it reportedly funded rank-and-file
+recruitment whose exact cost is not yet available. The figures therefore do
+not establish either character's verified current cash balance.
 
 ### Demidius
 
@@ -106,8 +123,9 @@ balances below; it is not treated as distributable partnership income.
 | Shared Income | +316,800g |
 | Shared Purchases | -165,000g |
 | Personal Loot | +296,000g |
-| Personal Expenses | -185,000g |
-| **Current Gold** | **309,800g** |
+| Mathilda's recruitment grant | +250,000g |
+| Personal Expenses, including Hamlet | -200,000g |
+| **Recorded Gold Subtotal** | **544,800g** |
 
 **Outstanding Horn of Resnik Debt:** **297,000g**
 
@@ -121,7 +139,10 @@ balances below; it is not treated as distributable partnership income.
 | Shared Income | +158,400g |
 | Shared Purchases | -82,500g |
 | Personal Loot | +172,000g |
-| **Current Gold** | **300,900g** |
+| Cash loan to resurrection fund | -100,000g |
+| **Recorded Gold Subtotal** | **200,900g** |
+
+**Receivable from the group resurrection fund:** **100,000g**
 
 **Outstanding Horn of Resnik Debt:** **148,500g**
 
@@ -129,17 +150,19 @@ balances below; it is not treated as distributable partnership income.
 
 ## Financial Summary
 
-| Character | Current Gold | Outstanding Debt |
-|:----------|-------------:|-----------------:|
-| **Demidius** | **309,800g** | **297,000g** |
-| **Aristea** | **300,900g** | **148,500g** |
-| **Combined** | **610,700g** | **445,500g** |
+| Character | Recorded Gold Subtotal | Outstanding Horn Debt | Other Receivable |
+|:----------|-----------------------:|----------------------:|-----------------:|
+| **Demidius** | **544,800g** | **297,000g** | — |
+| **Aristea** | **200,900g** | **148,500g** | **100,000g** |
+| **Combined** | **745,700g** | **445,500g** | **100,000g** |
 
 > **Notes**
 >
 > - Shared income and purchases are split **66% Demidius / 33% Aristea**.
 > - The **Horn of Resnik** was in Demidius's possession and is financed on credit; its debt is tracked separately from the partnership's unencumbered holdings. Demidius later used it to resurrect Apollo, and whether that use consumed or altered it remains unrecorded.
 > - Because the requested split totals **99%**, small rounding discrepancies remain unallocated rather than redistributed.
+> - The combined gold subtotal includes Mathilda's grant and deducts Hamlet's known 15,000g payment, but excludes the unpriced rank-and-file recruiting and other unknown grant spending. It is **not a verified present cash balance**.
+> - Aristea's 100,000g loan is deducted from cash and tracked separately as a receivable, not treated as a shared expense.
 
 ## Related pages
 

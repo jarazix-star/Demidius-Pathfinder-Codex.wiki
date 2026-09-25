@@ -15,7 +15,8 @@ dangerous islands.
 Demidius keeps Hamlet on the payroll using the **250,000 gp recruitment fund**
 provided by [Dame Mathilda](Dame-Mathilda) after appointing Demidius as her second.
 Most of that fund went toward recruiting rank-and-file soldiers for her army.
-Hamlet's pay rate and the remaining fund balance have not been recorded.
+Demidius has paid Hamlet **15,000 gp**. The period covered by that payment,
+any ongoing pay rate, and the remaining fund balance are not recorded.
 
 ## Appearance
 

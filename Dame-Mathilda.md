@@ -26,8 +26,8 @@ him **250,000 gp** to help recruit. With this funding he hired **60 officer-leve
 adventurers**, around **30** of whom he brought through the Apocalypse domain.
 Most of the money went toward hiring rank-and-file soldiers for Mathilda's
 army; Demidius is also using the fund to keep Hamlet Boarsk on the payroll.
-The exact spending breakdown, remaining balance, and Hamlet's pay rate are
-not yet recorded.
+Hamlet has received a recorded **15,000 gp** payment. The payment period,
+other spending details, and the grant's remaining balance are not yet recorded.
 
 ## Refusal of godhood
 

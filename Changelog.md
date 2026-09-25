@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-09-25 - Record recruitment grant, payroll, and resurrection loan
+
+- Added Mathilda's 250,000 gp grant to Demidius's ledger column, recorded
+  Hamlet's 15,000 gp payment, and deducted Aristea's 100,000 gp resurrection
+  fund loan from cash while tracking it as a receivable.
+- Recalculated recorded gold subtotals and marked unpriced recruitment spending
+  as outstanding reconciliation work.
+
 ## 2026-09-25 - Reconcile revised campaign arc order
 
 - Reordered the canonical timeline against the player's revised outline and
