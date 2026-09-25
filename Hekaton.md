@@ -28,16 +28,16 @@ not been specified.
 
 ## Armor and heraldry
 
-The Hekaton's chosen armor design is **blackened bronze hoplite armor** with
-**open-faced helms**, **crimson cloaks**, **round shields**, and **silver wing
-details**. Demidius's established personal heraldry—the winged silver
-fleur-de-lis, crimson roses, and crossed silver thorn branches—is the shield
-motif. This design distinguishes the Hekaton from the hooded, fully enclosed
-armor of the Dawnrunner's Thorne Knights.
+The Hekaton's confirmed armor direction is a hoplite-inspired silhouette with
+**open-faced helmets bearing silver wing designs**, **crimson cloaks**, and
+**round shields**. The winged helmet design has been selected. The armor color
+scheme and shield treatment are under review; roses and the fleur-de-lis may
+appear, but no specific arrangement is final. This silhouette distinguishes
+the Hekaton from the hooded, fully enclosed Thorne Knight armor.
 
 Armor statistics, individual weapon assignments, magical enhancements,
-manufacturing costs, and provisioning costs have not been set. A proposed
-illustration will be added once its visual details are approved.
+manufacturing costs, and provisioning costs have not been set. Color mockups
+are under review; no uniform portrait has yet been approved for this page.
 
 ## Related pages
 

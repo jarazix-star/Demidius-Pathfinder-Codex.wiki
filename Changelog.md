@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-09-25 - Refine Hekaton armor direction
+
+- Confirmed the winged open-faced helmet design and marked the armor palette
+  and shield treatment as under review pending mockup selection.
+
 ## 2026-09-25 - Create Hekaton page
 
 - Named Demidius's personal guard Hekaton, created its page, and linked it
