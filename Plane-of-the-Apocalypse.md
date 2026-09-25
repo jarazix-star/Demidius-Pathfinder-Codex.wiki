@@ -28,6 +28,13 @@ major known danger associated with the plane. The party has performed a ritual
 that makes the whole group immune to Pyroth's power, but that does not
 automatically establish immunity to the plane itself or to its other beings.
 
+## Demidius's recruited adventurers
+
+Demidius brought around **30** of the **60 officer-level adventurers** he
+recruited with [Dame Mathilda's funding](Dame-Mathilda#recruitment-funding)
+through the Apocalypse domain. Their individual identities, levels, and
+subsequent assignments have not been recorded.
+
 ## Related pages
 
 - [Pyroth](Pyroth)

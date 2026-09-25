@@ -30,7 +30,7 @@ him survive Pyroth's godly breath. The party used the amulet in a ritual that
 made the entire group immune to Pyroth's power. The ritual's range, permanence,
 dispellability, and effect on the amulet remain unrecorded.
 
-The earlier timeline spelling **Pyros** was an error. The correct name is
+The Ash Prophet is Pyroth's son and high priest. The earlier timeline spelling **Pyros** was an error. The correct name is
 **Pyroth**, including the **Temple of Pyroth** in the Obsidian Key.
 
 ## Defeat

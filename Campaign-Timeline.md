@@ -1,8 +1,7 @@
 # The Arrival — Campaign Timeline
 
-This is the canonical campaign chronology. The player's September 2026 master
-arc outline controls event placement; older event pages supply detail but do
-not override this sequence.
+This is the canonical campaign chronology, revised against the player's
+September 2026 reordered outline and the linked event records.
 
 ![Demidius, Maarin, Amparo, and Roy planning the rescue of Aristea's soul from Tartarus](images/scenes/party-planar-rescue-map.png)
 
@@ -10,83 +9,113 @@ not override this sequence.
 
 Exact dates remain open where the campaign record supplies only relative order.
 
+## Backstory before 150 P.A.
+
+- [Poseidon's storm](Poseidon) kills Maarin's family; its exact date remains unknown.
+- The Olympian Council bans *[The Mother's Lament](The-Mothers-Lament)* after the fall of the Titans.
+- [Demidius](Demidius-Thorne) leaves [Motu Leilani](Motu-Leilani) to seek his siblings.
+- [Paradox](Paradox) escapes the Godclaw and later has seven reported wives.
+- Paradox and [Siopi](Siopi) are lost with their vessel to a kraken.
+- **150 P.A.:** the party awakens on [Sounon](Sounon).
+
 ## Canonical arc order
 
 ### Arc I — The Beginning: Sounon Isles
 
 The survivors awaken after ten years of magical stasis, liberate Sounon's
-enslaved grippli, recover the first part of the Scepter of Keto chain, receive
-the stone-man prophecy that later identifies Filius, and lose Paradox during
-the ghoul attack. See [Awakening on Sounon](Awakening-on-Sounon).
+enslaved grippli, begin [Scepter of Keto](Scepter-of-Keto) Part I, and receive
+the stone-man vision (Maarin's third Dark Prophecy) leading toward Filius.
+Paradox is lost during the ghoul
+attack. See [Awakening on Sounon](Awakening-on-Sounon).
 
 ### Arc II — Volcaris
 
-The party receives the Destroyer prophecy, meets Tenor and Nyssa, finds
-Okeanikos's egg, witnesses his hatching at Lavawyn Point, and becomes entangled
-with *[The Mother's Lament](The-Mothers-Lament)*.
+The party receives the Okeanikos/Destroyer prophecy, meets Tenor and Nyssa,
+finds Okeanikos's egg, encounters *[The Mother's Lament](The-Mothers-Lament)*,
+and witnesses his hatching at Lavawyn Point. Maarin later petitions Nereus.
 
 ### Arc III — Temple of Sarpedon
 
-The party recovers the Scepter's connector piece, brings Filius into the
+The party recovers the Scepter's connector piece (Part II), brings Filius into the
 active story, and suffers [Nyssa's Betrayal](Nyssas-Betrayal).
 
 ### Arc IV — Portal to Old Nysia
 
-After the [Journey to Nysia](Journey-to-Nysia), the party confronts
-[Terra Obscura](Terra-Obscura), the [Maker's Knot](Makers-Knot), and the
-[Necropolis Expedition](Necropolis-Expedition). The Necropolis expedition
-belongs here—before the Key of Daedalus, Queen Beaumont's mission, Misthold,
-and the later rebuilding of Tradegulf. The Silent Court and Aurellion aftermath
-also belongs to this Old Nysian arc.
+The [Journey to Nysia](Journey-to-Nysia) brings the party to Tradegulf, where
+the new *Dawnrunner* and *Matcha Frappuccino* are commissioned. The
+[Court of Roses](Court-of-Roses) confronts [Terra Obscura](Terra-Obscura),
+followed by the [Maker's Knot](Makers-Knot) and
+[Necropolis Expedition](Necropolis-Expedition). Demidius inherits his brother's
+demiplane, takes custody of the [Deck of Many Things](Deck-of-Many-Things),
+and he and Aristea receive the demiplane's blessing. The precise order of these
+Old Nysian events remains incomplete.
 
-### Arc V — Queen Beaumont's Mission
+### Arc V — Key of Daedalus and Beaumont's Mission
 
-The *Dawnrunner* and *Matcha Frappuccino* enter service, Queen Lidda Beaumont
-commissions the recovery of Odysseus, and [Tulip and Alley marry](Wedding-of-Tulip-and-Alley)
-immediately before the operation.
+The [Key of Daedalus](Key-of-Daedalus) is acquired and first used. Demidius
+receives Hermes's gifts. [Siopi](Siopi) dies on an unrecorded date before the
+Misthold tournament. [Queen Lidda Beaumont](Queen-Lidda-Beaumont) commissions
+the party to find Odysseus. The order among the Key, the gifts, and Siopi's
+death remains open. [Tulip and Alley marry](Wedding-of-Tulip-and-Alley)
+immediately before the party departs to recover Odysseus.
 
 ### Arc VI — Misthold
 
-The party enters the great games, finds Odysseus, witnesses the battle among
-Smokey Roberts's children, frees the divine prisoners, escapes behind Maarin's
-catastrophic wave, and survives [Gideon's Sunshot](Gideons-Sunshot).
+The party enters the festival and great games, contacts an agent to locate
+Odysseus, witnesses the battle among Smokey Roberts's children, and frees
+Odysseus and the divine prisoners. They escape behind Maarin's catastrophic
+wave and survive [Gideon's Sunshot](Gideons-Sunshot).
 
 ### Arc VII — Stormspire
 
-Smokey Roberts intensifies the wayfinding crisis, the party trades with the
-storm giants and stages the festival diversion, Odysseus secures the final
-Scepter component, and Maarin prevents the sabotaged city from crushing the
-settlement below.
+Smokey Roberts intensifies the Isles' curse. The party trades with the storm
+giants and stages a festival diversion and cookoff. Odysseus secures the third
+and final Scepter component, then sabotages the city. Maarin prevents it from
+crushing the settlement below.
 
 ### Arc VIII — Return to Nysia
 
 The crews park the ships in Volcaris and return to Nysia by teleportation.
+Demidius receives the Glasses of Beaumont.
 
 ### Arc IX — Declan Invades Nysia
 
-Declan attacks through the Underworld or Crossroads. The party defends
-Tradegulf; Eris manipulates the death limit and triggers the Culling early;
-Aristea and Tenor die; Eris claims Amparo; Queen Beaumont kills Ares.
+Declan attacks through the Underworld or Crossroads; the party defends
+Tradegulf. Eris manipulates the death limit and triggers the Culling early.
+Gideon and Crystal are kidnapped during the Culling, though their precise
+placement relative to the battle is unknown. Aristea and Tenor die, Eris claims
+Amparo, Aristea's soul is trapped in Tartarus, and Declan falls. Queen Beaumont
+kills Ares as the Culling opens.
 
 ### Arc X — Aftermath and Rebuilding Tradegulf
 
-The Grand Artifact Auction, Demidius's address to the Crafter's Bow,
-[Rebuilding Tradegulf](Rebuilding-Tradegulf), and Demidius's selection as mayor
-precede the exposure of the false Oros. Demidius becomes Champion of Hermes,
-Amparo becomes Champion of Hestia, Aristea returns, and Dame Mathilda accepts
-the Sunlit Chain. Aelwyn was proposed as Mathilda's second before Demidius
-persuaded her to appoint him instead.
+The [Grand Artifact Auction](Grand-Artifact-Auction), Demidius's
+[Crafter's Bow address](Demidius-Speech-to-the-Crafters-Bow), and his selection
+as mayor accompany [Rebuilding Tradegulf](Rebuilding-Tradegulf).
+[Aristea returns](Aristeas-Reincarnation) as Aristea Enontië. Demidius
+retrieves Philomela from Lodingen; she and Aristea reunite with him in
+Tradegulf. A few days after the address, the false Oros falls. Demidius and
+Amparo become Champions; the party later finds and resurrects the real Oros.
 
-The party then found the real Oros and resurrected him. Therefore Maarin's
-later agreement to become Oros's second refers to the restored true Oros, not
-the kobold impostor. That decision leads into the war in the Isles.
+[Dame Mathilda](Dame-Mathilda) accepts the Sunlit Chain proposal and appoints
+Demidius her second after Aelwyn was proposed. Mathilda gives him **250,000 gp**
+for recruitment. He hires **60 officer-level adventurers**, brings around
+**30** through the Apocalypse domain, and spends most of the fund recruiting
+rank-and-file soldiers for her army while keeping Hamlet on the payroll.
+Demidius is building his personal guard, **“the 100”**; its current strength
+and overlap with those recruits are unrecorded. Maarin agrees to become the
+restored Oros's second and brings the war to the Isles.
 
 ### Arc XI — War in the Isles
 
-Maarin, Roy, and Amparo return toward Volcaris; [Pyroth](Pyroth) nearly destroys
-the expedition and both ships; the war moves into the [Obsidian Key](Obsidian-Key),
-the former territory of the Burner; Demidius helps take the [Temple of Pyroth](Temple-of-Pyroth);
-the party [defeats the Ash Prophet](Defeat-of-the-Ash-Prophet), although one
+Maarin, Roy, and Amparo travel toward Volcaris and encounter creatures
+competing to control Okeanikos's domain. [Pyroth](Pyroth) nearly kills them
+and almost destroys the *Dawnrunner* and *Matcha Frappuccino*. Maarin's
+invasion reaches the Isles; the specific island remains unconfirmed. The war
+moves into the [Obsidian Key](Obsidian-Key), the Burner's former territory.
+Demidius helps take the [Temple of Pyroth](Temple-of-Pyroth);
+the party [defeats the Ash Prophet](Defeat-of-the-Ash-Prophet), Pyroth's son and
+high priest, although one
 clone escapes; one experiment is killed accidentally and [Dom](Dom) is saved;
 [Hamlet Boarsk](Hamlet-Boarsk) is hired; and the party learns that the Ash
 Prophet was allied with [Fel](Fel). Hamlet's amulet is then used in a ritual
@@ -506,9 +535,10 @@ order has not been supplied. See [Post-Culling Intelligence and Rumors](Post-Cul
 - When did Demidius's brother die and the inheritance occur?
 - When did Maarin receive the prophecy, where was Okeanikos's egg found, and who else sought it?
 - When did the party visit Yuletown, how did the third Dark Prophecy direct them to Filius, and where was he found?
-- Was the Key acquired before or after the demiplane?
+- The reordered outline places the Key after the Necropolis and demiplane
+  inheritance; what were its exact acquisition and first-use dates?
 - When did Hermes grant each divine gift?
-- When and why did Beaumont present the glasses?
+- Why did Beaumont present the glasses during the return to Nysia?
 - The Dawnrunner and Matcha Frappuccino were commissioned in Tradegulf after the Journey to Nysia (see that page); the exact date and construction duration are still unrecorded.
 - Who the other Sounon shipwreck survivors were, whether Pete shared their shipwreck and stasis, and what caused the wreck and ten-year suspension.
 - When did the two crews decide to make Sounon their home?

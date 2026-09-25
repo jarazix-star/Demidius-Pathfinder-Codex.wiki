@@ -1,5 +1,20 @@
 # Changelog
 
+## 2026-09-25 - Reconcile revised campaign arc order
+
+- Reordered the canonical timeline against the player's revised outline and
+  added pre-campaign backstory, expanded arc milestones, and recruitment context.
+- Retained the confirmed pre-Misthold wedding and Maarin's third Filius vision;
+  recorded the Ash Prophet as Pyroth's son and high priest.
+
+## 2026-09-23 - Mathilda's recruitment funding
+
+- Recorded "the 100" as Demidius's personal guard in formation, without
+  assuming a current strength or membership overlap with other forces.
+- Recorded the 250,000 gp fund, 60 officer-level recruits, approximately 30
+  brought through the Apocalypse domain, rank-and-file spending, and Hamlet's
+  ongoing payroll. Exact costs and remaining balance remain unknown.
+
 ## 2026-09-23 - Campaign and artwork publication
 
 - Prepared all campaign corrections and 27 illustrated new pages for

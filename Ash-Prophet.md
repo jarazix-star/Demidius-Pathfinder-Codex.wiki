@@ -2,7 +2,8 @@
 
 ![The Ash Prophet amid the cinders of a ruined Lodingen shrine](images/people/ash-prophet.png)
 
-The **Ash Prophet** is a former citizen of Lodingen, the empire shown on
+The **Ash Prophet** is a son and high priest of [Pyroth](Pyroth), and a former
+citizen of Lodingen, the empire shown on
 the [Zatera](Zatera) world map, and a fire-focused
 wizard shaped by that empire's tradition of **Ena**, whom he knew as
 **Echidna, the Ravager and Mother of Monsters**. His faith collapsed when that
@@ -14,6 +15,7 @@ promised successor he calls **the Destroyer**.
 | Field | Recorded information |
 |---|---|
 | Origin | Lodingen |
+| Relationship to Pyroth | Son and high priest |
 | Class | Wizard |
 | Former faith | Lodingen Ena/Echidna, the Ravager |
 | Death of his goddess | Slain by Sea Serpent Declan at Lavawyn Point thirty-eight years ago |

@@ -11,6 +11,19 @@ A tracked accounting of shared and personal finances between [Demidius Thorne](D
 
 **Confirmed timing note:** the Obsidian Bracelet's later gift to Hades's church (see [Obsidian Bracelet](Obsidian-Bracelet) and [Aurellion's Resurrection](Aurellions-Resurrection)) happened **well before** the other financial events tracked in this ledger — the ledger's own "Obsidian Bracelet" line only records its acquisition cost, not the timeline of what Demidius did with it afterward.
 
+## Mathilda's recruitment fund (tracked separately)
+
+After Demidius persuaded Dame Mathilda to appoint him as her second, she gave
+him **250,000 gp** to help recruit. With this funding he hired **60 officer-level
+adventurers**, around **30** of whom he brought through the Apocalypse domain.
+Most of the money went toward hiring rank-and-file soldiers for Mathilda's
+army; Demidius is also using the fund to keep Hamlet Boarsk on the payroll.
+The exact spending breakdown, remaining balance, and Hamlet's pay rate are
+not yet recorded.
+
+This recruitment funding is recorded separately from the personal and shared
+balances below; it is not treated as distributable partnership income.
+
 ## Partnership Split
 
 - **Demidius:** 66%

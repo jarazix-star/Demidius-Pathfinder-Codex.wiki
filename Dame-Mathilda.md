@@ -19,6 +19,16 @@
 | Current status of proposal | Accepted by Mathilda; formal transfer and installation remain pending or unrecorded |
 | Appointed second | Demidius (after Aelwyn was initially proposed) |
 
+## Recruitment funding
+
+After Demidius persuaded Dame Mathilda to appoint him as her second, she gave
+him **250,000 gp** to help recruit. With this funding he hired **60 officer-level
+adventurers**, around **30** of whom he brought through the Apocalypse domain.
+Most of the money went toward hiring rank-and-file soldiers for Mathilda's
+army; Demidius is also using the fund to keep Hamlet Boarsk on the payroll.
+The exact spending breakdown, remaining balance, and Hamlet's pay rate are
+not yet recorded.
+
 ## Refusal of godhood
 
 Mathilda refused godhood despite possessing extraordinary power and a strong connection to Apollo. Maarin's strategic message referred to her as a "demigod of Apollo," but the confirmed description is that Mathilda refused godhood. Until the campaign distinguishes divine blood, demigod power, divine blessing, and formal godhood in her case, the wiki treats the phrase as shorthand for her Apollo-linked nature rather than proof that she accepted divine rank.

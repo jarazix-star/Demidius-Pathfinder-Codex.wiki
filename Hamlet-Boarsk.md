@@ -10,6 +10,13 @@ Hamlet then provided an extensive intelligence debrief concerning Bluebeard,
 Morrigan the Burner, Smokey Roberts, Pyroth, regional dragons, and several
 dangerous islands.
 
+## Current payroll
+
+Demidius keeps Hamlet on the payroll using the **250,000 gp recruitment fund**
+provided by [Dame Mathilda](Dame-Mathilda) after appointing Demidius as her second.
+Most of that fund went toward recruiting rank-and-file soldiers for her army.
+Hamlet's pay rate and the remaining fund balance have not been recorded.
+
 ## Appearance
 
 Hamlet is human and exceptionally fit, with the appearance of a man around

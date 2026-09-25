@@ -25,6 +25,14 @@ These assets change what the party can attempt at campaign scale. Their value in
 | [Blood of the Lernaean Hydra](Blood-of-the-Lernaean-Hydra) | Unique campaign poison | Opening save versus death followed by extreme Constitution damage | Demidius holds 2 doses; account identifies 10 vials | Catastrophic contamination and unresolved adjudication details |
 | [The Mother's Lament](The-Mothers-Lament) | Banned campaign artifact | Religious history capable of shifting worship and divine legitimacy | Existence confirmed; custody and powers unknown | Olympian suppression, legal exposure, divine retaliation, textual manipulation |
 
+## The 100 — personal guard in formation
+
+Demidius is building a personal guard called **"the 100"**. The name is
+confirmed, but its current membership and strength are not yet recorded.
+Its relationship to the 60 officer-level adventurers recruited with
+Mathilda's funding, the Dawnrunner crew, and the Thorne Knights has not yet
+been specified.
+
 ## Inherited Demiplane
 
 The demiplane controls time, recovery, and preparation. Every sleep fully heals; the first also grants +50 maximum hit points and permanent Loyalty toward the owner. Benefit and cost make access an ethical and security decision. Confirmed recipients are Demidius and Aristea.
