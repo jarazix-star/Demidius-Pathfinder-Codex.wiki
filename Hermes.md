@@ -29,6 +29,13 @@ who possessed it beforehand remain unknown.
 
 > Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
 
+## Three boons for Apollo's resurrection
+
+Hermes gave [Demidius](Demidius-Thorne) **three boons** for blowing the
+[Horn of Resnik](Horn-of-Resnik) and bringing Apollo back from the dead. See
+[Apollo's Resurrection](Apollos-Resurrection). Their effects and subsequent
+use are unrecorded; three granted does not establish three still unspent.
+
 ## Artwork and mythology sources
 
 - Campaign portrait: original generated artwork created for *The Arrival* wiki.

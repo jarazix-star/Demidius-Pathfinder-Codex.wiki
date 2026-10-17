@@ -6,7 +6,9 @@ The **Horn of Resnik** sold for **450,000 gp** at the
 [Grand Artifact Auction](Grand-Artifact-Auction).
 
 Demidius possessed the horn by the end of the Pyroth campaign. Before the party
-departed, he used it to resurrect the dead Apollo. This confirms that the horn
+departed, he blew it to resurrect the dead Apollo. See
+[Apollo's Resurrection](Apollos-Resurrection), for which Hermes rewarded
+Demidius with three boons. This confirms that the horn
 can restore at least a dead god under the circumstances of that use.
 
 The identity of Resnik, the horn's origin, exact activation requirements,

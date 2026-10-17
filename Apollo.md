@@ -21,7 +21,7 @@ Apollo, a son of Zeus and Leto and twin of Artemis, became the god of prophecy, 
 
 ## Death, plague, and restoration
 
-Apollo died during [The Culling](The-Culling). Upon his death, he inflicted a plague on Smokey Roberts's territory on the Berres mainland. Approximately **90% of the population there died**. Before departing after Pyroth's defeat, [Demidius](Demidius-Thorne) used the [Horn of Resnik](Horn-of-Resnik) to resurrect Apollo. The cause of Apollo's original death, the intended target and purpose of the plague, its duration, and the restoration's effect on the horn remain unrecorded.
+Apollo died during [The Culling](The-Culling). Upon his death, he inflicted a plague on Smokey Roberts's territory on the Berres mainland. Approximately **90% of the population there died**. Before departing after Pyroth's defeat, [Demidius](Demidius-Thorne) blew the [Horn of Resnik](Horn-of-Resnik) to resurrect Apollo. [Hermes](Hermes) rewarded Demidius with three boons for the deed; see [Apollo's Resurrection](Apollos-Resurrection). The cause of Apollo's original death, the intended target and purpose of the plague, its duration, and the restoration's effect on the horn remain unrecorded.
 
 ## Artwork and mythology sources
 

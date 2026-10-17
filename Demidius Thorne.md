@@ -240,8 +240,9 @@ Demidius possesses two doses of [Blood of the Lernaean Hydra](Blood-of-the-Lerna
 
 ## Current campaign endpoint
 
-After the party defeated Pyroth, Demidius used the [Horn of Resnik](Horn-of-Resnik)
-to resurrect Apollo. Theseus's fleet then pursued the party, which spent boons
+After the party defeated Pyroth, Demidius blew the [Horn of Resnik](Horn-of-Resnik)
+to [resurrect Apollo](Apollos-Resurrection). Hermes rewarded him with three
+boons for the deed, whose effects and subsequent use remain unrecorded. Theseus's fleet then pursued the party, which spent boons
 to escape and recover the lost *Dawnrunner* and its captured tow. The resulting
 island confrontation ended with Poseidon fleeing wounded and Demidius's
 grandmother Aphrodite permanently erased from existence. As the gods fought,

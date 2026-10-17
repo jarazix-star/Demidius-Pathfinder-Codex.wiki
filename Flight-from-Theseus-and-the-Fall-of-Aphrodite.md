@@ -8,8 +8,10 @@ grandmother is destroyed.*
 This is the first fully ordered sequence supplied after the defeat of
 [Pyroth](Pyroth).
 
-1. Before leaving, [Demidius](Demidius-Thorne) used his
-   [Horn of Resnik](Horn-of-Resnik) to resurrect the dead [Apollo](Apollo).
+1. Before leaving, [Demidius](Demidius-Thorne) blew his
+   [Horn of Resnik](Horn-of-Resnik) to [resurrect Apollo](Apollos-Resurrection).
+   Hermes rewarded him with three boons for the deed. Whether these were the
+   boons spent during the following escape is unconfirmed.
 2. [Theseus](Theseus) and his fleet found the party and gave pursuit.
 3. The party used boons to escape and to bring away the lost
    *[Dawnrunner](Dawnrunner)* and a captured ship it was towing.

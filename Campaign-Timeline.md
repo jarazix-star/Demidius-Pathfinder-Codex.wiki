@@ -123,8 +123,9 @@ clone escapes; one experiment is killed accidentally and [Dom](Dom) is saved;
 Prophet was allied with [Fel](Fel). Hamlet's amulet is then used in a ritual
 that makes the group immune to Pyroth's power, and the party defeats Pyroth.
 
-Before departing, Demidius uses the [Horn of Resnik](Horn-of-Resnik) to
-resurrect [Apollo](Apollo). [Theseus](Theseus) and his fleet then pursue the
+Before departing, Demidius blows the [Horn of Resnik](Horn-of-Resnik) to
+[resurrect Apollo](Apollos-Resurrection). Hermes rewards him with three boons
+for the deed; their effects and subsequent use are unrecorded. [Theseus](Theseus) and his fleet then pursue the
 party. Boons allow the party to escape and recover the lost *Dawnrunner* with
 a captured ship in tow. After the party warns Oros, he directs them to safety
 and alerts the New Gods to nearby Culling-eligible demigods. The ensuing

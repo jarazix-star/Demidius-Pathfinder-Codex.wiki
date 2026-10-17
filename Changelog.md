@@ -1,5 +1,25 @@
 # Changelog
 
+## 2026-10-17 - Record two miracle spells
+
+- Added Demidius's 50,000 gp total expense for two miracle spells. Personal
+  expenses now total 255,000 gp; his recorded gold subtotal is 489,800 gp
+  and the combined recorded subtotal is 690,700 gp.
+
+## 2026-09-26 - Apollo's resurrection and Hermes's reward
+
+- Recorded that Demidius blew the Horn of Resnik to bring Apollo back from
+  the dead and received three boons from Hermes for the deed. Boon effects
+  and subsequent expenditure remain unrecorded.
+- Added the illustrated Apollo's Resurrection event page and linked it from
+  Apollo, Hermes, the horn, Demidius, the timeline, the flight account, and sidebar.
+
+## 2026-09-26 - Record contingency expense
+
+- Added 5,000 gp for contingencies to Demidius's personal expenses, bringing
+  total personal expenses to 205,000 gp and his recorded gold subtotal to
+  539,800 gp; the combined recorded subtotal is now 740,700 gp.
+
 ## 2026-09-25 - Publish Hekaton visual identity
 
 - Replaced the Hekaton page's temporary Demidius-heraldry image with the
