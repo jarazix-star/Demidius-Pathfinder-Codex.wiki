@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-11-01 - Negotiate an undersea truce
+
+- Recorded Demidius's truce with the sea peoples, conditioned on his promise
+  to bring Echidna back within six months after the Culling ends.
+- Added his proposed Atlantis-like settlement and land-sea peace, and the
+  more than 20,000 sea peoples who joined his cause. The settlement is an
+  ideal, not a completed place; Echidna's return remains unrecorded.
+
 ## 2026-11-01 - Discover the undersea war muster
 
 - Recorded Aristea and Demidius's intended *salvage ship* spell, their

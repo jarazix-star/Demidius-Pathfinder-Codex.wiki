@@ -39,6 +39,11 @@ reverted to an older divine function and could not be entered without a divine
 patron. The attack confirmed the temple's existence to the wider world, and
 volcanic activity at Lavawyn Point increased after Echidna's death.
 
+Much later, after the Black Tide Accords ended, Demidius negotiated a
+[truce with sea peoples](Undersea-War-Muster#demidius-negotiates-a-truce)
+by promising to bring Echidna back within six months after the Culling
+ends. Her return has not been recorded, and the method remains unknown.
+
 The temple gate is marked with the words:
 
 > **No name binds the unborn. Only those who know what must not be chained may
@@ -132,3 +137,4 @@ choose among those possibilities.
 - [Lavawyn Point](Sunlit-Chain#lavawyn-point-and-the-hidden-temple)
 - [Sea Serpent Declan](Council-of-Seven#sea-serpent-declan)
 - [The Mother's Lament](The-Mothers-Lament)
+- [The Undersea War Muster and Truce](Undersea-War-Muster)

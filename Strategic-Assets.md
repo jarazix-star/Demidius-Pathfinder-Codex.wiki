@@ -24,6 +24,7 @@ These assets change what the party can attempt at campaign scale. Their value in
 | [Scepter of Keto](Scepter-of-Keto) | Navigation artifact | Bypasses Poseidon's navigation spell and overcame the supercharged losing-the-way curse for Maarin | Operational after Stormspire; later custody unrecorded | Exact activation, fleet capacity, limits, custody, and consequences remain unknown |
 | [Blood of the Lernaean Hydra](Blood-of-the-Lernaean-Hydra) | Unique campaign poison | Opening save versus death followed by extreme Constitution damage | Demidius holds 2 doses; account identifies 10 vials | Catastrophic contamination and unresolved adjudication details |
 | [The Mother's Lament](The-Mothers-Lament) | Banned campaign artifact | Religious history capable of shifting worship and divine legitimacy | Existence confirmed; custody and powers unknown | Olympian suppression, legal exposure, divine retaliation, textual manipulation |
+| [Undersea truce](Undersea-War-Muster#demidius-negotiates-a-truce) | Diplomatic alliance | Truce with sea peoples and more than 20,000 adherents to Demidius's cause | Truce negotiated; Echidna's return promised within six months after the Culling ends | Fulfillment unrecorded; coalition's organization and deployment unknown |
 
 ## [Hekaton](Hekaton) — personal guard in formation
 

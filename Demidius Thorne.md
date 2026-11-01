@@ -275,6 +275,11 @@ to cast *salvage ship*. They saw the ship's wood being taken into the
 depths, hid, and followed it to an [undersea war muster](Undersea-War-Muster).
 With the Black Tide Accords gone, they found sentient sea peoples preparing
 for a large-scale revenge war. Whether the spell was cast is unrecorded.
+Demidius negotiated a truce by promising to bring Echidna back within
+six months after the Culling ends. His vision of a new Atlantis-like
+settlement and peace between land and sea moved more than 20,000 sea
+peoples to join his cause. The settlement and Echidna's return remain
+unrecorded.
 
 ## Current optimization priorities
 

@@ -1,4 +1,4 @@
-# The Undersea War Muster
+# The Undersea War Muster and Truce
 
 ![Interpretive view of Argos timbers descending into deep water](images/events/argos-timbers-in-the-depths.png)
 
@@ -16,10 +16,24 @@ Accords** gone, sentient sea peoples sought revenge. Merfolk, sea elves,
 sea ogres, and many other kinds of sentient sea creatures were preparing
 for large-scale war.
 
-The Accords' terms, how and when they ended, the war's intended target,
-the coalition's leaders, its exact strength, and the fate of the Argos's
-wood remain unrecorded. The discovery confirms preparations, not that the
-war has already begun.
+## Demidius negotiates a truce
+
+Demidius talked the assembled sea peoples into a truce. In exchange, he
+promised to bring [Echidna](Echidna) back **within six months after the
+Culling ends**. This is a future deadline measured from the Culling's end;
+the record does not establish that the Culling has ended or that Echidna
+has already returned.
+
+Demidius also spoke of building a new Atlantis-like settlement and of
+peace between land and sea. These were ideals he proposed, not a settlement
+already built or a permanent peace already achieved. More than **20,000**
+of the sea peoples were moved to join Demidius's cause. Their membership,
+leadership, deployment, and relationship to the Hekaton are unrecorded.
+
+The Accords' terms, how and when they ended, the war's original intended
+target, the coalition's total strength, and the fate of the Argos's wood
+remain unrecorded. The discovery confirmed war preparations, but the truce
+intervened before any large-scale war was recorded here.
 
 ## Related pages
 
@@ -27,4 +41,5 @@ war has already begun.
 - [The Argos Voyage Toward the Burner's Territory](Argos-Voyage-Through-the-Burners-Territory)
 - [Aristea Enontië](Aristea-Enontie)
 - [Demidius Thorne](Demidius-Thorne)
+- [Echidna](Echidna)
 - [Campaign Timeline](Campaign-Timeline)

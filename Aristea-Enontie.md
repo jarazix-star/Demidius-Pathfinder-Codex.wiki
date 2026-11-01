@@ -128,6 +128,10 @@ hid, and followed it. Their [discovery](Undersea-War-Muster) revealed
 merfolk, sea elves, sea ogres, and other sentient sea peoples preparing
 for large-scale war after the Black Tide Accords ended. The spell is not
 confirmed cast.
+Demidius subsequently negotiated a truce with the sea peoples and
+promised to bring Echidna back within six months after the Culling ends.
+More than 20,000 joined his cause. See the
+[undersea truce](Undersea-War-Muster#demidius-negotiates-a-truce).
 
 ## Related pages
 

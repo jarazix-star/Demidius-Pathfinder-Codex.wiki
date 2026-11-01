@@ -180,6 +180,11 @@ depths. They hid and followed it, discovering an
 gone, merfolk, sea elves, sea ogres, and other sentient sea peoples were
 preparing for large-scale war and seeking revenge. The spell is not
 confirmed cast, nor are the Accords' terms or the war's target recorded.
+Demidius then negotiated a truce by promising to bring
+[Echidna](Echidna) back within six months after the Culling ends. He
+proposed an Atlantis-like settlement and peace between land and sea;
+more than 20,000 sea peoples joined his cause. Neither Echidna's return
+nor construction of the settlement has been recorded.
 
 ## Dated anchors
 
