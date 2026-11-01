@@ -238,7 +238,7 @@ Tradegulf. See [Aristea’s Reincarnation](Aristeas-Reincarnation).
 
 Demidius possesses two doses of [Blood of the Lernaean Hydra](Blood-of-the-Lernaean-Hydra), an extraordinarily lethal campaign poison. The larger account identifies ten vials, although the relationship between vials and doses and the custody of the remainder remain unknown. Its use requires GM clarification and extreme contamination precautions.
 
-## Current campaign endpoint
+## Recent campaign events
 
 After the party defeated Pyroth, Demidius blew the [Horn of Resnik](Horn-of-Resnik)
 to [resurrect Apollo](Apollos-Resurrection). Hermes rewarded him with three
@@ -263,6 +263,18 @@ He has since been oddly calm. He placed his painting of Aphrodite, stained
 with his own blood and Philomela's, in a prominent place aboard the ship.
 He has been spending extra time with Dom and Aristea, obsessively teaching
 Dom and showing Aristea his love.
+
+### The Argos and the sea below
+
+After Dom left the party, Demidius fought Jason aboard the Argos. On the
+subsequent voyage toward the Burner's former territory, he used miracles
+to heal Hekaton affected by a war god's banner, claimed that banner in a
+ritual, and gave a token of a rival war god to the New Gods. After Jason
+died of old age and the Argos disappeared, Demidius and Aristea intended
+to cast *salvage ship*. They saw the ship's wood being taken into the
+depths, hid, and followed it to an [undersea war muster](Undersea-War-Muster).
+With the Black Tide Accords gone, they found sentient sea peoples preparing
+for a large-scale revenge war. Whether the spell was cast is unrecorded.
 
 ## Current optimization priorities
 

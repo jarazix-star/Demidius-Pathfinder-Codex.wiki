@@ -120,8 +120,18 @@ the false Oros attempted and failed to dominate Aristea. Demidius then exposed
 him as a kobold mortal god of Fel, and Aristea answered immediately with ice
 rays. She helped complete the trial and received **2 Boons**.
 
+## Discovery beneath the sea
+
+After the Argos disappeared, Aristea and Demidius intended to use
+*salvage ship*. They saw the ship's wood being taken into the depths,
+hid, and followed it. Their [discovery](Undersea-War-Muster) revealed
+merfolk, sea elves, sea ogres, and other sentient sea peoples preparing
+for large-scale war after the Black Tide Accords ended. The spell is not
+confirmed cast.
+
 ## Related pages
 
+- [The Undersea War Muster](Undersea-War-Muster)
 - [Demidius & Aristea Financial Ledger](Demidius-Aristea-Financial-Ledger)
 - [Demidius and Aristea's Engagement](Demidius-and-Aristeas-Engagement)
 - [Demidius, Mayor of Tradegulf](Demidius-Mayor-of-Tradegulf)

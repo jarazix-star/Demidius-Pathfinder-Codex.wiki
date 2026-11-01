@@ -42,12 +42,15 @@ cost are unknown.
 
 Around this time, [Jason](Jason) died of old age. The Argos disappeared
 with his passing. Whether the ship's disappearance was caused by a bond to
-Jason, where it went, and how the travelers continued afterward are unknown.
+Jason and where the vessel went are unknown. Aristea and Demidius then saw
+its wood being taken down into the sea and followed it to an
+[undersea war muster](Undersea-War-Muster).
 
 ## Related pages
 
 - [Argos](Argos)
 - [Cup of Greed](Cup-of-Greed)
 - [War God's Banner](War-Gods-Banner)
+- [The Undersea War Muster](Undersea-War-Muster)
 - [Hekaton](Hekaton)
 - [Campaign Timeline](Campaign-Timeline)

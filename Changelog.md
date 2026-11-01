@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-11-01 - Discover the undersea war muster
+
+- Recorded Aristea and Demidius's intended *salvage ship* spell, their
+  stealthy pursuit of Argos wood into the depths, and their discovery of
+  merfolk, sea elves, sea ogres, and other sentient sea peoples preparing
+  for large-scale revenge war after the Black Tide Accords ended.
+- Added the illustrated event page and linked the Argos and timeline.
+  The spell's casting, the wood's movers, the Accords' terms, and the war's
+  target remain unconfirmed.
+
 ## 2026-11-01 - Record the Argos voyage and new artifacts
 
 - Recorded the Dawnrunner and Matcha Frappuccino staying to support the war

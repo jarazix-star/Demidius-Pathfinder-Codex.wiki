@@ -173,6 +173,14 @@ of a rival war god to the New Gods. Around this time, Jason died of old age,
 and the Argos disappeared with his passing. The gods' identities, the
 token's nature, and the miracles' cost are unrecorded.
 
+After the Argos disappeared, Aristea and Demidius intended to use
+*salvage ship*. While searching, they saw its wood being taken into the
+depths. They hid and followed it, discovering an
+[undersea war muster](Undersea-War-Muster): with the Black Tide Accords
+gone, merfolk, sea elves, sea ogres, and other sentient sea peoples were
+preparing for large-scale war and seeking revenge. The spell is not
+confirmed cast, nor are the Accords' terms or the war's target recorded.
+
 ## Dated anchors
 
 ### 0 P.A. — The Arrival

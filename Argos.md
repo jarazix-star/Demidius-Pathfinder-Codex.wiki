@@ -27,6 +27,9 @@ mechanics remain unknown.
 Around the time of that voyage, Jason died of old age and the Argos
 disappeared with his passing. Where the ship went, whether its disappearance
 was caused by Jason's death, and how the travelers continued are unknown.
+Aristea and Demidius then saw the ship's wood being taken into the depths
+and followed it to an [undersea war muster](Undersea-War-Muster). What became
+of the rest of the vessel remains unknown.
 
 ## Related pages
 
