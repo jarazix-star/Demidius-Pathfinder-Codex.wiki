@@ -1,5 +1,23 @@
 # Changelog
 
+## 2026-11-01 - Record the Argos voyage and new artifacts
+
+- Recorded the Dawnrunner and Matcha Frappuccino staying to support the war
+  while heroes and Hekaton traveled on the Argos toward the Burner's former
+  territory. Added the Cup of Greed and war god's banner encounters, the
+  Argos curse attribution, boon-assisted escape, and Demidius's miracle
+  healing and return of affected Hekaton to the Dawnrunner.
+- Added a voyage event page and illustrated artifact pages. The images are
+  interpretive concepts, not established artifact designs. No miracle cost
+  was added to the ledger because none was supplied for this healing.
+- Reconciled Morrigan the Burner's Culling loss with current Council and
+  regional status pages; her succession and the circumstances remain open.
+- Located the Cup of Greed on a sandbar-like site and the banner in a
+  devastated island settlement. Recorded Demidius's ritual claim of the
+  banner, his delivery of a rival war god's token to the New Gods, Jason's
+  death from old age, and the Argos's disappearance. Replaced the initial
+  artifact concepts with location-aware versions.
+
 ## 2026-11-01 - Add Dom and Jason event pages
 
 - Added separate event pages for Dom's departure and the battle against

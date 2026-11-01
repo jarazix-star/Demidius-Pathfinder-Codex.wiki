@@ -67,7 +67,7 @@ Aelwyn's proposed role is political as well as operational. Aelwyn is described 
 
 ## Named regional powers
 
-- **Wavelord Santiago** — one of the five named living members of the [Council of Seven](Council-of-Seven) and powerful enough that Maarin does not believe the heroes can presently hold the Chain against him.
+- **Wavelord Santiago** — one of the four named living members of the [Council of Seven](Council-of-Seven) and powerful enough that Maarin did not believe the heroes could hold the Chain against him directly.
 - **Smokey Roberts** — another living council member and a potential challenger to the succession; he was killed during the Culling but successfully resurrected.
 - **The Storm King** — a powerful storm giant. He is a separate regional entity, not one of the Pirate Lords, but his strength makes direct party rule unsafe.
 
@@ -80,8 +80,8 @@ Their domains, forces, alliances, motives, and relationships to Declan are not y
 - The exact nature of her blood connection to Apollo and the Sunlit Chain.
 - Statistics and history of the Sword of Helios.
 - Mathilda's relationship with Declan, Aelwyn, and the Isles of Berres.
-- The domains, alliances, and forces of the five named living Pirate Kings and Queens.
-- The succession status of Declan's and Bloody Anne's vacant seats.
+- The domains, alliances, and forces of the four named living Pirate Kings and Queens.
+- The succession status of Declan's, Bloody Anne's, and Morrigan the Burner's former seats.
 - The nature of the Sunlit Chain and the authority conveyed by Declan's Wayfinder.
 - The identity, powers, and origin of the Scepter.
 - When and how the party will formally transfer its claim and Declan's Wayfinder.

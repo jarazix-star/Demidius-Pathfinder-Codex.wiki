@@ -15,8 +15,13 @@ the tide of the fight. Jason fled, and the party claimed the Argos.
 
 The record does not identify who broke the control, how Jason imposed it,
 the fight's other participants or injuries, how Jason escaped, or his
-current whereabouts. The ritual's details and the ship's capabilities are
-also unrecorded.
+whereabouts after fleeing. Around the time of the subsequent voyage, Jason
+died of old age and the Argos disappeared. The ritual's details and the
+ship's capabilities are also unrecorded.
+
+After the party claimed the ship, some heroes and Hekaton continued toward
+the Burner's former territory on the
+[Argos voyage](Argos-Voyage-Through-the-Burners-Territory).
 
 ## Related pages
 

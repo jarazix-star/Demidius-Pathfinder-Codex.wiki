@@ -154,7 +154,24 @@ with a very aged [Jason](Jason), the last of the Argonauts, aboard. Jason,
 a more powerful Suzerain than Demidius, controlled Demidius, and the
 [battle against Jason](Battle-Against-Jason) ensued. The control was broken,
 turning the tide of the fight. Jason fled, and the party claimed the Argos.
-The exact date and Jason's present whereabouts are unrecorded.
+The encounter's exact date is unrecorded.
+
+After claiming the Argos, the *[Dawnrunner](Dawnrunner)* and
+*[Matcha Frappuccino](Matcha-Frappuccino)* stayed behind to aid the war.
+A group of heroes and Hekaton continued toward the former territory of
+[Morrigan the Burner](Council-of-Seven#morrigan-the-burner-crossfire), who
+fell during the Culling. On the [Argos voyage](Argos-Voyage-Through-the-Burners-Territory),
+the travelers repeatedly met things of interest, attributed to the ship's
+curse. First the [Cup of Greed](Cup-of-Greed), on something akin to a sandbar,
+drew crew members and Hekaton toward the ocean; boons enabled their escape.
+Next a [war god's banner](War-Gods-Banner) stood amid a sizeable island
+settlement burned and littered with corpses because of its curse. It drove
+people into continuing murderous rage. The Hekaton were affected, and
+Demidius used miracles to heal them before sending them back to the
+Dawnrunner. Demidius then claimed the banner in a ritual and gave a token
+of a rival war god to the New Gods. Around this time, Jason died of old age,
+and the Argos disappeared with his passing. The gods' identities, the
+token's nature, and the miracles' cost are unrecorded.
 
 ## Dated anchors
 
@@ -221,7 +238,7 @@ The heavens proclaimed Lidda Beaumont **Queen of Nysia, Slayer of War, and Minor
 
 ### Current Culling losses — dates not yet recorded
 
-The Culling has since claimed major figures across the setting. [Alexander](Alexander) was killed and cannot be resurrected for fifty years. [Apollo](Apollo) died and was later resurrected by Demidius with the Horn of Resnik; [Artemis](Artemis) remains temporarily dead. Bloody Anne, Morgan the Runner, Darkness, several vice admirals, and the New Iron Tyrant are also recorded dead. [Smokey Roberts](Smokey-Roberts) was killed but successfully resurrected. Apollo's death inflicted a plague that killed approximately ninety percent of the population in Smokey Roberts's territory on the Berres mainland. Later, [Aphrodite](Aphrodite) was permanently erased from existence and [Poseidon](Poseidon) fled wounded after the island clash following Theseus's pursuit.
+The Culling has since claimed major figures across the setting. [Alexander](Alexander) was killed and cannot be resurrected for fifty years. [Apollo](Apollo) died and was later resurrected by Demidius with the Horn of Resnik; [Artemis](Artemis) remains temporarily dead. Bloody Anne, [Morrigan the Burner](Council-of-Seven#morrigan-the-burner-crossfire), Morgan the Runner, Darkness, several vice admirals, and the New Iron Tyrant also fell. [Smokey Roberts](Smokey-Roberts) was killed but successfully resurrected. Apollo's death inflicted a plague that killed approximately ninety percent of the population in Smokey Roberts's territory on the Berres mainland. Later, [Aphrodite](Aphrodite) was permanently erased from existence and [Poseidon](Poseidon) fled wounded after the island clash following Theseus's pursuit.
 
 The New Gods also raided Lodingen, killing two of the ten Lords of Order champions stationed there. Alexander is one confirmed casualty; the second remains unidentified. See the [current casualty ledger](The-Culling#current-major-casualty-ledger).
 

@@ -10,14 +10,23 @@ the vessel. Inside the Argos they found a very aged [Jason](Jason).
 
 Jason controlled [Demidius](Demidius-Thorne), and a fight followed. Once
 the control was broken, the tide turned. Jason fled; the party then claimed
-the Argos. Jason's whereabouts and any further claim he might assert are
-unknown.
+the Argos. Jason's whereabouts immediately after his escape were unknown.
 
 See [Battle Against Jason](Battle-Against-Jason) for the encounter.
 
-The bottle's origin, the ritual's details, the Argos's capabilities, its
-current location, and its crew or condition after the fight have not been
-recorded.
+The bottle's origin, the ritual's details, the Argos's capabilities, and its
+crew or condition after the fight have not been recorded.
+
+After the claim, the Argos carried heroes and members of the
+[Hekaton](Hekaton) farther into the Burner's former territory while the
+Dawnrunner and Matcha Frappuccino stayed behind to aid the war. The party
+attributed a succession of unusual encounters to a curse of the Argos:
+see [the voyage](Argos-Voyage-Through-the-Burners-Territory). The curse's
+mechanics remain unknown.
+
+Around the time of that voyage, Jason died of old age and the Argos
+disappeared with his passing. Where the ship went, whether its disappearance
+was caused by Jason's death, and how the travelers continued are unknown.
 
 ## Related pages
 

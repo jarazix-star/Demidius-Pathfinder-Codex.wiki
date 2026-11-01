@@ -4,7 +4,7 @@
 
 The **Council of Seven**, also called the **Seven Pirate Kings of the Isles of Berres**, is the ruling council of the [Isles of Berres](People-and-Places#The-Isles-of-Berres). Its members are also described more generally as the Pirate Lords. The council included Pirate Kings and Pirate Queens; the title did not depend on gender.
 
-Declan's death at the [Battle for Tradegulf](Battle-for-Tradegulf) left his seat and his island domain, the [Sunlit Chain](Sunlit-Chain), vacant. Bloody Anne was subsequently killed during [The Culling](The-Culling). Five named Pirate Kings and Queens are currently living, although the formal status and succession of both vacant seats remain unrecorded.
+Declan's death at the [Battle for Tradegulf](Battle-for-Tradegulf) left his seat and his island domain, the [Sunlit Chain](Sunlit-Chain), vacant. Bloody Anne and Morrigan the Burner later fell during [The Culling](The-Culling). Four named Pirate Kings and Queens are currently living; the formal status and succession of the three former seats remain unrecorded.
 
 ## Wayfinders and control of the sea
 
@@ -24,7 +24,7 @@ Declan's death did not destroy a Wayfinder: the heroes possess his. [Sly](Sly) w
 | 4 | Bluebeard the Valiant | Active | Fleet fighter and prolific thief of warships |
 | 5 | Rosalind Galeheart, the Rose of the Sea | Active | Wind-commanding captain and assassin of Blacksails Ardmore |
 | 6 | Wavelord Santiago | Active | Claimed descent from Ardmore and killed Steelhook McCoy for his seat |
-| 7 | Morrigan “the Burner” Crossfire | Active | Incendiary tactician responsible for the Day the Seas Burned |
+| 7 | Morrigan “the Burner” Crossfire | Fell during the Culling; succession unrecorded | Incendiary tactician responsible for the Day the Seas Burned |
 
 ## Sea Serpent Declan
 
@@ -133,13 +133,13 @@ When Santiago demanded that the council bow, Rosalind fired a dark arrow that de
 
 ## Morrigan “the Burner” Crossfire
 
-**Morrigan Crossfire**, called **the Burner**, is an unrelenting Pirate Queen famous for incendiary warfare. Her defining victory was the **Day the Seas Burned**, approximately eighteen years before the supplied account.
+**Morrigan Crossfire**, called **the Burner**, was a Pirate Queen famous for incendiary warfare. She fell during the Culling; the circumstances and disposition of her seat have not been supplied. Her defining victory was the **Day the Seas Burned**, approximately eighteen years before the supplied account.
 
 The Prathian Empire invaded the Isles of Berres through Morrigan's territory. She volunteered to command her own fleet and ships contributed by the other Pirate Kings, then spent months constructing layered defenses. Every one of the fifteen islands on which the empire attempted to land or resupply burned.
 
 The campaign ended with both fleets aflame: approximately three hundred Prathian vessels and two hundred pirate ships were destroyed. Only Morrigan's own vessel and a small number of elite ships survived. Even vessels enchanted against fire burned. Many pirates wanted Morrigan stripped of her title for destroying their fleet and island resources, but no one dared challenge someone capable of burning fire-immune ships.
 
-Later intelligence identifies the Burner's current capital as **Torgus** on
+Earlier intelligence identified the Burner's capital as **Torgus** on
 Burner's Isle and the former capital as **Blackflag Reach**, a fortified city
 and keep. Hamlet claims he served Morrigan as Bluebeard's double agent. The
 Obsidian Key's pirate traffic reportedly operated under a twenty-five-percent
@@ -171,16 +171,16 @@ The council member whom Wavelord Santiago challenged for a seat. Santiago killed
 
 ## Political situation after Tradegulf
 
-Declan's seat is vacant, but his Wayfinder is in the heroes' possession. Maarin believes her killing blow, the Wayfinder, and the party's origin in the Isles give them the strongest succession claim. Her original assessment concerned the six rulers who remained immediately after Declan's death. Bloody Anne has since died, leaving five named living rulers.
+Declan's seat is vacant, but his Wayfinder is in the heroes' possession. Maarin believes her killing blow, the Wayfinder, and the party's origin in the Isles give them the strongest succession claim. Her original assessment concerned the six rulers who remained immediately after Declan's death. Bloody Anne and Morrigan the Burner later fell during the Culling, leaving four named living rulers.
 
-Her solution is to abdicate in favor of Dame Mathilda, whose Apollo-linked power and Sword of Helios could deter the surviving council members. Mathilda agreed to the proposal. Wavelord Santiago and Smokey Roberts are the two Pirate Kings Maarin specifically identified as immediate dangers. The Storm King is an additional regional threat but is not a council member. The formal political disposition of Declan's and Bloody Anne's seats remains unresolved.
+Her solution was to abdicate in favor of Dame Mathilda, whose Apollo-linked power and Sword of Helios could deter the surviving council members. Mathilda agreed to the proposal. Wavelord Santiago and Smokey Roberts are the two Pirate Kings Maarin specifically identified as immediate dangers. The Storm King is an additional regional threat but is not a council member. The formal political disposition of Declan's, Bloody Anne's, and Morrigan's seats remains unresolved.
 
 ## Open details
 
 - The formal laws governing compasses, challenges, inheritance, and vacant seats.
 - The identities of the other seconds-in-command and the custody of their Wayfinders, including the compass associated with Sly's former office.
-- The individual territories, fleets, alliances, and present objectives of the five named living rulers.
-- The succession status of Declan's and Bloody Anne's seats and the custody of Bloody Anne's Wayfinder.
+- The individual territories, fleets, alliances, and present objectives of the four named living rulers.
+- The succession status of Declan's, Bloody Anne's, and Morrigan's seats and the custody of Bloody Anne's and Morrigan's Wayfinders.
 - Whether Bloody Anne's late husband held the same council seat she now occupies.
 - The circumstances by which Calico Bill received Seabreaker, the shield's
   exact powers, and its present location.

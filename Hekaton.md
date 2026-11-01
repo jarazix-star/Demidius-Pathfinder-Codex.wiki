@@ -35,6 +35,13 @@ to the **60 officer-level adventurers** Demidius hired with
 relationship to the [Dawnrunner](Dawnrunner) crew and the Thorne Knights has
 not been specified.
 
+Later, some Hekaton accompanied the heroes on the
+[Argos voyage](Argos-Voyage-Through-the-Burners-Territory). They were drawn
+toward the sea by the Cup of Greed and subsequently affected by a war god's
+rage-inducing banner. Demidius healed the affected guard members with
+miracles and sent them back to the Dawnrunner. The identities and number
+of these members are unrecorded.
+
 ## Uniform and heraldry
 
 The Hekaton have their **own** insignia: the astrological **Hermes glyph**,

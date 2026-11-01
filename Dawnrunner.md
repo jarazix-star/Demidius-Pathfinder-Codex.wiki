@@ -274,6 +274,16 @@ captured ship it was towing. The record does not yet identify why the
 current condition after the escape. See
 [Flight from Theseus and the Fall of Aphrodite](Flight-from-Theseus-and-the-Fall-of-Aphrodite).
 
+## Support role during the Argos voyage
+
+After the party claimed the Argos, the Dawnrunner and
+*[Matcha Frappuccino](Matcha-Frappuccino)* stayed behind to aid the war while
+a group of heroes and Hekaton continued toward the Burner's former territory.
+After a war god's banner affected the Hekaton, Demidius used miracles to heal
+them and sent them back to the Dawnrunner. See
+[the Argos voyage](Argos-Voyage-Through-the-Burners-Territory). The ships'
+precise assignments and positions have not been recorded.
+
 ## Source and reconciliation note
 
 Source: `Dawnrunner.xlsx`, especially the **Crew**, **Named Crew**, **Backgrounds**, and **Stats and Assets** sheets.

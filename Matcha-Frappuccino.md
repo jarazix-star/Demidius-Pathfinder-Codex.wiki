@@ -138,6 +138,14 @@ The weapon and ammunition ledger consumes **47 cargo spaces**.
 - Siege weapons and energy attacks deal full damage to ships; other attacks deal half damage.
 - Using a siege weapon without training imposes –4. Catapult, alchemical, and gunpowder siege weapons impose another –4 when operated without an engineer.
 
+## Later wartime deployment
+
+After the party claimed the [Argos](Argos), the Matcha Frappuccino and
+*[Dawnrunner](Dawnrunner)* stayed behind to aid the war while other heroes
+and Hekaton continued toward the Burner's former territory. See
+[the Argos voyage](Argos-Voyage-Through-the-Burners-Territory). Their precise
+positions and assignments are unrecorded.
+
 ## Details still needed
 
 - Exact offices and duties of Valax, Aelwyn, and Razin; scope of Alley's spymaster authority; division of healing duties between Tulip and Filius; whether healing is Filius's permanent department or current assignment.

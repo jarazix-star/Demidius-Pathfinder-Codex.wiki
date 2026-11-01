@@ -294,7 +294,7 @@ named him.
   to the party. They used it in a ritual that made the entire group immune to
   Pyroth's power; whether the ritual consumed or changed the amulet remains
   unrecorded.
-- The Burner's current capital is **Torgus** on Burner's Isle. Her territory's
+- Before the Burner's fall during the Culling, her capital was **Torgus** on Burner's Isle. Her territory's
   original capital was **Blackflag Reach**, a fortified city and keep used by
   the previous regents. Morrigan destroyed most nearby settlements and moved
   to Torgus because she considered it more entertaining.

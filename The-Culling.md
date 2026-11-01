@@ -51,6 +51,7 @@ This ledger records the major Culling losses currently confirmed by the campaign
 | [Alexander](Alexander) | Killed; cannot be resurrected for **50 years** |
 | [Smokey Roberts](Smokey-Roberts) | Killed, then successfully resurrected |
 | Bloody Anne | Killed; currently dead |
+| [Morrigan “the Burner” Crossfire](Council-of-Seven#morrigan-the-burner-crossfire) | Fell during the Culling; circumstances and succession unrecorded |
 | Morgan the Runner | Killed; currently dead |
 | Darkness | Killed |
 | [Apollo](Apollo) | Died; later resurrected by Demidius using the Horn of Resnik |

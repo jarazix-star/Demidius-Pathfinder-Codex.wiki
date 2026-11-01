@@ -12,7 +12,7 @@ Declan's death at the Battle for Tradegulf left the Chain without its Pirate Lor
 |---|---|
 | Former ruler | Sea Serpent Declan |
 | Current ruler | None confirmed |
-| Council status | Declan's seat is vacant; six Pirate Kings and Queens remain |
+| Council status | Declan, Bloody Anne, and the Burner have fallen; four named rulers remain, with succession to the three former seats unrecorded |
 | Succession token | Declan's Wayfinder, held by the heroes |
 | Party claim | Based on Maarin killing Declan, possession of his Wayfinder, and the party's Berresian origin |
 | Accepted successor | Dame Mathilda; formal installation remains pending or unrecorded |

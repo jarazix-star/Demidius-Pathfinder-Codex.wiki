@@ -26,10 +26,12 @@ anything captured.
 
 ## Current strategic status
 
-The Temple of Pyroth has been taken, Dom has attached himself to Demidius, and
-the party has learned of the Ash Prophet's alliance with Fel. The remaining
-control of Magorga, the pass, the Burner's old tribute network, and the rest of
-the island remains unrecorded.
+The Temple of Pyroth has been taken, the party learned of the Ash Prophet's
+alliance with Fel, and Dom later left the party. Morrigan the Burner fell
+during the Culling. The heroes are continuing into her former territory
+aboard the Argos, but that voyage does not establish control of Magorga,
+the pass, her old tribute network, or the rest of this island. See
+[the Argos voyage](Argos-Voyage-Through-the-Burners-Territory).
 
 ## Related pages
 

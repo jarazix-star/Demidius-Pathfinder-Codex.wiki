@@ -201,7 +201,7 @@ An officer aboard the *Matcha Frappuccino* and a well-known folk hero in the reg
 
 ### Pirate Lords of the Isles of Berres
 
-The Isles of Berres were ruled by the [Council of Seven](Council-of-Seven), also called the Seven Pirate Kings. Declan and Bloody Anne are now dead. The five named living rulers are Smokey Roberts, Bluebeard the Valiant, Rosalind Galeheart, Wavelord Santiago, and Morrigan “the Burner” Crossfire; the formal status and succession of the two vacated seats remain unrecorded. Maarin believes these lords are powerful enough to defeat the current heroes if the party attempts to hold the Sunlit Chain directly.
+The Isles of Berres were ruled by the [Council of Seven](Council-of-Seven), also called the Seven Pirate Kings. Declan died, and Bloody Anne and Morrigan “the Burner” Crossfire fell during the Culling. The four named living rulers are Smokey Roberts, Bluebeard the Valiant, Rosalind Galeheart, and Wavelord Santiago; the formal status and succession of the three former seats remain unrecorded. Maarin previously judged the surviving lords powerful enough to defeat the heroes if the party tried to hold the Sunlit Chain directly.
 
 ### Sea Serpent Declan
 
@@ -255,7 +255,7 @@ A young Pirate King who claimed to be Blacksails Ardmore's heir. He killed Steel
 
 ### Morrigan “the Burner” Crossfire
 
-A Pirate Queen whose defenses burned fifteen islands and approximately five hundred ships during the Prathian invasion known as the Day the Seas Burned. Her flames even destroyed vessels enchanted against fire. See [Council of Seven](Council-of-Seven).
+A Pirate Queen who fell during the Culling. Her defenses burned fifteen islands and approximately five hundred ships during the Prathian invasion known as the Day the Seas Burned. Her flames even destroyed vessels enchanted against fire. See [Council of Seven](Council-of-Seven).
 
 ### The Storm King
 
@@ -366,7 +366,7 @@ An island domain within the Isles of Berres formerly ruled by Declan. It contain
 
 ### The Isles of Berres
 
-An expanding island kingdom ruled by the [Council of Seven](Council-of-Seven) and protected by its patron deity, Poseidon. The god cursed the Shipbreaker Sea so ordinary compasses fail and nightly clouds conceal the stars and moon. Fourteen Wayfinders overcome the curse; at the campaign's start, the seven Pirate Kings and Queens and their seven seconds each held one. Declan and Bloody Anne are now dead, leaving five named living rulers while the succession of their seats remains unresolved. Maarin considers the party's origin in the islands, her killing of Declan, and possession of his Wayfinder the basis of its claim to the Sunlit Chain. See [Campaign Setting](Campaign-Setting).
+An expanding island kingdom ruled by the [Council of Seven](Council-of-Seven) and protected by its patron deity, Poseidon. The god cursed the Shipbreaker Sea so ordinary compasses fail and nightly clouds conceal the stars and moon. Fourteen Wayfinders overcome the curse; at the campaign's start, the seven Pirate Kings and Queens and their seven seconds each held one. Declan died, and Bloody Anne and Morrigan the Burner fell during the Culling, leaving four named living rulers while succession to their seats remains unresolved. Maarin considers the party's origin in the islands, her killing of Declan, and possession of his Wayfinder the basis of its claim to the Sunlit Chain. See [Campaign Setting](Campaign-Setting).
 
 ### Shipbreaker Sea
 
@@ -422,8 +422,8 @@ A private sanctuary formerly owned by Demidius's brother. It has adjustable time
 - The deceased brother's name and the history of the demiplane.
 - The exact nature of Aristea's prison in Tartarus.
 - The structure of the Sunlit Chain and the authority conveyed by Declan's Wayfinder.
-- The domains, fleets, alliances, and current objectives of the five named living Pirate Kings and Queens.
-- The succession status of Declan's and Bloody Anne's council seats.
+- The domains, fleets, alliances, and current objectives of the four named living Pirate Kings and Queens.
+- The succession status of Declan's, Bloody Anne's, and Morrigan's council seats.
 - Full assembly, current custody, activation, and limits of the [Scepter of Keto](Scepter-of-Keto) beyond its confirmed ability to bypass Poseidon's navigation curse over the Shipbreaker Sea, and whether it can serve the Nysian invasion beyond that navigation role.
 - The name and location of the Berresian capital and the known outpost lanes through the Shipbreaker Sea.
 - The present borders, capital, and surviving settlements of Nysia compared with the Old Nysia map.
