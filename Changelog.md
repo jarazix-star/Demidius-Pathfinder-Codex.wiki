@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-11-01 - Add miracle costs
+
+- Recorded an additional 30,000 gp in Demidius's miracle expenses, separate
+  from the existing 50,000 gp for two miracle spells. Personal expenses now
+  total 285,000 gp; Demidius's recorded gold subtotal is 459,800 gp and the
+  combined recorded subtotal is 660,700 gp. The new expense does not establish
+  a further spell count.
+
 ## 2026-10-17 - Record two miracle spells
 
 - Added Demidius's 50,000 gp total expense for two miracle spells. Personal

@@ -99,7 +99,8 @@ been set or recorded. No expense for them is deducted below.
 | Hamlet's pay | -15,000g |
 | Contingencies | -5,000g |
 | Two miracle spells | -50,000g |
-| **Total Personal Expenses** | **-255,000g** |
+| Additional miracle costs | -30,000g |
+| **Total Personal Expenses** | **-285,000g** |
 
 ---
 
@@ -130,8 +131,8 @@ not establish either character's verified current cash balance.
 | Shared Purchases | -165,000g |
 | Personal Loot | +296,000g |
 | Mathilda's recruitment grant | +250,000g |
-| Personal Expenses, including Hamlet, contingencies, and two miracle spells | -255,000g |
-| **Recorded Gold Subtotal** | **489,800g** |
+| Personal Expenses, including Hamlet, contingencies, and miracle costs | -285,000g |
+| **Recorded Gold Subtotal** | **459,800g** |
 
 **Outstanding Horn of Resnik Debt:** **297,000g**
 
@@ -158,9 +159,9 @@ not establish either character's verified current cash balance.
 
 | Character | Recorded Gold Subtotal | Outstanding Horn Debt | Other Receivable |
 |:----------|-----------------------:|----------------------:|-----------------:|
-| **Demidius** | **489,800g** | **297,000g** | — |
+| **Demidius** | **459,800g** | **297,000g** | — |
 | **Aristea** | **200,900g** | **148,500g** | **100,000g** |
-| **Combined** | **690,700g** | **445,500g** | **100,000g** |
+| **Combined** | **660,700g** | **445,500g** | **100,000g** |
 
 > **Notes**
 >
