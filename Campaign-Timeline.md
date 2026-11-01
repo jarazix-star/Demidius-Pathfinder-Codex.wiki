@@ -146,11 +146,13 @@ displayed his painting of Aphrodite, stained with his and Philomela's blood,
 aboard ship. He spends extra time teaching Dom and showing Aristea his
 love, with an obsessive intensity.
 
-Afterward, [Maarin](Maarin) tried therapy with [Dom](Dom), and Dom left the
-party. The characters next investigated their "ship in a bottle" and used a
+Afterward, [Maarin](Maarin) tried therapy with [Dom](Dom), and
+[Dom left the party](Doms-Departure). The characters next investigated their
+"ship in a bottle" and used a
 ritual to free the vessel inside. It proved to be the famous [Argos](Argos),
-with a very aged [Jason](Jason) aboard. Jason, a more powerful Suzerain than
-Demidius, controlled Demidius, and a fight ensued. The control was broken,
+with a very aged [Jason](Jason), the last of the Argonauts, aboard. Jason,
+a more powerful Suzerain than Demidius, controlled Demidius, and the
+[battle against Jason](Battle-Against-Jason) ensued. The control was broken,
 turning the tide of the fight. Jason fled, and the party claimed the Argos.
 The exact date and Jason's present whereabouts are unrecorded.
 

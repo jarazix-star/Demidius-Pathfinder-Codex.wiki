@@ -13,6 +13,8 @@ the control was broken, the tide turned. Jason fled; the party then claimed
 the Argos. Jason's whereabouts and any further claim he might assert are
 unknown.
 
+See [Battle Against Jason](Battle-Against-Jason) for the encounter.
+
 The bottle's origin, the ritual's details, the Argos's capabilities, its
 current location, and its crew or condition after the fight have not been
 recorded.
@@ -20,5 +22,6 @@ recorded.
 ## Related pages
 
 - [Jason](Jason)
+- [Battle Against Jason](Battle-Against-Jason)
 - [Demidius Thorne](Demidius-Thorne)
 - [Campaign Timeline](Campaign-Timeline)

@@ -36,9 +36,12 @@ the party. What they discussed, why Dom left, where he went, and whether he
 remains in contact with Demidius have not been recorded. The sequence alone
 does not establish that the therapy caused his departure.
 
+See [Dom's Departure](Doms-Departure) for the event record.
+
 ## Related pages
 
 - [The Ash Prophet](Ash-Prophet)
+- [Dom's Departure](Doms-Departure)
 - [Fel](Fel)
 - [Demidius Thorne](Demidius-Thorne)
 - [Post-Culling Intelligence and Rumors](Post-Culling-Intelligence-and-Rumors)

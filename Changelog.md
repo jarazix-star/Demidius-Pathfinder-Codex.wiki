@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-11-01 - Add Dom and Jason event pages
+
+- Added separate event pages for Dom's departure and the battle against
+  Jason, using Dom's approved portrait and the existing Argos concept art.
+- Recorded the user's identification of Jason as the last of the Argonauts
+  and linked both events from the timeline and related pages.
+
 ## 2026-11-01 - Dom's departure and the Argos
 
 - Recorded Maarin's attempt at therapy with Dom and Dom's subsequent departure
