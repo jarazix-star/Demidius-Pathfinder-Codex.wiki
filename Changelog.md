@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-11-01 - Dom's departure and the Argos
+
+- Recorded Maarin's attempt at therapy with Dom and Dom's subsequent departure
+  from the party, without assigning a cause or destination.
+- Added the ritual release of the Argos from the ship in a bottle, the fight
+  after Jason controlled Demidius, Jason's escape, and the party's claim to
+  the ship. Added Argos and Jason pages and ship-only concept art.
+
 ## 2026-11-01 - Add miracle costs
 
 - Recorded an additional 30,000 gp in Demidius's miracle expenses, separate

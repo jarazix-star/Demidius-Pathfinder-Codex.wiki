@@ -37,6 +37,9 @@ with his own blood and Philomela's, in a prominent place aboard the ship.
 He has been spending extra time with Dom and Aristea, obsessively teaching
 Dom and showing Aristea his love.
 
+Later, Maarin tried therapy with [Dom](Dom), who then left the party. His
+reason for leaving is not established.
+
 ## Unresolved details
 
 Demidius's biological mother, the exact enchantment and its mechanics, the

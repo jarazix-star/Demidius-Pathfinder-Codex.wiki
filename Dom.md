@@ -29,6 +29,13 @@ After Philomela's attack, Demidius began spending extra time with Dom,
 becoming obsessive about teaching him. The subjects and methods of these
 lessons have not yet been recorded.
 
+## Departure from the party
+
+After these events, [Maarin](Maarin) tried therapy with Dom. Dom then left
+the party. What they discussed, why Dom left, where he went, and whether he
+remains in contact with Demidius have not been recorded. The sequence alone
+does not establish that the therapy caused his departure.
+
 ## Related pages
 
 - [The Ash Prophet](Ash-Prophet)

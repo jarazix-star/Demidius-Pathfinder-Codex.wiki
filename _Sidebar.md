@@ -20,6 +20,8 @@
 - [Apollo's Resurrection](Apollos-Resurrection)
 - [Flight from Theseus and the Fall of Aphrodite](Flight-from-Theseus-and-the-Fall-of-Aphrodite)
 - [Philomela's Attack on Demidius](Philomelas-Attack-on-Demidius)
+- [Argos](Argos)
+- [Jason](Jason)
 - [Theseus](Theseus)
 - [Obsidian Key](Obsidian-Key)
 - [Plane of the Apocalypse](Plane-of-the-Apocalypse)

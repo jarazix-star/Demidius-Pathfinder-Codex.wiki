@@ -135,10 +135,6 @@ erased from existence. Demidius paints the gods' battle, is overcome with
 rapture when Aphrodite appears, paints her, and collapses in horror when his
 grandmother dies.
 
-**Current campaign endpoint:** the party has beached on an unnamed island
-after escaping Theseus. Poseidon has fled wounded, and Aphrodite is gone for
-all time.
-
 Immediately afterward, [Philomela moved to kill Demidius](Philomelas-Attack-on-Demidius).
 She was revealed as a Hellknight assassin assigned to kill him if he became
 too powerful, rather than his biological mother. Aphrodite's enchantment had
@@ -147,8 +143,16 @@ Demidius's *heal* contingency saved him from the otherwise fatal attack.
 Aristea then killed Philomela with a bloody sneak attack. Demidius screamed
 and laughed in horror for hours, then became oddly calm. He prominently
 displayed his painting of Aphrodite, stained with his and Philomela's blood,
-aboard ship. He now spends extra time teaching Dom and showing Aristea his
-love, with an obsessive intensity. This is the latest confirmed endpoint.
+aboard ship. He spends extra time teaching Dom and showing Aristea his
+love, with an obsessive intensity.
+
+Afterward, [Maarin](Maarin) tried therapy with [Dom](Dom), and Dom left the
+party. The characters next investigated their "ship in a bottle" and used a
+ritual to free the vessel inside. It proved to be the famous [Argos](Argos),
+with a very aged [Jason](Jason) aboard. Jason, a more powerful Suzerain than
+Demidius, controlled Demidius, and a fight ensued. The control was broken,
+turning the tide of the fight. Jason fled, and the party claimed the Argos.
+The exact date and Jason's present whereabouts are unrecorded.
 
 ## Dated anchors
 
