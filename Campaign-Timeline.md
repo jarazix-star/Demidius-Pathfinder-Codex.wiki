@@ -183,8 +183,9 @@ confirmed cast, nor are the Accords' terms or the war's target recorded.
 Demidius then negotiated a truce by promising to bring
 [Echidna](Echidna) back within six months after the Culling ends. He
 proposed an Atlantis-like settlement and peace between land and sea;
-more than 20,000 sea peoples joined his cause. Neither Echidna's return
-nor construction of the settlement has been recorded.
+more than 20,000 sea peoples joined his cause. They also agreed to
+negotiate in good faith after Echidna's resurrection. Neither her return,
+those negotiations, nor construction of the settlement has been recorded.
 
 ## Dated anchors
 

@@ -279,7 +279,8 @@ Demidius negotiated a truce by promising to bring Echidna back within
 six months after the Culling ends. His vision of a new Atlantis-like
 settlement and peace between land and sea moved more than 20,000 sea
 peoples to join his cause. The settlement and Echidna's return remain
-unrecorded.
+unrecorded. The sea peoples also agreed to negotiate in good faith
+after Echidna's resurrection; those talks have not yet been recorded.
 
 ## Current optimization priorities
 

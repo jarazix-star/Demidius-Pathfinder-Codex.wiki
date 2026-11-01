@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-11-01 - Clarify post-resurrection negotiations
+
+- Recorded the sea peoples' agreement to negotiate in good faith after
+  Echidna's resurrection, separate from the active truce. The talks and
+  any lasting peace remain prospective.
+
 ## 2026-11-01 - Negotiate an undersea truce
 
 - Recorded Demidius's truce with the sea peoples, conditioned on his promise

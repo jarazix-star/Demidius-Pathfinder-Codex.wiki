@@ -42,7 +42,9 @@ volcanic activity at Lavawyn Point increased after Echidna's death.
 Much later, after the Black Tide Accords ended, Demidius negotiated a
 [truce with sea peoples](Undersea-War-Muster#demidius-negotiates-a-truce)
 by promising to bring Echidna back within six months after the Culling
-ends. Her return has not been recorded, and the method remains unknown.
+ends. The sea peoples also agreed to negotiate in good faith after her
+resurrection. Her return and those negotiations have not been recorded;
+the method of bringing her back remains unknown.
 
 The temple gate is marked with the words:
 

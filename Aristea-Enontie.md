@@ -132,6 +132,8 @@ Demidius subsequently negotiated a truce with the sea peoples and
 promised to bring Echidna back within six months after the Culling ends.
 More than 20,000 joined his cause. See the
 [undersea truce](Undersea-War-Muster#demidius-negotiates-a-truce).
+The sea peoples also agreed to negotiate in good faith after Echidna's
+resurrection; the talks remain prospective.
 
 ## Related pages
 

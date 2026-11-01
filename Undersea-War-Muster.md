@@ -30,6 +30,12 @@ already built or a permanent peace already achieved. More than **20,000**
 of the sea peoples were moved to join Demidius's cause. Their membership,
 leadership, deployment, and relationship to the Hekaton are unrecorded.
 
+The sea peoples also agreed to come to the negotiating table **in good
+faith after Echidna's resurrection**. That commitment is distinct from
+the present truce and does not establish that negotiations have begun,
+that a lasting peace has been signed, or that the proposed settlement
+will be built.
+
 The Accords' terms, how and when they ended, the war's original intended
 target, the coalition's total strength, and the fate of the Argos's wood
 remain unrecorded. The discovery confirmed war preparations, but the truce
