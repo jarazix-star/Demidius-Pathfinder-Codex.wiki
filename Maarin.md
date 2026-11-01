@@ -101,9 +101,12 @@ Maarin commands the *Matcha Frappuccino*, the Dawnrunner's sister ship. Before e
 
 The *Matcha Frappuccino* has nine named officers: Maarin, [Okeanikos](Okeanikos), [Alley](Alley), [Amparo Decoris Ignatius](Amparo-Decoris-Ignatius), [Tulip](Tulip), [Valax](Valax), Aelwyn, [Razin](Razin), and [Filius](Filius). Aelwyn is the bosun. Alley is a female goblin rogue, worshiper of Hermes, and Maarin's spymaster; she recently married Tulip. Tulip is the male gnome unicorn-bloodline sorcerer who serves as head chef and healer, and is both a demigod of Aphrodite and Demidius's half-brother. Valax is a pure mortal female hobgoblin fighter and former slave pit fighter who now holds five of the eight known pieces of the Shield of Ajax. Razin is an ifrit caster considered so gorgeous that he lives in a bubble. Filius is a very ancient male Oread, mortal god of the World Tree, Mystic Theurge, and current shipboard healer. The vessel also has a substantial recorded crew, magical upgrade suite, and siege battery. Exact duties for several officers and the ship's current mission remain to be documented. See [Matcha Frappuccino](Matcha-Frappuccino).
 
-## Dark Prophecies
+## Visions and Dark Prophecies
 
-Maarin's **Dark Prophecy** Fatal Flaw has produced (at least) four confirmed visions. Her actual first has not yet been recorded; what follows are the second through fourth, in order.
+Maarin's **Dark Prophecy** Fatal Flaw has produced at least four confirmed
+visions. Her actual first has not yet been recorded. The numbered visions
+below are the second through fourth; later visions are listed descriptively
+without assuming their numbering or source.
 
 ### Second: Okeanikos
 
@@ -121,13 +124,23 @@ The prophecy led the party to [Filius](Filius), identifying him with the stone-c
 
 Maarin received a vision of a future in which the group did not go to the Necropolis, leading to many deaths including [Prince Luis](Prince-Luis), though the Prince's men eventually rallied and defeated most of the undead while several of their leaders escaped. Shortly after the vision, [Hermes](Hermes) and [Persephone](Persephone) cursed [Siopi](Siopi) and [Demidius Thorne](Demidius-Thorne) directly, making clear that eliminating the Necropolis was their **penance**. See [Maarin's Fourth Dark Prophecy](Maarins-Fourth-Dark-Prophecy) for the full account — this is what motivated the [Necropolis Expedition](Necropolis-Expedition).
 
-### Newest supplied vision: Smokey's prismatic bullets
+### Later vision: Smokey's prismatic bullets
 
 After the Culling began, Maarin saw [Smokey Roberts](Smokey-Roberts) mining
 lethal prismatic ore in sealed suits, smelting it while visibly aging and
 sickening, and forging thirteen bullets glowing with ominous green light. The
 source did not give this vision an ordinal, so the record does not silently
 call it the fifth. See [Maarin's Prismatic Bullet Prophecy](Maarins-Prismatic-Bullet-Prophecy).
+
+### Later unnumbered vision: snipping and the Others
+
+After the party assembled a new ship, Maarin heard repeated snipping and
+three old women's voices warning of a fallen Sky, a suppressed Guardian,
+three earth shakings, and the Others' arrival. The speakers and referents
+remain unidentified, and no ordinal has been assigned to the vision.
+See [Maarin's Snipping Vision](Maarins-Snipping-Vision) for its full wording.
+Immediately afterward, the party received the
+[call to the Pumpkin-Patch Moon](Call-to-the-Pumpkin-Patch-Moon).
 
 ### Petition to Nereus
 
@@ -290,6 +303,7 @@ After the Crown closed [Terra Obscura](Terra-Obscura), Maarin separately reveale
 - [Maarin's Third Dark Prophecy](Maarins-First-Dark-Prophecy)
 - [Maarin's Fourth Dark Prophecy](Maarins-Fourth-Dark-Prophecy)
 - [Maarin's Prismatic Bullet Prophecy](Maarins-Prismatic-Bullet-Prophecy)
+- [Maarin's Snipping Vision](Maarins-Snipping-Vision)
 - [Necropolis Expedition](Necropolis-Expedition)
 - [The Party's Assault on the Necropolis](The-Partys-Assault-on-the-Necropolis)
 - [Prince Luis](Prince-Luis)

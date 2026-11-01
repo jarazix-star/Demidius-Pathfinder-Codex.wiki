@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-11-01 - Record Maarin's vision and the moon summons
+
+- Added Maarin's unnumbered snipping vision after the party assembled an
+  unnamed new ship, preserving the warning without treating it as fulfilled.
+- Added the gods' message about an unidentified outer-dimensional minor god,
+  a sincere Pumpkin Patch on a nearby inhabitable moon, promised blessings,
+  and the pantheons' competing champions. The party's answer is unrecorded.
+- Created symbolic art for both pages; neither depicts the unknown beings
+  or establishes a completed moon patch.
+
 ## 2026-11-01 - Record Hermes's hospitality trial
 
 - Added the party's encounter with an irritating traveler after the

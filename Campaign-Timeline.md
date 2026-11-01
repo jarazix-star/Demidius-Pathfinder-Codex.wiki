@@ -193,6 +193,17 @@ encounter proved to be a [trial of Hermes](Hermes-Hospitality-Trial).
 The travel means, any reward, and whether the man was Hermes or an agent
 remain unrecorded.
 
+After assembling a new ship whose name has not been supplied, the party
+prepared to travel on. Maarin received an unnumbered
+[vision](Maarins-Snipping-Vision): three old women's voices warned that
+“the others” would arrive after the Sky fell, the Guardian was suppressed,
+and the Earth shook thrice. Immediately afterward, each party member
+received [a message from their gods](Call-to-the-Pumpkin-Patch-Moon) about
+an unfamiliar minor god from an outer dimension, expected soon on a nearby
+inhabitable moon. The pantheons were sending champions to create a sincere
+Pumpkin Patch and seek its blessings during the Culling. The party's answer
+to the call and the prophecy's fulfillment are unrecorded.
+
 ## Dated anchors
 
 ### 0 P.A. — The Arrival

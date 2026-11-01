@@ -121,6 +121,13 @@ with their evidence labels in [Post-Culling Intelligence and Rumors](Post-Cullin
 The next confirmed ordered sequence is recorded in
 [Flight from Theseus and the Fall of Aphrodite](Flight-from-Theseus-and-the-Fall-of-Aphrodite).
 
+Later, the gods told the party that pantheons were sending champions to
+an inhabitable moon to create sincere Pumpkin Patches and seek blessings
+from an unfamiliar minor god during the Culling. See
+[Call to the Pumpkin-Patch Moon](Call-to-the-Pumpkin-Patch-Moon). This is
+the reported summons, not confirmation that the party accepted it or
+that any champion received a blessing.
+
 ## Related pages
 
 - [Grave Regent](Grave-Regent)
@@ -139,3 +146,4 @@ The next confirmed ordered sequence is recorded in
 - [Praxius's Tower](Praxius-Tower)
 - [Post-Culling Intelligence and Rumors](Post-Culling-Intelligence-and-Rumors)
 - [Flight from Theseus and the Fall of Aphrodite](Flight-from-Theseus-and-the-Fall-of-Aphrodite)
+- [Call to the Pumpkin-Patch Moon](Call-to-the-Pumpkin-Patch-Moon)

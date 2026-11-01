@@ -14,6 +14,10 @@ the trial was revealed, and any reward or further consequence have not been
 recorded. This event does not establish that the man was Hermes in disguise
 or alter the already recorded count of Demidius's earlier Hermes trials.
 
+The next recorded development came after the party assembled a new ship:
+[Maarin received a vision](Maarins-Snipping-Vision), followed by
+[a message from the gods](Call-to-the-Pumpkin-Patch-Moon).
+
 ## Related pages
 
 - [Hermes](Hermes)

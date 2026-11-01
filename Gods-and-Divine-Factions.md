@@ -265,6 +265,16 @@ Echidna is the mother of [Okeanikos](Okeanikos), a male mortal god with a gorgon
 
 The banned artifact *[The Mother's Lament](The-Mothers-Lament)* presents [Keto](Keto), [Echidna](Echidna), and [Gaia](Gaia) as three Mothers of Monsters whose children suffered divine assault, transformation, killing, and enslavement. After the Titans fell, the Olympian Council banned the book because it feared declining worship for Hades, Zeus, and Poseidon and increasing worship of the three mothers. The mothers' present alliance, organized cults, and relationship to the current divine factions remain unrecorded.
 
+## The pantheons' moon summons
+
+After Maarin's later vision, the party's gods announced an unfamiliar
+outer-dimensional minor god expected on a nearby inhabitable moon.
+According to the message, all pantheons were sending champions to make
+sincere Pumpkin Patches, seek blessings useful during the Culling, and
+possibly persuade the being to join their pantheon. The god's identity,
+status as a leshy deity or fey lord, and eventual allegiance are not
+confirmed. See [Call to the Pumpkin-Patch Moon](Call-to-the-Pumpkin-Patch-Moon).
+
 ## Source and change control
 
 Source workbook: `Godling Campaign Homebrew Bloodlines_Fatal Flaw Rules.xlsx`, sheets `Gods` and `Updated Gods`.

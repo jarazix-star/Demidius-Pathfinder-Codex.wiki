@@ -1,0 +1,38 @@
+# Call to the Pumpkin-Patch Moon
+
+![Symbolic concept art of a cultivated pumpkin patch beneath a moonlit sky](images/events/sincere-pumpkin-patch-moon-concept.png)
+
+*Interpretive view of a possible patch; the party has not been recorded creating one, and the unknown god is not depicted.*
+
+Immediately after [Maarin's snipping vision](Maarins-Snipping-Vision),
+every party member received a message from their gods. According to the
+message, a strange **minor god** had appeared in this world from an outer
+dimension. The gods believed it might be a god of leshys and some kind of
+fey lord; neither identity was confirmed.
+
+The message said the being could be summoned by creating a **sincere
+Pumpkin Patch**. Upon summoning, it would grant blessings and gifts to
+those present in the patch and to those people's allies and friends.
+The meaning of “sincere,” the summoning procedure, and the gifts' nature
+and limits have not been supplied. These are the gods' reported expectations,
+not effects the party has already witnessed.
+
+The god was expected to arrive soon on a nearby **inhabitable moon** and
+wait to be summoned. All the pantheons were sending champions to make a
+sincere Pumpkin Patch and seek its blessings. They hoped those blessings
+would advantage their champions during the Culling; ideally, a champion
+might also persuade the being to join that champion's pantheon.
+
+The message ended by asking whether the party would accept the gods' call.
+Their answer, whether they traveled to the moon, whether any patch has
+been created, the god's name and appearance, and its actual allegiance
+remain unrecorded. The report of its appearance from another dimension
+and its predicted arrival on the moon are preserved as stated; their
+precise sequence or cosmological meaning is not established.
+
+## Related pages
+
+- [Maarin's Snipping Vision](Maarins-Snipping-Vision)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)
+- [The Culling](The-Culling)
+- [Campaign Timeline](Campaign-Timeline)

@@ -287,6 +287,12 @@ a way to travel independently. This proved to be a
 [trial of Hermes](Hermes-Hospitality-Trial). No reward or change to
 Demidius's previously completed Hermes trial count has been established.
 
+After the party assembled a new ship, Maarin received an
+[ominous vision](Maarins-Snipping-Vision). The party then heard
+[a call from their gods](Call-to-the-Pumpkin-Patch-Moon) to compete to
+summon an unfamiliar minor god with a sincere Pumpkin Patch on a nearby
+inhabitable moon. The party's response remains unrecorded.
+
 ## Current optimization priorities
 
 Demidius should acquire *wandering weather* as soon as possible for mobile weather control aboard the [Dawnrunner](Dawnrunner). The third-party spell *billow the sail* is the strongest direct propulsion candidate if the GM approves it, because it explicitly increases sailing speed by 25%. *Calculated luck* is an A-rated conditional setup for encounters involving several caster-level checks, but Seven-Pipped Gem remains better for one pivotal check.
