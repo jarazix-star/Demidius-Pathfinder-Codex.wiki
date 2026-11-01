@@ -29,6 +29,14 @@ who possessed it beforehand remain unknown.
 
 > Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
 
+## A later hospitality trial
+
+After the undersea truce, the party welcomed a man who seemed to want to
+irritate them and gave him a means of traveling on his own. The encounter
+proved to be [a trial of Hermes](Hermes-Hospitality-Trial). The man's
+identity, any reward, and whether this trial affects Demidius's already
+completed three-trial count are unrecorded.
+
 ## Three boons for Apollo's resurrection
 
 Hermes gave [Demidius](Demidius-Thorne) **three boons** for blowing the

@@ -187,6 +187,12 @@ more than 20,000 sea peoples joined his cause. They also agreed to
 negotiate in good faith after Echidna's resurrection. Neither her return,
 those negotiations, nor construction of the settlement has been recorded.
 
+Afterward, the party met an irritating traveler but treated him with
+hospitality and gave him a way to continue traveling independently. The
+encounter proved to be a [trial of Hermes](Hermes-Hospitality-Trial).
+The travel means, any reward, and whether the man was Hermes or an agent
+remain unrecorded.
+
 ## Dated anchors
 
 ### 0 P.A. — The Arrival

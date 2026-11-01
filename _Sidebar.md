@@ -24,6 +24,7 @@
 - [Battle Against Jason](Battle-Against-Jason)
 - [Argos Voyage Toward the Burner's Territory](Argos-Voyage-Through-the-Burners-Territory)
 - [The Undersea War Muster and Truce](Undersea-War-Muster)
+- [Hermes's Hospitality Trial](Hermes-Hospitality-Trial)
 - [Cup of Greed](Cup-of-Greed)
 - [War God's Banner](War-Gods-Banner)
 - [Argos](Argos)

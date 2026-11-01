@@ -41,6 +41,9 @@ target, the coalition's total strength, and the fate of the Argos's wood
 remain unrecorded. The discovery confirmed war preparations, but the truce
 intervened before any large-scale war was recorded here.
 
+After this truce, the party's next recorded encounter was a
+[hospitality trial of Hermes](Hermes-Hospitality-Trial).
+
 ## Related pages
 
 - [Argos](Argos)

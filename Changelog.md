@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-11-01 - Record Hermes's hospitality trial
+
+- Added the party's encounter with an irritating traveler after the
+  undersea truce. They showed him hospitality and enabled him to travel
+  independently; it was revealed as a trial of Hermes.
+- Kept the man's identity, the means of travel, any reward, and any
+  relationship to Demidius's earlier three-trial count unresolved.
+
 ## 2026-11-01 - Clarify post-resurrection negotiations
 
 - Recorded the sea peoples' agreement to negotiate in good faith after
