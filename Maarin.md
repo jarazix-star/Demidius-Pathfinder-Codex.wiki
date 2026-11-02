@@ -6,6 +6,9 @@ Maarin is an 18th-level mistsoul undine warpriest and captain of the *Matcha Fra
 
 Maarin began with a different divine bloodline as a one-quarter godling. Through later boons she gained the strength of a demigod and was adopted by Persephone.
 
+After the party won the [Pumpkin-Patch Contest](Pumpkin-Patch-Contest),
+Maarin received the [Vestments of the Great Pumpkin](Vestments-of-the-Great-Pumpkin).
+
 Maarin was among the confirmed characters shipwrecked on [Sounon](Sounon) at the
 campaign's beginning. The entire shipwrecked group had spent ten years in
 magical stasis before awakening.

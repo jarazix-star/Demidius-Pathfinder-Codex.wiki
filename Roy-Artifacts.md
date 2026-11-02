@@ -15,9 +15,10 @@ is listed as signature equipment rather than declared an artifact.
 
 ## Confirmed artifacts
 
-No individually named artifact has yet been confirmed as Roy's personal
-property. This page is reserved for future discoveries without assigning
-party-held relics to him by inference.
+Roy received the [Mantle of Endless October](Mantle-of-Endless-October)
+after the Pumpkin-Patch Contest. Its preserved-leaf cloak grants major
+defenses, immunity to aging, immediate-action *dimension door*, *mind
+blank*, and a monthly autumn storm. Its first use has not been reported.
 
 ## Construct companion
 

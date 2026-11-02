@@ -10,7 +10,13 @@ Declan's death at the [Battle for Tradegulf](Battle-for-Tradegulf) left his seat
 
 Poseidon cursed the Shipbreaker Sea so that ordinary navigational instruments fail and clouds conceal the stars and moon each night. He also created fourteen magical compasses called **Wayfinders** that function despite the curse. At the beginning of the campaign, each council member held one Wayfinder and each member's second-in-command held another.
 
-This arrangement gives the Council practical control over reliable travel through the Isles. It also makes the instruments symbols of succession. Bloody Anne's history records that hiding her late husband's compass preserved his claim, and the heroes now use their possession of Declan's Wayfinder as part of their claim to his vacant lordship.
+This arrangement historically gave the Council practical control over
+reliable travel through the Isles. The party has now learned that the
+travel barrier is gone, but the effect on ordinary navigation and the
+Council's leverage has not been tested. The Wayfinders remain symbols
+of succession. Bloody Anne's history records that hiding her late
+husband's compass preserved his claim, and the heroes use possession
+of Declan's Wayfinder as part of their claim to his vacant lordship.
 
 Declan's death did not destroy a Wayfinder: the heroes possess his. [Sly](Sly) was Declan's second-in-command, but Sly died during the [Battle for Tradegulf](Battle-for-Tradegulf). Three attempts to resurrect Sly have failed, although Sly was explicitly not Culling-eligible. The current location and custody of the Wayfinder associated with Sly's office remain unrecorded. See [Campaign Setting](Campaign-Setting).
 

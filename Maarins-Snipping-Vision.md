@@ -20,6 +20,12 @@ shakings remain unknown. This is a vision and warning, not confirmation
 that its described events have already happened. Its source and whether
 it is another numbered Dark Prophecy have not been established.
 
+**Later development:** At the close of the latest reported session, the
+stars fell and the first of three earthquakes occurred. This resembles
+part of the vision's warning, but does not establish what “Sky Falls”
+means or confirm the Guardian's suppression, the remaining two quakes,
+or the Others' arrival. See the [Campaign Timeline](Campaign-Timeline).
+
 Immediately afterward, the party received [a message from their gods](Call-to-the-Pumpkin-Patch-Moon)
 about an unfamiliar minor god and a summoning opportunity on a nearby moon.
 

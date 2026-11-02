@@ -2,7 +2,9 @@
 
 ![Hera of the Lords of Order, goddess of nobility, law, water, and glory](images/deities/hera-arrival-v2.png)
 
-In the campaign's Lords of Order, **Hera is Lord of the Sea** and one of the faction's four primary gods.
+Hera was **Lord of the Sea** and one of the Lords of Order's four
+primary gods. Following the news of Zeus's death, she **joined the
+New Gods**. Whether she retains her former lordship is unrecorded.
 
 ## In Greek myth
 
@@ -14,8 +16,8 @@ Hera was queen of the gods, sister and wife of Zeus, and guardian of marriage an
 
 | Field | Recorded information |
 |---|---|
-| Post-Arrival faction or grouping | Lords of Order |
-| Rank and title | Primary god; Lord of the Sea |
+| Post-Arrival faction or grouping | New Gods; formerly Lords of Order |
+| Rank and title | Former primary god; Lord of the Sea (current title unconfirmed) |
 | Alignment | LN |
 | Domains or status | Water, Nobility, Law, Glory |
 

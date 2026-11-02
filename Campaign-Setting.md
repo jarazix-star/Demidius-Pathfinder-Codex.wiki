@@ -56,6 +56,12 @@ incompletely recorded.
 
 Poseidon cursed the **Shipbreaker Sea** approximately five hundred years ago:
 
+**Current status:** The party has learned that the barrier making
+travel through the Isles of Berres difficult is **gone**. It is not yet
+clear whether all the curse effects listed below have ended. They
+describe the historically confirmed conditions, not a verified
+post-barrier navigation test.
+
 - Ordinary compasses and navigational instruments do not function within it.
 - Clouds cover the stars and moon every night.
 - Conventional celestial navigation is therefore impossible after sunset.
@@ -79,7 +85,10 @@ Declan's death initially left six active council members, but Bloody Anne and Mo
 
 ## Cost of leaving the Isles
 
-Passage out of the Isles is exceptionally expensive. Travel from the unnamed capital costs approximately **25,000–50,000 gp per person**. The price reflects both the scarcity of Wayfinder-guided passage and the dangers of the Shipbreaker Sea.
+Historically, passage out of the Isles was exceptionally expensive.
+Travel from the unnamed capital cost approximately **25,000–50,000 gp
+per person**, reflecting both scarce Wayfinder-guided passage and the
+dangers of the Shipbreaker Sea. No post-barrier fare has been reported.
 
 Costs from other islands, cargo rates, ship prices, exemptions, and council tariffs have not been recorded.
 

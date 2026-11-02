@@ -13,7 +13,13 @@
 - **Aristea has returned in a new body.** Persephone accepted the Key of Daedalus and returned her as [Aristea Enontië](Aristea-Enontie), a permanently enlarged kobold. Her deceased elven incarnation remains recorded under [Aristea of the Shifting Tides](Aristea).
 - **Demidius's reach is outgrowing one adventuring party.** The Dawnrunner, Epic Leadership, divine alliances, and inherited demiplane all require officers, procedures, and security. The Key of Daedalus is no longer an available asset.
 - **Sounon is becoming the crews' shared home.** The campaign began there after Siopi, Maarin, Paradox, Kaelen, Alley, Tulip, and other survivors were shipwrecked and held in ten years of magical stasis. The island held many kuo-toa and an enslaved grippli population that included Bix. It will support both Demidius's and Maarin's crews, although its government, facilities, defenses, and exact anchorage arrangements remain undeveloped in the record.
-- **Travel through Berres is controlled.** Poseidon's curse disables ordinary navigation in the Shipbreaker Sea. The Council's fourteen Wayfinders make navigation, succession, and maritime access parts of the same political problem.
+- **Berres's travel barrier is gone.** Poseidon's curse historically
+  disabled ordinary navigation, giving the Council's fourteen
+  Wayfinders political and maritime importance. The effect of the
+  barrier's disappearance on travel remains to be established.
+- **End-of-days signs have appeared.** The stars fell, the first of
+  three earthquakes occurred, Fel fully killed Zeus—the Lord of the
+  Cosmos—and Hera joined the New Gods.
 
 ## The Culling
 

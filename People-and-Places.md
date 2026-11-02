@@ -366,11 +366,16 @@ An island domain within the Isles of Berres formerly ruled by Declan. It contain
 
 ### The Isles of Berres
 
-An expanding island kingdom ruled by the [Council of Seven](Council-of-Seven) and protected by its patron deity, Poseidon. The god cursed the Shipbreaker Sea so ordinary compasses fail and nightly clouds conceal the stars and moon. Fourteen Wayfinders overcome the curse; at the campaign's start, the seven Pirate Kings and Queens and their seven seconds each held one. Declan died, and Bloody Anne and Morrigan the Burner fell during the Culling, leaving four named living rulers while succession to their seats remains unresolved. Maarin considers the party's origin in the islands, her killing of Declan, and possession of his Wayfinder the basis of its claim to the Sunlit Chain. See [Campaign Setting](Campaign-Setting).
+An expanding island kingdom ruled by the [Council of Seven](Council-of-Seven) and protected by its patron deity, Poseidon. The god cursed the Shipbreaker Sea so ordinary compasses failed and nightly clouds concealed the stars and moon. Fourteen Wayfinders overcame the barrier; at the campaign's start, the seven Pirate Kings and Queens and their seven seconds each held one. The barrier is now reported gone, though the effects on ordinary navigation are untested. Declan died, and Bloody Anne and Morrigan the Burner fell during the Culling, leaving four named living rulers while succession to their seats remains unresolved. Maarin considers the party's origin in the islands, her killing of Declan, and possession of his Wayfinder the basis of its claim to the Sunlit Chain. See [Campaign Setting](Campaign-Setting).
 
 ### Shipbreaker Sea
 
-The cursed sea surrounding or encompassing the Isles of Berres. Ordinary navigational tools fail, and clouds hide the stars and moon every night. Sailors without a Wayfinder must rely on landmark maps, visible island hopping, supernatural navigators, or vulnerable outpost lanes. See [Campaign Setting](Campaign-Setting).
+The sea surrounding or encompassing the Isles of Berres. Historically,
+ordinary navigational tools failed and clouds hid the stars and moon
+every night. Sailors without a Wayfinder relied on landmark maps,
+visible island hopping, supernatural navigators, or vulnerable outpost
+lanes. The travel barrier is now reported gone, but its practical
+effects are not yet confirmed. See [Campaign Setting](Campaign-Setting).
 
 ### Nysia
 

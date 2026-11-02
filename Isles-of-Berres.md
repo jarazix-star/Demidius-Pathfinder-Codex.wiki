@@ -6,6 +6,13 @@ The **Isles of Berres** are the great western archipelago of [Zatera](Zatera), s
 
 [Poseidon](Poseidon) is the patron deity of the Isles. His curse disrupts ordinary compasses and other navigational instruments, while clouds conceal the moon and stars at night. Fourteen magical Wayfinders were created to pierce that curse: one for each of the seven Pirate Lords and one for each lord's second-in-command.
 
+**Latest report:** The party learned that the barrier making travel
+through the Isles difficult is now **gone**. Whether this means every
+component of Poseidon's navigation curse has ended, and how ordinary
+navigation now behaves, have not yet been established. The account
+below describes the historical barrier and the conditions under which
+the Wayfinders became valuable.
+
 ## Mapped regions within the Isles
 
 | Map or region | What it establishes |
@@ -53,7 +60,12 @@ Known methods of travel through the Isles include:
 4. Following outpost lanes whose anchored ships or floating settlements remain within a day's travel of one another.
 5. Using a Wayfinder or another artifact capable of bypassing Poseidon's curse, such as the [Scepter of Keto](Scepter-of-Keto).
 
-Because reliable navigation is so scarce, many islands have developed in isolation over centuries. Separate communities, languages, customs, myths, and political arrangements can exist only a short voyage apart.
+Because reliable navigation was so scarce, many islands developed in
+isolation over centuries. Separate communities, languages, customs,
+myths, and political arrangements can exist only a short voyage apart.
+The barrier's reported disappearance may change future travel and
+political control, but its practical effects remain untested in the
+record.
 
 ## Political structure
 

@@ -23,6 +23,12 @@ P.A. means **Post-Arrival**. **Fel's** crossing into Zatera from the Outer Realm
 
 Fel's exact arrival date, purpose, route into Zatera, actions after arrival, and the fate and current activity of the other outsiders who came with him have not yet been recorded.
 
+## Latest reported act
+
+The party learned that Fel had **fully killed [Zeus](Zeus), the Lord
+of the Cosmos**. The circumstances and method of the killing have
+not been supplied.
+
 ## Open details
 
 - Fel's appearance, size, age, and abilities beyond being a primordial blue dragon.
@@ -31,7 +37,7 @@ Fel's exact arrival date, purpose, route into Zatera, actions after arrival, and
 - The identity, goals, and current whereabouts of [Hastur](Hastur) (the Yellow King) and any other outsiders who arrived with Fel.
 - Fel's role in founding or joining the Lords of Order.
 - Fel's relationships with Kronos, Zeus, Alexander, and the other faction members.
-- Fel's current goals and relationship to the heroes.
+- Fel's current goals and relationship to the heroes after the reported killing.
 
 ## Related pages
 

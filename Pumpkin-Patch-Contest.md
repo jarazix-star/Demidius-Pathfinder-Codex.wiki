@@ -8,6 +8,8 @@ Following [the gods' call](Call-to-the-Pumpkin-Patch-Moon), six teams entered
 a contest on the inhabitable moon to be judged by the **Pumpkin Prince**.
 The Prince's nature and full judging criteria remain unrecorded. He
 ultimately **chose the party's grove as the winner**.
+The participants received extraordinary gifts, and the **Great Pumpkin
+arrived at the end**. Demidius convinced him to join the **New Gods**.
 
 ## The six teams
 
@@ -83,9 +85,19 @@ The Prince chose **the party's grove as the contest winner**. The exact
 timing of the Eclipse attack relative to the final announcement was not
 supplied.
 
+## Gifts and the Great Pumpkin's arrival
+
+The GM's notes name gifts for [Demidius](Pumpkin-Kings-Gourd),
+[Roy](Mantle-of-Endless-October), [Okeanikos](Heart-of-the-Harvest),
+[Aristea](Crown-of-the-Arch-Pumpkin-Mage), and [Maarin](Vestments-of-the-Great-Pumpkin).
+A separate golden-seed necklace, [the Great Pumpkin's Blessing](Great-Pumpkins-Blessing),
+is headed “The Pumpkin Prince's Gift”; its recipient and any proposed
+cohort relationship with Roy are being confirmed. The Great Pumpkin
+arrived **after the gifts** and joined the New Gods after Demidius
+persuaded him. The precise presenter of each gift has not been stated.
+
 The exact number of *time stop* castings, the plot's final appearance,
-the other teams' full designs, and any prize or blessing awarded for
-the win are unrecorded.
+the other teams' full designs, and the gifts' later use are unrecorded.
 
 ## Related pages
 
@@ -93,3 +105,4 @@ the win are unrecorded.
 - [Campaign Timeline](Campaign-Timeline)
 - [Gods and Divine Factions](Gods-and-Divine-Factions)
 - [Battle for the Leshy Judges](Battle-for-the-Leshy-Judges)
+- [Great Pumpkin](Great-Pumpkin)

@@ -50,7 +50,11 @@ The map names several major bodies of water and maritime regions:
 - **Rochthal Gulf** — gulf on the southern coast of northern Lodingen.
 - **The Ority Sea** — northeastern waters between Teecen and Yalta.
 
-The world map provides broad orientation rather than reliable sailing routes. The Shipbreaker Sea in particular still requires Wayfinders, landmark navigation, visible island hopping, supernatural navigation, or outpost lanes.
+The world map provides broad orientation rather than reliable sailing
+routes. Historically, the Shipbreaker Sea required Wayfinders,
+landmark navigation, visible island hopping, supernatural navigation,
+or outpost lanes. The travel barrier is now reported gone; its practical
+effect on navigation remains untested in the record.
 
 ## Named world landmarks
 

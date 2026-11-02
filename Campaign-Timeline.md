@@ -235,10 +235,29 @@ Prince then judged the party's grove first and the other two remaining
 groves afterward. Eclipse attempted to control his mind, failed, and
 fled when he attacked. Justidious's team of undead and a few living
 members made a great cake, but their grove was too frightening. The
-Prince chose the party's grove as the winner; any prize or blessing
-remains unrecorded. See
+Prince chose the party's grove as the winner. The group received
+[extraordinary gifts](Pumpkin-Patch-Contest#gifts-and-the-great-pumpkins-arrival),
+and the [Great Pumpkin](Great-Pumpkin) arrived at the end. Demidius
+persuaded him to join the New Gods. See
 [Battle for the Leshy Judges](Battle-for-the-Leshy-Judges) and
 [The Pumpkin-Patch Contest](Pumpkin-Patch-Contest).
+
+### Closing events of the latest session — the stars fall
+
+After the contest, the party learned that the barrier which had made
+travel through the [Isles of Berres](Isles-of-Berres) difficult was
+**gone**. The stars fell, and the **first of three earthquakes**
+occurred. The party also learned that [Fel](Fel) had **fully killed
+[Zeus](Zeus), the Lord of the Cosmos**.
+[Hera](Hera) joined the **New Gods**. These events made the approach
+of the end of days seem imminent, but its timing and the nature of the
+falling stars are not yet recorded.
+
+This is the latest reported sequence, not a declaration that the Culling
+or the campaign has ended. It may relate to [Maarin's Snipping
+Vision](Maarins-Snipping-Vision), but the Guardian's suppression, the
+other two earthquakes, and the Others' arrival have **not** been
+confirmed.
 
 ## Dated anchors
 

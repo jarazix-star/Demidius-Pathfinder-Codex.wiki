@@ -48,29 +48,33 @@ These beings crossed into Zatera at the Arrival and stand outside the Greek-deri
 | [Leto](Leto) | N | Family, Healing, Retribution, Curse |
 | [Eleos](Eleos) | NG | Good, Healing, Renewal, Purity |
 | [Pik](Pik) | CE | Not yet recorded |
+| [Great Pumpkin](Great-Pumpkin) | Not recorded | Joined after Demidius persuaded him at the Pumpkin-Patch Contest; domains unrecorded |
+| [Hera](Hera) | LN | Water, Nobility, Law, Glory; joined after Zeus's reported death |
 
 ## Lords of Order
 
 **Campaign relationship:** confirmed enemy faction already fought by the group.
+The roster below preserves its historical composition. In the latest
+report, [Zeus](Zeus) was fully killed and [Hera](Hera) left to join
+the New Gods. No successors to their former lordships have been named.
 
 ### The Four Lords
 
-Four primary gods define the faction through an elemental division of the world:
+Four primary gods historically defined the faction through an elemental
+division of the world:
 
-| Primary god | Lordship | Further nature |
+| Primary god | Former lordship | Current recorded status |
 |---|---|---|
-| [Zeus](Zeus) | Lord of the Air | — |
-| [Hera](Hera) | Lord of the Sea | — |
-| [Fel](Fel) | Lord of the Underworld | Primordial blue dragon |
-| [Alexander](Alexander) | Lord of the Earth | Primordial silver dragon; ruled Lodingen for centuries through his mortal avatar |
+| [Zeus](Zeus) | Lord of the Air; Lord of the Cosmos | Fully killed by Fel in the latest report |
+| [Hera](Hera) | Lord of the Sea | Joined the New Gods; current title unconfirmed |
+| [Fel](Fel) | Lord of the Underworld | Primordial blue dragon; killed Zeus, the Lord of the Cosmos |
+| [Alexander](Alexander) | Lord of the Earth | Primordial silver dragon; killed during the Culling and cannot be resurrected for 50 years |
 
 The remaining members listed below belong to the Lords of Order but are not among these four primary gods.
 
 | God | Alignment | Domains |
 |---|---|---|
 | [Fel](Fel) | LE | Magic, Death, Knowledge, Scalykind |
-| [Zeus](Zeus) | LN | Nobility, Air, Law, Strength |
-| [Hera](Hera) | LN | Water, Nobility, Law, Glory |
 | [Alexander](Alexander) | LN | Earth, Protection, War, Tyranny |
 | [Demeter](Demeter) | LG | Community, Healing, Animal, Famine, Plant, Seasons |
 | [Nike](Nike) | LN | Glory, War, Luck, Strength |
@@ -271,15 +275,18 @@ After Maarin's later vision, the party's gods announced an unfamiliar
 outer-dimensional minor god expected on a nearby inhabitable moon.
 According to the message, all pantheons were sending champions to make
 sincere Pumpkin Patches, seek blessings useful during the Culling, and
-possibly persuade the being to join their pantheon. The god's identity,
-status as a leshy deity or fey lord, and eventual allegiance are not
-confirmed. See [Call to the Pumpkin-Patch Moon](Call-to-the-Pumpkin-Patch-Moon).
+possibly persuade the being to join their pantheon. The being was later
+known as the [Great Pumpkin](Great-Pumpkin). Whether he is formally a
+leshy deity or fey lord remains unconfirmed. See
+[Call to the Pumpkin-Patch Moon](Call-to-the-Pumpkin-Patch-Moon).
 
 Six teams later attended the [Pumpkin-Patch Contest](Pumpkin-Patch-Contest)
 to be judged by the Pumpkin Prince. Their named delegations and the
 party's construction are recorded there. The Pumpkin Prince chose the
-party's grove as the winner; any blessing awarded and the unfamiliar
-god's allegiance remain unrecorded.
+party's grove as the winner. The participants received major gifts, and
+the Great Pumpkin arrived at the end. Demidius persuaded him to join
+the **New Gods**. The precise timing and presenter of each gift are
+unrecorded; the New Gods affiliation is confirmed.
 
 ## Source and change control
 

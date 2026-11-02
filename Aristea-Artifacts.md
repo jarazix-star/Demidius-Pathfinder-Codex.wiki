@@ -9,6 +9,13 @@ sheet confirms what returned with her.
 
 ## Confirmed artifact
 
+### Crown of the Arch Pumpkin Mage
+
+Aristea Enontië received the [Crown of the Arch Pumpkin Mage](Crown-of-the-Arch-Pumpkin-Mage)
+after the Pumpkin-Patch Contest. Its GM-described bonuses, extra spells,
+and monthly and once-per-lifetime miracles are recorded on the item
+page; no use has yet been reported.
+
 ### Gloves of Sense Vitals
 
 ![Gloves of Sense Vitals](images/artifacts/gloves-of-sense-vitals.png)

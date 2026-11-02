@@ -18,6 +18,7 @@ that merely resemble objects.
 | [Glasses of Beaumont](Glasses-of-Beaumont) | Alignment revelation and *true seeing* | Active gift from [Queen Lidda Beaumont](Queen-Lidda-Beaumont) |
 | [Deck of Many Things](Deck-of-Many-Things) | Reality-altering draws | Held but untouched |
 | [Horn of Resnik](Horn-of-Resnik) | Resurrected the dead Apollo | Used after Pyroth's defeat; whether consumed remains unrecorded |
+| [The Pumpkin King's Gourd](Pumpkin-Kings-Gourd) | Unlimited nonliving storage, healing pumpkins, provisions, and periodic magic items | Awarded after the Pumpkin-Patch Contest; food-waste condition |
 
 ## Former artifact
 

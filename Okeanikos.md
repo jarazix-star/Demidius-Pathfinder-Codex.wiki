@@ -8,6 +8,10 @@ During the second-day [battle for the leshy judges](Battle-for-the-Leshy-Judges)
 Okeanikos and Maarin each nearly died twice. Aristea ultimately
 teleported the group away; their later condition is unrecorded.
 
+Okeanikos received the [Heart of the Harvest](Heart-of-the-Harvest) after
+the party won the Pumpkin-Patch Contest. Its powers require implantation;
+whether he has undergone the procedure is not yet recorded.
+
 ## Character identity
 
 | Field | Confirmed information |

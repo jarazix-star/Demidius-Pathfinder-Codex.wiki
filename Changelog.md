@@ -1,5 +1,26 @@
 # Changelog
 
+## 2026-11-01 - Record the latest end-of-days signs
+
+- Added the closing events of the latest session to the campaign timeline:
+  the Berres travel barrier gone, falling stars, the first of three
+  earthquakes, Fel's killing of Zeus (the Lord of the Cosmos), and
+  Hera joining the New Gods.
+- Updated the vision, geography, navigation, Culling, and divine faction
+  records. Kept the Guardian, remaining quakes, Others, and practical
+  effects of the barrier's disappearance unconfirmed.
+
+## 2026-11-01 - Record the contest gifts and the Great Pumpkin
+
+- Recorded the six artifact gifts described in the GM's notes, with dedicated
+  pages and original illustrations. Left the golden-seed necklace's recipient
+  and any cohort relationship with Roy marked for confirmation.
+- Recorded the Great Pumpkin's arrival after the gifts and Demidius's
+  successful invitation to join the New Gods; linked the contest, timeline,
+  faction record, artifact index, character pages, and sidebar.
+- Created an original Great Pumpkin illustration using the user's miniature
+  only as a visual reference. The miniature photo is not published.
+
 ## 2026-11-01 - Record the Pumpkin-Patch Contest result
 
 - Justidious's undead and a few living teammates made an excellent cake,

@@ -201,7 +201,11 @@ Some landmasses continue beyond the edges of the supplied map. The listed names 
 
 The Chain contains numerous small islands, rocks, reefs, coves, passes, and visible landmarks. This density may make landmark navigation and line-of-sight island hopping more practical here than in open portions of the [Shipbreaker Sea](Campaign-Setting#The-Shipbreaker-Sea). It also creates opportunities for hidden anchorages, ambushes, fortified passages, outpost lanes, and competing local cultures.
 
-Declan's Wayfinder remains strategically decisive. The map provides landmarks, but Poseidon's curse still disables ordinary compasses and hides the stars and moon each night.
+Declan's Wayfinder remains a succession symbol. Historically it was
+strategically decisive for navigation: the map provides landmarks, but
+Poseidon's curse disabled ordinary compasses and hid the stars and
+moon each night. The travel barrier is now reported gone; the
+Wayfinder's remaining practical advantage is untested.
 
 ## Sounon within the Chain
 

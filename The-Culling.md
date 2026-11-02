@@ -56,6 +56,7 @@ This ledger records the major Culling losses currently confirmed by the campaign
 | Darkness | Killed |
 | [Apollo](Apollo) | Died; later resurrected by Demidius using the Horn of Resnik |
 | [Artemis](Artemis) | Dead temporarily |
+| [Zeus](Zeus) | Lord of the Cosmos; fully killed by Fel after the Pumpkin-Patch Contest; possibility of return unrecorded |
 | [Aphrodite](Aphrodite) | Smote and permanently erased from existence during the island clash after Theseus's pursuit |
 | [Poseidon](Poseidon) | Wounded during the same clash and fled |
 | Smokey Roberts's territory / Berres mainland | Approximately **90% of the population killed** by a plague inflicted by Apollo upon Apollo's death |
@@ -121,12 +122,14 @@ with their evidence labels in [Post-Culling Intelligence and Rumors](Post-Cullin
 The next confirmed ordered sequence is recorded in
 [Flight from Theseus and the Fall of Aphrodite](Flight-from-Theseus-and-the-Fall-of-Aphrodite).
 
-Later, the gods told the party that pantheons were sending champions to
-an inhabitable moon to create sincere Pumpkin Patches and seek blessings
-from an unfamiliar minor god during the Culling. See
-[Call to the Pumpkin-Patch Moon](Call-to-the-Pumpkin-Patch-Moon). This is
-the reported summons, not confirmation that the party accepted it or
-that any champion received a blessing.
+Later, the party answered the gods' summons to an inhabitable moon,
+entered the [Pumpkin-Patch Contest](Pumpkin-Patch-Contest), won it, and
+received gifts. [The Great Pumpkin](Great-Pumpkin) subsequently joined
+the New Gods. The latest reported session ended with the Isles of
+Berres travel barrier gone, falling stars, and the first of three
+earthquakes. Fel fully killed Zeus, the Lord of the Cosmos, and Hera
+joined the New Gods. The Culling's endpoint
+has not been reported.
 
 ## Related pages
 

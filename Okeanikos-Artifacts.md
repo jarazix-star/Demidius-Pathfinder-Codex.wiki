@@ -18,9 +18,11 @@ names, mechanics, origins, and artifact status have not yet been established.
 
 ## Confirmed artifacts
 
-No individually named artifact has yet been confirmed as Okeanikos's personal
-property. His page remains ready for future discoveries without converting
-visual props into unsupported campaign mechanics.
+Okeanikos received the [Heart of the Harvest](Heart-of-the-Harvest)
+after the Pumpkin-Patch Contest. Its extensive vitality and renewal
+powers require implantation in a bearer's chest. Whether Okeanikos
+implanted it in himself or anyone else is not recorded; receipt alone
+does not activate its bearer benefits.
 
 ## Related pages
 

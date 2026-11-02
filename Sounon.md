@@ -19,7 +19,14 @@
 | Associated ships | *Dawnrunner* and *Matcha Frappuccino* |
 | Long-term function | Home base for the two captains, their officers, and their crews |
 
-Sounon's role joins two otherwise independent galleons and command structures around a common home. Reliable access is a strategic concern because Poseidon's curse prevents ordinary compass and nighttime celestial navigation throughout the [Shipbreaker Sea](Campaign-Setting#The-Shipbreaker-Sea). The settlement, naval, defensive, and political arrangements needed to support that role have not yet been recorded.
+Sounon's role joins two otherwise independent galleons and command
+structures around a common home. Reliable access was a strategic
+concern because Poseidon's curse prevented ordinary compass and
+nighttime celestial navigation throughout the [Shipbreaker
+Sea](Campaign-Setting#The-Shipbreaker-Sea). The travel barrier is now
+reported gone, but the practical effect on navigation is untested. The
+settlement, naval, defensive, and political arrangements needed to
+support Sounon have not yet been recorded.
 
 ## The opening shipwreck and ten-year stasis
 

@@ -35,6 +35,9 @@ life*. Aristea dispelled the influence and teleported the group away.
 Demidius subsequently resurrected Roy. The method and cost are
 unrecorded. See [Battle for the Leshy Judges](Battle-for-the-Leshy-Judges).
 
+After the party won the contest, Roy received the
+[Mantle of Endless October](Mantle-of-Endless-October).
+
 ## Appearance
 
 Roy's last recorded iconic appearance depicts a slender, masculine-presenting figure with pointed ears, warm brown skin, short curly **black hair with selective pink and purple dyed sections**, jewelry, and confident stage presence. The dye is concentrated through parts of the curls rather than dividing the hair into broad color blocks. He wears an elaborate purple, pink, and gold performance ensemble decorated with hearts, lace, embroidery, flowing fabric, and white boots.

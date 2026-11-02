@@ -1,5 +1,8 @@
 # Aristea Enontië
 
+After the party won the [Pumpkin-Patch Contest](Pumpkin-Patch-Contest),
+Aristea received the [Crown of the Arch Pumpkin Mage](Crown-of-the-Arch-Pumpkin-Mage).
+
 ## Escape from the leshy judges' battle
 
 When the party's defense of the leshy judges turned disastrous, Roz of

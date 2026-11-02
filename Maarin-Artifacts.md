@@ -6,6 +6,11 @@ This is [Maarin](Maarin)'s dedicated artifact and signature-equipment collection
 
 ## Campaign artifact association
 
+Maarin received the [Vestments of the Great Pumpkin](Vestments-of-the-Great-Pumpkin)
+after the Pumpkin-Patch Contest. The golden, orange-enamel full plate
+has the GM-described defenses and weekly sincere-patch sanctuary.
+No use has yet been reported.
+
 ### Scepter of Keto
 
 Maarin is strongly associated with the [Scepter of Keto](Scepter-of-Keto). The party recovered

@@ -25,6 +25,24 @@ visually iconic equipment whose magical properties have not yet been recorded.
 
 ## At a glance
 
+### Pumpkin-Patch Contest gifts
+
+The winning party and the Pumpkin Prince received six gifts recorded in the
+GM's notes. The [Great Pumpkin](Great-Pumpkin) arrived afterward and joined
+the New Gods. Gift receipt does not establish that every item's powers were
+activated.
+
+| Recipient in the notes | Gift |
+|---|---|
+| [Demidius](Demidius-Thorne) | [Pumpkin King's Gourd](Pumpkin-Kings-Gourd) |
+| [Roy](Roy) | [Mantle of Endless October](Mantle-of-Endless-October) |
+| [Okeanikos](Okeanikos) | [Heart of the Harvest](Heart-of-the-Harvest) |
+| Pumpkin Prince (recipient to confirm) | [Great Pumpkin's Blessing](Great-Pumpkins-Blessing) |
+| [Aristea](Aristea-Enontie) | [Crown of the Arch Pumpkin Mage](Crown-of-the-Arch-Pumpkin-Mage) |
+| [Maarin](Maarin) | [Vestments of the Great Pumpkin](Vestments-of-the-Great-Pumpkin) |
+
+### Other defining assets
+
 | Asset | Origin | Defining capability | Enduring concern |
 |---|---|---|---|
 | [Seven-Pipped Gem](Seven-Pipped-Gem) | Hermes's custom progression | Post-roll luck on any d20 roll | Immediate-action timing and daily uses |

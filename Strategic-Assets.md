@@ -20,7 +20,7 @@ These assets change what the party can attempt at campaign scale. Their value in
 | Hermes's Boots of Speed | Divine gift | Free-action spell acceleration and DC spike | Active | Scarce encounter-defining uses |
 | Eyebrow Piercing of Confidence | Legendary item | Mental ability scores and Charisma scaling | Active | Raises all Fatal Flaw DCs |
 | Seven-Pipped Gem | Divine ability | Post-roll certainty on pivotal d20 checks | Active | Immediate-action conflict and daily limit |
-| Declan's Wayfinder | Magical compass and succession symbol | Functions in the cursed Shipbreaker Sea; supports a claim to the Sunlit Chain | Held by the heroes after Tradegulf | One of only fourteen; rival claimants |
+| Declan's Wayfinder | Magical compass and succession symbol | Historically functioned through the Berres travel barrier; supports a claim to the Sunlit Chain | Held by the heroes after Tradegulf; barrier now reported gone | One of only fourteen; remaining navigation advantage untested; rival claimants |
 | [Scepter of Keto](Scepter-of-Keto) | Navigation artifact | Bypasses Poseidon's navigation spell and overcame the supercharged losing-the-way curse for Maarin | Operational after Stormspire; later custody unrecorded | Exact activation, fleet capacity, limits, custody, and consequences remain unknown |
 | [Blood of the Lernaean Hydra](Blood-of-the-Lernaean-Hydra) | Unique campaign poison | Opening save versus death followed by extreme Constitution damage | Demidius holds 2 doses; account identifies 10 vials | Catastrophic contamination and unresolved adjudication details |
 | [The Mother's Lament](The-Mothers-Lament) | Banned campaign artifact | Religious history capable of shifting worship and divine legitimacy | Existence confirmed; custody and powers unknown | Olympian suppression, legal exposure, divine retaliation, textual manipulation |
@@ -114,9 +114,19 @@ The [Old Nysia](Old-Nysia) map provides a historical geographic framework for th
 
 ## Wayfinders and maritime access
 
-Poseidon's fourteen Wayfinders are the only recorded compasses that function normally in the Shipbreaker Sea. At the campaign's beginning, the seven Pirate Kings and Queens and their seven seconds each controlled one. Declan's Wayfinder is now held by the heroes.
+Poseidon's fourteen Wayfinders were the only recorded compasses that
+functioned normally through the Shipbreaker Sea's travel barrier. At
+the campaign's beginning, the seven Pirate Kings and Queens and their
+seven seconds each controlled one. Declan's Wayfinder is now held by
+the heroes. The barrier is reported gone; whether ordinary compasses
+now work normally remains untested.
 
-The instrument provides reliable navigation where ordinary tools fail, can enable routes that otherwise cost 25,000–50,000 gp per passenger to leave from the capital, and carries succession significance. Its security is therefore a strategic priority. See [Campaign Setting](Campaign-Setting).
+Historically, the instrument provided reliable navigation where
+ordinary tools failed and enabled routes otherwise costing
+25,000–50,000 gp per passenger to leave from the capital. It still
+carries succession significance. Its navigation advantage and security
+priority should be reassessed once the effects of the vanished barrier
+are known. See [Campaign Setting](Campaign-Setting).
 
 ## Scepter of Keto
 

@@ -307,7 +307,11 @@ were meant to trick-or-treat at each grove, but Demidius offered them
 Dionysus wine as their “treat.” Too drunk to continue, they stayed
 inside the party's grove, away from the danger outside.
 The Pumpkin Prince later chose the party's grove as the
-[contest winner](Pumpkin-Patch-Contest); any prize remains unrecorded.
+[contest winner](Pumpkin-Patch-Contest). Demidius received
+[the Pumpkin King's Gourd](Pumpkin-Kings-Gourd), an unlimited
+extradimensional store and source of healing pumpkins, provisions, and
+periodic magic items. After the gifts, the [Great Pumpkin](Great-Pumpkin)
+arrived, and Demidius convinced him to join the New Gods.
 
 ## Current optimization priorities
 
