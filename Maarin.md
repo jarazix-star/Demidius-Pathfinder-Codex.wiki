@@ -141,6 +141,9 @@ remain unidentified, and no ordinal has been assigned to the vision.
 See [Maarin's Snipping Vision](Maarins-Snipping-Vision) for its full wording.
 Immediately afterward, the party received the
 [call to the Pumpkin-Patch Moon](Call-to-the-Pumpkin-Patch-Moon).
+At the subsequent [Pumpkin-Patch Contest](Pumpkin-Patch-Contest), Maarin
+used her growth abilities to cultivate the party's plants with
+exceptional success.
 
 ### Petition to Nereus
 

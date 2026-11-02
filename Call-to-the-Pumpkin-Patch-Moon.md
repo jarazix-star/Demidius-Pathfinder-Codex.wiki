@@ -2,7 +2,7 @@
 
 ![Symbolic concept art of a cultivated pumpkin patch beneath a moonlit sky](images/events/sincere-pumpkin-patch-moon-concept.png)
 
-*Interpretive view of a possible patch; the party has not been recorded creating one, and the unknown god is not depicted.*
+*Interpretive view of a moon patch, not an exact depiction of the party's later construction; the unknown god is not depicted.*
 
 Immediately after [Maarin's snipping vision](Maarins-Snipping-Vision),
 every party member received a message from their gods. According to the
@@ -24,9 +24,9 @@ would advantage their champions during the Culling; ideally, a champion
 might also persuade the being to join that champion's pantheon.
 
 The message ended by asking whether the party would accept the gods' call.
-Their answer, whether they traveled to the moon, whether any patch has
-been created, the god's name and appearance, and its actual allegiance
-remain unrecorded. The report of its appearance from another dimension
+The party subsequently took part in the [Pumpkin-Patch Contest](Pumpkin-Patch-Contest)
+on the moon. The god's name, appearance, and actual allegiance remain
+unrecorded. The report of its appearance from another dimension
 and its predicted arrival on the moon are preserved as stated; their
 precise sequence or cosmological meaning is not established.
 
@@ -36,3 +36,4 @@ precise sequence or cosmological meaning is not established.
 - [Gods and Divine Factions](Gods-and-Divine-Factions)
 - [The Culling](The-Culling)
 - [Campaign Timeline](Campaign-Timeline)
+- [The Pumpkin-Patch Contest](Pumpkin-Patch-Contest)

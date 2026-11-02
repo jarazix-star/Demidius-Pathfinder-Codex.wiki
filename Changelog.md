@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-11-01 - Record the Pumpkin-Patch Contest
+
+- Added the six competing teams and the Pumpkin Prince as judge, without
+  assuming the contest's result or the Prince's identity.
+- Recorded the party's fortified plot, irrigation, trees, mythic time,
+  Roy's lyre, Maarin's cultivation, and Demidius's exceptional art.
+- Confirmed Garag as the Dogs of War champion and the Titans' Leo as a
+  different person from Hermes's deceased former champion. Clarified that
+  Demidius built buildings in the grove and harvest-festival paintings
+  with 20,000 gp in raw materials; the payer remains unspecified.
+
 ## 2026-11-01 - Record Maarin's vision and the moon summons
 
 - Added Maarin's unnumbered snipping vision after the party assembled an

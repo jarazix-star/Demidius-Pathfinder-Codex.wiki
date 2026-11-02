@@ -275,6 +275,11 @@ possibly persuade the being to join their pantheon. The god's identity,
 status as a leshy deity or fey lord, and eventual allegiance are not
 confirmed. See [Call to the Pumpkin-Patch Moon](Call-to-the-Pumpkin-Patch-Moon).
 
+Six teams later attended the [Pumpkin-Patch Contest](Pumpkin-Patch-Contest)
+to be judged by the Pumpkin Prince. Their named delegations and the
+party's construction are recorded there; the judgment and the unfamiliar
+god's allegiance remain unrecorded.
+
 ## Source and change control
 
 Source workbook: `Godling Campaign Homebrew Bloodlines_Fatal Flaw Rules.xlsx`, sheets `Gods` and `Updated Gods`.

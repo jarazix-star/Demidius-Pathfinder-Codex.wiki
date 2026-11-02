@@ -291,7 +291,11 @@ After the party assembled a new ship, Maarin received an
 [ominous vision](Maarins-Snipping-Vision). The party then heard
 [a call from their gods](Call-to-the-Pumpkin-Patch-Moon) to compete to
 summon an unfamiliar minor god with a sincere Pumpkin Patch on a nearby
-inhabitable moon. The party's response remains unrecorded.
+inhabitable moon. Demidius joined the [Pumpkin-Patch Contest](Pumpkin-Patch-Contest),
+using mythic *time stop* to gain 22 hours per casting for construction.
+His art check of 220 produced work described as among the world's finest.
+His work included buildings in the grove and paintings of autumn harvest
+festivals, using 20,000 gp in raw materials. The payer is unrecorded.
 
 ## Current optimization priorities
 

@@ -201,8 +201,13 @@ and the Earth shook thrice. Immediately afterward, each party member
 received [a message from their gods](Call-to-the-Pumpkin-Patch-Moon) about
 an unfamiliar minor god from an outer dimension, expected soon on a nearby
 inhabitable moon. The pantheons were sending champions to create a sincere
-Pumpkin Patch and seek its blessings during the Culling. The party's answer
-to the call and the prophecy's fulfillment are unrecorded.
+Pumpkin Patch and seek its blessings during the Culling. The party
+answered by entering the [Pumpkin-Patch Contest](Pumpkin-Patch-Contest)
+with five other teams. They raised and walled their plot, irrigated it
+with a *decanter of endless water*, planted cherry blossom trees, and
+used mythic *time stop*, a *lyre of building*, Maarin's growth abilities,
+and Demidius's extraordinary art to build it out. The Pumpkin Prince's
+judgment and the prophecy's fulfillment are unrecorded.
 
 ## Dated anchors
 

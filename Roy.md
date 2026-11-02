@@ -45,6 +45,10 @@ Roy is a bard whose confirmed instrument is the ocarina. His exact archetype, pe
 
 Roy's exceptional ability to tell lies is a defining skill. The source of that talent—skill ranks, feats, magic, class abilities, artifacts, or personal aptitude—has not yet been recorded.
 
+At the [Pumpkin-Patch Contest](Pumpkin-Patch-Contest), Roy played a
+*lyre of building* for eight hours. The reported result was the work
+of 100 people for 48 days, helping construct the party's moon plot.
+
 His tavern repertoire includes a well-worn set of morale-boosting bawdy limericks (twelve and growing, including Dawnrunner crew-targeted verses); see [Roy's Favorite Dirty Limericks](Roys-Five-Favorite-Dirty-Limericks).
 
 ## Battle for the Bone Market

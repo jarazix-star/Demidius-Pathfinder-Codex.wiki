@@ -27,6 +27,7 @@
 - [Hermes's Hospitality Trial](Hermes-Hospitality-Trial)
 - [Maarin's Snipping Vision](Maarins-Snipping-Vision)
 - [Call to the Pumpkin-Patch Moon](Call-to-the-Pumpkin-Patch-Moon)
+- [The Pumpkin-Patch Contest](Pumpkin-Patch-Contest)
 - [Cup of Greed](Cup-of-Greed)
 - [War God's Banner](War-Gods-Banner)
 - [Argos](Argos)

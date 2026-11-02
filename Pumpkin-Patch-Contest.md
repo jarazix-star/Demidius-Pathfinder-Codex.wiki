@@ -1,0 +1,49 @@
+# The Pumpkin-Patch Contest
+
+![Concept art of a pumpkin patch on an inhabitable moon](images/events/sincere-pumpkin-patch-moon-concept.png)
+
+*Symbolic art for the moon setting, not an exact depiction of the party's fortified plot or its contestants.*
+
+Following [the gods' call](Call-to-the-Pumpkin-Patch-Moon), six teams entered
+a contest on the inhabitable moon to be judged by the **Pumpkin Prince**.
+The Prince's nature, the judging criteria, and the result have not yet been
+recorded.
+
+## The six teams
+
+| Team | Champion or delegation |
+|---|---|
+| [Dogs of War](Gods-and-Divine-Factions#dogs-of-war) | **Garag**, an orc champion. |
+| [Lords of Order](Gods-and-Divine-Factions#lords-of-order) | **Justidious**, an undead champion. |
+| Immortal gods' alliance | An unnamed [Dionysus](Dionysus) champion, described as the world's greatest farmer and prostitute. Whether this alliance is the wiki's Neutral Immortal Alliance is unconfirmed. |
+| **Eclipse** | **Mouse** and **Roz**; further identities unrecorded. |
+| [Titans](Gods-and-Divine-Factions#titans--the-golden-court) | **Leo**, a different person from the deceased former [Champion of Hermes](Leo) with the same name. |
+| [New Gods](Gods-and-Divine-Factions#new-gods) | The party. |
+
+## The party's plot
+
+The party raised the land they chose and enclosed it with stone walls.
+A *wall of stone* scroll supplied a ramp to the gate. They made an
+irrigation system fed by a *decanter of endless water* and used magical
+seeds to grow four cherry blossom trees near the gate.
+
+[Demidius Thorne](Demidius-Thorne), a tenth-tier demigod, used mythic
+*time stop* to gain **22 hours per casting** for construction. He built
+buildings in the grove and made extensive art, including paintings of
+autumn harvest festivals, using **20,000 gp in raw materials**. Demidius's
+art check was **220**, producing work described as among the world's
+finest. Who paid for the materials has not been specified.
+
+[Roy](Roy) played a *lyre of building* for eight hours, providing the
+work of **100 people for 48 days**, as reported. [Maarin](Maarin) used
+her growth abilities to cultivate the plants with exceptional success.
+
+The exact number of *time stop* castings, the plot's final appearance,
+the other teams' creations, and the Pumpkin Prince's decision are
+unrecorded.
+
+## Related pages
+
+- [Call to the Pumpkin-Patch Moon](Call-to-the-Pumpkin-Patch-Moon)
+- [Campaign Timeline](Campaign-Timeline)
+- [Gods and Divine Factions](Gods-and-Divine-Factions)
