@@ -230,8 +230,11 @@ of these exchanges relative to Aristea's evacuation remains unrecorded.
 Demidius subsequently resurrected Roy. The leshys were meant to
 trick-or-treat at every grove, but his “treat” of Dionysus wine made
 them too drunk to leave the party's grove for the danger outside. The
-Prince's judgment remains unrecorded. See
-[Battle for the Leshy Judges](Battle-for-the-Leshy-Judges).
+Prince then judged the party's grove first and the other two remaining
+groves afterward. Eclipse attempted to control his mind, failed, and
+fled when he attacked. His final decision is unrecorded. See
+[Battle for the Leshy Judges](Battle-for-the-Leshy-Judges) and
+[The Pumpkin-Patch Contest](Pumpkin-Patch-Contest).
 
 ## Dated anchors
 

@@ -65,11 +65,22 @@ turned him undead. Demidius later resurrected Roy. The leshys were
 supposed to trick-or-treat at every grove, but Demidius served them
 Dionysus wine as their “treat.” Too drunk to continue, they stayed in
 the party's grove rather than enter the danger outside.
-The precise timing of these events and the contest result are unrecorded.
+The precise timing of these events remains unrecorded.
+
+## The Prince's judging and Eclipse's escape
+
+The **Pumpkin Prince judged the party's grove first**, then visited the
+other **two remaining groves**. Which teams held those two groves, what
+the Prince said about any of the three, and the final result have not
+been supplied.
+
+Eclipse tried to control the Prince's mind and failed. He attacked in
+response, and the Eclipse delegation fled before he could kill them.
+No further pursuit or consequence has been reported.
 
 The exact number of *time stop* castings, the plot's final appearance,
-the other teams' full designs, and the Pumpkin Prince's decision are
-unrecorded.
+the other teams' full designs, and the Pumpkin Prince's final decision
+are unrecorded.
 
 ## Related pages
 

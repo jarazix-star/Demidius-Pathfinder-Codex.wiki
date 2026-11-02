@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-11-01 - Record the Pumpkin Prince's judging route
+
+- Recorded that the Prince judged the party's grove before the other
+  two remaining groves. The scores, remaining teams, and final result
+  were not supplied.
+- Recorded Eclipse's failed attempt to control his mind, his attack
+  in response, and Eclipse's escape before it could be killed.
+
 ## 2026-11-01 - Record the battle for the leshy judges
 
 - Added the second-day attack, Frankie's defense of the grove,

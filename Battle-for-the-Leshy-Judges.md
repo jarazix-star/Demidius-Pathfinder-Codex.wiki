@@ -41,13 +41,14 @@ After the escape, **Demidius resurrected Roy**. The method, cost, and
 precise location of the resurrection have not been supplied. The leshys
 were supposed to **trick-or-treat at each competing grove**. Demidius
 gave them the “treat” of **Dionysus wine** at the party's grove. It made
-them too drunk to continue into the danger outside. The Pumpkin
-Prince's subsequent movements are unrecorded.
+them too drunk to continue into the danger outside. The Prince later
+judged the party's grove first, followed by the other two remaining
+groves; see [the contest account](Pumpkin-Patch-Contest#the-princes-judging-and-eclipses-escape).
 
 Where Aristea first took the party, and the exact timing of the
 resurrection relative to the Prince's arrival, are unrecorded. Roy is
 alive again; Garag is dead; Leo was killed and made undead. The
-contest's judgment remains unknown.
+contest's final decision remains unknown.
 
 ## Related pages
 
