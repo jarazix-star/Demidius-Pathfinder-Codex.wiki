@@ -25,6 +25,13 @@ Garag of the Dogs of War later beheaded the champion. Her presence with
 that delegation does not by itself establish Dionysus's formal faction
 membership.
 
+During the second-day [battle for the leshy judges](Battle-for-the-Leshy-Judges),
+Demidius served the leshys wine described as **Dionysus wine** for their
+trick-or-treat visit to the party's grove. They became too drunk to
+continue to the other groves while danger remained outside. The wine's
+origin and any special properties beyond its intoxicating effect have
+not been supplied.
+
 ## Artwork and mythology sources
 
 - Campaign portrait: original generated artwork created for *The Arrival* wiki.

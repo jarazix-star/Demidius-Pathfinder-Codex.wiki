@@ -61,8 +61,10 @@ ensured Roy stayed dead. Aristea dispelled the influence and teleported
 the group out. As the Pumpkin Prince fled Garag toward the Titans, Leo
 tried to kill him. The Prince teleported himself and the leshys to the
 party's grove. Eclipse finished Garag, and Justidious killed Leo and
-turned him undead. Demidius later resurrected Roy and gave treats to
-the leshys to keep them inside the grove, away from the danger outside.
+turned him undead. Demidius later resurrected Roy. The leshys were
+supposed to trick-or-treat at every grove, but Demidius served them
+Dionysus wine as their “treat.” Too drunk to continue, they stayed in
+the party's grove rather than enter the danger outside.
 The precise timing of these events and the contest result are unrecorded.
 
 The exact number of *time stop* castings, the plot's final appearance,

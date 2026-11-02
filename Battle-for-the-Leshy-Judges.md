@@ -38,10 +38,11 @@ precise timing of these exchanges relative to Aristea's evacuation has
 not been supplied.
 
 After the escape, **Demidius resurrected Roy**. The method, cost, and
-precise location of the resurrection have not been supplied. Demidius
-also gave treats to the leshys at the party's grove, keeping them there
-and away from the danger outside. The Pumpkin Prince's subsequent
-movements are unrecorded.
+precise location of the resurrection have not been supplied. The leshys
+were supposed to **trick-or-treat at each competing grove**. Demidius
+gave them the “treat” of **Dionysus wine** at the party's grove. It made
+them too drunk to continue into the danger outside. The Pumpkin
+Prince's subsequent movements are unrecorded.
 
 Where Aristea first took the party, and the exact timing of the
 resurrection relative to the Prince's arrival, are unrecorded. Roy is

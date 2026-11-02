@@ -227,8 +227,9 @@ Titans, their Leo tried to kill him; the Prince teleported himself and
 the leshys to the party's grove. Eclipse killed Garag, and Justidious
 of the Lords of Order killed Leo and made him undead. The precise timing
 of these exchanges relative to Aristea's evacuation remains unrecorded.
-Demidius subsequently resurrected Roy and gave treats to the leshys,
-keeping them in the grove and away from the danger outside. The
+Demidius subsequently resurrected Roy. The leshys were meant to
+trick-or-treat at every grove, but his “treat” of Dionysus wine made
+them too drunk to leave the party's grove for the danger outside. The
 Prince's judgment remains unrecorded. See
 [Battle for the Leshy Judges](Battle-for-the-Leshy-Judges).
 

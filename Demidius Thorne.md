@@ -302,9 +302,10 @@ Mouse of Eclipse killed Roy. Roz's magic clouded Demidius's mind; instead
 of using *breath of life*, he acted to ensure Roy remained dead while
 under her influence. Aristea dispelled the magic and teleported the
 group away. The exact action Demidius took is unrecorded. Demidius then
-resurrected Roy; the method and cost were not supplied. He also gave
-treats to the leshys to keep them inside
-the party's grove, away from the danger outside.
+resurrected Roy; the method and cost were not supplied. The leshys
+were meant to trick-or-treat at each grove, but Demidius offered them
+Dionysus wine as their “treat.” Too drunk to continue, they stayed
+inside the party's grove, away from the danger outside.
 
 ## Current optimization priorities
 

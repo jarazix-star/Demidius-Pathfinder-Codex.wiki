@@ -12,8 +12,10 @@
   Eclipse killing Garag, and Justidious killing and undead-raising the
   Titans' Leo. The contest judgment remains unrecorded.
 - Updated Roy's and the Dawnrunner's last known status without assuming
-  an appointed successor or a permanent death. Demidius also kept the
-  leshys inside the grove with treats, away from the danger outside.
+  an appointed successor or a permanent death. Clarified that the
+  leshys were meant to trick-or-treat at every grove; Demidius served
+  Dionysus wine as their “treat,” leaving them too drunk to venture
+  into the danger outside the party's grove.
 
 ## 2026-11-01 - Record the Dogs of War's moon raid
 
