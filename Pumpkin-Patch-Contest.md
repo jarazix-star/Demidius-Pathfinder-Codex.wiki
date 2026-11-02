@@ -15,7 +15,7 @@ recorded.
 |---|---|
 | [Dogs of War](Gods-and-Divine-Factions#dogs-of-war) | **Garag**, an orc champion. |
 | [Lords of Order](Gods-and-Divine-Factions#lords-of-order) | **Justidious**, an undead champion. |
-| Immortal gods' alliance | An unnamed [Dionysus](Dionysus) champion, described as the world's greatest farmer and prostitute. Whether this alliance is the wiki's Neutral Immortal Alliance is unconfirmed. |
+| Immortal gods' alliance | An unnamed female demigod of [Dionysus](Dionysus), described as the world's greatest farmer and prostitute; later killed by Garag. Whether this alliance is the wiki's Neutral Immortal Alliance is unconfirmed. |
 | **Eclipse** | **Mouse** and **Roz**; further identities unrecorded. |
 | [Titans](Gods-and-Divine-Factions#titans--the-golden-court) | **Leo**, a different person from the deceased former [Champion of Hermes](Leo) with the same name. |
 | [New Gods](Gods-and-Divine-Factions#new-gods) | The party. |
@@ -38,8 +38,19 @@ finest. Who paid for the materials has not been specified.
 work of **100 people for 48 days**, as reported. [Maarin](Maarin) used
 her growth abilities to cultivate the plants with exceptional success.
 
+## The Dogs of War raid
+
+One night the following day, the [Dogs of War](Gods-and-Divine-Factions#dogs-of-war)
+raided the immortal alliance's plot. The alliance was engaged in an orgy
+in Dionysus's name. The revel also had a magical effect that made its
+pumpkins grow exceptionally well. Its fey power overwhelmed the raiders.
+
+Despite that, Garag had sex with the alliance's demigod champion and
+then beheaded her. What happened to the rest of either team, and how
+the Pumpkin Prince judged the raid or the killing, are not recorded.
+
 The exact number of *time stop* castings, the plot's final appearance,
-the other teams' creations, and the Pumpkin Prince's decision are
+the other teams' full designs, and the Pumpkin Prince's decision are
 unrecorded.
 
 ## Related pages

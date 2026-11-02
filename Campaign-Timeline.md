@@ -209,6 +209,12 @@ used mythic *time stop*, a *lyre of building*, Maarin's growth abilities,
 and Demidius's extraordinary art to build it out. The Pumpkin Prince's
 judgment and the prophecy's fulfillment are unrecorded.
 
+The following night, the Dogs of War raided the immortal alliance's
+contest plot during a Dionysian orgy whose fey magic also accelerated
+pumpkin growth. The raiders were overcome by its power, but Garag then
+had sex with the alliance's demigod champion and beheaded her. The
+Pumpkin Prince's response and the contest result remain unrecorded.
+
 ## Dated anchors
 
 ### 0 P.A. — The Arrival

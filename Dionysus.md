@@ -18,6 +18,13 @@ Dionysus was the god of wine, ecstasy, theater, and transformed identity, born f
 
 > Traditional mythology provides background, not automatic campaign canon. The campaign's alignment, domains, faction, living status, relationships, and actions supersede classical tradition wherever they differ.
 
+At the [Pumpkin-Patch Contest](Pumpkin-Patch-Contest), a female demigod
+champion of Dionysus represented the immortal gods' alliance. A revel
+in his name magically accelerated the growth of the alliance's pumpkins;
+Garag of the Dogs of War later beheaded the champion. Her presence with
+that delegation does not by itself establish Dionysus's formal faction
+membership.
+
 ## Artwork and mythology sources
 
 - Campaign portrait: original generated artwork created for *The Arrival* wiki.

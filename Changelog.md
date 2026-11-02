@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-11-01 - Record the Dogs of War's moon raid
+
+- Added the raid on the immortal alliance's contest plot, the revel's
+  fey power and pumpkin-growing magic, and Garag's killing of Dionysus's
+  demigod champion after having sex with her.
+- Left the remaining teams' fates, the Pumpkin Prince's response, and
+  the contest result open.
+
 ## 2026-11-01 - Record the Pumpkin-Patch Contest
 
 - Added the six competing teams and the Pumpkin Prince as judge, without
