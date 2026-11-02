@@ -306,6 +306,8 @@ resurrected Roy; the method and cost were not supplied. The leshys
 were meant to trick-or-treat at each grove, but Demidius offered them
 Dionysus wine as their “treat.” Too drunk to continue, they stayed
 inside the party's grove, away from the danger outside.
+The Pumpkin Prince later chose the party's grove as the
+[contest winner](Pumpkin-Patch-Contest); any prize remains unrecorded.
 
 ## Current optimization priorities
 

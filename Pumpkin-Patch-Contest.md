@@ -6,15 +6,15 @@
 
 Following [the gods' call](Call-to-the-Pumpkin-Patch-Moon), six teams entered
 a contest on the inhabitable moon to be judged by the **Pumpkin Prince**.
-The Prince's nature, the judging criteria, and the result have not yet been
-recorded.
+The Prince's nature and full judging criteria remain unrecorded. He
+ultimately **chose the party's grove as the winner**.
 
 ## The six teams
 
 | Team | Champion or delegation |
 |---|---|
 | [Dogs of War](Gods-and-Divine-Factions#dogs-of-war) | **Garag**, an orc champion; killed by Eclipse on the second day. |
-| [Lords of Order](Gods-and-Divine-Factions#lords-of-order) | **Justidious**, an undead champion. |
+| [Lords of Order](Gods-and-Divine-Factions#lords-of-order) | **Justidious**, an undead champion; his team included undead and a few living members. |
 | Immortal gods' alliance | An unnamed female demigod of [Dionysus](Dionysus), described as the world's greatest farmer and prostitute; later killed by Garag. Whether this alliance is the wiki's Neutral Immortal Alliance is unconfirmed. |
 | **Eclipse** | **Mouse** and **Roz**; further identities unrecorded. |
 | [Titans](Gods-and-Divine-Factions#titans--the-golden-court) | **Leo**, a different person from the deceased former [Champion of Hermes](Leo) with the same name; killed and made undead by Justidious on the second day. |
@@ -70,17 +70,22 @@ The precise timing of these events remains unrecorded.
 ## The Prince's judging and Eclipse's escape
 
 The **Pumpkin Prince judged the party's grove first**, then visited the
-other **two remaining groves**. Which teams held those two groves, what
-the Prince said about any of the three, and the final result have not
-been supplied.
+other **two remaining groves**. Justidious's team of undead and a few
+living members made a **great cake**, but their grove was too frightening.
+The other remaining grove, exact remarks, and any scores have not been
+supplied.
 
 Eclipse tried to control the Prince's mind and failed. He attacked in
 response, and the Eclipse delegation fled before he could kill them.
 No further pursuit or consequence has been reported.
 
+The Prince chose **the party's grove as the contest winner**. The exact
+timing of the Eclipse attack relative to the final announcement was not
+supplied.
+
 The exact number of *time stop* castings, the plot's final appearance,
-the other teams' full designs, and the Pumpkin Prince's final decision
-are unrecorded.
+the other teams' full designs, and any prize or blessing awarded for
+the win are unrecorded.
 
 ## Related pages
 

@@ -277,7 +277,8 @@ confirmed. See [Call to the Pumpkin-Patch Moon](Call-to-the-Pumpkin-Patch-Moon).
 
 Six teams later attended the [Pumpkin-Patch Contest](Pumpkin-Patch-Contest)
 to be judged by the Pumpkin Prince. Their named delegations and the
-party's construction are recorded there; the judgment and the unfamiliar
+party's construction are recorded there. The Pumpkin Prince chose the
+party's grove as the winner; any blessing awarded and the unfamiliar
 god's allegiance remain unrecorded.
 
 ## Source and change control

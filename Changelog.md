@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-11-01 - Record the Pumpkin-Patch Contest result
+
+- Justidious's undead and a few living teammates made an excellent cake,
+  but their grove was too frightening. The Pumpkin Prince chose the
+  party's grove as the winner.
+- Left the other remaining grove, scores, and any prize or blessing
+  unrecorded.
+
 ## 2026-11-01 - Record the Pumpkin Prince's judging route
 
 - Recorded that the Prince judged the party's grove before the other

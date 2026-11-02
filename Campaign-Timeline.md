@@ -206,14 +206,15 @@ answered by entering the [Pumpkin-Patch Contest](Pumpkin-Patch-Contest)
 with five other teams. They raised and walled their plot, irrigated it
 with a *decanter of endless water*, planted cherry blossom trees, and
 used mythic *time stop*, a *lyre of building*, Maarin's growth abilities,
-and Demidius's extraordinary art to build it out. The Pumpkin Prince's
-judgment and the prophecy's fulfillment are unrecorded.
+and Demidius's extraordinary art to build it out. The contest was later
+won by the party; the prophecy's fulfillment remains unrecorded.
 
 The following night, the Dogs of War raided the immortal alliance's
 contest plot during a Dionysian orgy whose fey magic also accelerated
 pumpkin growth. The raiders were overcome by its power, but Garag then
 had sex with the alliance's demigod champion and beheaded her. The
-Pumpkin Prince's response and the contest result remain unrecorded.
+Pumpkin Prince's response to the raid is unrecorded; the party later
+won the contest.
 
 On the contest's second day, the Dogs of War attacked the leshy judges.
 The party rushed to defend them while Frankie guarded the grove. Maarin
@@ -232,7 +233,10 @@ trick-or-treat at every grove, but his “treat” of Dionysus wine made
 them too drunk to leave the party's grove for the danger outside. The
 Prince then judged the party's grove first and the other two remaining
 groves afterward. Eclipse attempted to control his mind, failed, and
-fled when he attacked. His final decision is unrecorded. See
+fled when he attacked. Justidious's team of undead and a few living
+members made a great cake, but their grove was too frightening. The
+Prince chose the party's grove as the winner; any prize or blessing
+remains unrecorded. See
 [Battle for the Leshy Judges](Battle-for-the-Leshy-Judges) and
 [The Pumpkin-Patch Contest](Pumpkin-Patch-Contest).
 

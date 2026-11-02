@@ -48,7 +48,7 @@ groves; see [the contest account](Pumpkin-Patch-Contest#the-princes-judging-and-
 Where Aristea first took the party, and the exact timing of the
 resurrection relative to the Prince's arrival, are unrecorded. Roy is
 alive again; Garag is dead; Leo was killed and made undead. The
-contest's final decision remains unknown.
+party later won the contest; the prize or blessing remains unknown.
 
 ## Related pages
 
