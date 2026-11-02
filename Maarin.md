@@ -144,6 +144,8 @@ Immediately afterward, the party received the
 At the subsequent [Pumpkin-Patch Contest](Pumpkin-Patch-Contest), Maarin
 used her growth abilities to cultivate the party's plants with
 exceptional success.
+On the second day she and Okeanikos each nearly died twice while the
+party defended the [leshy judges](Battle-for-the-Leshy-Judges).
 
 ### Petition to Nereus
 

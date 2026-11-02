@@ -215,6 +215,23 @@ pumpkin growth. The raiders were overcome by its power, but Garag then
 had sex with the alliance's demigod champion and beheaded her. The
 Pumpkin Prince's response and the contest result remain unrecorded.
 
+On the contest's second day, the Dogs of War attacked the leshy judges.
+The party rushed to defend them while Frankie guarded the grove. Maarin
+and Okeanikos each nearly died twice. As the party began to gain the
+upper hand against Garag, Mouse of Eclipse shot Roy in the head and
+killed him. Roz covered the group in magical darkness and clouded
+Demidius's mind; instead of using *breath of life* on Roy, he acted to
+keep Roy dead under her influence. Aristea dispelled the magic and
+teleported the group away. As the Pumpkin Prince fled Garag toward the
+Titans, their Leo tried to kill him; the Prince teleported himself and
+the leshys to the party's grove. Eclipse killed Garag, and Justidious
+of the Lords of Order killed Leo and made him undead. The precise timing
+of these exchanges relative to Aristea's evacuation remains unrecorded.
+Demidius subsequently resurrected Roy and gave treats to the leshys,
+keeping them in the grove and away from the danger outside. The
+Prince's judgment remains unrecorded. See
+[Battle for the Leshy Judges](Battle-for-the-Leshy-Judges).
+
 ## Dated anchors
 
 ### 0 P.A. — The Arrival

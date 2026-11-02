@@ -70,6 +70,10 @@ Current development priorities are a dedicated navigator, formal ship's officer 
 
 Confirmed Dawnrunner personnel include Demidius as captain, [Roy](Roy) as first mate, [Aristea](Aristea) as the navigator before her death, [Lilly](Lilly) as bosun and logistics leader, [Zujuck](Zujuck) as lookout, [Binky](Binky) and [Matthias](Matthias) as siege engineers, [Rurd](Rurd) as engineer, and [Bix](Bix) as an officer. The workbook also identifies healers, musicians, security, a cook, a counter-piracy specialist, and additional unnamed petty officers and crew. Lilly and Zujuck both worship Hermes, and Lilly tries to keep her impulsive brother in line. Zujuck's alcohol-to-water proximity effect requires special handling for shipboard alcohol stores and any divine or alchemical alcohol carried aboard, although its exact radius and exceptions are not yet known. Zujuck believes Lilly causes the effect.
 
+**Latest status:** Roy was killed during the [moon battle](Battle-for-the-Leshy-Judges),
+then resurrected by Demidius. No change to his first-mate office has
+been reported.
+
 The Dawnrunner's dimensional speakeasy gives off-duty crew an extradimensional place to spend saved drink rations outside Zujuck's proximity. It is a spatial workaround, not a recorded immunity or suppression effect. Its formal name, entrance, planar mechanics, capacity, staffing, security, and inventory remain unrecorded.
 
 Roy is the group's only pure mortal and an exceptionally talented liar. His first-mate position adds bardic and social capabilities to the Dawnrunner's senior command, though the precise operational use of his deception remains to be documented.

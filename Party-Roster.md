@@ -12,14 +12,14 @@ This roster tracks player characters, cohorts, and close adventuring companions 
 |---|---|---|---|
 | [Demidius Thorne](Demidius-Thorne) | Level 18 captain, oracle, mythic controller, party face, and Suzerain | Active | Extensive |
 | [Amparo Decoris Ignatius](Amparo-Decoris-Ignatius) | Level 18 nonbinary undine life oracle; demigod; first mate of the *Matcha Frappuccino* | Not recorded | Partial |
-| [Roy](Roy) | Level 18 chaotic-good bard; first mate of the Dawnrunner; only pure-mortal PC; accompanied by an adamantine shield guardian | Active | Current appearance and guardian recorded; mechanics partial |
+| [Roy](Roy) | Level 18 chaotic-good bard; Dawnrunner first mate; only pure-mortal PC; acquired an adamantine shield guardian | Living; Demidius resurrected him after Mouse killed him at the [leshy judges' battle](Battle-for-the-Leshy-Judges) | Last appearance and guardian recorded; mechanics partial |
 | [Aristea Enontië](Aristea-Enontie) | Reincarnated kobold; permanently enlarged to party-scale height; devotee of Nereus; Demidius's cohort; crafter, ray striker, water-and-cold specialist, healer, shapeshifter, and [Animal Lord of the Tides](Animal-Lord-of-the-Tides) | Living; returned through Persephone's mercy | [Reunited with Demidius and Philomela in Tradegulf](Aristeas-Reincarnation); post-return mechanics need reconciliation |
 | [Maarin](Maarin) | Level 18 mistsoul undine warpriest; captain of the *Matcha Frappuccino*; champion of Persephone; main damage dealer | Active | Archetype and mythic progression not yet recorded |
 | [Okeanikos](Okeanikos) | Level 16 male mortal god; sorcerer and Dragon Disciple; child of Echidna; Maarin's cohort and worshiper; *Matcha Frappuccino* officer; damage specialist | Active status not recorded | Partial |
 
 ![Roy, Demidius, Maarin, Amparo, Aristea Enontië, and Okeanikos planning around a tavern map during a storm](images/scenes/party-storm-map-table.png)
 
-*The current party and cohorts compare routes around a tavern map while a Shipbreaker Sea storm breaks outside. Amparo's brown hair, purple eyes, and natural vitiligo are preserved in the current visual canon.*
+*Historical party and cohort scene around a tavern map while a Shipbreaker Sea storm breaks outside. Amparo's brown hair, purple eyes, and natural vitiligo are preserved in the visual canon.*
 
 ## Deceased former party members
 
@@ -34,7 +34,7 @@ Kaelen's shared surname does not by itself establish her relationship to Demidiu
 
 Siopi and Paradox are both confirmed deceased, but the dates, locations, causes, witnesses, and consequences of their deaths have not yet been recorded.
 
-Roy is the only pure mortal currently identified in the group. Every other confirmed divine-status character is a godling, demigod, divine champion, or otherwise tied directly to supernatural bloodlines and powers.
+Roy is the only pure mortal identified among the recent core party. Every other confirmed divine-status character is a godling, demigod, divine champion, or otherwise tied directly to supernatural bloodlines and powers. Roy was killed during the moon contest, then resurrected by Demidius.
 
 ## Dawnrunner officers and crew
 
@@ -45,7 +45,7 @@ unconfirmed, so they are listed separately from confirmed-current personnel.
 | Character | Position | Confirmed relationship |
 |---|---|---|
 | [Demidius Thorne](Demidius-Thorne) | Captain | Commands the Dawnrunner |
-| [Roy](Roy) | First mate and bard | Level 18; chaotic good; only pure mortal; Hestia worshiper and trusted morale leader; current black hair with pink/purple dye; accompanied by an adamantine shield guardian |
+| [Roy](Roy) | First mate and bard; no change of office reported after resurrection | Level 18; chaotic good; only pure mortal; Hestia worshiper and trusted morale leader; black hair with pink/purple dye; acquired an adamantine shield guardian |
 | [Aristea Enontië](Aristea-Enontie) | Post-return office not yet reconfirmed | Reincarnated kobold continuation of the former navigator and chief engineer; permanently enlarged to party-scale height |
 | [Lilly](Lilly) | Bosun and logistics | Zujuck's sister; demigod of Hermes |
 | [Zujuck](Zujuck) | Lookout | Level 15; Lilly's brother; air bloodline demigod |

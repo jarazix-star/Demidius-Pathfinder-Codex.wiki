@@ -1,5 +1,20 @@
 # Changelog
 
+## 2026-11-01 - Record the battle for the leshy judges
+
+- Added the second-day attack, Frankie's defense of the grove,
+  Maarin's and Okeanikos's near-deaths, and Eclipse's intervention.
+- Recorded Mouse killing Roy, Roz's mind-clouding and darkness,
+  Demidius's coerced failure to revive Roy, and Aristea's dispelling
+  and teleportation escape. Demidius subsequently resurrected Roy;
+  the means and cost remain unrecorded.
+- Recorded the Pumpkin Prince teleporting with the leshys to the grove,
+  Eclipse killing Garag, and Justidious killing and undead-raising the
+  Titans' Leo. The contest judgment remains unrecorded.
+- Updated Roy's and the Dawnrunner's last known status without assuming
+  an appointed successor or a permanent death. Demidius also kept the
+  leshys inside the grove with treats, away from the danger outside.
+
 ## 2026-11-01 - Record the Dogs of War's moon raid
 
 - Added the raid on the immortal alliance's contest plot, the revel's

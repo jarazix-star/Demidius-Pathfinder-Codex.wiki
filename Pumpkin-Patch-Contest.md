@@ -13,11 +13,11 @@ recorded.
 
 | Team | Champion or delegation |
 |---|---|
-| [Dogs of War](Gods-and-Divine-Factions#dogs-of-war) | **Garag**, an orc champion. |
+| [Dogs of War](Gods-and-Divine-Factions#dogs-of-war) | **Garag**, an orc champion; killed by Eclipse on the second day. |
 | [Lords of Order](Gods-and-Divine-Factions#lords-of-order) | **Justidious**, an undead champion. |
 | Immortal gods' alliance | An unnamed female demigod of [Dionysus](Dionysus), described as the world's greatest farmer and prostitute; later killed by Garag. Whether this alliance is the wiki's Neutral Immortal Alliance is unconfirmed. |
 | **Eclipse** | **Mouse** and **Roz**; further identities unrecorded. |
-| [Titans](Gods-and-Divine-Factions#titans--the-golden-court) | **Leo**, a different person from the deceased former [Champion of Hermes](Leo) with the same name. |
+| [Titans](Gods-and-Divine-Factions#titans--the-golden-court) | **Leo**, a different person from the deceased former [Champion of Hermes](Leo) with the same name; killed and made undead by Justidious on the second day. |
 | [New Gods](Gods-and-Divine-Factions#new-gods) | The party. |
 
 ## The party's plot
@@ -49,6 +49,22 @@ Despite that, Garag had sex with the alliance's demigod champion and
 then beheaded her. What happened to the rest of either team, and how
 the Pumpkin Prince judged the raid or the killing, are not recorded.
 
+## Second-day battle
+
+The next day the Dogs of War attacked the **leshy judges**, and the
+party rushed to defend them while Frankie guarded its grove. In the
+[battle](Battle-for-the-Leshy-Judges), Maarin and Okeanikos each nearly
+died twice. As the party gained ground against Garag, Mouse of Eclipse
+shot Roy dead. Roz's darkness and mind-clouding magic prevented Demidius
+from saving Roy with *breath of life*; under her influence he instead
+ensured Roy stayed dead. Aristea dispelled the influence and teleported
+the group out. As the Pumpkin Prince fled Garag toward the Titans, Leo
+tried to kill him. The Prince teleported himself and the leshys to the
+party's grove. Eclipse finished Garag, and Justidious killed Leo and
+turned him undead. Demidius later resurrected Roy and gave treats to
+the leshys to keep them inside the grove, away from the danger outside.
+The precise timing of these events and the contest result are unrecorded.
+
 The exact number of *time stop* castings, the plot's final appearance,
 the other teams' full designs, and the Pumpkin Prince's decision are
 unrecorded.
@@ -58,3 +74,4 @@ unrecorded.
 - [Call to the Pumpkin-Patch Moon](Call-to-the-Pumpkin-Patch-Moon)
 - [Campaign Timeline](Campaign-Timeline)
 - [Gods and Divine Factions](Gods-and-Divine-Factions)
+- [Battle for the Leshy Judges](Battle-for-the-Leshy-Judges)

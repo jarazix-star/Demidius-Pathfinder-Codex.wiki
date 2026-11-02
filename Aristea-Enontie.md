@@ -1,5 +1,13 @@
 # Aristea Enontië
 
+## Escape from the leshy judges' battle
+
+When the party's defense of the leshy judges turned disastrous, Roz of
+Eclipse clouded Demidius's mind after Mouse killed Roy. Aristea
+dispelled the magic on Demidius and teleported the group out. See
+[Battle for the Leshy Judges](Battle-for-the-Leshy-Judges). The
+destination is unrecorded. Demidius subsequently resurrected Roy.
+
 ## Intervention after Aphrodite's death
 
 When Philomela attacked Demidius after Aphrodite's destruction, his *heal*

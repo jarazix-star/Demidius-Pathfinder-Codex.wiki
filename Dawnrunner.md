@@ -128,11 +128,11 @@ Demidius's sailing skill brought the *Dawnrunner* through.
 | Officer | Position | Recorded details |
 |---|---|---|
 | [Demidius Thorne](Demidius-Thorne) | Captain | Level 18; neutral good; Champion of Hermes |
-| [Roy](Roy) | First mate | Level 18 chaotic-good bard; pure mortal; worships Hestia; legendary liar and trusted morale leader |
+| [Roy](Roy) | First mate; no change of office reported after the [moon battle](Battle-for-the-Leshy-Judges) | Level 18 chaotic-good bard; pure mortal; worships Hestia; killed by Mouse of Eclipse, then resurrected by Demidius |
 | [Aristea](Aristea) | Navigator and chief engineer before her death | Level 17 neutral-good mythic half-elf; Exploiter Wizard 9 / Crossblooded Wildblooded Sorcerer 1 / Arcane Trickster 7; worships Nereus; water-and-cold specialist, merchant-mage, [Animal Lord of the Tides](Animal-Lord-of-the-Tides), item creator, shapeshifter, healer, and Demidius's cohort |
 | [Lilly](Lilly) | Bosun | Demigod of Hermes; runs logistics and helps keep Zujuck in line |
 
-Aristea's entry describes her position before her death and imprisonment in Tartarus. The current navigator and any changes to the command structure after her death have not been recorded.
+Aristea's entry describes her position before her death and imprisonment in Tartarus. The current navigator and any changes to the command structure after her death have not been recorded. No change to Roy's first-mate office after his death and resurrection has been reported.
 
 ## Uniforms, heraldry, and Thorne Knights
 

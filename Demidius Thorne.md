@@ -297,6 +297,15 @@ His art check of 220 produced work described as among the world's finest.
 His work included buildings in the grove and paintings of autumn harvest
 festivals, using 20,000 gp in raw materials. The payer is unrecorded.
 
+During the [battle for the leshy judges](Battle-for-the-Leshy-Judges),
+Mouse of Eclipse killed Roy. Roz's magic clouded Demidius's mind; instead
+of using *breath of life*, he acted to ensure Roy remained dead while
+under her influence. Aristea dispelled the magic and teleported the
+group away. The exact action Demidius took is unrecorded. Demidius then
+resurrected Roy; the method and cost were not supplied. He also gave
+treats to the leshys to keep them inside
+the party's grove, away from the danger outside.
+
 ## Current optimization priorities
 
 Demidius should acquire *wandering weather* as soon as possible for mobile weather control aboard the [Dawnrunner](Dawnrunner). The third-party spell *billow the sail* is the strongest direct propulsion candidate if the GM approves it, because it explicitly increases sailing speed by 25%. *Calculated luck* is an A-rated conditional setup for encounters involving several caster-level checks, but Seven-Pipped Gem remains better for one pivotal check.

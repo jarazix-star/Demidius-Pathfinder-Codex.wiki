@@ -2,7 +2,7 @@
 
 ![Roy character reference sheet](images/roy-reference-sheet.png)
 
-Roy is a level 18 player character, the first mate of the Dawnrunner, and the only pure mortal in the adventuring group. He is a male bard and worshiper of Hestia, uses an ocarina, possesses exceptional talent for telling lies, and is the self-proclaimed “gayest bard ever.” The ship's crew record describes him as a trusted morale leader.
+Roy is a level 18 player character and first mate of the Dawnrunner, and the only pure mortal in the adventuring group. He is a male bard and worshiper of Hestia, uses an ocarina, possesses exceptional talent for telling lies, and is the self-proclaimed “gayest bard ever.” The ship's crew record describes him as a trusted morale leader. Mouse of Eclipse killed him during the battle for the leshy judges, but **Demidius later resurrected him**.
 
 ## Character identity
 
@@ -12,6 +12,7 @@ Roy is a level 18 player character, the first mate of the Dawnrunner, and the on
 | Gender | Male |
 | Pronouns | He/him |
 | Character status | Player character |
+| Last reported life status | Living; resurrected by Demidius after Mouse of Eclipse killed him |
 | Divine fraction | Pure mortal |
 | Group distinction | Only pure mortal in the group |
 | Class | Bard |
@@ -25,9 +26,18 @@ Roy is a level 18 player character, the first mate of the Dawnrunner, and the on
 | Crew role | Trusted morale leader |
 | Self-description | “The gayest bard ever” |
 
+## Death at the pumpkin-patch contest
+
+On the second day of the [Pumpkin-Patch Contest](Pumpkin-Patch-Contest),
+Mouse of Eclipse shot Roy in the head, killing him. Roz's magic clouded
+Demidius's mind, leading him to keep Roy dead rather than use *breath of
+life*. Aristea dispelled the influence and teleported the group away.
+Demidius subsequently resurrected Roy. The method and cost are
+unrecorded. See [Battle for the Leshy Judges](Battle-for-the-Leshy-Judges).
+
 ## Appearance
 
-Roy's current iconic appearance depicts a slender, masculine-presenting figure with pointed ears, warm brown skin, short curly **black hair with selective pink and purple dyed sections**, jewelry, and confident stage presence. The dye is concentrated through parts of the curls rather than dividing the hair into broad color blocks. He wears an elaborate purple, pink, and gold performance ensemble decorated with hearts, lace, embroidery, flowing fabric, and white boots.
+Roy's last recorded iconic appearance depicts a slender, masculine-presenting figure with pointed ears, warm brown skin, short curly **black hair with selective pink and purple dyed sections**, jewelry, and confident stage presence. The dye is concentrated through parts of the curls rather than dividing the hair into broad color blocks. He wears an elaborate purple, pink, and gold performance ensemble decorated with hearts, lace, embroidery, flowing fabric, and white boots.
 
 Older artwork showing Roy with blond curls remains historically accurate: the black, pink, and purple coloring is a recent dye job. Future artwork should use the current dark-haired appearance unless a scene is explicitly set before the change.
 
@@ -35,7 +45,7 @@ Roy holds a rounded, transverse purple ceramic **ocarina** decorated with gold f
 
 ## First mate of the Dawnrunner
 
-Roy serves directly beneath Demidius in the Dawnrunner's command structure. His appointment makes a pure mortal the ship's second-ranking officer within a group otherwise dominated by godlings, demigods, divine champions, and supernatural bloodlines.
+Roy served directly beneath Demidius in the Dawnrunner's command structure. His appointment made a pure mortal the ship's second-ranking officer within a group otherwise dominated by godlings, demigods, divine champions, and supernatural bloodlines. No change to his office after his death and resurrection has been reported.
 
 The exact scope of Roy's command authority, watch duties, and role when Demidius is absent or incapacitated remains to be documented. His exceptional deception may support negotiation, misdirection, intelligence work, or shipboard operations, but those applications are not yet confirmed campaign facts.
 
@@ -106,12 +116,13 @@ members. Roy received **3 Boons** for the completed trial.
 
 ![Roy with his adamantine shield guardian](images/roy-adamantine-shield-guardian.png)
 
-Roy has since acquired an **adamantine shield guardian** that will be a major part of his identity and adventures going forward. The towering construct is distinguished by adamantine armor, purple arcane light, floral decoration selected by Roy, a devastating **vorpal punch**, and the ability to **absorb spells**.
+Roy acquired an **adamantine shield guardian** before the pumpkin-patch battle. The towering construct is distinguished by adamantine armor, purple arcane light, floral decoration selected by Roy, a devastating **vorpal punch**, and the ability to **absorb spells**. Its activity during his brief death and after his resurrection has not been recorded.
 
 The guardian's exact name, control item, spell-absorption limits, and full statistics have not yet been recorded. See [Roy's Adamantine Shield Guardian](Roys-Adamantine-Shield-Guardian).
 
 ## Related pages
 
+- [Battle for the Leshy Judges](Battle-for-the-Leshy-Judges)
 - [Roy's Favorite Dirty Limericks](Roys-Five-Favorite-Dirty-Limericks)
 - [Roy's Magical Girl Transformation](Roys-Magical-Girl-Transformation)
 - [Roy's Artifacts and Signature Items](Roy-Artifacts)

@@ -4,6 +4,10 @@
 
 Okeanikos is a 16th-level male mortal god, sorcerer, Dragon Disciple, and one of the group's primary raw-damage specialists. He is a child of Echidna and the cohort of [Maarin](Maarin), whom he worships and regards as his sister.
 
+During the second-day [battle for the leshy judges](Battle-for-the-Leshy-Judges),
+Okeanikos and Maarin each nearly died twice. Aristea ultimately
+teleported the group away; their later condition is unrecorded.
+
 ## Character identity
 
 | Field | Confirmed information |

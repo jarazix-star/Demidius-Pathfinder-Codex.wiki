@@ -28,6 +28,7 @@
 - [Maarin's Snipping Vision](Maarins-Snipping-Vision)
 - [Call to the Pumpkin-Patch Moon](Call-to-the-Pumpkin-Patch-Moon)
 - [The Pumpkin-Patch Contest](Pumpkin-Patch-Contest)
+- [Battle for the Leshy Judges](Battle-for-the-Leshy-Judges)
 - [Cup of Greed](Cup-of-Greed)
 - [War God's Banner](War-Gods-Banner)
 - [Argos](Argos)
