@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-11-10 - Record repayment and new personal income
+
+- Recorded full repayment of Aristea's 100,000 gp resurrection-fund loan,
+  clearing the receivable, separately from 100,000 gp in new income each
+  for Demidius and Aristea.
+- Added 77,000 gp in Demidius's loot and 64,000 gp in Aristea's loot.
+  Recorded gold subtotals are now 636,800 gp and 464,900 gp respectively,
+  totaling 1,101,700 gp before outstanding debt and unpriced recruiting.
+
 ## 2026-11-01 - Record the latest end-of-days signs
 
 - Added the closing events of the latest session to the campaign timeline:

@@ -82,6 +82,10 @@ been set or recorded. No expense for them is deducted below.
 | **Demidius** | Loot from recent adventures | +296,000g |
 | **Demidius** | Dame Mathilda's recruitment grant | +250,000g |
 | **Aristea** | Loot from recent adventures | +172,000g |
+| **Demidius** | Additional income (source unspecified; recorded 2026-11-10) | +100,000g |
+| **Aristea** | Additional income (separate from loan repayment; source unspecified; recorded 2026-11-10) | +100,000g |
+| **Demidius** | Additional loot (recorded 2026-11-10) | +77,000g |
+| **Aristea** | Additional loot (recorded 2026-11-10) | +64,000g |
 
 ---
 
@@ -109,9 +113,11 @@ been set or recorded. No expense for them is deducted below.
 | Cash movement | Amount |
 |:--------------|-------:|
 | Loan to the group's resurrection fund | -100,000g |
+| Full repayment from the resurrection fund (recorded 2026-11-10) | +100,000g |
 
-This loan reduces Aristea's cash but remains a **100,000 gp receivable** until
-repayment or forgiveness is recorded. No repayment terms are yet recorded.
+The resurrection fund has repaid the loan in full. The repayment restores
+**100,000 gp** to Aristea's cash and clears the receivable to **0 gp**. It is
+separate from her additional 100,000 gp income recorded above.
 
 ---
 
@@ -129,10 +135,11 @@ not establish either character's verified current cash balance.
 | Starting Gold | 47,000g |
 | Shared Income | +316,800g |
 | Shared Purchases | -165,000g |
-| Personal Loot | +296,000g |
+| Personal Loot, including additional 77,000g | +373,000g |
+| Additional personal income | +100,000g |
 | Mathilda's recruitment grant | +250,000g |
 | Personal Expenses, including Hamlet, contingencies, and miracle costs | -285,000g |
-| **Recorded Gold Subtotal** | **459,800g** |
+| **Recorded Gold Subtotal** | **636,800g** |
 
 **Outstanding Horn of Resnik Debt:** **297,000g**
 
@@ -145,11 +152,13 @@ not establish either character's verified current cash balance.
 | Starting Gold | 53,000g |
 | Shared Income | +158,400g |
 | Shared Purchases | -82,500g |
-| Personal Loot | +172,000g |
+| Personal Loot, including additional 64,000g | +236,000g |
+| Additional personal income | +100,000g |
 | Cash loan to resurrection fund | -100,000g |
-| **Recorded Gold Subtotal** | **200,900g** |
+| Repayment from resurrection fund | +100,000g |
+| **Recorded Gold Subtotal** | **464,900g** |
 
-**Receivable from the group resurrection fund:** **100,000g**
+**Receivable from the group resurrection fund:** **0g — repaid in full**
 
 **Outstanding Horn of Resnik Debt:** **148,500g**
 
@@ -159,9 +168,9 @@ not establish either character's verified current cash balance.
 
 | Character | Recorded Gold Subtotal | Outstanding Horn Debt | Other Receivable |
 |:----------|-----------------------:|----------------------:|-----------------:|
-| **Demidius** | **459,800g** | **297,000g** | — |
-| **Aristea** | **200,900g** | **148,500g** | **100,000g** |
-| **Combined** | **660,700g** | **445,500g** | **100,000g** |
+| **Demidius** | **636,800g** | **297,000g** | — |
+| **Aristea** | **464,900g** | **148,500g** | **0g** |
+| **Combined** | **1,101,700g** | **445,500g** | **0g** |
 
 > **Notes**
 >
@@ -170,7 +179,7 @@ not establish either character's verified current cash balance.
 > - Because the requested split totals **99%**, small rounding discrepancies remain unallocated rather than redistributed.
 > - The combined gold subtotal includes Mathilda's grant and deducts Hamlet's known 15,000g payment, but excludes the unpriced rank-and-file recruiting and other unknown grant spending. It is **not a verified present cash balance**.
 > - Hekaton followers have no hiring cost. Their food and equipment costs are unknown and are not included in this subtotal.
-> - Aristea's 100,000g loan is deducted from cash and tracked separately as a receivable, not treated as a shared expense.
+> - Aristea's 100,000g resurrection-fund loan has been repaid in full. The original outflow and repayment are both recorded, leaving no receivable. Her separate new 100,000g income and 64,000g loot are additional receipts.
 
 ## Related pages
 
