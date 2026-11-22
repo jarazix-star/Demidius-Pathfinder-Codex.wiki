@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-11-22 - Record gold receipts and Atlantis funding
+
+- Recorded 436,000 gp in additional gold received by Demidius and
+  214,000 gp received by Aristea; the income sources remain unspecified.
+- Recorded Demidius's 100,000 gp contribution to fund Atlantis.
+  His recorded personal expenses now total 385,000 gp.
+- Updated recorded gold subtotals to 972,800 gp for Demidius and
+  678,900 gp for Aristea, totaling 1,651,700 gp before outstanding debt
+  and unpriced recruiting.
+
 ## 2026-11-10 - Record repayment and new personal income
 
 - Recorded full repayment of Aristea's 100,000 gp resurrection-fund loan,
