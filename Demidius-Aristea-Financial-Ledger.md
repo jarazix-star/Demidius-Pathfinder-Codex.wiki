@@ -7,7 +7,7 @@ silver-blue scaled column meet around their shared purchases, while the Horn
 of Resnik remains cordoned off as outstanding credit tracked separately from
 current holdings. Exact figures remain in the tables below.*
 
-A tracked accounting of shared and personal finances between [Demidius Thorne](Demidius-Thorne) and [Aristea Enontië](Aristea-Enontie), including the outstanding debt on the [Horn of Resnik](Horn-of-Resnik) and the two shared purchases of the [Rivenheart Crown](Rivenheart-Crown) and the [Obsidian Bracelet](Obsidian-Bracelet). This is a confirmed campaign record, not an estimate.
+A tracked accounting of shared and personal finances between [Demidius Thorne](Demidius-Thorne) and [Aristea Enontië](Aristea-Enontie), including the outstanding debt on the [Horn of Resnik](Horn-of-Resnik) and shared purchases including the [Rivenheart Crown](Rivenheart-Crown), the [Obsidian Bracelet](Obsidian-Bracelet), and Pete's loot boxes. This is a confirmed campaign record, not an estimate.
 
 **Confirmed timing note:** the Obsidian Bracelet's later gift to Hades's church (see [Obsidian Bracelet](Obsidian-Bracelet) and [Aurellion's Resurrection](Aurellions-Resurrection)) happened **well before** the other financial events tracked in this ledger — the ledger's own "Obsidian Bracelet" line only records its acquisition cost, not the timeline of what Demidius did with it afterward.
 
@@ -51,7 +51,8 @@ been set or recorded. No expense for them is deducted below.
 | Sale of Deck of Many Things | 100,000g | 66,000g | 33,000g |
 | Sale of Shield | 150,000g | 99,000g | 49,500g |
 | Sale of Echo Sword | 160,000g | 105,600g | 52,800g |
-| **Total Shared Income** | **480,000g** | **316,800g** | **158,400g** |
+| Resale of Pete's loot-box contents (recorded 2026-11-11) | 41,000g | 27,060g | 13,530g |
+| **Total Shared Income** | **521,000g** | **343,860g** | **171,930g** |
 
 ---
 
@@ -61,7 +62,20 @@ been set or recorded. No expense for them is deducted below.
 |:-----|-----------:|---------------:|--------------:|
 | Rivenheart Crown | -150,000g | -99,000g | -49,500g |
 | Obsidian Bracelet | -100,000g | -66,000g | -33,000g |
-| **Total Shared Purchases** | **-250,000g** | **-165,000g** | **-82,500g** |
+| Pete's loot boxes (shared purchase; recorded 2026-11-11) | -400,000g | -264,000g | -132,000g |
+| Pete's loot boxes (additional purchase 1; recorded 2026-11-22) | -16,000g | -10,560g | -5,280g |
+| Pete's loot boxes (additional purchase 2; recorded 2026-11-22) | -22,000g | -14,520g | -7,260g |
+| Pete's loot boxes (additional purchase 3; recorded 2026-11-22) | -22,000g | -14,520g | -7,260g |
+| Pete's loot boxes (additional purchase 4; recorded 2026-11-22) | -100,000g | -66,000g | -33,000g |
+| **Total Shared Purchases** | **-810,000g** | **-534,600g** | **-267,300g** |
+
+The shared Pete's boxes purchases total **560,000 gp**, including four
+additional purchases of 16,000 gp, 22,000 gp, 22,000 gp, and 100,000 gp.
+After the recorded 41,000 gp resale, their **net cost is 519,000 gp**. Using
+the existing 66%/33% split assigns 342,540 gp to Demidius and 171,270 gp to
+Aristea, with 5,190 gp of net cost unallocated under the ledger's existing
+1% remainder convention. This is separate from Demidius's
+earlier 50,000 gp personal loot-box expense.
 
 ---
 
@@ -104,7 +118,9 @@ been set or recorded. No expense for them is deducted below.
 | Contingencies | -5,000g |
 | Two miracle spells | -50,000g |
 | Additional miracle costs | -30,000g |
-| **Total Personal Expenses** | **-285,000g** |
+| Eyebrow Piercing of Confidence upgrade, +4 to +6 mental luck bonuses (crafted by Aristea; recorded 2026-11-23) | -48,000g |
+| Two items crafted by Aristea: +6 sacred and +6 insight to Intelligence, Wisdom, and Charisma (confirmed total; recorded 2026-11-23) | -140,000g |
+| **Total Personal Expenses** | **-473,000g** |
 
 ---
 
@@ -133,13 +149,13 @@ not establish either character's verified current cash balance.
 | Category | Amount |
 |:---------|-------:|
 | Starting Gold | 47,000g |
-| Shared Income | +316,800g |
-| Shared Purchases | -165,000g |
+| Shared Income | +343,860g |
+| Shared Purchases | -534,600g |
 | Personal Loot, including additional 77,000g | +373,000g |
 | Additional personal income | +100,000g |
 | Mathilda's recruitment grant | +250,000g |
-| Personal Expenses, including Hamlet, contingencies, and miracle costs | -285,000g |
-| **Recorded Gold Subtotal** | **636,800g** |
+| Personal Expenses, including crafting and item upgrades | -473,000g |
+| **Recorded Gold Subtotal** | **106,260g** |
 
 **Outstanding Horn of Resnik Debt:** **297,000g**
 
@@ -150,13 +166,13 @@ not establish either character's verified current cash balance.
 | Category | Amount |
 |:---------|-------:|
 | Starting Gold | 53,000g |
-| Shared Income | +158,400g |
-| Shared Purchases | -82,500g |
+| Shared Income | +171,930g |
+| Shared Purchases | -267,300g |
 | Personal Loot, including additional 64,000g | +236,000g |
 | Additional personal income | +100,000g |
 | Cash loan to resurrection fund | -100,000g |
 | Repayment from resurrection fund | +100,000g |
-| **Recorded Gold Subtotal** | **464,900g** |
+| **Recorded Gold Subtotal** | **293,630g** |
 
 **Receivable from the group resurrection fund:** **0g — repaid in full**
 
@@ -168,9 +184,9 @@ not establish either character's verified current cash balance.
 
 | Character | Recorded Gold Subtotal | Outstanding Horn Debt | Other Receivable |
 |:----------|-----------------------:|----------------------:|-----------------:|
-| **Demidius** | **636,800g** | **297,000g** | — |
-| **Aristea** | **464,900g** | **148,500g** | **0g** |
-| **Combined** | **1,101,700g** | **445,500g** | **0g** |
+| **Demidius** | **106,260g** | **297,000g** | — |
+| **Aristea** | **293,630g** | **148,500g** | **0g** |
+| **Combined** | **399,890g** | **445,500g** | **0g** |
 
 > **Notes**
 >

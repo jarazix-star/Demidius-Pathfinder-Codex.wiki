@@ -21,7 +21,7 @@ For Demidius, Charisma is infrastructure rather than merely a spellcasting score
 
 ### Eyebrow Piercing of Confidence
 
-The legendary item grants a **+6 luck bonus to the Charisma score** after Fortune's Child and Fate's Favored are applied. A +6 increase to an ability score ordinarily raises its modifier by **+3**.
+The legendary item grants a **+8 luck bonus to the Charisma score** after Fortune's Child and Fate's Favored are applied. A +8 increase to an ability score ordinarily raises its modifier by **+4**.
 
 That modifier increase then propagates to:
 
@@ -46,7 +46,7 @@ graph TD
     MOD --> GEM["Seven-Pipped Gem uses per day"]
     MOD --> WILL["All Will saves via CR-15"]
     WILL --> FATAL["Resistance to Fatal Flaws"]
-    PIERCE["Eyebrow Piercing: +6 Charisma score"] --> CHA
+    PIERCE["Eyebrow Piercing: +8 Charisma score"] --> CHA
     PIERCE --> FLAWDC["+5 Fatal Flaw DC"]
     GEM --> LUCK["Reactive +11 luck to a d20 at 18 HD"]
     LUCK --> DISPEL["Dispel certainty"]
@@ -68,7 +68,7 @@ When two options are otherwise comparable, prefer the option that raises Charism
 
 ## Important precision
 
-A bonus to the **Charisma score** is not itself a bonus to every Charisma-linked roll. Convert the score increase into its resulting ability modifier before calculating downstream effects. The current +6 score bonus from the Eyebrow Piercing produces a +3 Charisma-modifier increase.
+A bonus to the **Charisma score** is not itself a bonus to every Charisma-linked roll. Convert the score increase into its resulting ability modifier before calculating downstream effects. The current +8 score bonus from the Eyebrow Piercing produces a +4 Charisma-modifier increase.
 
 ## Related pages
 

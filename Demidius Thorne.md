@@ -73,6 +73,14 @@ complete ship heraldry, or the Matcha Frappuccino's flag.
 
 ## Magic items
 
+Demidius also owns two separate items crafted by Aristea: one grants a
+**+6 sacred bonus** and the other a **+6 insight bonus** to **Intelligence,
+Wisdom, and Charisma**. The confirmed total paid from Demidius's funds is
+**140,000 gp** (2026-11-23). Item names and equipment slots remain unspecified.
+
+Demidius owns a **Headband of Mental Perfection +6**. Its acquisition source
+and cost have not been recorded.
+
 - **[Hermes’ Earrings of Arcane Refrain](Hermes-Earrings-of-Arcane-Refrain):** grants **Quicken Spell**, **Reach Spell**, and **Selective Spell** while worn.
 
 See [Demidius's Artifacts and Magic Items](Demidius-Magic-Items) for the separate artifact and magic-item

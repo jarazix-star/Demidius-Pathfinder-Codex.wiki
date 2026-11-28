@@ -1,5 +1,53 @@
 # Changelog
 
+## 2026-11-23 - Sacred and insight mental-ability items
+
+- Recorded two items crafted by Aristea for Demidius, granting +6 sacred
+  and +6 insight respectively to Intelligence, Wisdom, and Charisma.
+- Deducted the user-confirmed 140,000 gp total from Demidius, rather than the
+  earlier 138,240 gp estimate. His recorded gold subtotal is 106,260 gp;
+  combined holdings are 399,890 gp. Item names and slots remain unspecified.
+
+## 2026-11-23 - Upgrade Demidius's eyebrow piercing
+
+- Recorded Aristea's completed +4 to +6 upgrade for all three mental ability
+  luck bonuses at the confirmed 48,000 gp cost, paid by Demidius. His recorded
+  gold subtotal is 246,260 gp; combined holdings are 539,890 gp.
+- Updated the item and dependent rules: Fortune's Child and Fate's Favored
+  raise the upgraded bonuses to +8. Hero Lab implementation remains pending.
+
+## 2026-11-23 - Aristea's current crafting cost
+
+- Recorded CR-40 and Aristea's character records: she can make magic items
+  at 32% of cost. The price basis and interaction with bonus-type pricing
+  remain unspecified.
+
+## 2026-11-23 - Magic-item bonus crafting prices
+
+- Added verified campaign rule CR-39: sacred-bonus magic items cost 3 times
+  the normal price to craft; luck- or insight-bonus items cost 5 times the
+  normal price. Synchronized the Wiki and canonical rules records.
+
+## 2026-11-23 - Record Demidius's headband
+
+- Confirmed Demidius owns a Headband of Mental Perfection +6. No acquisition
+  source or cost was supplied; no expense was added.
+
+## 2026-11-22 - Record another 160,000 gp in Pete's boxes
+
+- Added four shared purchases of 16,000 gp, 22,000 gp, 22,000 gp, and
+  100,000 gp using the existing 66%/33% split. No additional resale was recorded.
+- Recorded gold subtotals are now 294,260 gp for Demidius and 293,630 gp
+  for Aristea, totaling 587,890 gp. The additional 1% unallocated cost is 1,600 gp.
+
+## 2026-11-11 - Record shared Pete's boxes purchase and resale
+
+- Recorded a 400,000 gp shared purchase of Pete's loot boxes and 41,000 gp
+  resale of their contents, using the existing 66%/33% partnership split.
+- Net cost is 359,000 gp, including the existing convention's 3,590 gp
+  unallocated remainder. Recorded gold subtotals are 399,860 gp for Demidius
+  and 346,430 gp for Aristea, totaling 746,290 gp.
+
 ## 2026-11-10 - Record repayment and new personal income
 
 - Recorded full repayment of Aristea's 100,000 gp resurrection-fund loan,

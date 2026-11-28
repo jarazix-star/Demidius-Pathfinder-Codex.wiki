@@ -80,6 +80,13 @@ Aristea later [reunited with Demidius and Philomela in ravaged Tradegulf](Ariste
 while survivors around them distributed food, treated the wounded, and raised
 temporary shelters.
 
+## Magic-item crafting
+
+Aristea can make magic items at **32% of cost**. See
+[Campaign Rules — CR-40](Campaign-Rules#cr-40--aristeas-magic-item-crafting-cost).
+The price basis and interaction with sacred, luck, or insight bonus pricing
+have not yet been specified.
+
 ## Continuing identity
 
 Aristea Enontië retains the defining identity of Aristea of the Shifting Tides:
