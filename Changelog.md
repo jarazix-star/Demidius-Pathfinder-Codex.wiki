@@ -1,5 +1,23 @@
 # Changelog
 
+## 2026-11-27 - Reconcile campaign finances before publication
+
+- Preserved the remote 436,000 gp and 214,000 gp receipts and Demidius's
+  100,000 gp Atlantis funding alongside the local box purchases and item
+  upgrades. Reconciled recorded balances: Demidius 442,260 gp, Aristea
+  507,630 gp, combined 949,890 gp. Earlier dated subtotals are historical
+  snapshots and exclude entries reconciled later.
+
+## 2026-11-22 - Record gold receipts and Atlantis funding
+
+- Recorded 436,000 gp in additional gold received by Demidius and
+  214,000 gp received by Aristea; the income sources remain unspecified.
+- Recorded Demidius's 100,000 gp contribution to fund Atlantis.
+  His recorded personal expenses now total 385,000 gp.
+- Updated recorded gold subtotals to 972,800 gp for Demidius and
+  678,900 gp for Aristea, totaling 1,651,700 gp before outstanding debt
+  and unpriced recruiting.
+
 ## 2026-11-23 - Sacred and insight mental-ability items
 
 - Recorded two items crafted by Aristea for Demidius, granting +6 sacred

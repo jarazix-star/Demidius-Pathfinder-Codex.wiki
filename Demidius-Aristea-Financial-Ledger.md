@@ -100,6 +100,8 @@ earlier 50,000 gp personal loot-box expense.
 | **Aristea** | Additional income (separate from loan repayment; source unspecified; recorded 2026-11-10) | +100,000g |
 | **Demidius** | Additional loot (recorded 2026-11-10) | +77,000g |
 | **Aristea** | Additional loot (recorded 2026-11-10) | +64,000g |
+| **Demidius** | Additional gold received (source unspecified; recorded 2026-11-22) | +436,000g |
+| **Aristea** | Additional gold received (source unspecified; recorded 2026-11-22) | +214,000g |
 
 ---
 
@@ -120,7 +122,8 @@ earlier 50,000 gp personal loot-box expense.
 | Additional miracle costs | -30,000g |
 | Eyebrow Piercing of Confidence upgrade, +4 to +6 mental luck bonuses (crafted by Aristea; recorded 2026-11-23) | -48,000g |
 | Two items crafted by Aristea: +6 sacred and +6 insight to Intelligence, Wisdom, and Charisma (confirmed total; recorded 2026-11-23) | -140,000g |
-| **Total Personal Expenses** | **-473,000g** |
+| Contribution to fund Atlantis (recorded 2026-11-22) | -100,000g |
+| **Total Personal Expenses** | **-573,000g** |
 
 ---
 
@@ -153,9 +156,10 @@ not establish either character's verified current cash balance.
 | Shared Purchases | -534,600g |
 | Personal Loot, including additional 77,000g | +373,000g |
 | Additional personal income | +100,000g |
+| Additional gold received (recorded 2026-11-22) | +436,000g |
 | Mathilda's recruitment grant | +250,000g |
-| Personal Expenses, including crafting and item upgrades | -473,000g |
-| **Recorded Gold Subtotal** | **106,260g** |
+| Personal Expenses, including crafting, item upgrades, and Atlantis funding | -573,000g |
+| **Recorded Gold Subtotal** | **442,260g** |
 
 **Outstanding Horn of Resnik Debt:** **297,000g**
 
@@ -170,9 +174,10 @@ not establish either character's verified current cash balance.
 | Shared Purchases | -267,300g |
 | Personal Loot, including additional 64,000g | +236,000g |
 | Additional personal income | +100,000g |
+| Additional gold received (recorded 2026-11-22) | +214,000g |
 | Cash loan to resurrection fund | -100,000g |
 | Repayment from resurrection fund | +100,000g |
-| **Recorded Gold Subtotal** | **293,630g** |
+| **Recorded Gold Subtotal** | **507,630g** |
 
 **Receivable from the group resurrection fund:** **0g — repaid in full**
 
@@ -184,9 +189,9 @@ not establish either character's verified current cash balance.
 
 | Character | Recorded Gold Subtotal | Outstanding Horn Debt | Other Receivable |
 |:----------|-----------------------:|----------------------:|-----------------:|
-| **Demidius** | **106,260g** | **297,000g** | — |
-| **Aristea** | **293,630g** | **148,500g** | **0g** |
-| **Combined** | **399,890g** | **445,500g** | **0g** |
+| **Demidius** | **442,260g** | **297,000g** | — |
+| **Aristea** | **507,630g** | **148,500g** | **0g** |
+| **Combined** | **949,890g** | **445,500g** | **0g** |
 
 > **Notes**
 >
