@@ -67,7 +67,8 @@ been set or recorded. No expense for them is deducted below.
 | Pete's loot boxes (additional purchase 2; recorded 2026-11-22) | -22,000g | -14,520g | -7,260g |
 | Pete's loot boxes (additional purchase 3; recorded 2026-11-22) | -22,000g | -14,520g | -7,260g |
 | Pete's loot boxes (additional purchase 4; recorded 2026-11-22) | -100,000g | -66,000g | -33,000g |
-| **Total Shared Purchases** | **-810,000g** | **-534,600g** | **-267,300g** |
+| Dawnrunner submersible upgrade (recorded 2026-11-27) | -100,000g | -66,000g | -33,000g |
+| **Total Shared Purchases** | **-910,000g** | **-600,600g** | **-300,300g** |
 
 The shared Pete's boxes purchases total **560,000 gp**, including four
 additional purchases of 16,000 gp, 22,000 gp, 22,000 gp, and 100,000 gp.
@@ -102,6 +103,11 @@ earlier 50,000 gp personal loot-box expense.
 | **Aristea** | Additional loot (recorded 2026-11-10) | +64,000g |
 | **Demidius** | Additional gold received (source unspecified; recorded 2026-11-22) | +436,000g |
 | **Aristea** | Additional gold received (source unspecified; recorded 2026-11-22) | +214,000g |
+| **Demidius** | Sale of the Crown of Eyes (recorded 2026-11-27) | +400,000g |
+| **Demidius** | Income from deck (recorded 2026-11-27) | +100,000g |
+| **Demidius** | Income from gourd (recorded 2026-11-27) | +100,000g |
+| **Aristea** | Item sales (recorded 2026-11-27) | +200,000g |
+| **Aristea** | Sale of Headband of Vast Intelligence (recorded 2026-11-27) | +18,000g |
 
 ---
 
@@ -123,7 +129,21 @@ earlier 50,000 gp personal loot-box expense.
 | Eyebrow Piercing of Confidence upgrade, +4 to +6 mental luck bonuses (crafted by Aristea; recorded 2026-11-23) | -48,000g |
 | Two items crafted by Aristea: +6 sacred and +6 insight to Intelligence, Wisdom, and Charisma (confirmed total; recorded 2026-11-23) | -140,000g |
 | Contribution to fund Atlantis (recorded 2026-11-22) | -100,000g |
-| **Total Personal Expenses** | **-573,000g** |
+| Raffle tickets (recorded 2026-11-27) | -200,000g |
+| Purchase of deck (recorded 2026-11-27) | -250,000g |
+| Cloak upgrade (recorded 2026-11-27) | -17,000g |
+| Two numerology cylinders (total; recorded 2026-11-27) | -5,000g |
+| **Total Personal Expenses** | **-1,045,000g** |
+
+---
+
+### Aristea — personal expenses
+
+| Expense | Amount |
+|:--------|-------:|
+| Belt of Dexterity (recorded 2026-11-27) | -12,000g |
+| Adding feats to Aristea's boots (recorded 2026-11-27) | -14,400g |
+| **Total Personal Expenses** | **-26,400g** |
 
 ---
 
@@ -153,13 +173,16 @@ not establish either character's verified current cash balance.
 |:---------|-------:|
 | Starting Gold | 47,000g |
 | Shared Income | +343,860g |
-| Shared Purchases | -534,600g |
+| Shared Purchases | -600,600g |
 | Personal Loot, including additional 77,000g | +373,000g |
 | Additional personal income | +100,000g |
 | Additional gold received (recorded 2026-11-22) | +436,000g |
+| Crown of Eyes sale | +400,000g |
+| Income from deck | +100,000g |
+| Income from gourd | +100,000g |
 | Mathilda's recruitment grant | +250,000g |
-| Personal Expenses, including crafting, item upgrades, and Atlantis funding | -573,000g |
-| **Recorded Gold Subtotal** | **442,260g** |
+| Personal Expenses, including purchases, crafting, upgrades, and Atlantis funding | -1,045,000g |
+| **Recorded Gold Subtotal** | **504,260g** |
 
 **Outstanding Horn of Resnik Debt:** **297,000g**
 
@@ -171,13 +194,16 @@ not establish either character's verified current cash balance.
 |:---------|-------:|
 | Starting Gold | 53,000g |
 | Shared Income | +171,930g |
-| Shared Purchases | -267,300g |
+| Shared Purchases | -300,300g |
 | Personal Loot, including additional 64,000g | +236,000g |
 | Additional personal income | +100,000g |
 | Additional gold received (recorded 2026-11-22) | +214,000g |
+| Item sales (recorded 2026-11-27) | +200,000g |
+| Sale of Headband of Vast Intelligence | +18,000g |
+| Personal Expenses — Belt of Dexterity and boots feats | -26,400g |
 | Cash loan to resurrection fund | -100,000g |
 | Repayment from resurrection fund | +100,000g |
-| **Recorded Gold Subtotal** | **507,630g** |
+| **Recorded Gold Subtotal** | **666,230g** |
 
 **Receivable from the group resurrection fund:** **0g — repaid in full**
 
@@ -189,9 +215,9 @@ not establish either character's verified current cash balance.
 
 | Character | Recorded Gold Subtotal | Outstanding Horn Debt | Other Receivable |
 |:----------|-----------------------:|----------------------:|-----------------:|
-| **Demidius** | **442,260g** | **297,000g** | — |
-| **Aristea** | **507,630g** | **148,500g** | **0g** |
-| **Combined** | **949,890g** | **445,500g** | **0g** |
+| **Demidius** | **504,260g** | **297,000g** | — |
+| **Aristea** | **666,230g** | **148,500g** | **0g** |
+| **Combined** | **1,170,490g** | **445,500g** | **0g** |
 
 > **Notes**
 >

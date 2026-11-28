@@ -1,5 +1,47 @@
 # Changelog
 
+## 2026-11-27 - Record Aristea's boots feat upgrade
+
+- Deducted 14,400 gp from Aristea for adding feats to her boots.
+  The specific feats were not supplied. Her recorded gold subtotal
+  is 666,230 gp; Demidius remains at 504,260 gp; combined holdings
+  are 1,170,490 gp.
+
+## 2026-11-27 - Record shared Dawnrunner submersible upgrade
+
+- Recorded 100,000 gp to make the Dawnrunner submersible as a shared
+  expense: 66,000 gp allocated to Demidius and 33,000 gp to Aristea,
+  with 1,000 gp unallocated under the existing 66%/33% convention.
+- Recorded gold subtotals are 504,260 gp for Demidius and 680,630 gp
+  for Aristea, totaling 1,184,890 gp.
+
+## 2026-11-27 - Record Aristea's headband sale
+
+- Added 18,000 gp from Aristea's sale of a Headband of Vast Intelligence.
+  Her recorded subtotal is 713,630 gp; Demidius remains at 570,260 gp,
+  and combined recorded holdings are 1,283,890 gp.
+
+## 2026-11-27 - Record Aristea's Belt of Dexterity expense
+
+- Deducted 12,000 gp from Aristea for a Belt of Dexterity; its bonus was
+  not specified. Her recorded subtotal is 695,630 gp, Demidius remains
+  at 570,260 gp, and combined recorded holdings are 1,265,890 gp.
+
+## 2026-11-27 - Record Aristea's item sales
+
+- Added 200,000 gp in personal item-sale income for Aristea. Her recorded
+  gold subtotal is now 707,630 gp; Demidius remains at 570,260 gp, and
+  combined recorded holdings are 1,277,890 gp.
+
+## 2026-11-27 - Record Demidius's seven personal transactions
+
+- Added 400,000 gp from selling the Crown of Eyes, 100,000 gp from a deck,
+  and 100,000 gp from a gourd, all credited personally to Demidius.
+- Deducted 200,000 gp for raffle tickets, 250,000 gp to buy a deck,
+  17,000 gp for a cloak upgrade, and 5,000 gp total for two numerology cylinders.
+- Net increase: 128,000 gp. Demidius's recorded subtotal is 570,260 gp;
+  Aristea remains at 507,630 gp; combined recorded holdings are 1,077,890 gp.
+
 ## 2026-11-27 - Reconcile campaign finances before publication
 
 - Preserved the remote 436,000 gp and 214,000 gp receipts and Demidius's
